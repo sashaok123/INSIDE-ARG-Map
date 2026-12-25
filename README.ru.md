@@ -23,19 +23,19 @@
 <h3><img src=".github/readme/head-inside-ru.avif" width="100%" alt="Что есть на карте"></h3>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow"><img src=".github/readme/wide-map-ru.avif" width="100%" alt="12 групп находок на карте, в каждой три картинки"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow"><img src=".github/readme/wide-map-ru.avif" width="100%" alt="Карта: 12 групп находок в виде фото на тёмном столе, между ними красные нити"></a>
 </p>
 
 На карте 319 находок, они разложены по группам, всего их 12. Толстая красная нить показывает, как одна группа привела к другой, тонкие связывают находки внутри группы. Жёлтый знак вопроса стоит там, где загадку пока никто не решил.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-ru.avif" width="100%" alt="Принтер в игре, строки принтера на ПК и жёлудь с числом 41"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-ru.avif" width="100%" alt="Открытая находка на карте: светится путь от игры до жёлудя с числом 41, справа ответ"></a>
 </p>
 
 Нажмите на находку, и загорится путь, который к ней привёл. Рядом с картой будет ответ, имя того, кто его нашёл, и сообщения, откуда всё известно.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-ru.avif" width="100%" alt="Шесть картинок с пути к ответу: строки принтера по алфавиту, потом по краям, жёлудь с числом 41, его 41-й шаг в игре «Жизнь», обе картинки вместе и слова LIFE DETECTED"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-ru.avif" width="100%" alt="Как решили жёлудь с числом 41: красная линия с шагами по номерам, а рядом идеи, которые проверяли игроки"></a>
 </p>
 
 Для 82 находок есть страница, где записаны все шаги и попытки. Красная линия ведёт к ответу. Серые уходят к идеям, из которых ничего не вышло: они остались на странице, чтобы никто не проверял их заново.
@@ -48,6 +48,10 @@
 </p>
 
 У карты два стиля, «Стол с уликами» и «Место». Читать её можно на русском, английском и датском.
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&look=map"><img src=".github/readme/wide-looks-ru.avif" width="100%" alt="Один и тот же кусок карты в двух стилях: «Стол с уликами» и «Место»"></a>
+</p>
 
 Остальное лежит в [Архиве](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=more):
 

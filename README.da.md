@@ -23,19 +23,19 @@ Er du ny? Siden [Hvad er det her?](https://sashaok123.github.io/INSIDE-ARG-Map/?
 <h3><img src=".github/readme/head-inside-da.avif" width="100%" alt="Det finder du på kortet"></h3>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow"><img src=".github/readme/wide-map-da.avif" width="100%" alt="De 12 grupper af fund på kortet, hver med tre af sine billeder"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow"><img src=".github/readme/wide-map-da.avif" width="100%" alt="Kortet: 12 grupper af fund som fotos på et mørkt bord, forbundet af røde snore"></a>
 </p>
 
 Kortet viser 319 fund i 12 grupper. En tyk rød snor viser, hvordan den ene gruppe førte til den næste, og tynde tråde forbinder fundene inde i en gruppe. Der sidder et gult spørgsmålstegn på hver gåde, som ingen har løst.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-da.avif" width="100%" alt="Printeren i spillet, tegnrækkerne på pc og agernet med tallet 41"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-da.avif" width="100%" alt="Et åbent fund på kortet: Vejen fra spillet til agernet med tallet 41 lyser, og svaret står til højre"></a>
 </p>
 
 Tryk på et fund. Så lyser vejen til det op, og ved siden af kortet kan du læse svaret, hvem der fandt det, og hvilke beskeder det bygger på.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-da.avif" width="100%" alt="Seks billeder fra vejen til svaret: printerens tegnrækker efter alfabet, så sorteret efter kanterne, agernet med tallet 41, dets 41. trin i Game of Life, begge oven på hinanden og ordene LIFE DETECTED"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-da.avif" width="100%" alt="Sådan blev agernet med tallet 41 løst: en rød linje med nummererede trin og ved siden af de idéer, spillerne prøvede"></a>
 </p>
 
 Til 82 fund er der en side med alle trin og forsøg. Den røde linje fører til svaret. De grå er idéer, der ikke førte til noget. De bliver stående på siden, så ingen behøver at prøve dem igen.
@@ -48,6 +48,10 @@ Til 82 fund er der en side med alle trin og forsøg. Den røde linje fører til 
 </p>
 
 Kortet har to stilarter, Bord med beviser og Sted. Du kan læse det på engelsk, dansk og russisk.
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&look=map"><img src=".github/readme/wide-looks-da.avif" width="100%" alt="Det samme stykke af kortet i begge stilarter, Bord med beviser og Sted"></a>
+</p>
 
 Resten ligger i [Arkiv](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=more):
 

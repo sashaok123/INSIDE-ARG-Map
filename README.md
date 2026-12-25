@@ -23,19 +23,19 @@ New here? [What is this?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#v
 <h3><img src=".github/readme/head-inside-en.avif" width="100%" alt="What is on the map"></h3>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow"><img src=".github/readme/wide-map-en.avif" width="100%" alt="The 12 groups of finds on the map, each with three of its pictures"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow"><img src=".github/readme/wide-map-en.avif" width="100%" alt="The map: 12 groups of finds as photos on a dark table, joined by red ropes"></a>
 </p>
 
 The map holds 319 finds in 12 groups. A thick red rope shows how one group led to another, and thin threads join the finds inside a group. A yellow question mark stands on every puzzle that nobody has solved.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-en.avif" width="100%" alt="The printer in the game, the strings of the PC printer, and the acorn with the number 41"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-en.avif" width="100%" alt="An open find on the map: the way from the game to the acorn with the number 41 is lit, and its answer stands at the right"></a>
 </p>
 
 Press a find. The way that led to it lights up, and beside the map you read the answer, who found it and the messages behind it.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-en.avif" width="100%" alt="Six pictures from the way to the answer: the strings of the printer by alphabet, then sorted by their edges, the acorn with the number 41, its 41st step in the Game of Life, both laid together, and the words LIFE DETECTED"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-en.avif" width="100%" alt="How the acorn with the number 41 was solved: a red line with numbered steps, and beside it the ideas that players tried"></a>
 </p>
 
 For 82 finds there is a page with all steps and attempts. The red line leads to the answer. The grey ones are ideas that got nowhere, and they stay on the page, so nobody has to try them again.
@@ -48,6 +48,10 @@ For 82 finds there is a page with all steps and attempts. The red line leads to 
 </p>
 
 The map comes in two styles, Evidence table and Place. You can read it in English, Danish and Russian.
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&look=map"><img src=".github/readme/wide-looks-en.avif" width="100%" alt="The same part of the map in both styles, Evidence table and Place"></a>
+</p>
 
 The [Archive](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=more) keeps the rest:
 
