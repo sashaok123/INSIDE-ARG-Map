@@ -1,4 +1,4 @@
-INSIDE ARG Map, printer strings of the game. Version of 2026-12-25.
+INSIDE ARG Map, printer strings of the game. Version of 2026-12-26.
 https://sashaok123.github.io/INSIDE-ARG-Map/
 One string per line. A line that starts with # is a note. ■ or - is a printed sheet or sign, as the players wrote it down.
 
