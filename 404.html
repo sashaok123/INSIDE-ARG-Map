@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script>
+const old = /^(.*\/)find\/([\w-]+?)(\.ru)?(?:\.html)?$/.exec(location.pathname)
+if (old) location.replace(`${old[1]}?lang=${old[3] ? 'ru' : 'en'}#view=flow&find=${old[2]}`)
+const picture = /^(.*\/)media\/(large|small|flow)\/([\w-]+?)(-large|-part)?\.(?:avif|webp)$/.exec(location.pathname)
+if (picture) {
+  const [, home, folder, key, size = ''] = picture
+  fetch(`${home}data/old_names.json`).then((answer) => answer.json()).then((names) => {
+    const name = (Object.hasOwn(names, key) && names[key]) || key, chat = folder === 'flow' && name.startsWith('discord_')
+    const now = `${home}media/${chat ? (size === '-large' ? 'large' : 'small') : folder}/${name}${chat ? '' : size}.avif`
+    if (now !== location.pathname) fetch(now, { method: 'HEAD' }).then((found) => found.ok && location.replace(now))
+  }).catch(() => {})
+}
+</script>
+<title>No such page · INSIDE ARG Map</title>
+<link rel="icon" href="/INSIDE-ARG-Map/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/INSIDE-ARG-Map/find/find.css">
+</head>
+<body>
+<main>
+<h1>No such page</h1>
+<p>The map has no page at this address. It may have moved.</p>
+<p lang="ru">По этому адресу на карте ничего нет. Возможно, страница переехала.</p>
+<nav><a href="/INSIDE-ARG-Map/">Open the map</a><a href="/INSIDE-ARG-Map/find/index.html">All finds as a list</a><a href="/INSIDE-ARG-Map/?lang=ru" lang="ru">Открыть карту</a><a href="/INSIDE-ARG-Map/find/index.ru.html" lang="ru">Все находки списком</a></nav>
+</main>
+</body>
+</html>

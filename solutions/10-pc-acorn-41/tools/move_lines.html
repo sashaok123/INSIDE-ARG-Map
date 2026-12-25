@@ -1,0 +1,164 @@
+<!doctype html>
+<!-- Move the 32 long lines of the PC printer by hand until they show a picture. MADE for the INSIDE ARG map on 25 December 2026. In July 2018 the members did this with layers in GIMP. One file, no internet needed: open it in a browser. -->
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Move the printer lines</title>
+<style>
+body { margin: 0; padding: 24px; background: #12181c; color: #e6e0d4; font: 16px/1.5 system-ui, sans-serif }
+main { max-width: 760px; margin: auto }
+h1 { font-size: 24px; margin: 0 0 8px }
+p { margin: 0 0 14px }
+button { font: inherit; color: inherit; background: #26323a; border: 1px solid #4a5c66; border-radius: 4px; padding: 7px 12px; margin: 0 6px 8px 0; cursor: pointer }
+button:hover, button:focus-visible { background: #344550 }
+ol { list-style: none; margin: 8px 0; padding: 0; touch-action: none; user-select: none; outline: none }
+li { display: grid; grid-template-columns: repeat(32, 1fr); cursor: grab }
+li.held { outline: 2px solid #5ab0e6; outline-offset: -1px; position: relative; z-index: 1 }
+i { aspect-ratio: 1; background: #18202a }
+i.s { background: #e4dccb }
+i.d { background: #f0a032 }
+#say { min-height: 3em }
+nav { float: right }
+nav a { color: #9fc8e4; margin-left: 10px }
+</style>
+<main>
+<nav><a href="?lang=en">English</a><a href="?lang=da">Dansk</a><a href="?lang=ru">Русский</a></nav>
+<h1 id="title"></h1>
+<p id="how"></p>
+<div id="buttons"></div>
+<ol id="lines" tabindex="0"></ol>
+<p id="say" role="status"></p>
+</main>
+<script>
+const TEXT = {
+  en: { title: 'Move the printer lines', how: 'Each row is one line from the printer: slash light, dot orange, dash dark. Drag a row up or down. With the keyboard: arrow keys choose a row, Shift and an arrow key move it.',
+    mixed: 'Mix', edges: 'Sort by the edges', acorn: 'Show the solution', turn: 'Turn upside down',
+    say: n => `${n} of 32 rows are at the right place.`, done: 'All 32 rows are at the right place.', upside: 'The order is right, but upside down.',
+    hint: 'Now every third row begins with a slash and every second row ends with one. From now on a row only changes places with rows that have the same edges. The button Mix ends this.' },
+  da: { title: 'Flyt printerens tegnrækker', how: 'Hver linje er én tegnrække fra printeren: skråstreg er lys, prik er orange, streg er mørk. Træk en række op eller ned. Med tastaturet: Piletasterne vælger en række, Shift og en piletast flytter den.',
+    mixed: 'Bland', edges: 'Sortér efter kanterne', acorn: 'Vis løsningen', turn: 'Vend på hovedet',
+    say: n => `${n} af 32 rækker er på den rigtige plads.`, done: 'Alle 32 rækker er på den rigtige plads.', upside: 'Rækkefølgen er rigtig, men på hovedet.',
+    hint: 'Nu begynder hver tredje række med en skråstreg, og hver anden ender med en. Fra nu af bytter en række kun plads med rækker, der har de samme kanter. Knappen Bland slår det fra igen.' },
+  ru: { title: 'Переставьте строки принтера', how: 'В каждом ряду одна строка принтера: косая черта светлая, точка оранжевая, тире тёмное. Перетаскивайте ряды вверх и вниз. С клавиатуры: стрелки выбирают ряд, Shift и стрелка двигают его.',
+    mixed: 'Перемешать', edges: 'Разложить по краям', acorn: 'Показать решение', turn: 'Перевернуть',
+    say: n => `На своих местах рядов: ${n} из 32.`, done: 'Все 32 ряда на своих местах.', upside: 'Порядок верный, но вверх ногами.',
+    hint: 'Теперь каждый третий ряд начинается с косой черты, а каждый второй ею кончается. Дальше ряд меняется местами только с теми, у которых такие же края. Кнопка «Перемешать» это отключает.' },
+}
+const ACORN = `/----------------------///------
+----------------------//-//----/
+------------////-----//-///-----
+/---------////-///--//-///-----/
+---------//-/////////-///-------
+--------////-//--//-////-------/
+/-------/-//---//-///////-------
+--------///-/-///-///--////----/
+--------//-//-//-----//-/-//----
+/--------/////--//-////-/////--/
+--------//--//////-/////-/-//---
+--------/----/-////-////--////-/
+/------/----/---///-//--////-/--
+------/----/-----///--//-///-/-/
+------/---/------/-//////-/-//--
+/----/---/------/---/////////--/
+-----/--/------/-----//./-./..--
+----/--/------/----...///.//.--/
+/---/-/------/------.---/.-...--
+---/-/.-----/----.-/..--/.--.--/
+---//-.----/----.-/--.--/----.--
+/--/----.-/-----..-...//..--..-/
+--.....-.--.-.--------/.--.---.-
+--./-...//--.--/.--..//-/.-.-.-/
+/--/.-......--.------//....-----
+-.-.././----..----./.--.--...--/
+-...//..----.---..//.--.-..-----
+/---//----//-..-///-----.------/
+---.-///../---////-..--/-/--/---
+----.-//////////-------/-/-//--/
+/----..-//////---------///--/---
+-------------------------/-///-/`.split('\n')
+const lang = new URLSearchParams(location.search).get('lang')
+const T = TEXT[lang] ?? TEXT.en
+document.documentElement.lang = T === TEXT.en ? 'en' : lang
+const list = document.getElementById('lines'), say = document.getElementById('say')
+document.getElementById('title').textContent = document.title = T.title
+document.getElementById('how').textContent = T.how
+let order = [], held = 0, dragging = false, keep = false
+const kind = line => `${line[0] === '/'} ${line[31] === '/'}`
+
+function mixed(lines) {
+  const out = [...lines]
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[out[i], out[j]] = [out[j], out[i]]
+  }
+  return out
+}
+
+function byEdges(lines) {
+  const left = mixed(lines)
+  return lines.map((_, row) => left.splice(left.findIndex(line => kind(line) === `${row % 3 === 0} ${row % 2 === 1}`), 1)[0])
+}
+
+function draw(extra = '') {
+  list.replaceChildren(...order.map((line, row) => {
+    const item = document.createElement('li')
+    if (row === held) item.className = 'held'
+    item.append(...[...line].map(sign => {
+      const cell = document.createElement('i')
+      cell.className = { '/': 's', '.': 'd' }[sign] ?? ''
+      return cell
+    }))
+    return item
+  }))
+  const right = order.filter((line, row) => line === ACORN[row]).length
+  const upside = order.every((line, row) => line === ACORN[31 - row])
+  say.textContent = [right === 32 ? T.done : upside ? T.upside : T.say(right), extra].join(' ')
+}
+
+function move(to) {
+  to = Math.max(0, Math.min(31, to))
+  if (to === held) return
+  if (keep) {
+    const way = Math.sign(to - held)
+    for (let row = held + way; row !== to + way; row += way) {
+      if (kind(order[row]) !== kind(order[held])) continue
+      ;[order[row], order[held]] = [order[held], order[row]]
+      held = row
+    }
+  } else {
+    order.splice(to, 0, order.splice(held, 1)[0])
+    held = to
+  }
+  draw()
+}
+
+const rowAt = y => Math.floor((y - list.getBoundingClientRect().top) / list.offsetHeight * 32)
+list.onpointerdown = event => { held = rowAt(event.clientY); dragging = true; list.setPointerCapture(event.pointerId); draw() }
+list.onpointermove = event => { if (dragging) move(rowAt(event.clientY)) }
+list.onpointerup = list.onpointercancel = () => { dragging = false }
+list.onkeydown = event => {
+  const way = { ArrowUp: -1, ArrowDown: 1 }[event.key]
+  if (!way) return
+  event.preventDefault()
+  if (event.shiftKey) {
+    let to = held + way
+    while (keep && order[to] && kind(order[to]) !== kind(order[held])) to += way
+    if (order[to]) move(to)
+  }
+  else { held = Math.max(0, Math.min(31, held + way)); draw() }
+}
+const BUTTONS = {
+  mixed: () => { keep = false; order = mixed(ACORN); draw() },
+  edges: () => { keep = true; order = byEdges(order); draw(T.hint) },
+  turn: () => { order.reverse(); draw() },
+  acorn: () => { order = [...ACORN]; draw() },
+}
+for (const [name, press] of Object.entries(BUTTONS)) {
+  const button = document.createElement('button')
+  button.textContent = T[name]
+  button.onclick = press
+  document.getElementById('buttons').append(button)
+}
+order = mixed(ACORN)
+draw()
+</script>

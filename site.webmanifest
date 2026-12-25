@@ -1,0 +1,15 @@
+{
+  "name": "INSIDE ARG Map",
+  "short_name": "INSIDE ARG",
+  "description": "The hidden puzzle of the game INSIDE: every find, its answer and the messages that prove it.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#e0e6e3",
+  "theme_color": "#f4f7f5",
+  "icons": [
+    { "src": "mark-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "mark.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

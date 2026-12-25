@@ -1,0 +1,24 @@
+@font-face{font-family:Head;font-weight:1 1000;src:url(../fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2)}
+@font-face{font-family:Head;font-weight:1 1000;src:url(../fonts/sofia-sans-extra-condensed-cyrillic-wght-normal.woff2);unicode-range:U+0400-04FF}
+@font-face{font-family:Text;font-weight:100 900;src:url(../fonts/onest-latin-wght-normal.woff2)}
+@font-face{font-family:Text;font-weight:100 900;src:url(../fonts/onest-cyrillic-wght-normal.woff2);unicode-range:U+0400-04FF}
+:root{color-scheme:light dark;--ink:#182022;--soft:#55646a;--line:#d3dad7;--ground:#e3e8e6;--surface:#f6f8f7;--link:#2a6799;--solved:#1d7a52;--answered:#2a6799;--open:#8f5600;--refuted:#7a6688;--closed:#5d6a6e}
+@media (prefers-color-scheme:dark){:root{--ink:#e6ebe9;--soft:#a0aeb0;--line:#2c3739;--ground:#0f1416;--surface:#161c1f;--link:#69aee0;--solved:#52bd8a;--answered:#69aee0;--open:#e6a540;--refuted:#b49bc6;--closed:#8d9b9f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.5 Text,"Segoe UI",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 24px 48px;background:var(--surface);min-height:100vh;overflow-wrap:anywhere}
+h1,h2{font-family:Head,"Arial Narrow",sans-serif;line-height:1.1;margin:0}
+h1{font-size:40px;margin:16px 0 8px;text-align:center}
+h2{font-size:26px;margin:32px 0 8px}
+p,ol,ul,pre{margin:0 0 12px}
+a{color:var(--link)}
+nav{display:flex;flex-wrap:wrap;gap:4px 16px}
+nav a{padding:8px 0}
+img{display:block;width:auto;max-width:100%;height:auto;max-height:480px;margin:16px auto;border:1px solid var(--line)}
+pre{white-space:pre-wrap;padding:12px;border:1px solid var(--line);font:15px/1.4 "Cascadia Mono",Consolas,Menlo,monospace}
+li{margin:0 0 8px}
+.soft{color:var(--soft)}
+h1+p,img+p{text-align:center}
+.ask{font-size:18px;font-weight:600}
+[data-state]{font-weight:600;color:var(--soft)}
+[data-state=solved]{color:var(--solved)}[data-state=answered]{color:var(--answered)}[data-state=open]{color:var(--open)}[data-state=refuted]{color:var(--refuted)}[data-state=closed]{color:var(--closed)}

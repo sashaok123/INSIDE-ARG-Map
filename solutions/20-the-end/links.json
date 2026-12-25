@@ -1,0 +1,316 @@
+[
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": ""
+   }
+  ],
+  "kind": "folder",
+  "title": {
+   "en": "Everything to try it yourself: the words \"the end\"",
+   "da": "Alt til at prøve det selv: ordene \"the end\"",
+   "ru": "Всё, чтобы повторить самому: слова «the end»"
+  },
+  "address": "solutions/20-the-end",
+  "home": "ours",
+  "author": "Kappa",
+  "origin": "ours",
+  "day": "2026-12-24",
+  "level": "hard",
+  "about": {
+   "en": "Join 256 pieces of noise from a cut sheet of frames into two words. You need the game",
+   "da": "Sæt 256 stykker støj fra et udskåret ark med billeder sammen til to ord. Du skal have spillet",
+   "ru": "Сложить 256 кусков шума с вырезанного листа с кадрами в два слова. Нужна сама игра"
+  },
+  "picture": "result/4_wide.png"
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/#c359543951725694342"
+   }
+  ],
+  "kind": "script",
+  "title": {
+   "en": "Takes the picture out of your own copy of the game",
+   "da": "Henter billedet ud af din egen kopi af spillet",
+   "ru": "Достаёт картинку из вашей копии игры"
+  },
+  "address": "solutions/20-the-end/scripts/take_picture.py",
+  "home": "ours",
+  "needs": "your own copy of the game",
+  "author": "Kappa",
+  "origin": "ours"
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": "2026-12-24 Kappa took the still picture away from the square frames of"
+   },
+   {
+    "find": "new_37",
+    "step": "2026-12-24 Kappa put the halves of all 128 square frames in one order a"
+   },
+   {
+    "find": "new_37",
+    "step": "2026-12-24 Kappa stretched the frames to 16:9, the shape of a wide scre"
+   }
+  ],
+  "kind": "script",
+  "title": {
+   "en": "Takes the still picture away and joins the pieces to the words",
+   "da": "Fjerner motivet og sætter stykkerne sammen til ordene",
+   "ru": "Убирает картинку и складывает куски в слова"
+  },
+  "address": "solutions/20-the-end/scripts/the_end.py",
+  "home": "ours",
+  "needs": "the picture FX_TheSecretScreens from your own copy of the game",
+  "author": "Kappa",
+  "origin": "ours"
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": "2026-12-24 Kappa put the halves of all 128 square frames in one order a"
+   }
+  ],
+  "kind": "script",
+  "title": {
+   "en": "Tries the orders of the half frames and of the columns of the sheet",
+   "da": "Prøver rækkefølgerne af de halve billeder og af arkets kolonner",
+   "ru": "Перебирает порядок половин кадров и столбцов листа"
+  },
+  "address": "solutions/20-the-end/scripts/try_orders.py",
+  "home": "ours",
+  "author": "Kappa",
+  "origin": "ours"
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": ""
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "One frame from each column of the sheet",
+   "da": "Et billede fra hver af arkets kolonner",
+   "ru": "По одному кадру из каждого столбца листа"
+  },
+  "address": "solutions/20-the-end/result/1_frames.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/the_end.py"
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": "2026-12-24 Kappa took the still picture away from the square frames of"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The same frames without the still picture",
+   "da": "De samme billeder uden motivet",
+   "ru": "Те же кадры без картинки"
+  },
+  "address": "solutions/20-the-end/result/2_pieces.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/the_end.py"
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": "2026-12-24 Kappa took the still picture away from the square frames of"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "What is left of all 128 frames",
+   "da": "Resten af alle 128 billeder",
+   "ru": "Остаток от всех 128 кадров"
+  },
+  "address": "solutions/20-the-end/result/2_pieces_all.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/the_end.py"
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": "2026-12-24 Kappa put the halves of all 128 square frames in one order a"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The 24 orders of the four columns",
+   "da": "De 24 rækkefølger af de fire kolonner",
+   "ru": "24 порядка четырёх столбцов"
+  },
+  "address": "solutions/20-the-end/result/3_all_orders.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/try_orders.py"
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": "2026-12-24 Kappa put the halves of all 128 square frames in one order a"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The words from square frames",
+   "da": "Ordene af de kvadratiske billeder",
+   "ru": "Слова из квадратных кадров"
+  },
+  "address": "solutions/20-the-end/result/3_square.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/the_end.py"
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": "2026-12-24 Kappa stretched the frames to 16:9, the shape of a wide scre"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The same strip with the frames at 16:9",
+   "da": "Den samme stribe med billederne i 16:9",
+   "ru": "Та же полоса, кадры растянуты до 16:9"
+  },
+  "address": "solutions/20-the-end/result/4_wide.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/the_end.py"
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": "2026-12-24 Only with letters of normal width could the font be named. K"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The same words set in Arial, not from the game",
+   "da": "De samme ord sat med Arial, ikke fra spillet",
+   "ru": "Те же слова шрифтом Arial, не из игры"
+  },
+  "address": "solutions/20-the-end/result/5_arial.webp",
+  "home": "ours",
+  "author": "Kappa",
+  "origin": "ours"
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": ""
+   }
+  ],
+  "kind": "tool",
+  "title": {
+   "en": "AssetRipper",
+   "da": "AssetRipper",
+   "ru": "AssetRipper"
+  },
+  "address": "https://github.com/AssetRipper/AssetRipper",
+  "home": "own",
+  "author": "",
+  "origin": "original",
+  "note": {
+   "en": "Takes pictures out of Unity games, with windows and buttons",
+   "da": "Henter billeder ud af Unity-spil, med vinduer og knapper",
+   "ru": "Достаёт картинки из игр на Unity, с окнами и кнопками"
+  }
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": ""
+   }
+  ],
+  "kind": "tool",
+  "title": {
+   "en": "AssetStudio",
+   "da": "AssetStudio",
+   "ru": "AssetStudio"
+  },
+  "address": "https://github.com/Perfare/AssetStudio",
+  "home": "own",
+  "author": "",
+  "origin": "original",
+  "note": {
+   "en": "Does the same. No longer updated by its author",
+   "da": "Gør det samme. Bliver ikke længere opdateret",
+   "ru": "Делает то же самое. Автор её больше не обновляет"
+  }
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": ""
+   }
+  ],
+  "kind": "tool",
+  "title": {
+   "en": "UnityPy",
+   "da": "UnityPy",
+   "ru": "UnityPy"
+  },
+  "address": "https://github.com/K0lb3/UnityPy",
+  "home": "own",
+  "author": "",
+  "origin": "original",
+  "note": {
+   "en": "Python library that take_picture.py uses",
+   "da": "Python-bibliotek, som take_picture.py bruger",
+   "ru": "Библиотека Python, на ней работает take_picture.py"
+  }
+ },
+ {
+  "places": [
+   {
+    "find": "new_37",
+    "step": "2026-12-24 Kappa put the halves of all 128 square frames in one order a"
+   }
+  ],
+  "kind": "tool",
+  "title": {
+   "en": "GIMP",
+   "da": "GIMP",
+   "ru": "GIMP"
+  },
+  "address": "https://www.gimp.org/",
+  "home": "own",
+  "author": "",
+  "origin": "original",
+  "note": {
+   "en": "Free picture editor for the way by hand",
+   "da": "Gratis billedprogram til at gøre det i hånden",
+   "ru": "Бесплатный графический редактор, если делать руками"
+  }
+ }
+]

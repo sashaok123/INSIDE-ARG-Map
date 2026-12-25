@@ -1,0 +1,47 @@
+name: Add a find
+description: Everybody can see it here at once. The button on the map sends it privately.
+title: "Find: "
+labels: [find]
+body:
+  - type: textarea
+    id: about
+    attributes:
+      label: What it is
+      description: What did you find, how did you get to it, what could it mean?
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Files
+      description: Drag pictures, documents or archives into this field. Up to 25 MB each.
+  - type: input
+    id: source
+    attributes:
+      label: Where it is from
+      description: A link, a place in the game, a version, a person
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: When it appeared
+      description: The day it was published or first seen. A year or a guess is fine.
+      placeholder: 2023-10-17, 2023, or "about spring 2020 (a guess)"
+  - type: input
+    id: place
+    attributes:
+      label: Where it belongs
+      description: The name of a find on the map, a section, or a new section of its own
+  - type: input
+    id: who
+    attributes:
+      label: Found by
+      description: The name as it should stand on the map
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you send it
+      options:
+        - label: I may share this, and there is no private data in it.
+          required: true

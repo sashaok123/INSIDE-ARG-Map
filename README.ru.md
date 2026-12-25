@@ -1,0 +1,198 @@
+<p align="center">
+<a href="README.md"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/lang-en-light.avif"><img src=".github/readme/lang-en-dark.avif" height="39" alt="English"></picture></a>
+<a href="README.da.md"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/lang-da-light.avif"><img src=".github/readme/lang-da-dark.avif" height="39" alt="Dansk"></picture></a>
+<a href="README.ru.md"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/lang-ru-now-light.avif"><img src=".github/readme/lang-ru-now-dark.avif" height="39" alt="Русский"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow"><picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/hero-ru-still.avif"><img src=".github/readme/hero-ru.avif" width="100%" alt="INSIDE ARG Map. Что игроки нашли с 2016 года. Принтер в лаборатории игры и его бумага, на которой напечатанные знаки превращаются в жёлудь с числом 41"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-open-ru-light.avif"><img src=".github/readme/button-open-ru-dark.avif" height="58" alt="Открыть карту"></picture></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=add"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-send-ru-light.avif"><img src=".github/readme/button-send-ru-dark.avif" height="58" alt="Прислать находку"></picture></a>
+<a href="https://discord.gg/dS7uYDNzrw"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-chat-ru-light.avif"><img src=".github/readme/button-chat-ru-dark.avif" height="58" alt="Discord"></picture></a>
+</p>
+
+Игра INSIDE датской студии Playdead вышла в 2016 году. Мальчик бежит через лес, ферму и город и попадает в огромную лабораторию. Там стоит принтер, и с него начинается загадка, которая продолжается уже вне игры: на секретном сайте, в трансляции на YouTube и на стикерах из коллекционного издания. Такие загадки называют ARG, играми в альтернативной реальности. На карте собрано, что игроки нашли за эти годы, как находки связаны между собой и чего пока никто не понял.
+
+Если вы здесь впервые, начните со страницы [Что это?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=start). Читать её минуты две.
+
+<a id="inside"></a>
+
+<h3><img src=".github/readme/head-inside-ru.avif" width="100%" alt="Что есть на карте"></h3>
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow"><img src=".github/readme/wide-map-ru.avif" width="100%" alt="12 групп находок на карте, в каждой три картинки"></a>
+</p>
+
+На карте 319 находок, они разложены по группам, всего их 12. Толстая красная нить показывает, как одна группа привела к другой, тонкие связывают находки внутри группы. Жёлтый знак вопроса стоит там, где загадку пока никто не решил.
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-ru.avif" width="100%" alt="Принтер в игре, строки принтера на ПК и жёлудь с числом 41"></a>
+</p>
+
+Нажмите на находку, и загорится путь, который к ней привёл. Рядом с картой будет ответ, имя того, кто его нашёл, и сообщения, откуда всё известно.
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-ru.avif" width="100%" alt="Шесть картинок с пути к ответу: строки принтера по алфавиту, потом по краям, жёлудь с числом 41, его 41-й шаг в игре «Жизнь», обе картинки вместе и слова LIFE DETECTED"></a>
+</p>
+
+Для 82 находок есть страница, где записаны все шаги и попытки. Красная линия ведёт к ответу. Серые уходят к идеям, из которых ничего не вышло: они остались на странице, чтобы никто не проверял их заново.
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&look=lines"><img src=".github/readme/tile-lines-ru.avif" width="49%" alt="Сюжетные линии. Как одна находка вела к другой"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&look=dates"><img src=".github/readme/tile-dates-ru.avif" width="49%" alt="По датам. Все находки, год за годом"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=story"><img src=".github/readme/tile-story-ru.avif" width="49%" alt="История. Десять лет в десяти главах"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=messages"><img src=".github/readme/tile-messages-ru.avif" width="49%" alt="Сообщения. Разговоры в Discord с 2018 года"></a>
+</p>
+
+У карты два стиля, «Стол с уликами» и «Место». Читать её можно на русском, английском и датском.
+
+Остальное лежит в [Архиве](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=more):
+
+- [Строки принтера и коды](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=materials), их можно сразу скопировать
+- [Сохранённые страницы terminal41.link](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=terminal)
+- [Кто что нашёл](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=people)
+- [Хроника всех событий](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=news)
+- [Идеи, которые не подтвердились](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=refuted)
+
+<details>
+<summary><b>Как пользоваться картой</b></summary>
+
+- Карту можно двигать и приближать. Мелкие находки сложены стопками: нажмите на стопку, и откроется её список.
+- Жёлтая кнопка «Не решено» подсвечивает нерешённые загадки. Переключатель «Только загадка» убирает идеи, проверки, вырезанное и секреты игры.
+- Кнопка «По годам» показывает, как находки появлялись с 2016 года.
+- В поиске можно набрать название, код, имя игрока или номер стикера. По сообщениям он тоже ищет.
+- У каждой находки своя ссылка. В чате она показывает название и картинку.
+
+</details>
+
+<a id="pages"></a>
+
+<h3><img src=".github/readme/head-pages-ru.avif" width="100%" alt="Почитать прямо здесь"></h3>
+
+<p align="center">
+<a href="pages/solved-puzzles.ru.md"><img src=".github/readme/tile-page-solved-ru.avif" width="49%" alt="Решённые загадки. Как один ответ вёл к другому"></a>
+<a href="pages/cut-from-the-game.ru.md"><img src=".github/readme/tile-page-cut-ru.avif" width="49%" alt="Вырезано из игры. Сцены и места, которых не видно в игре"></a>
+<a href="pages/thanks.ru.md"><img src=".github/readme/tile-page-thanks-ru.avif" width="49%" alt="Благодарности. Кто что сделал и откуда это известно"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/data/files/inside-arg-book-ru.pdf"><img src=".github/readme/tile-book-ru.avif" width="49%" alt="Книга. Все находки в одном PDF"></a>
+</p>
+
+<a id="years"></a>
+
+<h3><img src=".github/readme/head-years-ru.avif" width="100%" alt="Что произошло"></h3>
+
+<table>
+<tr>
+<td width="37%"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="300" alt="2016"></a></td>
+<td>
+
+В день выхода игры на YouTube появился код к двери в тайном бункере (**ZZZZZZach**). В июле прочитали числа на окнах лаборатории. За ними стоят буквы, и вместе это первая строка стихотворения Э. Э. Каммингса. Потом взялись за принтер: он печатает строки из точек, тире и косых черт.
+
+**На карте:** [Принтер в лаборатории игры](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=printer)
+
+**Подробнее:** [Мелодия открывает дверь](pages/solved-puzzles.ru.md#door) · [Числа на окнах](pages/solved-puzzles.ru.md#windows)
+
+</td>
+</tr>
+<tr>
+<td width="37%"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="300" alt="2018"></a></td>
+<td>
+
+Название трансляции на YouTube привело на сайт terminal41.link, похожий на старый терминал. А в июле из длинных строк, которые принтер печатает на ПК, сложилась картинка: жёлудь и число 41.
+
+**Подробнее:** [Кто прислал письмо](pages/solved-puzzles.ru.md#email) · [Принтер на ПК](pages/solved-puzzles.ru.md#acorn)
+
+</td>
+</tr>
+<tr>
+<td width="37%"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="300" alt="2019"></a></td>
+<td>
+
+На сайте студии, playdead.com, было поле для кодовых слов. В апреле одно слово просто угадали, LIFEDETECTED. Вместе с двумя словами с принтеров оно открыло картинку, в которой был спрятан голос. Этот голос назвал страницу gate/98 на terminal41.link. Большая картинка на ней похожа на сплошной шум, но и в нём нашлись планета и ещё один адрес.
+
+**Подробнее:** [Угаданное слово](pages/solved-puzzles.ru.md#guess) · [Картинка из шума](pages/solved-puzzles.ru.md#gate)
+
+</td>
+</tr>
+<tr>
+<td width="37%"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="300" alt="2020"></a></td>
+<td>
+
+На стикерах из коллекционного издания есть едва заметные фрагменты картинки. Разных фрагментов девять, и вместе они сложились в адрес на terminal41.link. Он вёл к вопросу: отключить терминал, да или нет? 21 апреля ответили «да», и сайт отключился.
+
+**Подробнее:** [Картинки на стикерах](pages/solved-puzzles.ru.md#stickers) · [Да или нет](pages/solved-puzzles.ru.md#yes)
+
+</td>
+</tr>
+<tr>
+<td width="37%"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="300" alt="2021"></a></td>
+<td>
+
+В июне стало понятно, как из жёлудя получается слово LIFEDETECTED. В игре «Жизнь» Конвея, где клетки живут и умирают по простым правилам, есть начальная фигура Acorn, «жёлудь». Если сделать 41 шаг и наложить результат на картинку с принтера, получится надпись LIFE DETECTED.
+
+**Подробнее:** [Как слово получается из жёлудя](pages/solved-puzzles.ru.md#life)
+
+</td>
+</tr>
+<tr>
+<td width="37%"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026"></a></td>
+<td>
+
+В апреле <img src="media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** нашёл в шуме gate/98 кадр из клипа Рика Эстли. В сентябре вышло [видео Oddheader о нерешённых загадках](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=news), и за неделю на сервер в Discord пришли 329 человек. 20 ноября INSIDE вышла на Android. Принтер там заклеен, а рядом лежат два жёлудя, и оба в файлах игры называются Acorn43. Зачем они там, пока никто не знает.
+
+**Подробнее:** [Рик Эстли](pages/solved-puzzles.ru.md#rick) · [Два жёлудя на Android](pages/still-open.ru.md#acorn43)
+
+</td>
+</tr>
+</table>
+
+<a id="open"></a>
+
+<h3><img src=".github/readme/head-open-ru.avif" width="100%" alt="Ещё не решено"></h3>
+
+Главное, чего пока никто не понял, это знаки на стикерах из коллекционного издания. На каждом стикере есть номер и знак: косая черта, тире или точка. Судя по найденным стикерам, через 108 номеров знаки повторяются. На 25 декабря 2026 года фото есть для 66 из 108 мест, не хватает ещё 42.
+
+<p align="center">
+<a href="pages/stickers.ru.md"><img src=".github/readme/tile-page-stickers-ru.avif" width="49%" alt="Стикеры. Мест без фото: 42, и как помочь"></a>
+<a href="pages/still-open.ru.md"><img src=".github/readme/tile-page-open-ru.avif" width="49%" alt="Ещё не решено. Загадок: 27, и что можно попробовать"></a>
+</p>
+
+У вас есть коллекционное издание? В [этой таблице](pages/stickers.ru.md#missing) видно, каких номеров не хватает. Чтобы увидеть стикер, достаточно вскрыть почтовую коробку.
+
+Всего не решено загадок: 27. Они собраны [на отдельной странице](pages/still-open.ru.md), и для каждой есть следующий шаг, который можно попробовать.
+
+<a id="send"></a>
+
+<h3><img src=".github/readme/head-send-ru.avif" width="100%" alt="Прислать находку"></h3>
+
+Стикер, файл, идея или исправление: пригодится всё, и аккаунт не нужен. Присланное видит только владелец карты. Если после проверки всё в порядке, находка появится на карте, при желании с вашим именем. Что написать и какие файлы подходят, рассказано в [CONTRIBUTING.md](CONTRIBUTING.md) (на английском).
+
+Если на карте есть ваше сообщение или картинка и вы хотите их убрать, напишите со страницы [Об этой карте](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=about) или откройте issue со ссылкой. Объяснять ничего не нужно.
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=add"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-send-ru-light.avif"><img src=".github/readme/button-send-ru-dark.avif" height="58" alt="Прислать находку"></picture></a>
+</p>
+
+<a id="thanks"></a>
+
+<h3><img src=".github/readme/head-thanks-ru.avif" width="100%" alt="Спасибо"></h3>
+
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=people"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/crew-light.avif"><img src=".github/readme/crew-dark.avif" width="100%" alt="Тридцать шесть игроков, которые работали над загадкой, с именами"></picture></a>
+
+С 2016 года в поисках участвовали сотни людей. Кто что сделал, рассказано на странице [Благодарности](pages/thanks.ru.md). Карта собрана из всего, что появилось с 2016 года: это сервер INSIDE в Discord, обсуждения в Steam и на Reddit, комментарии и видео на YouTube, вики Game Detectives, собрания twinysam и gamesbyian на GitHub, схема DarkMatter, сохранённые копии двух сайтов и файлы самой игры.
+
+INSIDE и её графика принадлежат Playdead. Это проект поклонников игры, Playdead и iam8bit к нему отношения не имеют.
+
+<a id="code"></a>
+
+<h3><img src=".github/readme/head-code-ru.avif" width="100%" alt="Разработчикам"></h3>
+
+В папке [Решите загадки сами](solutions/README.ru.md) лежат файлы и скрипты, с которыми решённую загадку можно пройти заново. Весь сайт можно [запустить на своём компьютере](pages/your-own-copy.ru.md). На странице [Об этой карте](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=about) находки лежат файлами. Если захотите сделать из них что-то своё, берите. А если заметите ошибку, откройте issue.
+
+Спасибо всем, кто делает программы для этой игры и оставляет код открытым: abarichello за [inside-noclip](https://github.com/abarichello/inside-noclip), PietHelzel за [inside_hacks](https://github.com/PietHelzel/inside_hacks), RedMatterGG за [InsideDevTool](https://github.com/RedMatterGG/InsideDevTool). С ними можно зайти за декорации и посмотреть, как устроена игра.
+
+<p align="center">
+<a href="README.ru.md"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-back-ru-light.avif"><img src=".github/readme/button-back-ru-dark.avif" height="44" alt="Наверх"></picture></a>
+</p>
