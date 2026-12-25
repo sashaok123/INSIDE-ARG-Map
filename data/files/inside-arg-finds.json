@@ -21334,8 +21334,8 @@
     "Что за лифт и четыре экрана спрятаны под тайным бункером?"
    ],
    "answer": [
-    "It is a cut part of the game. The files hold a switched-off elevator under the bunker. It was meant to go about 25 to 28 metres down, to a floor with four screens. Each screen takes its frames from one column of a sheet in the files, and slumped people stand up on them. The finished game never shows this floor. Kappa brought it back in a mod of the bunker. Members think that an earlier secret ending took place there, but Playdead never confirmed it.",
-    "Это вырезанная часть игры. В файлах под бункером есть выключенный лифт, который должен был опускаться метров на 25-28, на этаж с четырьмя экранами. Каждый экран берёт кадры из своего столбца на листе в файлах, и обмякшие люди на них встают. В готовой игре этого этажа не увидеть. Kappa вернул его в своём моде на бункер. Игроки думают, что там была прежняя тайная концовка, но Playdead этого не подтверждала."
+    "It is a cut part of the game. The files hold a switched-off elevator under the bunker. It was meant to go about 25 to 28 metres down, to a floor with four screens. Each screen takes its frames from one column of a sheet in the files, and people go limp and fall on them. The finished game never shows this floor. Kappa brought it back in a mod of the bunker. Members think that an earlier secret ending took place there, but Playdead never confirmed it.",
+    "Это вырезанная часть игры. В файлах под бункером есть выключенный лифт, который должен был опускаться метров на 25-28, на этаж с четырьмя экранами. Каждый экран берёт кадры из своего столбца на листе в файлах, и люди на них обмякают и падают. В готовой игре этого этажа не увидеть. Kappa вернул его в своём моде на бункер. Игроки думают, что там была прежняя тайная концовка, но Playdead этого не подтверждала."
    ],
    "text": "",
    "next": [],
@@ -21443,8 +21443,8 @@
      "date": "2020-02-01",
      "role": "question",
      "who": "Pitch Bright",
-     "en": "Pitch Bright listed 32 frames of people who stand up and said that nobody found these screens in the game.",
-     "ru": "32 кадра, где люди встают, попали в список Pitch Bright. Этих экранов в игре никто не нашёл.",
+     "en": "Pitch Bright listed 32 frames of people who slump and fall and said that nobody found these screens in the game.",
+     "ru": "32 кадра, где люди обмякают и падают, попали в список Pitch Bright. Этих экранов в игре никто не нашёл.",
      "link": "https://discord.com/channels/460626942190813184/461275526716194818/673003918099480577"
     },
     {
@@ -26586,19 +26586,19 @@
    "id": "z604",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z604.html",
    "title": [
-    "A sheet of frames from the game files: slumped people stand up",
-    "Лист с кадрами из файлов игры: обмякшие люди встают"
+    "A sheet of frames from the game files: people go limp and fall",
+    "Лист с кадрами из файлов игры: люди обмякают и падают"
    ],
    "section": "game_world",
    "kind": "find",
    "state": "solved",
    "question": [
-    "Where in the game do the frames belong on which slumped people stand up?",
-    "Для какого места в игре сделаны кадры, где обмякшие люди встают?"
+    "Where in the game do the frames belong on which people go limp and fall?",
+    "Для какого места в игре сделаны кадры, где люди обмякают и падают?"
    ],
    "answer": [
-    "On four monitors in a cut room under the bunker. Each monitor takes its 32 frames from one column of the sheet. The people on them stand up, then the screens go dark one by one. The finished game never shows this. The screens are switched off in the files and run only after a change of the game, for example in Kappa's mod of the bunker. Members have seen letters in the noise since 2019, and in December 2026 Kappa read them: \"the end\".",
-    "Для четырёх мониторов в вырезанной комнате под бункером. Каждый монитор берёт 32 кадра из своего столбца на листе: люди встают, потом экраны один за другим гаснут. В готовой игре этого не увидеть. Экраны в файлах выключены и работают, только если игру изменить, например в моде Kappa на бункер. Буквы в помехах замечали с 2019 года, а в декабре 2026 года Kappa их прочёл: «the end»."
+    "On four monitors in a cut room under the bunker. Each monitor takes its 32 frames from one column of the sheet. The people on them go limp and fall, then the screens go dark one by one. The finished game never shows this. The screens are switched off in the files and run only after a change of the game, for example in Kappa's mod of the bunker. Members have seen letters in the noise since 2019, and in December 2026 Kappa read them: \"the end\".",
+    "Для четырёх мониторов в вырезанной комнате под бункером. Каждый монитор берёт 32 кадра из своего столбца на листе: люди обмякают и падают, потом экраны один за другим гаснут. В готовой игре этого не увидеть. Экраны в файлах выключены и работают, только если игру изменить, например в моде Kappa на бункер. Буквы в помехах замечали с 2019 года, а в декабре 2026 года Kappa их прочёл: «the end»."
    ],
    "text": "",
    "next": [],
@@ -30166,8 +30166,8 @@
    "to": "z604",
    "kind": "answers",
    "why": [
-    "Strange frames of slumped people who stand up were found in the files, and nobody knew where the game shows them. In 2026 EropKol started the screens under the bunker, and they showed these frames.",
-    "В файлах нашли странные кадры, где обмякшие люди встают, но где их показывают, никто не знал. В 2026 году экраны под бункером удалось запустить (EropKol), и на них пошли эти кадры."
+    "Strange frames of people who go limp and fall were found in the files, and nobody knew where the game shows them. In 2026 EropKol started the screens under the bunker, and they showed these frames.",
+    "В файлах нашли странные кадры, где люди обмякают и падают, но где их показывают, никто не знал. В 2026 году экраны под бункером удалось запустить (EropKol), и на них пошли эти кадры."
    ],
    "sure": 0.95
   },
