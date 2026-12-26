@@ -31,8 +31,15 @@ if (picture) {
   const [, home, folder, key, size = ''] = picture
   fetch(`${home}data/old_names.json`).then((answer) => answer.json()).then((names) => {
     const name = (Object.hasOwn(names, key) && names[key]) || key, chat = folder === 'flow' && name.startsWith('discord_')
-    const now = `${home}media/${chat ? (size === '-large' ? 'large' : 'small') : folder}/${name}${chat ? '' : size}.avif`
-    if (now !== location.pathname) fetch(now, { method: 'HEAD' }).then((found) => found.ok && location.replace(now))
+    const area = chat ? (size === '-large' ? 'large' : 'small') : folder, base = name + (chat ? '' : size)
+    const local = home + 'media/', big = location.hostname === 'sashaok123.github.io' ? '/INSIDE-ARG-Videos/pictures/large/' : local + 'large/'
+    const places = area === 'large' ? [big, local + 'small/'] : [local + area + '/']
+    return (async () => {
+      for (const dir of places) for (const ext of ['.avif', '.webp']) {
+        const now = dir + base + ext
+        if (now !== location.pathname && await fetch(now, {method:'HEAD'}).then(r => r.ok, () => false)) return location.replace(now)
+      }
+    })()
   }).catch(() => {})
 }
 </script>
