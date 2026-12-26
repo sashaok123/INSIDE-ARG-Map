@@ -1,29 +1,31 @@
 # Add a find to the map
 
-The easiest way is the button **Send a find** on [the map](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en). Choose a sticker, a file, an idea or a correction, and it asks for what is needed. You need no account. What you send goes into a private inbox that only the owner of the map can see. Nothing becomes public before it has been checked.
+English · [Dansk](CONTRIBUTING.da.md) · [Русский](CONTRIBUTING.ru.md)
 
-You can also open an issue here on GitHub. Everybody can see an issue and its files at once.
+Select **Send a find** on [the map](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en). Choose a sticker, a file, an idea or a correction. The form shows which details to include. You do not need an account. Only the map owner can see your submission before review.
 
-## What to write
+You can also open a GitHub issue. **An issue and its attachments are public immediately.**
 
-1. **What it is.** What did you find, how did you get to it, what could it mean?
-2. **Where it is from.** A link, a place in the game, a version of the game or a person.
-3. **When it appeared.** The day it was published or first seen. A year or a guess is fine, just say that it is a guess.
-4. **Where it belongs.** It can add to a find on the map, be a new find in a section, or be something of its own that needs a new section.
-5. **Files.** Pictures, documents, archives, sound or video. Up to 20 files, 25 MB each and 100 MB together.
+## What to include
 
-For a sticker the number, the symbol and a photo are enough.
+For a sticker, send the number, the symbol and a photo.
 
-## What not to send
+1. Describe your find. How did you find it? What could it mean?
+2. Give the source. Include a link, a location in the game, the game version or the name of the person who noticed it.
+3. Give the publication date or the date of the first sighting. If you can only estimate the year, say so.
+4. Name a related find or section on the map. If the find needs its own section, explain why.
+5. Attach pictures, documents, archives, audio or video. The form accepts up to 20 files, 25 MB each and 100 MB in total.
 
-- Private data: contacts, addresses, account numbers.
-- Whole game files or anything you may not share.
-- Programs. Files from others are never run.
+## What to omit
 
-## What happens next
+- Omit contact details, addresses and account numbers.
+- Do not send complete game files or material you cannot share.
+- Do not send programs. The map owner does not run programs from submissions.
 
-1. After sending you get a number and a link of your own. The link shows on any device whether the find is being checked, on the map or not taken.
-2. The text is read, the files are looked at, the source and the date are checked.
-3. The find gets its place, its date and its connections on the map. Only what the map needs becomes public.
+## After you submit the form
 
-A find that is on the map already, or that turns out to be wrong, is not taken. The link then shows it, and the reason if there is one. A refuted idea can still go on the map as refuted, so that nobody has to check it twice.
+1. Save your submission number and personal link. The link shows the status on any device.
+2. The map owner reviews the text and files and checks the source and date.
+3. If the owner accepts the find, the map shows its date and links to related finds. Only relevant material becomes public.
+
+Your link shows whether the find is under review, on the map or declined. It also shows the reason for a refusal when available. The owner declines duplicates and incorrect claims. The map may include a refuted idea so that players can see what others have already tested.

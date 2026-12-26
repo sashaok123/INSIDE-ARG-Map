@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow"><picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/hero-da-still.avif"><img src=".github/readme/hero-da.avif" width="100%" alt="INSIDE ARG Map. Det har spillerne fundet siden 2016. Printeren i spillets laboratorium og dens papir, hvor de udskrevne tegn bliver til et agern med tallet 41"></picture></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow"><picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/hero-da-still.avif"><img src=".github/readme/hero-da.avif" width="100%" alt="INSIDE ARG Map. Printerens tegnrækker danner et agern og tallet 41."></picture></a>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 <a href="https://discord.gg/dS7uYDNzrw"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-chat-da-light.avif"><img src=".github/readme/button-chat-da-dark.avif" height="58" alt="Discord"></picture></a>
 </p>
 
-INSIDE er et spil fra det danske studie Playdead og udkom i 2016. En dreng løber gennem en skov, en gård og en by og ender i et enormt laboratorium. Med en printer dér begynder en gåde, der fortsætter uden for spillet: på en hemmelig hjemmeside, i en YouTube-stream og på klistermærker fra samlerudgaven. Den slags gåder kaldes ARG'er, alternate reality games. Kortet her viser, hvad spillerne har fundet siden da, hvordan fundene hænger sammen, og hvad der stadig er uløst.
+Det danske studie Playdead udgav INSIDE i 2016. En dreng løber gennem en skov, en gård og en by til et laboratorium. En printer i laboratoriet er begyndelsen på en gåde. Den fortsætter på en hemmelig hjemmeside, i en YouTube-stream og på klistermærker fra samlerudgaven. Sådan en gåde kaldes en ARG, et alternate reality game. Kortet viser, hvad spillerne fandt, hvordan fundene hænger sammen, og hvilke spørgsmål der står åbne.
 
 Er du ny? Siden [Hvad er det her?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=start) forklarer gåden på to minutter.
 
@@ -26,19 +26,19 @@ Er du ny? Siden [Hvad er det her?](https://sashaok123.github.io/INSIDE-ARG-Map/?
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow"><img src=".github/readme/wide-map-da.avif" width="100%" alt="Kortet: 12 grupper af fund som fotos på et mørkt bord, forbundet af røde snore"></a>
 </p>
 
-Kortet viser 319 fund i 12 grupper. En tyk rød snor viser, hvordan den ene gruppe førte til den næste, og tynde tråde forbinder fundene inde i en gruppe. Der sidder et gult spørgsmålstegn på hver gåde, som ingen har løst.
+Kortet viser 319 fund i 12 grupper. En tyk rød tråd viser, hvordan den ene gruppe førte til den næste. Tynde tråde forbinder fundene i hver gruppe. Et gult spørgsmålstegn markerer en uløst gåde.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-da.avif" width="100%" alt="Et åbent fund på kortet: Vejen fra spillet til agernet med tallet 41 lyser, og svaret står til højre"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-da.avif" width="100%" alt="Kortet viser vejen fra INSIDE til agernet med tallet 41. Svaret står til højre."></a>
 </p>
 
 Tryk på et fund. Så lyser vejen til det op, og ved siden af kortet kan du læse svaret, hvem der fandt det, og hvilke beskeder det bygger på.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-da.avif" width="100%" alt="Sådan blev agernet med tallet 41 løst: en rød linje med nummererede trin og ved siden af de idéer, spillerne prøvede"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-da.avif" width="100%" alt="En rød linje viser, hvordan spillerne tydede LIFE DETECTED i agernet. Sidegrenene viser deres andre forsøg."></a>
 </p>
 
-Til 82 fund er der en side med alle trin og forsøg. Den røde linje fører til svaret. De grå er idéer, der ikke førte til noget. De bliver stående på siden, så ingen behøver at prøve dem igen.
+For 82 fund viser en særskilt side alle trin og forsøg. Den røde linje fører til svaret. De grå linjer viser mislykkede forsøg, så du kan se, hvad spillerne allerede har prøvet.
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&look=lines"><img src=".github/readme/tile-lines-da.avif" width="49%" alt="Spor i gåden. Sådan førte det ene fund til det næste"></a>
@@ -92,7 +92,7 @@ Resten ligger i [Arkiv](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#vie
 <td width="37%"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="300" alt="2016"></a></td>
 <td>
 
-På udgivelsesdagen åbnede **ZZZZZZach** døren i den hemmelige bunker. I juli tydede spillerne tallene på vinduerne i laboratoriet: De står for bogstaver og giver den første linje i et digt af E. E. Cummings. Derefter tog spillerne fat på printeren, som udskriver rækker af prikker, streger og skråstreger.
+På udgivelsesdagen beskrev **ZZZZZZach** i [en kommentar på YouTube](https://www.youtube.com/watch?v=m-faFj_rW8Y&lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R), hvilke 14 bevægelser med håndtaget der åbner bunkerdøren. I juli tydede spillerne tallene på vinduerne i laboratoriet: De står for bogstaver og giver den første linje i et digt af E. E. Cummings. Derefter tog spillerne fat på printeren, som udskriver rækker af prikker, streger og skråstreger.
 
 **På kortet:** [Printeren i spillets laboratorium](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=printer)
 
@@ -144,7 +144,7 @@ I juni fandt spillerne ud af, hvordan LIFEDETECTED hænger sammen med agernet. A
 <td width="37%"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026"></a></td>
 <td>
 
-I april fandt <img src="media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** et billede fra en musikvideo med Rick Astley i støjen på gate/98. I september udgav **Oddheader** [en video om de åbne gåder](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=news), og på en uge kom der 329 nye med på Discord-serveren. Den 20. november udkom INSIDE til Android. Her er der sat tape over printeren, og ved den ligger to agern, som begge hedder Acorn43 i spillets filer. Ingen ved, hvad de skal der.
+I april fandt <img src="media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** et billede fra en musikvideo med Rick Astley i støjen på gate/98. I september udgav **Oddheader** [en video om de åbne gåder](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=news), og på en uge kom der 329 nye med på Discord-serveren. Den 20. november udkom INSIDE til Android. Der er sat tape over printeren, og den udskriver intet. Den 24. november viste **Kappa** to agern, ét på printeren og ét under den. Hvorfor ender navnet på deres fælles model, Acorn43, på 43?
 
 **Læs mere:** [Rick Astley](pages/solved-puzzles.da.md#rick) · [To agern på Android](pages/still-open.da.md#acorn43)
 
@@ -156,7 +156,7 @@ I april fandt <img src="media/faces/5fc54e409c5e9f18.avif" width="20" height="20
 
 <h3><img src=".github/readme/head-open-da.avif" width="100%" alt="Ikke løst endnu"></h3>
 
-Det største åbne spørgsmål gælder klistermærkerne fra samlerudgaven. Hvert af dem har et nummer og et tegn: en skråstreg, en streg eller en prik. Så vidt man kan se på de kendte klistermærker, begynder tegnene forfra efter 108 numre. Den 25. december 2026 var der fotos fra 66 af de 108 pladser, og 42 manglede stadig. Ingen har tydet tegnene endnu.
+Gemmer tegnene på klistermærkerne fra samlerudgaven på en besked? Hvert klistermærke har et nummer og et tegn, enten en skråstreg, en streg eller en prik. På de kendte klistermærker ser tegnene ud til at gentage sig for hver 108 numre. Den 25. december 2026 var der fotos til 66 af de 108 pladser. Der manglede fotos til 42.
 
 <p align="center">
 <a href="pages/stickers.da.md"><img src=".github/readme/tile-page-stickers-da.avif" width="49%" alt="Klistermærkerne. 42 pladser mangler et foto"></a>
@@ -171,9 +171,9 @@ I alt er 27 gåder ikke løst. [Denne side](pages/still-open.da.md) har dem alle
 
 <h3><img src=".github/readme/head-send-da.avif" width="100%" alt="Send et fund"></h3>
 
-Et klistermærke, en fil, en idé eller en rettelse: Alt hjælper, og du behøver ikke at have en konto. Kun kortets ejer kan se det, du sender. Først bliver det tjekket. Er det i orden, kommer det på kortet, med dit navn, hvis du vil. I [CONTRIBUTING.md](CONTRIBUTING.md) (på engelsk) står der, hvad du skal skrive, og hvilke filer du kan sende.
+Du kan sende et foto af et klistermærke, en fil, en idé eller en rettelse uden en konto. Kun kortets ejer ser dit fund, indtil det er tjekket. Hvis ejeren godkender fundet, kan du vælge at vise dit navn. [Vejledningen](CONTRIBUTING.da.md) viser, hvad du skal sende.
 
-Ligger din besked eller dit billede på kortet, og vil du have det fjernet, så brug siden [Om kortet](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=about), eller opret et issue på GitHub med linket. Du behøver ikke at forklare hvorfor.
+Vil du have din besked eller dit billede fjernet? Brug siden [Om kortet](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=about), eller opret et issue på GitHub med et link. Du behøver ikke at forklare hvorfor.
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=add"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-send-da-light.avif"><img src=".github/readme/button-send-da-dark.avif" height="58" alt="Send et fund"></picture></a>
@@ -185,7 +185,7 @@ Ligger din besked eller dit billede på kortet, og vil du have det fjernet, så 
 
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=people"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/crew-light.avif"><img src=".github/readme/crew-dark.avif" width="100%" alt="Seksogtredive af de spillere, der har arbejdet på gåden, med navne"></picture></a>
 
-Hundredvis af mennesker har ledt med siden 2016. På siden [Tak og kilder](pages/thanks.da.md) står der, hvem der gjorde hvad. Kortet bygger på alt, hvad der er kommet frem siden 2016: INSIDE-serveren på Discord, samtaler på Steam og Reddit, kommentarer og videoer på YouTube, Game Detectives' wiki, twinysams og gamesbyians samlinger på GitHub, DarkMatters diagram, gemte kopier af de to hjemmesider og spillets egne filer.
+Siden 2016 har hundredvis af spillere deltaget i jagten. På siden [Tak og kilder](pages/thanks.da.md) kan du se, hvem der fandt hvad. Kortet bygger på samtaler på Steam og Reddit siden 2016 og arkivet fra INSIDE-serveren på Discord siden juni 2018. Andre kilder er videoer og kommentarer på YouTube, Game Detectives’ wiki, DarkMatters diagram og samlinger fra twinysam og gamesbyian på GitHub. Spillets filer og gemte sider fra terminal41.link og playdead.com indgår også.
 
 INSIDE og spillets grafik tilhører Playdead. Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.
 

@@ -78,7 +78,7 @@ Talhante copied the first lines ([Steam](https://steamcommunity.com/app/304430/d
 <img src="result/2_draft.png" width="320" alt="The draft of the script: the cap and the outline of an acorn can be seen, some rows are wrong">
 </p>
 
-The players moved the lines by hand. How they chose each place was not described, so the draft is one way that comes close.
+Players arranged the strings by hand. On 9 July 2018 Neuralzen showed a picture made by alternating the PC strings. The draft script illustrates one possible approach.
 
 ### 3. The picture comes out
 
@@ -90,7 +90,7 @@ All on 9 July 2018:
 4. <img src="../../media/faces/aab8261ba1345f40.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**ftsh** read the number as 41 ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/465941575164493824)).
 5. <img src="../../media/faces/00f35bad06403746.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**redclover** posted the order as text ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/465979293420224532)). Both scripts here read this file.
 
-ftsh looked at about a thousand orders, and only this one ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/466019286176235520)) gave a whole figure. The picture at the top of this page is the result. 103 orange dots lie across the acorn, and for almost three years nobody could read them.
+On 9 July 2018 ftsh reported that just one of about a thousand arrangements gave a complete figure ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/466019286176235520)). The picture above shows 103 orange dots on the acorn. On 10 June 2021 4987372 showed how to read them with the Game of Life.
 
 ### 4. The word is guessed
 
@@ -148,7 +148,7 @@ Under the pattern dots and dashes change places: a dot goes away, and a dash bec
 
 </div>
 
-- Nobody has read the nine short lines yet.
+- Do the nine short strings from the PC printer contain a message?
 - <img src="../../media/faces/aab8261ba1345f40.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**ftsh** had a MATLAB script ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/466029662230020097)) that sorts the lines, but did not post it.
 - Several web pages for mixing or shifting the lines are gone, for example the one by late night wife alert ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/466786224070328350)). `move_lines.html` was made in their place.
 

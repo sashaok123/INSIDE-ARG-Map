@@ -10,7 +10,7 @@ English · [Dansk](README.da.md) · [Русский](README.ru.md)
 
 </div>
 
-Players have been solving the puzzles around INSIDE since 2016. Here every solved puzzle gets a folder of its own, with everything you need to do it again: what was given at the start, the steps of the players, their files, the scripts and the right result. New folders are added one by one.
+Each folder covers one INSIDE puzzle. Start with the original clues, follow the players’ steps and compare your result with the answer. The folders include sources, files and scripts.
 
 <div align="center">
 
@@ -33,19 +33,19 @@ Players have been solving the puzzles around INSIDE since 2016. Here every solve
 
 **[The acorn from the PC printer](10-pc-acorn-41/README.md)**
 
-Put the lines of the printer in order until they draw an acorn, then lay a step of the Game of Life over it.
+Arrange 32 long printer strings to draw an acorn. Overlay step 41 of the Acorn pattern in Conway’s Game of Life to read LIFE DETECTED.
 
 Solved on 10 June 2021 · Level: medium
 
 </td>
 </tr>
 <tr>
-<td width="280" align="center"><a href="20-the-end/README.md"><img src="20-the-end/result/4_wide.png" width="260" alt="The same strip, higher: the words the end in letters of normal width"></a></td>
+<td width="280" align="center"><a href="20-the-end/README.md"><img src="20-the-end/result/4_wide.png" width="260" alt="The words the end in the noise from FX_TheSecretScreens"></a></td>
 <td>
 
 **[The words "the end" on a cut sheet of frames](20-the-end/README.md)**
 
-Join 256 pieces of noise from a cut sheet of frames into two words. You need the game.
+Join 256 pieces of noise from a sheet of 128 frames to read "the end". Use your own copy of INSIDE.
 
 Solved on 24 December 2026 · Level: hard
 

@@ -78,7 +78,7 @@ Den 9. juli 2018, <img src="../../media/faces/29114da1bc81723e.avif" width="20" 
 <img src="result/2_draft.png" width="320" alt="Scriptets kladde: Man kan se agernets hat og omrids, men nogle rækker står forkert">
 </p>
 
-Spillerne flyttede rækkerne i hånden. Hvordan de valgte hver plads, er ikke beskrevet. Kladden er altså kun én måde at komme tæt på.
+Spillerne lagde tegnrækkerne i hånden. Den 9. juli 2018 viste Neuralzen et billede med skiftevis den ene og den anden slags tegnrække fra pc-versionen. Udkastet til scriptet viser én mulig metode.
 
 ### 3. Billedet kommer frem
 
@@ -90,7 +90,7 @@ Alt sammen den 9. juli 2018:
 4. <img src="../../media/faces/aab8261ba1345f40.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**ftsh** læste tallet som 41 ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/465941575164493824)).
 5. <img src="../../media/faces/00f35bad06403746.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**redclover** delte rækkefølgen som tekst ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/465979293420224532)). Begge scripts her læser den fil.
 
-ftsh så på omkring tusind rækkefølger, og kun denne ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/466019286176235520)) gav en hel figur. Resultatet er billedet øverst på siden. Hen over agernet ligger 103 orange prikker, og i næsten tre år kunne ingen tyde dem.
+Den 9. juli 2018 skrev ftsh, at kun én af cirka tusind rækkefølger gav en hel figur ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/466019286176235520)). På agernet ses 103 orange prikker. Den 10. juni 2021 viste 4987372, hvordan man kan tyde dem med Game of Life.
 
 ### 4. Ordet bliver gættet
 
@@ -148,7 +148,7 @@ Under mønsteret bytter prikker og streger plads: En prik forsvinder, og en stre
 
 </div>
 
-- Ingen har tydet de ni korte tegnrækker endnu.
+- Gemmer de ni korte tegnrækker fra printeren i pc-versionen på en besked?
 - <img src="../../media/faces/aab8261ba1345f40.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**ftsh** havde et MATLAB-script ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/466029662230020097)), der sorterer rækkerne, men delte det ikke.
 - Flere hjemmesider til at blande eller forskyde rækkerne findes ikke længere, for eksempel den af late night wife alert ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/466786224070328350)). `move_lines.html` er lavet i stedet for dem.
 

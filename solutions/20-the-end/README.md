@@ -10,7 +10,7 @@ English · [Dansk](README.da.md) · [Русский](README.ru.md)
 
 </div>
 
-The files of INSIDE hold a picture named FX_TheSecretScreens, a sheet of 128 small frames. The people on them stand up, and noise lies over them. The finished game never shows this sheet, it is cut content. On 24 December 2026 <img src="../../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** read two words in the noise. With the files here and your own copy of the game you can do it again, by hand or with scripts.
+The files of INSIDE hold a picture named FX_TheSecretScreens, a sheet of 128 small frames. Read each column from the bottom row to the top. The people go limp and fall beneath a layer of noise. The finished game never shows this sheet, it is cut content. On 24 December 2026 <img src="../../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** read two words in the noise. With the files here and your own copy of the game you can do it again, by hand or with scripts.
 
 - [This find on the map](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=words-end-noise-four-films)
 - [All solved puzzles that you can repeat](../README.md)
@@ -155,7 +155,7 @@ To compare, write "the end" in Arial in your own editor and lay it over the stri
 
 </div>
 
-Nobody knows what the words are for. One guess is that they are the title of a cut ending. They may also be the end title of an old film that was used as noise. The PC and the Android version hold the same words.
+Why does the sheet contain the words "the end"? They could be a title card from a cut ending or the closing title of an old film used for noise. Both are guesses. The words appear in both the PC and Android files.
 
 <div align="center">
 

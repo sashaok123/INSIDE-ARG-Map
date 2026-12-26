@@ -10,7 +10,7 @@
 
 </div>
 
-Siden 2016 har spillere løst gåderne omkring INSIDE. Her får hver løst gåde sin egen mappe med alt, hvad du skal bruge for at gøre det igen: det, man havde fra starten, spillernes trin, deres filer, scriptene og det rigtige resultat. Der kommer nye mapper til en efter en.
+Hver mappe handler om én gåde i INSIDE. Begynd med de oprindelige spor, følg spillernes trin, og sammenlign dit resultat med svaret. Mapperne indeholder kilder, filer og scripts.
 
 <div align="center">
 
@@ -33,19 +33,19 @@ Siden 2016 har spillere løst gåderne omkring INSIDE. Her får hver løst gåde
 
 **[Agernet fra printeren på pc](10-pc-acorn-41/README.da.md)**
 
-Sæt printerens tegnrækker i rækkefølge, til de tegner et agern, og læg så et trin af Game of Life ovenpå.
+Læg printerens 32 lange tegnrækker, så de danner et agern. Læg trin 41 af mønsteret Acorn fra Conways Game of Life ovenpå for at læse LIFE DETECTED.
 
 Løst den 10. juni 2021 · Sværhed: middel
 
 </td>
 </tr>
 <tr>
-<td width="280" align="center"><a href="20-the-end/README.da.md"><img src="20-the-end/result/4_wide.png" width="260" alt="Den samme stribe, men højere: ordene the end i bogstaver med normal bredde"></a></td>
+<td width="280" align="center"><a href="20-the-end/README.da.md"><img src="20-the-end/result/4_wide.png" width="260" alt="Ordene the end i støjen fra arket FX_TheSecretScreens"></a></td>
 <td>
 
 **[Ordene "the end" på et udskåret ark med billeder](20-the-end/README.da.md)**
 
-Sæt 256 stykker støj fra et udskåret ark med billeder sammen til to ord. Du skal have spillet.
+Sæt 256 stykker støj fra et ark med 128 billeder sammen, så du kan læse "the end". Du skal bruge din egen kopi af INSIDE.
 
 Løst den 24. december 2026 · Sværhed: svær
 

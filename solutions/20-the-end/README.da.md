@@ -10,7 +10,7 @@
 
 </div>
 
-I filerne til INSIDE ligger et billede, der hedder FX_TheSecretScreens, et ark med 128 små billeder. Menneskene på dem rejser sig, og der ligger støj hen over. Det færdige spil viser aldrig arket, det er klippet ud. Den 24. december 2026 tydede <img src="../../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** to ord i støjen. Med filerne her og din egen kopi af spillet kan du gøre det igen, i hånden eller med scripts.
+I filerne til INSIDE ligger et billede, der hedder FX_TheSecretScreens, et ark med 128 små billeder. Se hver kolonne fra nederste række og op. Menneskene bliver slappe og falder. Der ligger støj over billederne. Det færdige spil viser aldrig arket, det er klippet ud. Den 24. december 2026 tydede <img src="../../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** to ord i støjen. Med filerne her og din egen kopi af spillet kan du gøre det igen, i hånden eller med scripts.
 
 - [Fundet på kortet](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=words-end-noise-four-films)
 - [Alle løste gåder, som du selv kan prøve](../README.da.md)
@@ -155,7 +155,7 @@ Vil du sammenligne, så skriv "the end" med Arial i dit eget program, og læg de
 
 </div>
 
-Ingen ved, hvorfor ordene står der. Et gæt er, at de er titlen på en slutning, der blev klippet ud. De kan også stamme fra slutteksten i en gammel film, der blev brugt som støj. Udgaverne til pc og Android rummer de samme ord.
+Hvorfor står der "the end" på arket? Ordene kan være slutteksten fra en slutning, der blev klippet ud, eller fra en gammel film, der blev brugt som støj. Begge dele er gæt. Ordene står i filerne til både pc og Android.
 
 <div align="center">
 
