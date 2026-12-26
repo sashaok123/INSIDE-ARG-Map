@@ -24,21 +24,38 @@ New here? [What is this?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#v
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow"><img src=".github/readme/wide-map-en.avif" width="100%" alt="The map: 12 groups of finds as photos on a dark table, joined by red ropes"></a>
+<br><sub>Map on 25 December 2026. The count below is for the current version.</sub>
 </p>
 
-The map shows 319 finds in 12 groups. A thick red thread connects the groups. Thin threads link finds within each group. A yellow question mark marks an open puzzle.
+The map shows 319 finds in 12 groups. A thick red thread connects the groups. Thin threads link finds within each group. A yellow question mark indicates an unsolved puzzle.
+
+<details>
+<summary><b>What the labels on the 319 cards mean</b></summary>
+
+| Label | Cards | What it means |
+| --- | ---: | --- |
+| Solved | 112 | Another player repeated the result, a site accepted the answer or the game shows it. |
+| Has an answer | 36 | There is evidence for an answer, but part of it still needs proof. |
+| Not solved | 30 | The puzzle is still open. |
+| Not decided | 72 | The evidence neither confirms nor rules out an idea or detail. |
+| Refuted | 30 | The evidence shows why the idea was wrong. |
+| Closed | 7 | A check is no longer possible. |
+
+The other 32 cards describe 28 pages, two sources and two objects.
+
+</details>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-en.avif" width="100%" alt="The map highlights the path from INSIDE to the acorn marked 41. The answer appears on the right."></a>
 </p>
 
-Press a find. The way that led to it lights up, and beside the map you read the answer, who found it and the messages behind it.
+Select a find to see what led to it. The card shows what players found, who reported it and which sources support it.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-en.avif" width="100%" alt="A red line shows how players read LIFE DETECTED in the acorn. Side branches show their other attempts."></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-en.avif" width="100%" alt="How 32 long printer lines formed an acorn and the number 41. Branches show other attempts."></a>
 </p>
 
-For 82 finds, a separate page shows the steps and attempts. The red line leads to the answer. Grey lines show what players tried without success. You can check those results before you try the same idea.
+The map shows each step of the search for 213 finds. Open [All steps](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&at=game-life-acorn-step-41) to see how players read LIFE DETECTED. What do the [sticker symbols](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&at=sticker-symbols-9-12-grid) mean? On that page, “All steps and attempts” shows which ideas players tested and what they found.
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&look=lines"><img src=".github/readme/tile-lines-en.avif" width="49%" alt="Storylines. How one find led to the next"></a>
@@ -53,7 +70,7 @@ The map comes in two styles, Evidence table and Place. You can read it in Englis
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&look=map"><img src=".github/readme/wide-looks-en.avif" width="100%" alt="The same part of the map in both styles, Evidence table and Place"></a>
 </p>
 
-The [Archive](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=more) keeps the rest:
+The map also gives you access to the sources behind the finds.
 
 - [Printer strings and codes](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=materials), ready to copy
 - [The saved pages of terminal41.link](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=terminal)
@@ -61,11 +78,13 @@ The [Archive](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=more) ke
 - [A chronicle of all events](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=news)
 - [Ideas that did not work out](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=refuted)
 
+In [Tools](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=tools), you can [try three puzzles](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=tools&at=solve), [check a printer line](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=tools&at=line) or [see whether anyone has tried your idea](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=tools&at=search).
+
 <details>
 <summary><b>Finding your way on the map</b></summary>
 
 - Drag the map to look around and zoom in to see more. Small finds lie in piles. Press a pile, and its list opens.
-- The yellow button "Not solved" lights up the open puzzles. "Only the puzzle" hides ideas, checks, cut things and secrets of the game.
+- The yellow “Not solved” button highlights 30 puzzles. [Not solved yet](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=open) also lists 72 other open questions.
 - "Play the years" shows how the finds appeared from 2016 to today.
 - The search takes names, codes, people and sticker numbers. It also looks through the messages.
 - Every find has its own link. In a chat it shows a title and a picture.
@@ -146,7 +165,7 @@ In June it became clear how LIFEDETECTED comes from the acorn. Acorn is also the
 
 In April <img src="media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** found a frame of a Rick Astley music video in the noise of gate/98. In September **Oddheader** published [a film about the open mysteries](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=news), and in one week 329 people joined the Discord server. INSIDE came to Android on 20 November. The printer is taped shut and prints nothing. On 24 November **Kappa** showed two acorns, one on the printer and one under it. Both use the same model in the game files. Why does its name, Acorn43, end in 43?
 
-**Read more:** [Rick Astley](pages/solved-puzzles.md#rick) · [Two acorns on Android](pages/still-open.md#acorn43)
+**Read more:** [Rick Astley](pages/solved-puzzles.md#rick) · [Two acorns on Android](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=acorn43-third-acorn-android-printer)
 
 </td>
 </tr>
@@ -160,12 +179,11 @@ Do the symbols on the Collector’s Edition stickers form a message? Each sticke
 
 <p align="center">
 <a href="pages/stickers.md"><img src=".github/readme/tile-page-stickers-en.avif" width="49%" alt="The stickers. 42 places still need a photo"></a>
-<a href="pages/still-open.md"><img src=".github/readme/tile-page-open-en.avif" width="49%" alt="Not solved yet. 27 puzzles and what to try next"></a>
 </p>
 
 Do you own a Collector's Edition? [This table](pages/stickers.md#missing) shows which numbers are missing. Only the shipping box has to be opened to see the sticker.
 
-In all, 27 puzzles are not solved. [This page](pages/still-open.md) has every one of them with a next step that you can try.
+[What is missing?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=tools&at=needs) lists 102 questions. They include [30 unsolved puzzles and 72 other open questions](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=open). Choose a question to see where a photograph, a saved page or a test in the game could help.
 
 <a id="send"></a>
 
@@ -185,7 +203,7 @@ Do you want your message or picture removed? Use the [About this map](https://sa
 
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=people"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/crew-light.avif"><img src=".github/readme/crew-dark.avif" width="100%" alt="Thirty-six of the players who worked on the puzzle, with their names"></picture></a>
 
-Hundreds of players have joined the search since 2016. [Thanks and sources](pages/thanks.md) lists their contributions. Sources include Steam and Reddit discussions since 2016 and the INSIDE Discord archive since June 2018. Players also shared YouTube videos and comments, the Game Detectives wiki, DarkMatter’s flowchart and GitHub collections by twinysam and gamesbyian. The map uses the game files and archived pages from terminal41.link and playdead.com.
+Hundreds of players have joined the search since 2016. In April 2019 terminal41.link thanked players with a list of coded names. The map shows names for 115 of the 118 distinct entries. [Thanks and sources](pages/thanks.md) lists their contributions. Sources include Steam and Reddit discussions since 2016 and the INSIDE Discord archive since June 2018. Players also shared YouTube videos and comments, the Game Detectives wiki, DarkMatter’s flowchart and GitHub collections by twinysam and gamesbyian. The map uses the game files and archived pages from terminal41.link and playdead.com.
 
 INSIDE and its artwork belong to Playdead. This is a fan project with no connection to Playdead or iam8bit.
 
@@ -193,7 +211,9 @@ INSIDE and its artwork belong to Playdead. This is a fan project with no connect
 
 <h3><img src=".github/readme/head-code-en.avif" width="100%" alt="For developers"></h3>
 
-With [Solve the puzzles yourself](solutions/README.md) you can do a solved puzzle again, with files and scripts. You can also [run the whole site on your own computer](pages/your-own-copy.md). The page [About this map](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=about) has the finds as files, so if you want to build something with them, go ahead. If you see a mistake, please open an issue.
+The [solutions folder](solutions/) has one folder for each of the 20 puzzles. Choose a picture in the [list of solutions](solutions/README.md) to see the files and instructions.
+
+You can also [run the whole site on your own computer](pages/your-own-copy.md). The page [About this map](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=about) has the finds as files, so if you want to build something with them, go ahead. If you see a mistake, please open an issue.
 
 Thank you to the developers who share their INSIDE tools on GitHub. They include abarichello ([inside-noclip](https://github.com/abarichello/inside-noclip)), PietHelzel ([inside_hacks](https://github.com/PietHelzel/inside_hacks)) and RedMatterGG ([InsideDevTool](https://github.com/RedMatterGG/InsideDevTool)). These tools let you explore behind the scenery and see how the game works.
 

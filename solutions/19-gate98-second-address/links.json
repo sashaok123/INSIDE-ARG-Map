@@ -1,0 +1,327 @@
+[
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "The same path appears twice in gate/98",
+      "da": "Den samme sti står to steder i gate/98",
+      "ru": "Второй экземпляр пути в gate/98"
+    },
+    "address": "solutions/19-gate98-second-address",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Find the letters in the lower half by keeping only values of one",
+      "da": "Find bogstaverne i den nederste halvdel ved kun at beholde værdien 1",
+      "ru": "Найдите буквы в нижней половине по точкам со значением 1"
+    },
+    "level": "medium",
+    "day": "2026-04-27",
+    "picture": "result/3_reading.png"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": "1498371372592795699"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Column, row, width and height",
+      "da": "Kolonne, række, bredde og højde",
+      "ru": "Столбец, строка, ширина и высота"
+    },
+    "address": "solutions/19-gate98-second-address/materials/window.txt",
+    "home": "ours",
+    "author": "ripecentipede",
+    "origin": "rebuilt",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": "1498371372592795699"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Filter and compare the dots",
+      "da": "Vælg prikkerne, og sammenlign dem",
+      "ru": "Отобрать и сверить точки"
+    },
+    "address": "solutions/19-gate98-second-address/scripts/second_address.py",
+    "home": "ours",
+    "author": [
+      "ripecentipede",
+      "EropKol",
+      "DarkMatter"
+    ],
+    "origin": "rebuilt",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "One color sample before and after the filter",
+      "da": "Et udsnit før og efter filteret",
+      "ru": "Фрагмент до и после отбора"
+    },
+    "address": "solutions/19-gate98-second-address/result/1_filter.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/second_address.py"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Published crop repeated",
+      "da": "Udsnittet genskabt",
+      "ru": "Повтор фрагмента из сообщения"
+    },
+    "address": "solutions/19-gate98-second-address/result/window.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/second_address.py"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Lower half at a quarter of the height",
+      "da": "Nederste halvdel i en fjerdedel af højden",
+      "ru": "Нижняя половина с высотой в четверть исходной"
+    },
+    "address": "solutions/19-gate98-second-address/result/lower.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/second_address.py"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The row of letters",
+      "da": "Rækken af bogstaver",
+      "ru": "Полоса букв"
+    },
+    "address": "solutions/19-gate98-second-address/result/2_quarter.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/second_address.py"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Dots and text",
+      "da": "Prikker og tekst",
+      "ru": "Точки и чтение"
+    },
+    "address": "solutions/19-gate98-second-address/result/3_reading.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/second_address.py"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Channel counts and reading",
+      "da": "Antal punkter og tekst",
+      "ru": "Числа точек и текст"
+    },
+    "address": "solutions/19-gate98-second-address/result/reading.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/second_address.py"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Three letter tails in December",
+      "da": "Tre nedstreger i december",
+      "ru": "Три хвостика букв в декабре"
+    },
+    "address": "solutions/19-gate98-second-address/result/december.png",
+    "home": "ours",
+    "author": "",
+    "origin": "ours"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": "1452027356330856643"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "First trace",
+      "da": "Første spor",
+      "ru": "Первый след"
+    },
+    "address": "solutions/19-gate98-second-address/result/members/2025-12-20_EropKol_thing.jpg",
+    "home": "ours",
+    "author": "EropKol",
+    "origin": "original",
+    "day": "2025-12-20",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1452027356330856643"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": "1497695757216645151"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Possible letters",
+      "da": "Mulige bogstaver",
+      "ru": "Возможные буквы"
+    },
+    "address": "solutions/19-gate98-second-address/result/members/2026-04-25_EropKol_letters.png",
+    "home": "ours",
+    "author": "EropKol",
+    "origin": "original",
+    "day": "2026-04-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1497695757216645151"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": "1498371372592795699"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Only values of 1",
+      "da": "Kun værdier på 1",
+      "ru": "Только единицы"
+    },
+    "address": "solutions/19-gate98-second-address/result/members/2026-04-27_ripecentipede_value1.png",
+    "home": "ours",
+    "author": "ripecentipede",
+    "origin": "original",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": "1498372050409226280"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The first letters",
+      "da": "De første bogstaver",
+      "ru": "Начало строки"
+    },
+    "address": "solutions/19-gate98-second-address/result/members/2026-04-27_EropKol_part.png",
+    "home": "ours",
+    "author": "EropKol",
+    "origin": "original",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498372050409226280"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": "1498390970788614144"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The dotted line",
+      "da": "Den stiplede linje",
+      "ru": "Пунктир"
+    },
+    "address": "solutions/19-gate98-second-address/result/members/2026-04-27_DarkMatter_line.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "original",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"
+  },
+  {
+    "places": [
+      {
+        "find": "shutdown_prot_text",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "GIMP",
+      "da": "GIMP",
+      "ru": "GIMP"
+    },
+    "address": "https://www.gimp.org/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Use the menus in the manual steps.",
+      "da": "Brug menuerne i vejledningen.",
+      "ru": "Для ручного повтора по инструкции."
+    }
+  }
+]

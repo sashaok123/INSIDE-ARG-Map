@@ -1,0 +1,18 @@
+index.html -> loadSys/index.html -> loadSys/_.html -> loadSys/__.html -> loadSys/___.html -> loadSys/____.html -> loadSys/_____.html -> loadSys/______.html -> loadSys/_______.html -> loadSys/________.html -> loadSys/_________.html -> loadSys/__________.html -> loadSys/___________DONE.html -> loadSys/LOAD_____.html -> loadSys/LOAD_COM.html -> loadSys/LOAD_COM_____.html -> loadSys/LOAD_COM-----.html -> loadSys/LOAD_COMPLETE (june 24).html -> comms_main_viewgate.html
+
+index.html -> loadSys/index.html -> loadSys/_.html -> loadSys/__.html -> loadSys/___.html -> loadSys/____.html -> loadSys/_____.html -> loadSys/______.html -> loadSys/_______.html -> loadSys/________.html -> loadSys/_________.html -> loadSys/__________.html -> loadSys/___________DONE.html -> loadSys/LOAD_____.html -> loadSys/LOAD_COM.html -> loadSys/LOAD_COM_____.html -> loadSys/LOAD_COM-----.html -> loadSys/LOAD_COMPLETE.html -> comms_main_viewgate_002.html
+
+loadSys/__.html
+[aux. dirs lookup:][HIDDE---..--./-/.-/-/././/////////////////////////////////////////////////////////////////////////////////////////////////////////������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������[error:[dirs exp.][dir sys][dir dat]
+
+loadSys/___________DONE.html
+[aux. dirs lookup:][HI_:.-.-./-./-..............................................................error]
+
+loadSys/LOAD_COMPLETE.html
+[aux. dirs - lookup dirs:][HIDDEN]
+
+HI_ / HIDDE / HIDDEN
+
+[dirs exp.][dir sys][dir dat]
+
+/sys/ /dat/ : aux. dir conf.

@@ -1,0 +1,491 @@
+[
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": ""
+      },
+      {
+        "find": "z278",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "The nine backgrounds of the stickers",
+      "da": "Klistermærkernes ni baggrunde",
+      "ru": "Девять фонов стикеров"
+    },
+    "address": "solutions/15-sticker-backgrounds",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Arrange nine photos by sticker number and compare the letters with the address Panda found.",
+      "da": "Læg ni fotografier i rækkefølge efter mærkernes numre. Sammenlign bogstaverne med adressen fra Panda.",
+      "ru": "Разложите девять снимков по номерам стикеров. Сравните буквы с адресом из сообщения Panda."
+    },
+    "level": "hard",
+    "picture": "result/3_square.png",
+    "day": "2020-04-21"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "673186638943485952"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "A detail of sticker 171, pattern I",
+      "da": "Udsnit af mærke 171, mønster I",
+      "ru": "Фрагмент стикера 171, фон I"
+    },
+    "address": "solutions/15-sticker-backgrounds/materials/171.png",
+    "home": "ours",
+    "author": "Dareitus",
+    "origin": "rebuilt",
+    "day": "2019-12-14",
+    "source": "https://discord.com/channels/460626942190813184/461275526716194818/655530872182800395"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "673186638943485952"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "A detail of sticker 334, pattern A",
+      "da": "Udsnit af mærke 334, mønster A",
+      "ru": "Фрагмент стикера 334, фон A"
+    },
+    "address": "solutions/15-sticker-backgrounds/materials/334.png",
+    "home": "ours",
+    "author": "midway23",
+    "origin": "rebuilt",
+    "day": "2020-04-13",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/699065915123433522"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "673186638943485952"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "A detail of sticker 182, pattern B",
+      "da": "Udsnit af mærke 182, mønster B",
+      "ru": "Фрагмент стикера 182, фон B"
+    },
+    "address": "solutions/15-sticker-backgrounds/materials/182.png",
+    "home": "ours",
+    "author": "midmelon",
+    "origin": "rebuilt",
+    "day": "2020-02-19",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/679602539343118341"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "673186638943485952"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "A detail of sticker 066, pattern C",
+      "da": "Udsnit af mærke 066, mønster C",
+      "ru": "Фрагмент стикера 066, фон C"
+    },
+    "address": "solutions/15-sticker-backgrounds/materials/066.png",
+    "home": "ours",
+    "author": "Boognish",
+    "origin": "rebuilt",
+    "day": "2020-03-20",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "673186638943485952"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "A detail of sticker 328, pattern D",
+      "da": "Udsnit af mærke 328, mønster D",
+      "ru": "Фрагмент стикера 328, фон D"
+    },
+    "address": "solutions/15-sticker-backgrounds/materials/328.png",
+    "home": "ours",
+    "author": "mepo_pines",
+    "origin": "rebuilt",
+    "day": "2020-01-26",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "673186638943485952"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "A detail of sticker 059, pattern E",
+      "da": "Udsnit af mærke 059, mønster E",
+      "ru": "Фрагмент стикера 059, фон E"
+    },
+    "address": "solutions/15-sticker-backgrounds/materials/059.png",
+    "home": "ours",
+    "author": "Phoenix",
+    "origin": "rebuilt",
+    "day": "2019-12-15",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/655633144510283786"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "673186638943485952"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "A detail of sticker 132, pattern F",
+      "da": "Udsnit af mærke 132, mønster F",
+      "ru": "Фрагмент стикера 132, фон F"
+    },
+    "address": "solutions/15-sticker-backgrounds/materials/132.png",
+    "home": "ours",
+    "author": "Pitch Bright",
+    "origin": "rebuilt",
+    "day": "2020-01-02",
+    "source": "https://github.com/twinysam/INSIDE-ARG/blob/master/images/stickers/132.jpg"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "673186638943485952"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "A detail of sticker 097, pattern G",
+      "da": "Udsnit af mærke 097, mønster G",
+      "ru": "Фрагмент стикера 097, фон G"
+    },
+    "address": "solutions/15-sticker-backgrounds/materials/097.png",
+    "home": "ours",
+    "author": "HTML_Earth",
+    "origin": "rebuilt",
+    "day": "2020-01-26",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "673186638943485952"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "A detail of sticker 242, pattern H",
+      "da": "Udsnit af mærke 242, mønster H",
+      "ru": "Фрагмент стикера 242, фон H"
+    },
+    "address": "solutions/15-sticker-backgrounds/materials/242.png",
+    "home": "ours",
+    "author": "Depunked",
+    "origin": "rebuilt",
+    "day": "2020-01-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/666449330324111412"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "691105332608368691"
+      },
+      {
+        "find": "sticker_backgrounds",
+        "step": "702048976941350932"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "One March guess and the April address",
+      "da": "Et gæt fra marts og adressen fra april",
+      "ru": "Одна из мартовских догадок и апрельский адрес"
+    },
+    "address": "solutions/15-sticker-backgrounds/materials/readings.txt",
+    "home": "ours",
+    "author": [
+      "aperson1",
+      "Panda/Conor"
+    ],
+    "origin": "rebuilt",
+    "day": "2020-04-21",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The sticker drawing in SVG",
+      "da": "Tegningen af mærkerne i SVG",
+      "ru": "Рисунок со стикерами в SVG"
+    },
+    "address": "solutions/15-sticker-backgrounds/materials/members/2020-03-18_Biscy_collector.svg",
+    "home": "ours",
+    "author": "Biscy",
+    "origin": "original",
+    "day": "2020-03-18",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/689932937554034708"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "691105332608368691"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "A comparison of typefaces",
+      "da": "Sammenligning af skrifttyper",
+      "ru": "Сравнение шрифтов"
+    },
+    "address": "solutions/15-sticker-backgrounds/materials/members/2020-04-06_Raezores_INSIDE_CODES_fonts.docx",
+    "home": "ours",
+    "author": "Raezores",
+    "origin": "original",
+    "day": "2020-04-06",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/696794850342731826"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "671042954407968788"
+      },
+      {
+        "find": "sticker_backgrounds",
+        "step": "673186638943485952"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Adjust contrast and arrange nine pieces by remainder",
+      "da": "Justér kontrasten og ordn ni dele efter resten ved division",
+      "ru": "Усиление контраста и раскладка девяти частей по остатку от деления"
+    },
+    "address": "solutions/15-sticker-backgrounds/scripts/nine_pieces.py",
+    "home": "ours",
+    "author": [
+      "HTML_Earth",
+      "Pitch Bright"
+    ],
+    "origin": "rebuilt",
+    "day": "2020-02-01",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/673186638943485952"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "670905138604539915"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The dots above the dash on 242",
+      "da": "Prikkerne over stregen på 242",
+      "ru": "Точки над чертой на стикере 242"
+    },
+    "address": "solutions/15-sticker-backgrounds/result/1_points.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/nine_pieces.py"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "673186638943485952"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Sticker number, remainder and letter",
+      "da": "Mærkets nummer, resten og bogstavet",
+      "ru": "Номер стикера, остаток и буква"
+    },
+    "address": "solutions/15-sticker-backgrounds/result/2_order.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/nine_pieces.py"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "690395145245425724"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Nine backgrounds in a square",
+      "da": "Ni baggrunde i en firkant",
+      "ru": "Квадрат из девяти фонов"
+    },
+    "address": "solutions/15-sticker-backgrounds/result/3_square.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/nine_pieces.py"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "702048976941350932"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The two readings on separate lines",
+      "da": "De to læsninger på hver sin linje",
+      "ru": "Два варианта прочтения на отдельных строках"
+    },
+    "address": "solutions/15-sticker-backgrounds/result/4_address.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/nine_pieces.py"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "702049654040166451"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The two readings as text",
+      "da": "De to læsninger som tekst",
+      "ru": "Два варианта прочтения в текстовом файле"
+    },
+    "address": "solutions/15-sticker-backgrounds/result/4_paths.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/nine_pieces.py"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "690395145245425724"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The first drawing with all nine pieces",
+      "da": "Den første tegning med alle ni dele",
+      "ru": "Первый рисунок со всеми девятью частями"
+    },
+    "address": "solutions/15-sticker-backgrounds/result/members/2020-03-20_aperson1_unknown.png",
+    "home": "ours",
+    "author": "aperson1",
+    "origin": "original",
+    "day": "2020-03-20",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": "704767641499205693"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The photos and the address together",
+      "da": "Fotografierne og adressen sammen",
+      "ru": "Снимки с подтверждённым адресом"
+    },
+    "address": "solutions/15-sticker-backgrounds/result/members/2020-04-28_Pitch-Bright_StickerSolution.png",
+    "home": "ours",
+    "author": "Pitch Bright",
+    "origin": "original",
+    "day": "2020-04-28",
+    "source": "https://discord.com/channels/460626942190813184/462637922944811028/704767641499205693"
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": ""
+      },
+      {
+        "find": "z278",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Catalogue of the stickers",
+      "da": "Oversigt over klistermærkerne",
+      "ru": "Каталог стикеров"
+    },
+    "address": "https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md",
+    "home": "own",
+    "author": "Twinysam",
+    "origin": "original",
+    "note": {
+      "en": "Twinysam listed the photos, numbers and patterns.",
+      "da": "Twinysam samlede billeder, numre og mønstre.",
+      "ru": "В каталоге Twinysam есть снимки, номера и обозначения фонов."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "sticker_backgrounds",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "GIMP",
+      "da": "GIMP",
+      "ru": "GIMP"
+    },
+    "address": "https://www.gimp.org/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Adjust the levels and make a square with nine layers.",
+      "da": "Justér niveauerne og dan en firkant med ni lag.",
+      "ru": "Здесь можно настроить уровни и собрать квадрат из девяти слоёв."
+    }
+  }
+]

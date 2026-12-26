@@ -1,0 +1,379 @@
+[
+  {
+    "places": [
+      {
+        "find": "emails",
+        "step": ""
+      },
+      {
+        "find": "email_reason_input",
+        "step": ""
+      },
+      {
+        "find": "email_reason_overload",
+        "step": ""
+      },
+      {
+        "find": "email_printer_jpg",
+        "step": ""
+      },
+      {
+        "find": "channel_printer",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "The two replies in zeros and ones",
+      "da": "De to svar i nuller og ettaller",
+      "ru": "Два письма из нулей и единиц"
+    },
+    "address": "solutions/04-binary-emails",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Read a saved email in ASCII and compare the reasons for rejection",
+      "da": "Læs en gemt mail i ASCII, og sammenlign de to afslag",
+      "ru": "Прочитать письмо по таблице ASCII и сравнить причины отказа"
+    },
+    "level": "easy",
+    "day": "2018-06-04",
+    "picture": "result/3_reasons.png"
+  },
+  {
+    "places": [
+      {
+        "find": "emails",
+        "step": "972275240434548766"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The 228 groups from the saved email",
+      "da": "De 228 grupper fra den gemte mail",
+      "ru": "228 групп из сохранённого письма"
+    },
+    "address": "solutions/04-binary-emails/materials/input_bits.txt",
+    "home": "ours",
+    "author": [
+      "TranceFormation",
+      "otanim"
+    ],
+    "origin": "rebuilt",
+    "day": "2022-05-06",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/972275240434548766"
+  },
+  {
+    "places": [
+      {
+        "find": "email_reason_overload",
+        "step": "462320792147853324"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The ten lines ending with overload",
+      "da": "De ti linjer med overload til sidst",
+      "ru": "Десять строк с причиной overload"
+    },
+    "address": "solutions/04-binary-emails/materials/members/2018-06-29_AsinoEsel_overload.txt",
+    "home": "ours",
+    "author": "AsinoEsel",
+    "origin": "original",
+    "day": "2018-06-29",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/462320792147853324"
+  },
+  {
+    "places": [
+      {
+        "find": "email_printer_jpg",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The 29 by 29 printer picture",
+      "da": "Printeren på 29 gange 29 billedpunkter",
+      "ru": "Изображение принтера размером 29 × 29"
+    },
+    "address": "solutions/04-binary-emails/materials/members/2022-05-06_otanim_printer.jpg",
+    "home": "ours",
+    "author": "otanim",
+    "origin": "original",
+    "day": "2022-05-06",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/972271423999606854"
+  },
+  {
+    "places": [
+      {
+        "find": "emails",
+        "step": ""
+      },
+      {
+        "find": "email_reason_input",
+        "step": ""
+      },
+      {
+        "find": "email_reason_overload",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Read ASCII and compare both replies",
+      "da": "Læs ASCII, og sammenlign begge svar",
+      "ru": "Прочитать ASCII и сверить оба ответа"
+    },
+    "address": "solutions/04-binary-emails/scripts/binary_to_text.py",
+    "home": "ours",
+    "author": "MASTAN",
+    "origin": "rebuilt",
+    "day": "2018-06-04",
+    "source": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=52#c1696048879956349053"
+  },
+  {
+    "places": [
+      {
+        "find": "emails",
+        "step": ""
+      },
+      {
+        "find": "email_reason_input",
+        "step": ""
+      },
+      {
+        "find": "email_reason_overload",
+        "step": ""
+      },
+      {
+        "find": "email_printer_jpg",
+        "step": ""
+      },
+      {
+        "find": "channel_printer",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The five ones in 01100111 give 103",
+      "da": "De fem ettaller i 01100111 giver 103",
+      "ru": "Пять единиц в 01100111 дают 103"
+    },
+    "address": "solutions/04-binary-emails/result/1_byte.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/binary_to_text.py"
+  },
+  {
+    "places": [
+      {
+        "find": "emails",
+        "step": ""
+      },
+      {
+        "find": "email_reason_input",
+        "step": ""
+      },
+      {
+        "find": "email_reason_overload",
+        "step": ""
+      },
+      {
+        "find": "email_printer_jpg",
+        "step": ""
+      },
+      {
+        "find": "channel_printer",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The report says rejected on line seven",
+      "da": "Der står rejected i linje syv",
+      "ru": "В седьмой строке стоит rejected"
+    },
+    "address": "solutions/04-binary-emails/result/2_message.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/binary_to_text.py"
+  },
+  {
+    "places": [
+      {
+        "find": "emails",
+        "step": ""
+      },
+      {
+        "find": "email_reason_input",
+        "step": ""
+      },
+      {
+        "find": "email_reason_overload",
+        "step": ""
+      },
+      {
+        "find": "email_printer_jpg",
+        "step": ""
+      },
+      {
+        "find": "channel_printer",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Both reasons below the same heading",
+      "da": "To grunde under samme overskrift",
+      "ru": "Две причины под общим заголовком"
+    },
+    "address": "solutions/04-binary-emails/result/3_reasons.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/binary_to_text.py"
+  },
+  {
+    "places": [
+      {
+        "find": "emails",
+        "step": ""
+      },
+      {
+        "find": "email_reason_input",
+        "step": ""
+      },
+      {
+        "find": "email_reason_overload",
+        "step": ""
+      },
+      {
+        "find": "email_printer_jpg",
+        "step": ""
+      },
+      {
+        "find": "channel_printer",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The decoded body of the saved email",
+      "da": "Den læste tekst fra mailen",
+      "ru": "Текст сохранённого письма"
+    },
+    "address": "solutions/04-binary-emails/result/input.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/binary_to_text.py"
+  },
+  {
+    "places": [
+      {
+        "find": "emails",
+        "step": ""
+      },
+      {
+        "find": "email_reason_input",
+        "step": ""
+      },
+      {
+        "find": "email_reason_overload",
+        "step": ""
+      },
+      {
+        "find": "email_printer_jpg",
+        "step": ""
+      },
+      {
+        "find": "channel_printer",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Rebuilt bits for the overload version",
+      "da": "Genskabte bit til teksten med overload",
+      "ru": "Восстановленные биты для варианта overload"
+    },
+    "address": "solutions/04-binary-emails/result/overload_rebuilt.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/binary_to_text.py"
+  },
+  {
+    "places": [
+      {
+        "find": "emails",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "C++ Shell",
+      "da": "C++ Shell",
+      "ru": "C++ Shell"
+    },
+    "address": "http://cpp.sh/9uxv3",
+    "home": "own",
+    "author": "MASTAN",
+    "origin": "original",
+    "note": {
+      "en": "Link to the converter in the post of 4 June 2018",
+      "da": "Link til programmet i indlægget fra 4. juni 2018",
+      "ru": "Ссылка на программу из записи от 4 июня 2018 года"
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "emails",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Ideone",
+      "da": "Ideone",
+      "ru": "Ideone"
+    },
+    "address": "https://ideone.com/WwzyHl",
+    "home": "own",
+    "author": "MASTAN",
+    "origin": "original",
+    "note": {
+      "en": "Link to the converter in the post of 4 June 2018",
+      "da": "Link til programmet i indlægget fra 4. juni 2018",
+      "ru": "Ссылка на программу из записи от 4 июня 2018 года"
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "emails",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "RapidTables",
+      "da": "RapidTables",
+      "ru": "RapidTables"
+    },
+    "address": "https://www.rapidtables.com/convert/number/binary-to-ascii.html",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Check the ASCII reading locally with the table",
+      "da": "Tjek tegnene i ASCII-tabellen",
+      "ru": "Проверить значения по таблице ASCII"
+    }
+  }
+]

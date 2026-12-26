@@ -1,0 +1,785 @@
+[
+ {
+  "places": [
+   {
+    "find": "xbox_strings",
+    "step": ""
+   },
+   {
+    "find": "xbox_circle",
+    "step": ""
+   },
+   {
+    "find": "braille",
+    "step": ""
+   },
+   {
+    "find": "newplanetdiscovered",
+    "step": ""
+   }
+  ],
+  "kind": "folder",
+  "title": {
+   "en": "The Xbox printer circle in Braille",
+   "da": "Xbox-printerens cirkel i punktskrift",
+   "ru": "Круг из строк принтера Xbox и шрифт Брайля"
+  },
+  "address": "solutions/09-xbox-circle",
+  "home": "ours",
+  "author": "",
+  "origin": "ours",
+  "about": {
+   "en": "Arrange 35 long lines into a circle and read 88 Braille cells",
+   "da": "Saml 35 lange tegnrækker til en cirkel, og læs 88 tegn i punktskrift",
+   "ru": "Сложить круг из 35 длинных строк и прочитать 88 знаков Брайля"
+  },
+  "level": "medium",
+  "day": "2018-07-07",
+  "picture": "result/4_circle.png"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_strings",
+    "step": "461278054770016257"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "The 47 distinct lines in the posted order",
+   "da": "De 47 forskellige tegnrækker i den oprindelige rækkefølge",
+   "ru": "47 разных строк в исходном порядке"
+  },
+  "address": "solutions/09-xbox-circle/materials/members/2018-06-26_Pitch-Bright_Master_Morse_36.txt",
+  "home": "ours",
+  "author": "Pitch Bright",
+  "origin": "original",
+  "day": "2018-06-26",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/461278054770016257"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "462975560910635017"
+   },
+   {
+    "find": "xbox_circle",
+    "step": "462976097714176000"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "Row numbers for the four tied widths",
+   "da": "Rækkenumre for de fire bredder med flere par",
+   "ru": "Номера строк для четырёх групп с несколькими парами"
+  },
+  "address": "solutions/09-xbox-circle/materials/ties.txt",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "rebuilt",
+  "day": "2018-07-01",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/462975111079657483"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "462981510744506368"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "The 36 × 36 bitmap used for comparison",
+   "da": "Kontrolbilledet på 36 × 36 felter",
+   "ru": "Образец из 36 × 36 знаков для сравнения"
+  },
+  "address": "solutions/09-xbox-circle/materials/members/2018-07-03_deleted-account_xbox_long_rearranged.bmp",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "original",
+  "day": "2018-07-03",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/463751616659718145"
+ },
+ {
+  "places": [
+   {
+    "find": "braille",
+    "step": "465262214321012738"
+   },
+   {
+    "find": "newplanetdiscovered",
+    "step": "465262816975257614"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "All 88 signs in Braille ASCII",
+   "da": "Alle 88 tegn i Braille ASCII",
+   "ru": "Все 88 знаков в записи Braille ASCII"
+  },
+  "address": "solutions/09-xbox-circle/materials/members/2018-07-07_deleted-account_braille.txt",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "original",
+  "day": "2018-07-07",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/465289802418356224"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "461448705980235777"
+   },
+   {
+    "find": "xbox_circle",
+    "step": "462975560910635017"
+   },
+   {
+    "find": "xbox_circle",
+    "step": "462976097714176000"
+   }
+  ],
+  "kind": "script",
+  "title": {
+   "en": "Sort by paired slashes and compare the circle",
+   "da": "Sortér efter skråstregpar, og sammenlign cirklen",
+   "ru": "Расставить строки по парам косых черт и проверить круг"
+  },
+  "address": "solutions/09-xbox-circle/scripts/sort_circle.py",
+  "home": "ours",
+  "author": [
+   "Pitch Bright",
+   "DAD3ANK",
+   "Sean",
+   "deleted"
+  ],
+  "origin": "rebuilt",
+  "day": "2018-07-05",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/464296208425549825"
+ },
+ {
+  "places": [
+   {
+    "find": "braille",
+    "step": "463457937960992790"
+   },
+   {
+    "find": "braille",
+    "step": "465262214321012738"
+   },
+   {
+    "find": "newplanetdiscovered",
+    "step": "465262816975257614"
+   }
+  ],
+  "kind": "script",
+  "title": {
+   "en": "Read the dashes and compare both readings",
+   "da": "Aflæs stregerne, og sammenlign de to læsninger",
+   "ru": "Прочитать тире и сравнить два варианта"
+  },
+  "address": "solutions/09-xbox-circle/scripts/circle_to_braille.py",
+  "home": "ours",
+  "author": [
+   "Sean",
+   "Pitch Bright",
+   "deleted"
+  ],
+  "origin": "rebuilt",
+  "day": "2018-07-07",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/465262214321012738",
+  "sources": [
+   "https://discord.com/channels/460626942190813184/461275582970462209/465262214321012738",
+   "https://discord.com/channels/460626942190813184/461275582970462209/465289802418356224"
+  ]
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "461448705980235777"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "Long lines numbered 101 to 135",
+   "da": "De lange rækker med numrene 101 til 135",
+   "ru": "Длинные строки с номерами от 101 до 135"
+  },
+  "address": "solutions/09-xbox-circle/result/1_sorted.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/sort_circle.py"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "462975560910635017"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The two halves before joining",
+   "da": "De to halvdele før samlingen",
+   "ru": "Две половины перед соединением"
+  },
+  "address": "solutions/09-xbox-circle/result/2_halves.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/sort_circle.py"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "462976097714176000"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The first circle with rows 26 to 29 marked",
+   "da": "Den første cirkel med række 26 til 29 markeret",
+   "ru": "Первый круг с отметками у строк с 26 по 29"
+  },
+  "address": "solutions/09-xbox-circle/result/3_first.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/sort_circle.py"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "462981510744506368"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The circle after two swaps",
+   "da": "Cirklen efter to ombytninger",
+   "ru": "Круг после двух перестановок"
+  },
+  "address": "solutions/09-xbox-circle/result/4_circle.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/sort_circle.py"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "462981510744506368"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "Row order before and after the swaps",
+   "da": "Rækkefølgen før og efter ombytningerne",
+   "ru": "Порядок строк до и после перестановок"
+  },
+  "address": "solutions/09-xbox-circle/result/order.txt",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/sort_circle.py"
+ },
+ {
+  "places": [
+   {
+    "find": "braille",
+    "step": "465318077970513920"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "A quarter turn clockwise",
+   "da": "En kvart omgang med uret",
+   "ru": "Поворот на четверть оборота вправо"
+  },
+  "address": "solutions/09-xbox-circle/result/5_turn.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/circle_to_braille.py"
+ },
+ {
+  "places": [
+   {
+    "find": "braille",
+    "step": "465262214321012738"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The 235 dashes as dots in 88 cells",
+   "da": "235 streger som punkter i 88 felter",
+   "ru": "235 тире как точки в 88 ячейках"
+  },
+  "address": "solutions/09-xbox-circle/result/6_cells.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/circle_to_braille.py"
+ },
+ {
+  "places": [
+   {
+    "find": "braille",
+    "step": "465262214321012738"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "All signs with the letters in orange",
+   "da": "Alle tegn med bogstaverne i orange",
+   "ru": "Все знаки с оранжевыми буквами"
+  },
+  "address": "solutions/09-xbox-circle/result/7_reading.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/circle_to_braille.py"
+ },
+ {
+  "places": [
+   {
+    "find": "newplanetdiscovered",
+    "step": "465262816975257614"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The extra dot in the exclamation mark",
+   "da": "Det ekstra punkt i udråbstegnet",
+   "ru": "Лишняя точка в восклицательном знаке"
+  },
+  "address": "solutions/09-xbox-circle/result/8_extra.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/circle_to_braille.py"
+ },
+ {
+  "places": [
+   {
+    "find": "newplanetdiscovered",
+    "step": "465262816975257614"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The nine rows and the three readings",
+   "da": "De ni rækker og tre læsninger",
+   "ru": "Девять строк и три варианта чтения"
+  },
+  "address": "solutions/09-xbox-circle/result/reading.txt",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/circle_to_braille.py"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "461448705980235777"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The sorted printout",
+   "da": "Den sorterede udskrift",
+   "ru": "Строки после сортировки"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-06-27_Pitch-Bright_sorted.png",
+  "home": "ours",
+  "author": "Pitch Bright",
+  "origin": "original",
+  "day": "2018-06-27",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/461448705980235777"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "461448705980235777"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The curve in plain text",
+   "da": "Buen i ren tekst",
+   "ru": "Дуга в тексте"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-06-30_deleted-account_shape.png",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "original",
+  "day": "2018-06-30",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/462692177445781565"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "461448705980235777"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The highlighted slashes",
+   "da": "De markerede skråstreger",
+   "ru": "Выделенные косые черты"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-06-30_deleted-account_shape2.png",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "original",
+  "day": "2018-06-30",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/462693083792932876"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "461448705980235777"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "Three colours before assembly",
+   "da": "Tre farver før samlingen",
+   "ru": "Три цвета до сборки круга"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-06-30_deleted-account_shape3.png",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "original",
+  "day": "2018-06-30",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/462694272777453569"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "462975560910635017"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "First two halves",
+   "da": "De første to halvdele",
+   "ru": "Первые две половины"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-07-01_deleted-account_halves.png",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "original",
+  "day": "2018-07-01",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/462974170465042443"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "462975560910635017"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The revised halves",
+   "da": "De ændrede halvdele",
+   "ru": "Половины после перестановки"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-07-01_deleted-account_revised.png",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "original",
+  "day": "2018-07-01",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/462975111079657483"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "462976097714176000"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The first closed circle",
+   "da": "Den første lukkede cirkel",
+   "ru": "Первый замкнутый круг"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-07-01_Sean_circle.png",
+  "home": "ours",
+  "author": "Sean",
+  "origin": "original",
+  "day": "2018-07-01",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/462976097714176000"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "462981510744506368"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The spacing after two swaps",
+   "da": "Mellemrummene efter to ombytninger",
+   "ru": "Промежутки после двух перестановок"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-07-01_deleted-account_gaps.png",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "original",
+  "day": "2018-07-01",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/462991758608039938"
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "462981510744506368"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The circle on 2 July",
+   "da": "Cirklen den 2. juli",
+   "ru": "Круг 2 июля"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-07-02_deleted-account_xboxstrings1.png",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "original",
+  "day": "2018-07-02",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/463455654338625558"
+ },
+ {
+  "places": [
+   {
+    "find": "braille",
+    "step": "463457937960992790"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "Groups before rotation",
+   "da": "Grupperne før drejningen",
+   "ru": "Группы до поворота"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-07-02_deleted-account_blocks.png",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "original",
+  "day": "2018-07-02",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/463457937960992790"
+ },
+ {
+  "places": [
+   {
+    "find": "braille",
+    "step": "465262214321012738"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The grid used to place the cells",
+   "da": "Gitteret med tegnenes placering",
+   "ru": "Схема расположения ячеек"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-07-07_Sean_cells.png",
+  "home": "ours",
+  "author": "Sean",
+  "origin": "original",
+  "day": "2018-07-07",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/465262214321012738"
+ },
+ {
+  "places": [
+   {
+    "find": "braille",
+    "step": "465265521382916108"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The cells in the summary",
+   "da": "Tegnene i resuméet",
+   "ru": "Ячейки в сводке"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-07-07_Sean_summary.png",
+  "home": "ours",
+  "author": "Sean",
+  "origin": "original",
+  "day": "2018-07-07",
+  "source": "https://discord.com/channels/460626942190813184/462637922944811028/465265521382916108"
+ },
+ {
+  "places": [
+   {
+    "find": "braille",
+    "step": "465262214321012738"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The reading over the dots",
+   "da": "Tegnene oven på punkterne",
+   "ru": "Знаки поверх точек"
+  },
+  "address": "solutions/09-xbox-circle/result/members/2018-07-07_deleted-account_braille2.png",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "original",
+  "day": "2018-07-07",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/465295632140337152"
+ },
+ {
+  "places": [
+   {
+    "find": "braille",
+    "step": "465318077970513920"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "INSIDE - PRINTER SECRET",
+   "da": "INSIDE - PRINTER SECRET",
+   "ru": "INSIDE - PRINTER SECRET"
+  },
+  "address": "https://docs.google.com/document/d/1vlpah0LdCRpJe-OfhnkaiBIcmepGXust5BMbaFJGGt8/edit",
+  "home": "own",
+  "author": "AsinoEsel",
+  "origin": "original",
+  "note": {
+   "en": "The group describes the clockwise turn in section 2.3",
+   "da": "Gruppen beskriver drejningen med uret i afsnit 2.3",
+   "ru": "В разделе 2.3 участники описали поворот вправо"
+  }
+ },
+ {
+  "places": [
+   {
+    "find": "braille",
+    "step": "463457937960992790"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "Braille alphabet",
+   "da": "Alfabetet i punktskrift",
+   "ru": "Алфавит Брайля"
+  },
+  "address": "https://www.pharmabraille.com/pharmaceutical-braille/the-braille-alphabet/",
+  "home": "own",
+  "author": "PharmaBraille",
+  "origin": "original",
+  "note": {
+   "en": "gareB3AR shared this alphabet for checking the letters",
+   "da": "gareB3AR delte alfabetet, så andre kunne tjekke bogstaverne",
+   "ru": "Таблица для проверки букв из сообщения gareB3AR"
+  }
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_strings",
+    "step": "461278054770016257"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "Xbox One lines",
+   "da": "Tegnrækker fra Xbox One",
+   "ru": "Строки Xbox One"
+  },
+  "address": "https://github.com/gamesbyian/GRA-EDISNI/blob/main/data/printer-reference/xbox-one-raw.txt",
+  "home": "own",
+  "author": "gamesbyian",
+  "origin": "original",
+  "note": {
+   "en": "Compare the printer lines with this list",
+   "da": "Sammenlign tegnrækkerne med denne liste",
+   "ru": "Список для сверки строк принтера"
+  }
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_strings",
+    "step": "461278054770016257"
+   }
+  ],
+  "kind": "script",
+  "title": {
+   "en": "inside_arg.ipynb",
+   "da": "inside_arg.ipynb",
+   "ru": "inside_arg.ipynb"
+  },
+  "address": "https://github.com/shirazkn/puzzles/blob/20a180e/inside-arg/inside_arg.ipynb",
+  "home": "own",
+  "author": "shirazkn",
+  "origin": "original",
+  "note": {
+   "en": "The notebook contains Xbox and PC data",
+   "da": "Filen indeholder data fra Xbox og pc",
+   "ru": "В файле есть данные Xbox и ПК"
+  }
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "461448705980235777"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "94rsTwt8",
+   "da": "94rsTwt8",
+   "ru": "94rsTwt8"
+  },
+  "address": "https://pastebin.com/94rsTwt8",
+  "home": "own",
+  "author": "",
+  "origin": "original",
+  "note": {
+   "en": "Compare the rows before assembly",
+   "da": "Sammenlign rækkerne før samlingen",
+   "ru": "Строки до сборки круга"
+  }
+ },
+ {
+  "places": [
+   {
+    "find": "xbox_circle",
+    "step": "462981510744506368"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "8GVvYbpT",
+   "da": "8GVvYbpT",
+   "ru": "8GVvYbpT"
+  },
+  "address": "https://pastebin.com/8GVvYbpT",
+  "home": "own",
+  "author": "",
+  "origin": "original",
+  "note": {
+   "en": "Compare the order in the finished circle",
+   "da": "Sammenlign rækkefølgen i den færdige cirkel",
+   "ru": "Порядок строк в готовом круге"
+  }
+ }
+]

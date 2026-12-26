@@ -1,0 +1,3 @@
+/sys/
+/dat/
+/emergency terminal link [41]/ comms redir - aux. dir conf.

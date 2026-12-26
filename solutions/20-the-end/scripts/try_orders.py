@@ -19,7 +19,7 @@ STEPS, GAPS = (-3, -2, -1, 1, 2, 3), range(-9, 10)
 def halves() -> np.ndarray:
     path = OUT / SHEET if (OUT / SHEET).exists() else HOME / "result" / SHEET
     print("sheet:", path.relative_to(HOME).as_posix())
-    sheet = np.asarray(Image.open(path)).astype(float)
+    sheet = np.asarray(Image.open(path).convert("L")).astype(float)
     frames = sheet.reshape(FRAMES, SIDE, COLUMNS, SIDE).transpose(2, 0, 1, 3)
     return (np.clip(frames, 110, 210) - 190).reshape(COLUMNS, FRAMES, 2, HALF, SIDE)
 

@@ -1066,7 +1066,7 @@
     "The edition was offered on 6 March 2018 and reached the buyers in December 2019. The game inside is wrapped in black and sealed with a white sticker. On it are a number, one of three symbols (slash, dash or dot) and a faint piece of a shared picture. The highest known number, 597, is the shop's own copy, the others go up to 478. iam8bit does not say how many copies exist. A card in the box names 2,000, but only of the PS4 game, which was also sold alone.",
     "Издание предложили 6 марта 2018 года, а покупатели получили его в декабре 2019 года. Чёрную упаковку игры в нём запечатывает белый стикер: номер, один из трёх знаков (косая черта, тире или точка) и едва заметный фрагмент общей картинки. Самый большой известный номер, 597, у экземпляра самого магазина, остальные доходят до 478. Общего числа изданий iam8bit не называет. Карточка в коробке говорит о тираже 2000, но это игра для PS4, а она продавалась и отдельно."
    ],
-   "text": "Collector's Edition (2019)\n/\n154",
+   "text": "Collector's Edition (2019)\n/\n059",
    "next": [],
    "first": "2018-03-06",
    "last": "2026-09-26",
@@ -2015,8 +2015,8 @@
     "Как из картинки с жёлудем получаются слова LIFE DETECTED?"
    ],
    "answer": [
-    "Take the start pattern Acorn from Conway's Game of Life, a simulation of living and dying cells. Run it for 41 steps. Lay the result over the acorn picture. Under the pattern dots and dashes change places, and everything else stays as it is. The dots then spell LIFE DETECTED. The word had been guessed on 13 April 2019, but this way to it was found only in June 2021.",
-    "Возьмите начальную фигуру «Жёлудь» (Acorn) из игры «Жизнь» Конвея, модели живущих и умирающих клеток, и сделайте 41 шаг. Наложите результат на картинку с жёлудем. Там, куда легла фигура, точки и тире меняются местами, остальное остаётся как было. Точки сложатся в слова LIFE DETECTED. Угадали их ещё 13 апреля 2019 года, но этот путь к ним нашли только в июне 2021 года."
+    "Run the Acorn pattern in Conway's Game of Life for 41 steps. Lay it over the acorn from the PC printer. Under the live cells, change dots to dashes and dashes to dots. Leave the slashes in place. The 90 dots spell LIFE DETECTED. Players guessed the words on 13 April 2019. In June 2021 they found this way to read them.",
+    "В игре «Жизнь» Конвея сделайте 41 шаг с начальной фигурой «Жёлудь». Наложите фигуру на рисунок жёлудя из строк принтера на ПК. Под живыми клетками замените точки на тире, а тире на точки. Косые черты оставьте на месте. Из 90 точек сложатся слова LIFE DETECTED. Игроки угадали слова 13 апреля 2019 года. Способ прочесть их нашли в июне 2021 года."
    ],
    "text": "Game of Life\nseed acorn, generation 41",
    "next": [],
@@ -3589,14 +3589,14 @@
    ],
    "section": "saf_dat",
    "kind": "result",
-   "state": "answered",
+   "state": "open",
    "question": [
     "What are the words FOR_ CIPHER on the second acorn for?",
     "Что делать со словами FOR_ CIPHER на втором жёлуде?"
    ],
    "answer": [
-    "Most likely they name the Ford text, the unread words Fordsjh Gjfhdfdjfhd Ujhdfr. Players on Steam had called it the Ford cipher since August 2016. Sean read FORD CIPHER at once in April 2019, though the letter D is hard to see. A check for this map in December 2026 explained all 92 changed dots of the picture, and nothing is left over. So the acorn names the text, but it gives no key to it.",
-    "Скорее всего, они называют текст Форда, непрочитанную надпись Fordsjh Gjfhdfdjfhd Ujhdfr. Шифром Форда в Steam её звали ещё с августа 2016 года. В апреле 2019 года надпись сразу прочли как FORD CIPHER (Sean), хотя буква D видна плохо. Проверка для этой карты в декабре 2026 года объяснила все 92 изменённые точки картинки, лишних не осталось. Значит, жёлудь называет текст, но ключа к нему не даёт."
+    "In August 2016 players on Steam already called the inscription Fordsjh Gjfhdfdjfhd Ujhdfr the Ford cipher. In April 2019 Sean read FORD CIPHER on the second acorn. Kappa checked 43 letter shapes. Both D and B fit. Do the words on the acorn refer to the inscription in the game?",
+    "В августе 2016 года игроки в Steam уже называли надпись Fordsjh Gjfhdfdjfhd Ujhdfr шифром Форда. В апреле 2019 года на втором жёлуде прочли FORD CIPHER (Sean). Kappa сравнил 43 начертания букв. По форме подходят и D, и B. Отсылают ли слова на жёлуде к надписи в игре?"
    ],
    "text": "FOR CIPHER\nFOR_ CIPHER",
    "next": [
@@ -3692,17 +3692,20 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Who is AnSet, the author named in the damaged picture?",
     "Кто такой AnSet, записанный автором повреждённой картинки?"
    ],
    "answer": [
-    "Members read AnSet as short for Anthony Setrinamairé, the sender of the emails in zeros and ones. The author field has room for 26 bytes, and only one known name fits: Andreas Normand Grøntved. So AnSet was most likely written over it by hand. Playdead has not confirmed this.",
-    "Игроки считают AnSet сокращением от Anthony Setrinamairé, отправителя писем из нулей и единиц. Но поле автора занимает 26 байт, и из известных имён по длине подходит только Andreas Normand Grøntved. Скорее всего, AnSet вписали поверх этого имени вручную. Playdead этого не подтверждала."
+    "The damaged picture credits AnSet. The letters could be short for Anthony Setrinamairé, the sender of the emails. The author field has room for 26 bytes. Andreas Normand Grøntved, the name in the printer image, fits that space with the final zero. A longer name may once have stood there. Who signed the original picture?",
+    "В повреждённой картинке автором указан AnSet. Это похоже на сокращение имени отправителя писем Anthony Setrinamairé. В поле автора помещаются 26 байт. Именно столько занимает имя Andreas Normand Grøntved с нулём в конце. Оно есть в картинке принтера. До замены в поле могло стоять более длинное имя. Кто подписал исходную картинку?"
    ],
    "text": "AnSet",
-   "next": [],
+   "next": [
+    "AnSet resembles an abbreviation of the email sender’s name. The author field could have held a longer name before the edit. Did the sender also make the picture?",
+    "AnSet похоже на сокращение имени отправителя писем. До замены в поле автора могло стоять более длинное имя. Есть ли подтверждение, что отправитель сделал и саму картинку?"
+   ],
    "first": "2020-04-23",
    "last": "2026-08-02",
    "leads_to": [
@@ -3761,7 +3764,7 @@
    ],
    "section": "stickers",
    "kind": "result",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Is AnSet short for Anthony T. Setrinamairé?",
     "Правда ли, что AnSet это сокращение от Anthony T. Setrinamairé?"
@@ -3771,7 +3774,10 @@
     "Такая догадка появилась в декабре 2025 года (EropKol): из начальных букв имени и фамилии как раз выходит AnSet. DarkMatter видит в этом шаг вперёд. А с именем Anthony T. Setrinamairé связан адрес, с которого приходили письма из нулей и единиц. Но в августе 2026 года выяснилось (ripecentipede), что полное имя не сходится с длиной поля автора, а вот Andreas Normand Grøntved подходит. Playdead ни одну версию не подтвердила."
    ],
    "text": "Anthony T. Setrinamairé",
-   "next": [],
+   "next": [
+    "The full name is one byte too short for the author field. An original image with that field intact could settle the question.",
+    "Для поля автора полное имя на один байт короче нужного. Какое имя было в этом поле у исходной картинки до повреждения?"
+   ],
    "first": "2018-06-25",
    "last": "2026-08-02",
    "leads_to": [],
@@ -4256,7 +4262,7 @@
    ],
    "section": "stickers",
    "kind": "result",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "What do the signs pe^!02un at the end of page 534brn say?",
     "Что написано знаками pe^!02un в конце страницы 534brn?"
@@ -5103,14 +5109,14 @@
    ],
    "section": "printer",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Do the 69 Braille signs that are not part of NEWPLANETDISCOVERED mean anything?",
     "Значат ли что-нибудь 69 знаков Брайля, которые не вошли в NEWPLANETDISCOVERED?"
    ],
    "answer": [
-    "Most likely not, they seem to fill the empty places. Pitch Bright guessed so in July 2018, and Crauss noted that in normal Braille such signs are punctuation marks and not digits. A check for this map agrees: the circle uses exactly the 11 marks of an English Braille chart. That also explains why the digit 5 never appears. In November 2026 ⁴7VR93 tested 640 ways to read the signs, and no text came out.",
-    "Скорее всего, нет: похоже, они просто заполняют пустые места. Такой была в июле 2018 года мысль Pitch Bright, а по замечанию Crauss в обычном шрифте Брайля это знаки препинания, а не цифры. Проверка для этой карты с этим сходится: в круге стоят ровно 11 знаков из английской таблицы Брайля. Поэтому и нет ни одной пятёрки. В ноябре 2026 года проверили 640 способов чтения (⁴7VR93), но текста не вышло."
+    "Pitch Bright suggested in July 2018 that the signs filled spare spaces. Crauss recognised punctuation marks in English Braille. All eleven patterns occur in that table. In November 2026 a test of 640 readings produced no second text (⁴7VR93). What determined the choice and order of these signs?",
+    "В июле 2018 года появилась догадка, что знаки заполняют пустые места (Pitch Bright). В английском шрифте Брайля это знаки препинания (Crauss). В таблице нашлись все одиннадцать сочетаний точек. В ноябре 2026 года проверили 640 способов чтения (⁴7VR93). Второго текста не получилось. Чем объяснить выбор и порядок знаков?"
    ],
    "text": "987976308789\n426098179864\n696637997682\n8'9126789829\n812792412-98\n432296796",
    "next": [
@@ -5862,17 +5868,20 @@
    ],
    "section": "transmission",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Does the long file name of the gate/98 picture mean anything?",
     "Значит ли что-нибудь длинное имя файла у картинки gate/98?"
    ],
    "answer": [
-    "Most likely not. aperson1 noted that the 8 letters inside the name, and the digits around them, are all typed with the left hand, which looks like random typing. In rows of 9 the number 41 repeats at first (BigDusty). A check for this map: mixed names show a repeat as strong in about one case of five, and no other string and no code for a Game of Life figure fits.",
-    "Скорее всего, нет. aperson1 обращает внимание, что все 8 букв внутри имени и цифры вокруг них набирают левой рукой, а это похоже на случайный набор. В рядах по 9 знаков поначалу повторяется число 41 (BigDusty). Проверка для этой карты: если имя перемешать, такой же сильный повтор выходит примерно в одном случае из пяти, а другие строки и коды фигур из игры «Жизнь» не подошли."
+    "The letters and digits in the middle of the filename can be typed with the left hand (aperson1). In rows of nine signs, the first three rows begin with 41 (BigDusty). Shuffling the signs gave a similar repeat about once in five trials. Does a rule explain the entire name?",
+    "Буквы и цифры в середине имени файла можно набрать левой рукой (aperson1). При делении на ряды по девять знаков первые три ряда начинаются с 41 (BigDusty). После перемешивания знаков похожий повтор встречался примерно в одном случае из пяти. Какое правило объясняет всё имя файла?"
    ],
    "text": "transmission_id41786174541g1f561f4186454\n544fdrfd532430980980000000000000000k.png",
-   "next": [],
+   "next": [
+    "Compare the filename with other image names from the same site. Does the same pattern occur more than once?",
+    "Сравните имя файла с именами других картинок на том же сайте. Повторяется ли тот же порядок знаков?"
+   ],
    "first": "2019-04-13",
    "last": "2026-03-15",
    "leads_to": [],
@@ -7071,14 +7080,14 @@
    ],
    "section": "saf_dat",
    "kind": "find",
-   "state": "open",
+   "state": "answered",
    "question": [
     "What is hidden in the 2 MB of unreadable data on the page saf_dat_col?",
     "Что скрывают 2 МБ нечитаемых данных на странице saf_dat_col?"
    ],
    "answer": [
-    "Most of it looks like the middle of a damaged picture. iV and Kappa both got a width of 5000 pixels, and Kappa counted about 785 rows. Only a light strip with holes can be made out so far. What the picture shows is not known.",
-    "Похоже, это в основном середина повреждённой картинки. И у iV, и у Kappa вышла ширина 5000 точек, а строк Kappa насчитал около 785. Разглядеть пока удалось только светлую полосу с дырами. Что изображено на картинке, неизвестно."
+    "Both iV and Kappa measured a width of 5,000 pixels. Kappa counted about 785 rows. A light strip with gaps is visible. The data may come from a damaged PNG image. What did the complete picture show?",
+    "У iV и Kappa получилась одинаковая ширина в 5000 точек. Kappa насчитал около 785 рядов. Видна светлая полоса с разрывами. Возможно, это часть повреждённой картинки PNG. Что было на целой картинке?"
    ],
    "text": "rest of the data (2 MB)",
    "next": [
@@ -7589,7 +7598,7 @@
    ],
    "section": "website",
    "kind": "step",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "What did TacticalLettuce ask Playdead, and did the studio answer?",
     "О чём просили Playdead в письме TacticalLettuce и ответила ли студия?"
@@ -7660,14 +7669,14 @@
    ],
    "section": "website",
    "kind": "page",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Why did printreqstatus_014 appear without a new code word?",
     "Почему страница printreqstatus_014 появилась без ввода нового кодового слова?"
    ],
    "answer": [
-    "Most likely as a quiet reply to a letter. On 22 August 2018 TacticalLettuce asked Playdead for a cryptic sign on terminal41, and five days later the page was there. It repeats page 013, but two percentages went down in the last digit: 74.155297 to 74.155296 and 52.6327912 to 52.6327911. Playdead never confirmed the link.",
-    "Скорее всего, это тихий ответ на письмо. 22 августа 2018 года в Playdead ушла просьба TacticalLettuce подать загадочный знак на terminal41, а через пять дней страница уже была на месте. Она повторяет страницу 013, только два процента уменьшились в последней цифре: 74,155297 стало 74,155296, а 52,6327912 стало 52,6327911. Playdead эту связь не подтвердила."
+    "On 22 August 2018 TacticalLettuce asked Playdead for a cryptic sign on terminal41, and five days later the page was there. It repeats page 013, but two percentages went down in the last digit: 74.155297 to 74.155296 and 52.6327912 to 52.6327911. Playdead never confirmed the link.",
+    "22 августа 2018 года в Playdead ушла просьба TacticalLettuce подать загадочный знак на terminal41, а через пять дней страница уже была на месте. Она повторяет страницу 013, только два процента уменьшились в последней цифре: 74,155297 стало 74,155296, а 52,6327912 стало 52,6327911. Playdead эту связь не подтвердила."
    ],
    "text": "printreqstatus_014.html",
    "next": [
@@ -9288,14 +9297,14 @@
    "kind": "code",
    "state": "open",
    "question": [
-    "What do the 156 dots and empty lines at the end of printreqstatus_SD mean?",
-    "Что значат 156 точек и пустых строк в конце printreqstatus_SD?"
+    "What do the dots and gaps in the last 156 lines of printreqstatus_SD mean?",
+    "Что означают точки и пропуски в последних 156 строках страницы printreqstatus_SD?"
    ],
    "answer": [
-    "Not known. DarkMatter counted 156 dots and empty lines and arranged them in rows and in a spiral, because 156 is 12 by 13. One spiral looks a little like 41, but DarkMatter doesn't trust it. A count for this map in December 2026 showed that the groups of dots get shorter towards the end and the gaps get longer, so perhaps the page simply fades out.",
-    "Неизвестно. По подсчёту DarkMatter, точек и пустых строк вместе 156. Их раскладывали рядами и по спирали, ведь 156 это 12 раз по 13. Одна спираль чуть похожа на 41, но доверия она не вызвала даже у автора идеи. Подсчёт для этой карты в декабре 2026 года показал, что к концу группы точек становятся короче, а промежутки длиннее. Возможно, так страница просто затухает."
+    "Of the last 156 lines on printreqstatus_SD, 91 have a dot and 65 are empty. The last three are empty. On 13 February 2023 DarkMatter arranged the lines in rows and in a spiral of 12 by 13 cells. One spiral reminded DarkMatter of 41, but the resemblance could be accidental. Towards the end the dots grow sparser. Perhaps the page simply fades away.",
+    "В конце страницы printreqstatus_SD 156 строк. В 91 стоит по точке, а 65 пусты. В их числе три последние строки. 13 февраля 2023 года строки разложили рядами и по спирали в прямоугольнике 12 на 13 клеток (DarkMatter). Одна спираль напомнила число 41, но сходство может быть случайным. К концу страницы точки встречаются всё реже. Возможно, так изобразили затухание сигнала."
    ],
-   "text": "........ ....... ....... ....... ....... ................. .................... .. ...   ..    ..          .       .    .                 ....     .    .",
+   "text": "........ ....... ....... ....... ....... ................. .................... .. ...   ..    ..          .       .    .                 ....     .    .   ",
    "next": [
     "Look for another page of the site that ends with dots in the same way. A second fading end would show that it is a habit of the makers.",
     "Поищите другую страницу сайта, которая так же заканчивается точками. Второе такое затухание покажет, что это привычка авторов."
@@ -9417,14 +9426,14 @@
    ],
    "section": "saf_dat",
    "kind": "code",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Does the line of 48 dashes and ticks link saf_dat_col to the viewgate page?",
     "Связаны ли страницы saf_dat_col и viewgate строкой из 48 чёрточек и штрихов?"
    ],
    "answer": [
-    "The two lines are built alike, but most likely there is no message in them. This one is probably the wire from the viewgate page once more, drawn with other signs. The wire and this line are both built from 6, 36 and 6 signs. The line of 42 signs on the same page has 3, 36 and 3. To BHKR they are just decoration, like a loading bar. DarkMatter thinks that they link the two pages on purpose.",
-    "Строки на двух страницах устроены одинаково, но послания в них, скорее всего, нет. Вероятно, на saf_dat_col нарисован тот же провод, что и на viewgate, только другими знаками. Провод и эта строка собраны одинаково: 6, 36 и 6 знаков. Строка из 42 знаков на этой же странице собрана из 3, 36 и 3. Для BHKR это просто украшение вроде полосы загрузки, а по мнению DarkMatter, так нарочно связали две страницы."
+    "The two long lines have 36 signs between two groups of six. The shorter line on saf_dat_col has three signs at each end. To BHKR this looked like decoration. DarkMatter suggested a deliberate link between the pages. What besides the length connects these lines?",
+    "В обеих длинных строках по 36 знаков между двумя группами по шесть. У короткой строки на saf_dat_col по краям по три знака. По одной версии, это украшение (BHKR). По другой, строки связывают страницы (DarkMatter). Что связывает эти строки, кроме длины?"
    ],
    "text": "___---''''''''''''''''''''''''''''''''''''---___",
    "next": [
@@ -9778,7 +9787,7 @@
    ],
    "section": "saf_dat",
    "kind": "code",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Where does the line about GATE/81 on the page saf_dat_col lead, and why did its check fail?",
     "Куда ведёт строка о GATE/81 на странице saf_dat_col и почему её проверка не прошла?"
@@ -9822,7 +9831,7 @@
     },
     {
      "date": "2019-04-14",
-     "role": "clue",
+     "role": "confirmed",
      "who": "Rozza",
      "en": "Rozza posted a screenshot of the source of the gate/81 page: mildly interesting.",
      "ru": "В чате показали код страницы gate/81. По словам Rozza, это немного любопытно.",
@@ -9890,6 +9899,14 @@
      "en": "kobutsu copied the words of iam8bit about a hidden clue on the cover.",
      "ru": "В чате процитировали iam8bit: на обложке есть скрытая подсказка (kobutsu).",
      "link": "https://discord.com/channels/460626942190813184/461275526716194818/652587771617083402"
+    },
+    {
+     "date": "2019-12-14",
+     "role": "clue",
+     "who": "",
+     "en": "Two photographs in the album that AlexKenney published on Imgur on 14 December 2019 show both halves of the PS4 cover. The print on the other side shows through the paper.",
+     "ru": "На двух снимках из альбома AlexKenney на Imgur от 14 декабря 2019 года видны обе половины обложки для PS4. Сквозь бумагу просвечивает печать с обратной стороны.",
+     "link": "https://imgur.com/gallery/ipjWYEz"
     },
     {
      "date": "2019-12-16",
@@ -9996,7 +10013,7 @@
     "Lay the scans of both sides of the cover over each other, fold them along the creases and see where the screens and the clock land.",
     "Наложите сканы обеих сторон обложки друг на друга, сложите по сгибам и посмотрите, куда попадут экраны и часы."
    ],
-   "first": "2019-12-15",
+   "first": "2019-12-14",
    "last": "2026-11-24",
    "leads_to": [
     "cover_screen_planet",
@@ -10007,6 +10024,14 @@
     "cover_light_spots"
    ],
    "steps": [
+    {
+     "date": "2019-12-14",
+     "role": "clue",
+     "who": "",
+     "en": "Two photographs in the album that AlexKenney published on Imgur on 14 December 2019 show both halves of the PS4 cover. The print on the other side shows through the paper.",
+     "ru": "На двух снимках из альбома AlexKenney на Imgur от 14 декабря 2019 года видны обе половины обложки для PS4. Сквозь бумагу просвечивает печать с обратной стороны.",
+     "link": "https://imgur.com/gallery/ipjWYEz"
+    },
     {
      "date": "2019-12-15",
      "role": "clue",
@@ -10388,10 +10413,18 @@
     "Set an iPhone or iPad to 12:12, go to the printer in the game and write down the 25 sheets. According to the files they draw the letter E. Any other row would be news.",
     "Поставьте на iPhone или iPad время 12:12, подойдите в игре к принтеру и запишите все 25 листов. Судя по файлам, они рисуют букву E. Любой другой ряд станет новостью."
    ],
-   "first": "2019-12-15",
+   "first": "2019-12-14",
    "last": "2026-11-24",
    "leads_to": [],
    "steps": [
+    {
+     "date": "2019-12-14",
+     "role": "clue",
+     "who": "",
+     "en": "The clock on the PS4 cover shows 12:12 in the album that AlexKenney published on Imgur on 14 December 2019.",
+     "ru": "На снимке из альбома AlexKenney на Imgur от 14 декабря 2019 года часы на обложке для PS4 показывают 12:12.",
+     "link": "https://imgur.com/gallery/ipjWYEz"
+    },
     {
      "date": "2019-12-15",
      "role": "clue",
@@ -12152,7 +12185,7 @@
    ],
    "section": "android",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Does the secret printer in the Android version of INSIDE print anything?",
     "Печатает ли что-нибудь тайный принтер в версии INSIDE для Android?"
@@ -12572,7 +12605,7 @@
    ],
    "section": "printer",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "What does the game itself call the printer puzzles of the different platforms?",
     "Как сама игра называет загадки принтера на разных платформах?"
@@ -13041,14 +13074,14 @@
    ],
    "section": "shutdown",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Why did the main page of the site change from viewgate_003 to 006 in one evening?",
     "Почему номер главной страницы за один вечер вырос с viewgate_003 до 006?"
    ],
    "answer": [
-    "The main page was updated step by step while the countdown to the shutdown was running. On 16 April 2019 members saw it move from 003 to 004, 005 and 006. After the countdown viewgate 7 was missing. Why did the viewgate numbers change so quickly during the countdown?",
-    "Пока шёл обратный отсчёт до отключения, главную страницу обновляли раз за разом. 16 апреля 2019 года игроки видели, как 003 сменилась на 004, потом на 005 и 006. После отсчёта пропала viewgate 7. Почему номера viewgate так быстро менялись во время отсчёта?"
+    "The main page was updated step by step while the countdown to the shutdown was running. On 16 April 2019 members saw it move from 003 to 004, 005 and 006. After the countdown viewgate 7 was missing.",
+    "Пока шёл обратный отсчёт до отключения, главную страницу обновляли раз за разом. 16 апреля 2019 года игроки видели, как 003 сменилась на 004, потом на 005 и 006. После отсчёта пропала viewgate 7."
    ],
    "text": "",
    "next": [
@@ -13412,17 +13445,20 @@
    ],
    "section": "shutdown",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Could the Google Analytics counter on the page terminateall have deleted the site?",
     "Мог ли счётчик Google Analytics на странице terminateall удалить сайт?"
    ],
    "answer": [
-    "Probably not. SMM_TASBOT says that it is much simpler to let a server delete itself. Most likely the counter only told the makers that the page had been opened. No other page of the site had such a counter. The purpose of the counter remains a hypothesis.",
-    "Скорее всего, нет. По мнению SMM_TASBOT, серверу гораздо проще удалить себя самому. Вероятно, счётчик только сообщал авторам, что страницу открыли. На других страницах сайта такого счётчика не было. Это лишь догадка о назначении счётчика."
+    "Santi found a Google Analytics counter on terminateall alone. It might have alerted the makers when someone opened the page. SMM_TASBOT suggested that the server itself could have taken the site offline. What event actually triggered the shutdown?",
+    "Счётчик Google Analytics нашёлся только на странице terminateall (Santi). Возможно, он сообщал авторам о посещении страницы. По версии SMM_TASBOT, сервер мог сам отключить сайт. Какое событие запустило отключение?"
    ],
    "text": "",
-   "next": [],
+   "next": [
+    "The page shows the counter. Its settings could show whether the authors received an alert. A server log could show what caused the shutdown.",
+    "Счётчик виден в коде страницы. По его настройкам можно проверить, получали ли авторы уведомление. Причину отключения сайта помог бы установить журнал сервера."
+   ],
    "first": "2020-04-21",
    "last": "2020-05-15",
    "leads_to": [],
@@ -13638,8 +13674,8 @@
     "Чьё имя стояло в поле автора до AnSet?"
    ],
    "answer": [
-    "Most likely Andreas Normand Grøntved. The field has 26 bytes, and this name with its end sign fills them exactly. Anthony T. Setrinamairé does not fit. The same name stands in the data of the printer picture from the emails. Other stored lengths in the file agree that a shorter name was written over a longer one. Who did it is not known.",
-    "Скорее всего, Andreas Normand Grøntved. В поле 26 байт, и это имя вместе со знаком конца занимает их ровно, а Anthony T. Setrinamairé не подходит. То же имя есть в данных картинки с принтером из писем. О том, что короткое имя вписали поверх длинного, говорят и другие длины, записанные в файле. Кто это сделал, неизвестно."
+    "The name Andreas Normand Grøntved fits the author field. The field has 26 bytes, and this name with its end sign fills them exactly. Anthony T. Setrinamairé does not fit. The same name stands in the data of the printer picture from the emails. Other stored lengths in the file agree that a shorter name was written over a longer one. Who did it is not known.",
+    "Имя Andreas Normand Grøntved подходит по длине поля автора. В поле 26 байт, и это имя вместе со знаком конца занимает их ровно, а Anthony T. Setrinamairé не подходит. То же имя есть в данных картинки с принтером из писем. О том, что короткое имя вписали поверх длинного, говорят и другие длины, записанные в файле. Кто это сделал, неизвестно."
    ],
    "text": "",
    "next": [],
@@ -13844,7 +13880,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Who closes the door in the background, and is it a clue?",
     "Кто закрывает дверь на заднем плане и есть ли в этом подсказка?"
@@ -13910,7 +13946,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "How can the boy lose only his head in the unmodified game?",
     "Как мальчику в обычной игре лишиться одной только головы?"
@@ -13958,8 +13994,8 @@
     "Что за глобус с крошечным Huddle лежит в файлах тайного бункера?"
    ],
    "answer": [
-    "A cut prop. Going by its name, it is a model of the big water tank with the Huddle, the mass of bodies. The game files were checked for this map: the globe stands in the red room of the bunker and is switched off in all seven versions that were read. No code or text was found on it.",
-    "Это вырезанный предмет. Судя по имени, модель изображает большой бак с водой, в котором держат Huddle, ком из человеческих тел. Для этой карты проверили файлы: глобус стоит в красной комнате бункера и выключен во всех семи прочитанных версиях игры. Ни кода, ни надписи на нём не нашли."
+    "All seven versions have an inactive globe in the red room of the bunker. Its name suggests the water tank that holds the Huddle, the mass of bodies at the end of INSIDE. The five supports alone cannot establish which tank the globe represents.",
+    "Во всех семи проверенных версиях в красной комнате бункера стоит выключенный глобус. Его имя напоминает о баке с Huddle, комом человеческих тел в конце INSIDE. По пяти опорам нельзя установить, какой бак изображает глобус."
    ],
    "text": "",
    "next": [],
@@ -13994,7 +14030,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Why does an orb turn red in some videos when the boy comes near?",
     "Почему на некоторых видео сфера краснеет, когда мальчик подходит ближе?"
@@ -14006,7 +14042,7 @@
    "text": "",
    "next": [],
    "first": "2026-08-05",
-   "last": "2026-08-05",
+   "last": "2026-12-23",
    "leads_to": [],
    "steps": [
     {
@@ -14024,6 +14060,14 @@
      "en": "ghaith added a video: the closer the boy gets, the redder the light of the orb becomes.",
      "ru": "И видео к нему: чем ближе мальчик, тем краснее свет.",
      "link": "https://discord.com/channels/460626942190813184/460626942190813186/1534687635161878609"
+    },
+    {
+     "date": "2026-12-23",
+     "role": "confirmed",
+     "who": "",
+     "en": "Kappa checked the Steam version. The value of rotateLight is zero in all 17 copies of the script. The red light in the video requires a change to the game.",
+     "ru": "Kappa проверил версию для Steam. Во всех 17 копиях скрипта у rotateLight стоит ноль. Чтобы сфера покраснела, как на видео, игру нужно изменить.",
+     "link": ""
     }
    ]
   },
@@ -14036,7 +14080,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Were there animals on the beach at the end of the game?",
     "Были ли на берегу в конце игры животные?"
@@ -14144,7 +14188,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Can all chicks survive the hay puzzle, and why do they not follow the boy to the bunker?",
     "Можно ли спасти всех цыплят и почему они не идут за мальчиком к бункеру?"
@@ -14284,7 +14328,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "What does the Huddle picture in the red room of the bunker show?",
     "Что за рисунок Huddle висит в красной комнате бункера?"
@@ -14350,7 +14394,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Does Playdead confirm or deny what players find and guess?",
     "Подтверждает ли Playdead находки и догадки игроков?"
@@ -14716,14 +14760,14 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
-    "What happens to the two mind control helmets when orb 6 is unplugged?",
-    "Что происходит с двумя шлемами управления, когда отключают шестую сферу?"
+    "What does the sixth orb switch off?",
+    "Что отключает шестая сфера?"
    ],
    "answer": [
-    "They stop working. The boy needs both helmets to reach this orb, and as soon as it is unplugged, they go out and let go. IHazzABucket described this in 2016. In the files of the Steam version the orb sends a signal to both helmets, and the worker under the second one falls asleep. Why the makers did this is not known.",
-    "Они перестают работать. Чтобы добраться до этой сферы, нужны оба шлема, а как только она отключена, они гаснут и отпускают. Это описано ещё в 2016 году (IHazzABucket). В файлах версии для Steam от сферы идёт сигнал к обоим шлемам, а работник под вторым засыпает. Зачем это сделано, неизвестно."
+    "IHazzABucket first described the result on 2 August 2016. The sixth orb switches off both helmets. The Steam files show a signal to each helmet. On 26 December 2026 the team arranged the scene for two screenshots. When the second worker pulled the handle, the orb and both helmets went dark. The boy fell. The first worker remained hanging in the right helmet.",
+    "Первое описание появилось 2 августа 2016 года (IHazzABucket). Шестая сфера выключает оба шлема. В файлах версии для Steam виден сигнал к каждому шлему. 26 декабря 2026 года для съёмки подготовили расстановку. Второй работник потянул рукоятку. Сфера и оба шлема погасли. Мальчик упал, первый работник остался висеть в правом шлеме."
    ],
    "text": "",
    "next": [
@@ -14746,8 +14790,8 @@
      "date": "2026-12-24",
      "role": "confirmed",
      "who": "",
-     "en": "A check of the Steam files for this map: when orb 6 is unplugged, it sends a signal to both helmets. They go out, let go, and the worker falls asleep.",
-     "ru": "Проверка файлов Steam-версии для этой карты: когда шестую сферу отключают, она шлёт сигнал обоим шлемам. Они гаснут и отпускают, а работник засыпает.",
+     "en": "In the Steam files Kappa traced a signal from the sixth orb to both helmets.\nDuring the test on 26 December 2026 the second worker pulled the handle. The orb and both helmets went dark.\nThe boy fell. The first worker remained hanging in the right helmet.",
+     "ru": "В файлах версии для Steam Kappa проследил сигнал от шестой сферы к обоим шлемам.\nПри проверке 26 декабря 2026 года второй работник потянул рукоятку. Сфера и оба шлема погасли.\nМальчик упал. Первый работник остался висеть в правом шлеме.",
      "link": ""
     }
    ]
@@ -14928,7 +14972,7 @@
    ],
    "section": "printer",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Is there Morse code on the first sheet of the printer?",
     "Записано ли что-нибудь азбукой Морзе на первом листе принтера?"
@@ -14964,7 +15008,7 @@
     },
     {
      "date": "2019-02-26",
-     "role": "clue",
+     "role": "confirmed",
      "who": "Deleted User",
      "en": "A member explained that the printer shows a default page with dashes until the boy gets to it.",
      "ru": "В чате объяснили: пока мальчик не подошёл, принтер показывает один и тот же обычный лист с тире.",
@@ -16552,14 +16596,14 @@
    ],
    "section": "terminal41",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "What is the strange pattern in the placeholder picture of Playdead's third game?",
     "Что за странный узор на картинке-заглушке третьей игры Playdead?"
    ],
    "answer": [
-    "Most likely it is a lens flare that the game engine produced and that lies under the clouds. senseoflayer explained it after a look at the colour channels, and WhippedPistol, who had found the pattern, agreed.",
-    "Скорее всего, это блик, который дал игровой движок, а сверху лежат облака. Такое объяснение появилось у senseoflayer после просмотра цветовых каналов, и WhippedPistol, автор находки, теперь думает так же."
+    "WhippedPistol found circles above the hill in the green channel. The spots also show in two Lab colour channels. They might be lens flare beneath a layer of clouds (senseoflayer and WhippedPistol). Which layer in the original picture contains the circles?",
+    "Над холмом в зелёном канале видны круги (WhippedPistol). Пятна видны и в двух цветовых каналах модели Lab. По версии senseoflayer и WhippedPistol, это блик под слоем облаков. В каком слое исходной картинки находятся круги?"
    ],
    "text": "",
    "next": [
@@ -18020,7 +18064,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "How often does each symbol appear on the stickers?",
     "Как часто встречается каждый знак на стикерах?"
@@ -18721,7 +18765,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Can the symbol on a sticker tell its number?",
     "Можно ли по знаку на стикере узнать его номер?"
@@ -20625,14 +20669,14 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Is something hidden in the dark area and the vertical lines of the cover scan?",
     "Есть ли что-нибудь в тёмном месте и вертикальных линиях на скане обложки?"
    ],
    "answer": [
-    "Probably not. abho thought the scanner likely caused the vertical lines. aperson1 saw nothing unusual at the matching location in the game. Does the same area on the sharper April 2020 scan show those lines?",
-    "Скорее всего, нет. По мнению abho, вертикальные линии, вероятно, оставил сканер. В том же месте в игре ничего необычного не заметили (aperson1). Видны ли эти линии на более чётком скане за апрель 2020 года?"
+    "abho thought the scanner likely caused the vertical lines. aperson1 saw nothing unusual at the matching location in the game. Does the same area on the sharper April 2020 scan show those lines?",
+    "По мнению abho, вертикальные линии, вероятно, оставил сканер. В том же месте в игре ничего необычного не заметили (aperson1). Видны ли эти линии на более чётком скане за апрель 2020 года?"
    ],
    "text": "",
    "next": [
@@ -20848,8 +20892,8 @@
     "Почему в одном коллекционном издании оказалась 41 карточка, а не 40?"
    ],
    "answer": [
-    "Members think it was a production error. otanim had one card twice, as the 13th and the 14th in otanim's list. Pitch Bright said that two equal cards in a row point to an error in sorting. lilalottee and Zet counted 40 cards. In 2019 Elliott believed that there are 41 with the card of the double pack. Could the maker confirm the intended card count?",
-    "Скорее всего, это ошибка производства, так считают игроки. У otanim одна карточка была дважды, в списке это 13-я и 14-я. Две одинаковые подряд указывают на сбой при сортировке (Pitch Bright). У lilalottee и Zet карточек по 40. В 2019 году, по мнению Elliott, карточек было 41 вместе с той, что из двойного издания. Может ли изготовитель подтвердить, сколько карточек должно быть в наборе?"
+    "otanim had one card twice, as the 13th and the 14th in otanim's list. Pitch Bright said that two equal cards in a row point to an error in sorting. lilalottee and Zet counted 40 cards. In 2019 Elliott believed that there are 41 with the card of the double pack. Could the maker confirm the intended card count?",
+    "У otanim одна карточка была дважды, в списке это 13-я и 14-я. Две одинаковые подряд указывают на сбой при сортировке (Pitch Bright). У lilalottee и Zet карточек по 40. В 2019 году, по мнению Elliott, карточек было 41 вместе с той, что из двойного издания. Может ли изготовитель подтвердить, сколько карточек должно быть в наборе?"
    ],
    "text": "",
    "next": [
@@ -21169,7 +21213,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Why does the INSIDE logo on the cover look doubled against the light?",
     "Почему надпись INSIDE на обложке двоится, если смотреть на просвет?"
@@ -21796,7 +21840,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "What are the strange unused objects in the room with the giant orb?",
     "Что за странные предметы остались без дела в комнате с гигантской сферой?"
@@ -21908,8 +21952,8 @@
     "Зачем в файлах игры тайный чемодан с двумя катушками?"
    ],
    "answer": [
-    "It is most likely an early form of the secret orbs. Its script gives an achievement and sends the same signal as an orb. EropKol found two such suitcases in the released game, but they are just scenery: they have no script, and the animations are missing from the files.",
-    "Скорее всего, это ранний вид тайных сфер. Скрипт чемодана даёт достижение и шлёт тот же сигнал, что и сфера. В вышедшей игре стоят два таких чемодана (подсчёт EropKol), но это просто обстановка: скрипта у них нет, а анимаций не сохранилось и в файлах."
+    "The case and an orb send the same signal. Its script gives an achievement and sends the same signal as an orb. EropKol found two such suitcases in the released game, but they are just scenery: they have no script, and the animations are missing from the files.",
+    "Чемодан и сфера посылают одинаковый сигнал. Скрипт чемодана даёт достижение и шлёт тот же сигнал, что и сфера. В вышедшей игре стоят два таких чемодана (подсчёт EropKol), но это просто обстановка: скрипта у них нет, а анимаций не сохранилось и в файлах."
    ],
    "text": "",
    "next": [],
@@ -22157,7 +22201,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Where do the wires under the board with 13 lamps lead?",
     "Куда ведут провода под щитом с 13 лампами?"
@@ -22645,7 +22689,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "How many wires enter the helmet in the room of the secret ending?",
     "Сколько проводов подключено к шлему в комнате тайной концовки?"
@@ -22660,7 +22704,7 @@
     "Посчитайте трубки на модели шлема, пронумеруйте их и покажите снимок. Посмотрите, не ведёт ли какая-нибудь из них к определённой сфере."
    ],
    "first": "2025-10-15",
-   "last": "2026-12-14",
+   "last": "2026-12-23",
    "leads_to": [],
    "steps": [
     {
@@ -22710,6 +22754,14 @@
      "en": "Rover counted 12 wires on a close picture by Cr4nkSt4r and added that there are probably 13.",
      "ru": "На крупном снимке от Cr4nkSt4r у Rover вышло 12 проводов, но, наверное, их 13.",
      "link": "https://discord.com/channels/460626942190813184/460626942190813186/1582021628198391951"
+    },
+    {
+     "date": "2026-12-23",
+     "role": "confirmed",
+     "who": "",
+     "en": "Kappa checked the game files. The model has thirteen tubes at the helmet. This matches the count by Cr4nkSt4r.",
+     "ru": "Kappa проверил файлы игры. На модели у шлема тринадцать трубок. Столько же получилось у Cr4nkSt4r.",
+     "link": ""
     }
    ]
   },
@@ -23160,7 +23212,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "What do the worn words on the board with lamps say?",
     "Что написано стёртыми буквами на щите с лампами?"
@@ -23274,14 +23326,14 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Must you finish the game once before you can see the secret ending?",
     "Нужно ли сначала пройти игру, чтобы увидеть тайную концовку?"
    ],
    "answer": [
-    "No. DAD3ANK explained that it is enough to unplug all the secret orbs and go back to the cabin in the cornfield, where the secret bunker is. You don't need the normal ending first. This is DAD3ANK’s account. A separate test would check it.",
-    "Нет. По словам DAD3ANK, достаточно отключить все тайные сферы и вернуться к хижине в кукурузном поле, где тайный бункер. Обычный финал проходить не нужно. Проверить слова DAD3ANK можно отдельным прохождением."
+    "DAD3ANK suggested that players could return to the cabin after disconnecting all the secret orbs, before the regular ending. Pitch Bright found the secret ending without hints. That does not establish the order of the endings. Can a player reach the secret ending first in a fresh game?",
+    "По версии DAD3ANK, после отключения всех тайных сфер можно вернуться в хижину ещё до обычного финала. У Pitch Bright получилось найти тайную концовку без подсказок. Порядок прохождения двух концовок из этого не следует. Можно ли в новой игре сначала увидеть тайную концовку?"
    ],
    "text": "",
    "next": [
@@ -23473,14 +23525,14 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Which cage does the photo in the red room of the bunker show?",
     "Какая клетка на снимке в красной комнате бункера?"
    ],
    "answer": [
-    "Most likely the hanging cage with three people from the game itself. legendsofevil saw the likeness on 1 July 2016. utku found the photo identical, kela thinks that it is another cage. Kappa checked the level data: the three people are one fixed animation, and the cage hides no path and no action. Why the photo hangs in the bunker is not known. A check of the files for this map showed that it develops about 65 seconds after the boy walks past, and he need not stand still.",
-    "Скорее всего, висячая клетка с тремя людьми из самой игры. Сходство заметили ещё 1 июля 2016 года (legendsofevil). По мнению utku, снимок совпадает, а kela считает, что клетка другая. Kappa проверил данные уровня: трое движутся как одна заданная анимация, скрытого пути или действия у клетки нет. Зачем снимок повесили в бункере, неизвестно. Судя по файлам, он проявляется секунд через 65 после того, как мальчик прошёл мимо, и стоять на месте не нужно."
+    "The photograph in the bunker shows a cage. On 1 July 2016 legendsofevil noticed a resemblance to the hanging cage with three people. The pictures looked alike to utku. Both kela and Wakerra saw differences. Kappa found one fixed animation for the three people and no hidden action at the cage. Which detail identifies the cage in the photograph?",
+    "На снимке в бункере видна клетка. Ещё 1 июля 2016 года заметили сходство с подвесной клеткой, где находятся трое (legendsofevil). По мнению utku, клетки одинаковы. По мнению kela и Wakerra, они различаются. Kappa нашёл в данных уровня одну общую анимацию троих людей. Скрытого действия у клетки нет. По какой детали можно узнать клетку на снимке?"
    ],
    "text": "",
    "next": [
@@ -23652,8 +23704,8 @@
     "Спрятано ли сообщение в мигании коробки у четвёртой сферы?"
    ],
    "answer": [
-    "No. While the orb works, the box blinks evenly, about once in three seconds, and then it goes out with the orb. Fish reset all the orbs to see this. According to a check of the files for this map, the blinking starts when the boy walks past.",
-    "Нет. Пока сфера работает, коробка мигает ровно, примерно раз в три секунды, а потом гаснет вместе с ней. Чтобы это увидеть, пришлось сбросить все сферы (Fish). Судя по файлам игры, мигание включается, когда мальчик проходит рядом."
+    "While the orb works, the box blinks evenly, about once in three seconds, and then it goes out with the orb. Fish reset all the orbs to see this. According to a check of the files for this map, the blinking starts when the boy walks past.",
+    "Пока сфера работает, коробка мигает ровно, примерно раз в три секунды, а потом гаснет вместе с ней. Чтобы это увидеть, пришлось сбросить все сферы (Fish). Судя по файлам игры, мигание включается, когда мальчик проходит рядом."
    ],
    "text": "",
    "next": [],
@@ -23866,7 +23918,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Does every orb have an antenna?",
     "У каждой ли сферы есть антенна?"
@@ -23978,8 +24030,8 @@
     "Почему последняя лампа на щите гаснет после похода в бункер?"
    ],
    "answer": [
-    "After the giant orb is unplugged, only lamp 2 stays lit, and it seems to point to the secret bunker. kela saw it go out when the bunker door was opened, and jt says that it isn't needed after that. Dal writes that a death is enough. A check of the files for this map found a wrong fade time at lamp 2: any new load of the room switches it off. No hidden meaning was found.",
-    "Когда гигантская сфера отключена, горит только лампа 2 и как будто указывает на тайный бункер. Гаснет она, когда открывают его дверь (проверка kela), и дальше, по мнению jt, уже не нужна. По словам Dal, хватает и смерти. Проверка файлов для этой карты нашла у лампы 2 неверное время угасания: её гасит любая новая загрузка комнаты. Скрытого смысла не нашли."
+    "After the player unplugs the giant orb, only lamp 2 stays lit. The game files show that the lamp and the bunker door use the same saved value. In a test by kela, the lamp went out when the door opened. Dal saw it go out after the boy died. Does the lamp go out when the room reloads with the door still shut?",
+    "После отключения гигантской сферы на щите горит только лампа 2. В файлах игры лампа и дверь бункера зависят от одного значения в сохранении. При проверке лампа погасла, когда открылась дверь (kela). По наблюдению Dal, лампа погасла после гибели мальчика. Гаснет ли она при повторной загрузке комнаты, если дверь осталась закрыта?"
    ],
    "text": "",
    "next": [
@@ -24105,7 +24157,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Does something happen at 1:21, the time on the Office Space achievement picture?",
     "Случится ли что-нибудь, если поставить на устройстве 1:21, как на картинке достижения Office Space?"
@@ -24120,7 +24172,7 @@
     "Повторите проверку на другом устройстве, один раз в 1:21 ночи и один раз днём, и снимите комнату с этими часами на видео."
    ],
    "first": "2021-08-19",
-   "last": "2026-10-06",
+   "last": "2026-12-23",
    "leads_to": [],
    "steps": [
     {
@@ -24178,6 +24230,14 @@
      "en": "utku set the device to 1:21: the clock in the game follows it, and nothing else changes.",
      "ru": "На устройстве поставили 1:21, и часы в игре пошли по нему. Больше ничего не изменилось (utku).",
      "link": "https://discord.com/channels/460626942190813184/463106924708233216/1556696467089920080"
+    },
+    {
+     "date": "2026-12-23",
+     "role": "confirmed",
+     "who": "",
+     "en": "Kappa found that the hands start near 1:21 and move to the device time before the next frame. The game files show no special response to 1:21. The pictures show the same clock at different times.",
+     "ru": "Kappa проверил файлы игры. Сначала стрелки показывают около 1:21. Ещё до смены кадра часы переходят на время устройства. Особой реакции на 1:21 в файлах нет. На снимках одни часы в разное время.",
+     "link": ""
     }
    ]
   },
@@ -24304,7 +24364,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Why is the secret room under the cornfield called alienRoom in the sound files?",
     "Почему тайная комната под кукурузным полем в звуковых файлах называется alienRoom?"
@@ -24471,17 +24531,20 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "What does the figure of four squares next to ENTER CODE SEQUENCE mean?",
     "Что значит фигура из четырёх квадратов рядом с надписью ENTER CODE SEQUENCE?"
    ],
    "answer": [
-    "Most likely it is the lever in the secret bunker: up, left and right. Then the words beside it tell the player to enter a code with it. Pitch Bright, aperson1 and Polariz read the figure this way, but the studio has not confirmed it. EropKol found the same figure on five switched-off panels. ghaith's guess is that they gave the code before the sounds did.",
-    "Скорее всего, это рычаг в тайном бункере: вверх, влево и вправо. Тогда надпись рядом велит ввести код именно им. Так фигуру понимают Pitch Bright, aperson1 и Polariz, но студия этого не подтверждала. Такая же фигура есть на пяти выключенных пультах (EropKol). По догадке ghaith, они подсказывали код, пока в игре не появились звуки."
+    "The four squares may show the three directions of the bunker lever. Pitch Bright, aperson1 and Polariz suggested this reading. EropKol found the same shape on five inactive panels. Perhaps they once gave the code before the sound clues existed (ghaith). A recording of the panels in use could test this.",
+    "Возможно, четыре квадрата обозначают три направления рычага в бункере. Так прочли рисунок Pitch Bright, aperson1 и Polariz. Та же фигура есть на пяти выключенных пультах (EropKol). По догадке ghaith, они подсказывали код до появления звуковых подсказок. Проверить версию можно по записи работы пультов."
    ],
    "text": "",
-   "next": [],
+   "next": [
+    "Compare the five panels with the lever in an early version of the bunker. Did any square light up when the lever moved?",
+    "Сравните пять панелей с рычагом в ранней версии бункера. Загорался ли какой-нибудь квадрат при движении рычага?"
+   ],
    "first": "2019-12-19",
    "last": "2026-09-30",
    "leads_to": [],
@@ -24577,7 +24640,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Why does one of the five sound hints play the wrong code LLURRRRRRRRRRR?",
     "Почему одна из пяти звуковых подсказок играет неверный код LLURRRRRRRRRRR?"
@@ -24587,7 +24650,10 @@
     "Эту подсказку сразу назвали сломанной, и она выключена (EropKol). По мнению grky, LLUR это значение из скрипта по умолчанию, которое заменяет уровень. Остальные четыре играют код бункера URLLLUURLRRRUU. Другого кода у двери нет, и места, где подошёл бы неверный, в игре не нашли."
    ],
    "text": "",
-   "next": [],
+   "next": [
+    "The level contains only one door code. Did the fifth tape ever work? A recording from an earlier version could show whether it once played a complete sequence.",
+    "У двери в файлах уровня только один код. Работала ли пятая запись раньше? По старой версии игры можно проверить, звучала ли на ней полная последовательность."
+   ],
    "first": "2023-11-18",
    "last": "2026-09-28",
    "leads_to": [],
@@ -24665,8 +24731,8 @@
     "Связано ли число 23 на скрытом счётчике с весами в шахте и с клеткой?"
    ],
    "answer": [
-    "No link was found. The idea was that the 20 bodies for the scale and the three people in the cage make 23 (puzzled-soup). But Kappa checked the code: the scale only counts down from 20, and extra people can't make 23. The hidden counter at the last orb is switched off in the game. A check of the files for this map showed that its digits are 1 and 2, and that the video with 23 was made in a changed game.",
-    "Связи не нашли. Догадка была такая: 20 тел для весов и трое в клетке дают 23 (puzzled-soup). Но Kappa проверил код: счётчик весов только убывает от 20, и лишние люди не дадут 23. Скрытый счётчик у последней сферы в игре выключен. Проверка файлов для этой карты показала, что на нём стоят цифры 1 и 2, а видео с числом 23 сняли в изменённой игре."
+    "The mine counter starts at 20 and counts down. Extra workers cannot make it show 23. The idea combined 20 bodies on the plate with three people in a cage (puzzled-soup). The hidden counter by the last sphere is off. Its digits in the files are 1 and 2. The video showing 23 came from a modified game. The Mac code allows for a worker who fell behind. This case still needs a test in the game. The gate opens when the lit display shows 00.",
+    "Счётчик в шахте отсчитывает от 20 до нуля. Лишние рабочие не дадут 23. По догадке puzzled-soup, к 20 телам на плите нужно было прибавить троих в клетке. Скрытый счётчик у последней сферы выключен. В файлах на нём стоят цифры 1 и 2. Видео с числом 23 сняли в изменённой игре. Судя по коду для Mac, в шахте может учитываться и отставший рабочий. В игре этот случай ещё не проверили. Ворота открываются, когда на включённом табло появляется 00."
    ],
    "text": "",
    "next": [
@@ -24674,7 +24740,7 @@
     "Включите скрытый счётчик, больше ничего в игре не меняйте и запишите, какое число он покажет первым. По проверке для этой карты, в файлах стоят цифры 1 и 2, а на видео 23."
    ],
    "first": "2026-10-05",
-   "last": "2026-10-27",
+   "last": "2026-12-26",
    "leads_to": [],
    "steps": [
     {
@@ -24734,6 +24800,14 @@
      "link": "https://discord.com/channels/460626942190813184/1552077397493424272/1556973285001134110"
     },
     {
+     "date": "2026-10-17",
+     "role": "confirmed",
+     "who": "Moon",
+     "en": "Moon posted two screenshots of the mine gate. It was closed at 01 and open at 00.",
+     "ru": "На двух снимках из шахты при показании 01 ворота закрыты, а при 00 открыты (Moon).",
+     "link": "https://discord.com/channels/460626942190813184/461275526716194818/1560945842917998712"
+    },
+    {
      "date": "2026-10-26",
      "role": "question",
      "who": "Frego Bulo",
@@ -24748,6 +24822,14 @@
      "en": "Kappa checked the code: the counter only goes down from 20, and the extra people are in another level.",
      "ru": "Kappa проверил код: счётчик только убывает от 20, а лишние люди вообще на другом уровне.",
      "link": "https://discord.com/channels/460626942190813184/460626942190813186/1564521778691182623"
+    },
+    {
+     "date": "2026-12-26",
+     "role": "confirmed",
+     "who": "",
+     "en": "The Mac code allows for stragglers once the plate counts at least 14 and all workers are awake. An active worker outside the waiting area counts if their last recorded height is more than 13 game units below the plate. With 19 on the plate, one such worker brings the target to zero. This case still needs a test in the game.",
+     "ru": "По коду для Mac игра учитывает отставших, когда на плите хотя бы 14 фигур и все рабочие проснулись. Для активного рабочего вне зоны ожидания игра берёт последнюю записанную высоту. Рабочий должен быть ниже плиты больше чем на 13 игровых единиц. При 19 фигурах на плите один такой рабочий даёт в расчёте ноль. Эту расстановку ещё предстоит проверить в игре.",
+     "link": ""
     }
    ]
   },
@@ -24760,7 +24842,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Why does the third orb have an antenna, but no music near it?",
     "Почему у третьей сферы есть антенна, а музыки рядом нет?"
@@ -24772,7 +24854,7 @@
    "text": "",
    "next": [],
    "first": "2016-07-25",
-   "last": "2026-10-07",
+   "last": "2026-12-23",
    "leads_to": [],
    "steps": [
     {
@@ -24806,6 +24888,14 @@
      "en": "puzzled-soup added that the giant orb also has a large fixed antenna.",
      "ru": "У гигантской сферы тоже есть антенна, большая и постоянная (puzzled-soup).",
      "link": "https://discord.com/channels/460626942190813184/461275526716194818/1557258333151301755"
+    },
+    {
+     "date": "2026-12-23",
+     "role": "confirmed",
+     "who": "",
+     "en": "The level files put a tape player 3.4 metres from orb 5 and another 4.5 metres from orb 13. The files show no such player near orb 3.",
+     "ru": "В файлах игры есть координаты магнитофонов. Один стоит в 3,4 метра от сферы 5, другой в 4,5 метра от сферы 13. Возле сферы 3 такого магнитофона нет.",
+     "link": ""
     }
    ]
   },
@@ -24818,7 +24908,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "What are the small panels with four buttons near some orbs for?",
     "Для чего нужны маленькие пульты с четырьмя кнопками возле некоторых сфер?"
@@ -25113,8 +25203,8 @@
     "Спрятана ли в лампах и мигающих огнях игры мелодия?"
    ],
    "answer": [
-    "Most likely not. The 13 lamps of the board near the giant orb, the last of 14, were taken for notes in July 2016 (DERAJEL), but they did not fit the door code (stripedhyenuh). In September 2026 IneffableQualia got a tune from them. But AsinoEsel had shown on Steam in 2017 that the height of each lamp copies the depth of a hidden orb. So the board looks like a map, and the tune may be a by-product. A check of the game files for this map found no input from a music keyboard.",
-    "Скорее всего, нет. 13 ламп на щите у гигантской сферы, последней из 14, приняли за ноты ещё в июле 2016 года (DERAJEL), но к коду двери они не подошли (stripedhyenuh). В сентябре 2026 года по ним составили мелодию (IneffableQualia). Но ещё в 2017 году в Steam показали, что высота каждой лампы повторяет глубину одной из тайных сфер (AsinoEsel). Щит похож на карту, а мелодия, возможно, побочный эффект. Проверка файлов игры для этой карты: музыкальную клавиатуру игра не слушает."
+    "The 13 lamps of the board near the giant orb, the last of 14, were taken for notes in July 2016 (DERAJEL), but they did not fit the door code (stripedhyenuh). In September 2026 IneffableQualia got a tune from them. But AsinoEsel had shown on Steam in 2017 that the height of each lamp copies the depth of a hidden orb. So the board looks like a map, and the tune may be a by-product. A check of the game files for this map found no input from a music keyboard.",
+    "13 ламп на щите у гигантской сферы, последней из 14, приняли за ноты ещё в июле 2016 года (DERAJEL), но к коду двери они не подошли (stripedhyenuh). В сентябре 2026 года по ним составили мелодию (IneffableQualia). Но ещё в 2017 году в Steam показали, что высота каждой лампы повторяет глубину одной из тайных сфер (AsinoEsel). Щит похож на карту, а мелодия, возможно, побочный эффект. Проверка файлов игры для этой карты: музыкальную клавиатуру игра не слушает."
    ],
    "text": "",
    "next": [],
@@ -25211,8 +25301,8 @@
     "Что будет, если ввести в игре «-.-.......-...»?"
    ],
    "answer": [
-    "It is an input for testers. The game turns short and long presses into dots and dashes, and the right sequence only opens a question about a subscription to test notifications. EropKol found the check in the Xbox version, and Kappa did not find it on PC. A check of the game files for this map found it in the Mac and Android versions too. Why this sequence was chosen is unclear.",
-    "Это ввод для тестировщиков. Короткие и долгие нажатия игра превращает в точки и тире, и если ряд верный, предлагает подписаться на тестовые уведомления. Нашлась эта проверка в версии для Xbox (EropKol), а на ПК Kappa её не увидел. Файлы игры проверили и для этой карты: она есть ещё на Mac и Android. Почему выбрали именно этот ряд, не выяснено."
+    "The Xbox code converts short and long presses to dots and dashes. EropKol found a prompt about test notifications. The check also appears on Mac and Android. Kappa did not find it on PC. What does the Xbox display after the last press?",
+    "В версии для Xbox игра превращает короткие и долгие нажатия в точки и тире. В коде есть запрос о подписке на тестовые уведомления (EropKol). Такую проверку нашли на Mac и Android. На ПК Kappa её не нашёл. Что показывает Xbox после последнего нажатия?"
    ],
    "text": "",
    "next": [
@@ -25306,7 +25396,7 @@
    ],
    "section": "android",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Does the Android version of INSIDE bring new hints for the puzzle?",
     "Появились ли в версии INSIDE для Android новые подсказки к загадкам?"
@@ -25577,7 +25667,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Where is the \"Morse terminal\" from the files in the game, and does it send a message?",
     "Где в игре стоит «терминал Морзе» из файлов и передаёт ли он сообщение?"
@@ -25734,7 +25824,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "What do the numbers 43, 65 and 20 on the floor of the game mean?",
     "Что значат числа 43, 65 и 20 на полу в игре?"
@@ -25783,7 +25873,7 @@
     },
     {
      "date": "2026-11-24",
-     "role": "clue",
+     "role": "confirmed",
      "who": "DarkMatter",
      "en": "DarkMatter added that 65 and 20 are on the floor in other places, so this may mean nothing.",
      "ru": "DarkMatter о других числах: на полу есть ещё 65 и 20, так что всё это может ничего не значить.",
@@ -25915,8 +26005,8 @@
     "Передают ли мигающие огни в игре сообщение азбукой Морзе?"
    ],
    "answer": [
-    "No message was found. Each of the three lights on the broken device repeats at its own steady interval, and records of them gave no readable text. A Playdead talk describes the usual flicker of lamps as half-random. Not every lamp in the game was measured.",
-    "Сообщения не нашли. У каждого из трёх огней сломанного прибора свой постоянный ритм, и читаемого текста записи не дали. Обычное мигание ламп, по докладу Playdead, наполовину случайное. Но замерили не все лампы в игре."
+    "Each of the three lights on the broken device repeats at its own steady interval, and records of them gave no readable text. A Playdead talk describes the usual flicker of lamps as half-random. Not every lamp in the game was measured.",
+    "У каждого из трёх огней сломанного прибора свой постоянный ритм, и читаемого текста записи не дали. Обычное мигание ламп, по докладу Playdead, наполовину случайное. Но замерили не все лампы в игре."
    ],
    "text": "",
    "next": [
@@ -26066,7 +26156,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "What do the pictures whiteboard decal, forGirlInWindow and notAgain in the files show?",
     "Что изображено на картинках whiteboard decal, forGirlInWindow и notAgain из файлов?"
@@ -26461,7 +26551,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Is a person wired up in the room of the secret ending, and does the shockwave power it?",
     "Подключён ли в комнате тайной концовки человек и питает ли его ударная волна?"
@@ -27492,7 +27582,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Where is the toy rocket hidden in INSIDE, and does it hint at Playdead's next game?",
     "Где в INSIDE спрятана игрушечная ракета и намекает ли она на следующую игру Playdead?"
@@ -27805,7 +27895,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "What is written in the picture SIGN_GirlLab_A for the laboratory glass?",
     "Что написано на картинке SIGN_GirlLab_A для стекла лаборатории?"
@@ -28107,7 +28197,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Do the dead man near the last siren and the man with a red wristband hide a secret?",
     "Есть ли тайна у мертвеца рядом с последней русалкой и у человека с красной повязкой?"
@@ -28122,7 +28212,7 @@
     "Рассмотрите руку мертвеца в игре и его модель в файлах: там правда нарисованы часы?"
    ],
    "first": "2016-08-23",
-   "last": "2026-09-27",
+   "last": "2026-12-23",
    "leads_to": [],
    "steps": [
     {
@@ -28228,6 +28318,14 @@
      "en": "Kira found nothing in the game that uses the microphone on PC.",
      "ru": "В игре на ПК не нашлось ничего, что использует микрофон (Kira).",
      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1553890798154817569"
+    },
+    {
+     "date": "2026-12-23",
+     "role": "confirmed",
+     "who": "",
+     "en": "A check for this map found the name TransmitterA in four versions of the game. The box has no lens. The three film rolls use the same model as the rolls beside the camera in the bunker.",
+     "ru": "При проверке для карты во всех четырёх версиях у ящика нашлось имя TransmitterA. У него нет объектива. У трёх катушек плёнки та же модель, что у катушек возле фотоаппарата в бункере.",
+     "link": ""
     }
    ]
   },
@@ -28447,7 +28545,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "Are the scribbles on a wall of the game a drawing or Morse code?",
     "Каракули на стене в игре: это рисунок или азбука Морзе?"
@@ -28459,7 +28557,7 @@
    "text": "",
    "next": [],
    "first": "2026-11-26",
-   "last": "2026-11-27",
+   "last": "2026-12-23",
    "leads_to": [],
    "steps": [
     {
@@ -28509,6 +28607,14 @@
      "en": "Kappa wrote in another channel that the wall texture in the changed Secret levels was already on iOS. He did not name the scribble.",
      "ru": "Kappa написал в другом канале, что текстура стены в изменённых уровнях Secret была уже на iOS. О каракулях он не упоминал.",
      "link": "https://discord.com/channels/460626942190813184/460626942190813186/1575830928050229331"
+    },
+    {
+     "date": "2026-12-23",
+     "role": "confirmed",
+     "who": "",
+     "en": "Kappa compared the Android photo with FX_Par_Smear_2x2 from the Mac files. The game places this dirt texture upside down on the wall. The dots match those in the photograph.",
+     "ru": "Kappa сравнил фото с Android и текстуру грязи FX_Par_Smear_2x2 из файлов для Mac. На стене текстура перевёрнута. В таком положении точки совпали с точками на фотографии.",
+     "link": ""
     }
    ]
   },
@@ -28521,7 +28627,7 @@
    ],
    "section": "website",
    "kind": "find",
-   "state": "open",
+   "state": "answered",
    "question": [
     "Do the dashes on the backs of the iam8bit pins hide a code?",
     "Спрятан ли код в штрихах на обороте значков iam8bit?"
@@ -29018,7 +29124,7 @@
    ],
    "section": "website",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "What does the code 8BIT-1324-02 on the Collector's Edition cover mean?",
     "Что значит код 8BIT-1324-02 на обложке коллекционного издания?"
@@ -29347,17 +29453,20 @@
    ],
    "section": "website",
    "kind": "find",
-   "state": "answered",
+   "state": "open",
    "question": [
     "Was the SOS post of iam8bit in January 2020 a part of the ARG?",
     "Была ли запись SOS от iam8bit в январе 2020 года частью ARG?"
    ],
    "answer": [
-    "Probably not. On 29 January 2020 the shop posted only dots and dashes, and members read them as SOS. Nothing changed on terminal41. gsBASE thought that it might be a hint at Kentucky Route Zero, whose last act came out on 28 January, and Raezores found this game in the shop. garden6 mentioned a phone number, and Pitch Bright called it. Both wrote that it is not about INSIDE.",
-    "Скорее всего, нет. 29 января 2020 года магазин выложил только точки и тире, и игроки прочитали их как SOS. На terminal41 ничего не изменилось. По догадке gsBASE, это мог быть намёк на Kentucky Route Zero: последний акт вышел 28 января, и в магазине нашлись товары по этой игре (Raezores). Упоминали в чате и номер телефона. Звонок Pitch Bright ничего не дал: номер тоже не про INSIDE, и garden6 того же мнения."
+    "On 29 January 2020 the shop posted only dots and dashes, and members read them as SOS. Nothing changed on terminal41. gsBASE thought that it might be a hint at Kentucky Route Zero, whose last act came out on 28 January, and Raezores found this game in the shop. garden6 mentioned a phone number, and Pitch Bright called it. Both wrote that it is not about INSIDE.",
+    "29 января 2020 года магазин выложил только точки и тире, и игроки прочитали их как SOS. На terminal41 ничего не изменилось. По догадке gsBASE, это мог быть намёк на Kentucky Route Zero: последний акт вышел 28 января, и в магазине нашлись товары по этой игре (Raezores). Упоминали в чате и номер телефона. Звонок Pitch Bright ничего не дал: номер тоже не про INSIDE, и garden6 того же мнения."
    ],
    "text": "",
-   "next": [],
+   "next": [
+    "The phone call and the unchanged site give no firm link to INSIDE. A statement from iam8bit could identify what the SOS referred to.",
+    "Ни звонок, ни проверка сайта не подтвердили связь SOS с INSIDE. Уточнить, к чему относилась запись, мог бы ответ iam8bit."
+   ],
    "first": "2020-01-07",
    "last": "2020-01-29",
    "leads_to": [],
@@ -29594,8 +29703,8 @@
     "Спрятано ли что-нибудь в сигнале, которым кончается скрытое голосовое сообщение?"
    ],
    "answer": [
-    "Probably not. gsBASE slowed the beep down and heard only a hum. A measurement for this map showed one steady electronic tone without a code, and the voice under it is cut out. benrt had thought that the end of the address was hidden there, and the page that opened did end in .html. The sound itself does not prove this.",
-    "Скорее всего, нет. В замедленном сигнале слышен только гул (gsBASE). Измерение для этой карты показало один ровный электронный тон без кода, а голос под ним вырезан. Была мысль, что там спрятан конец адреса (benrt), и адрес открывшейся страницы правда заканчивается на .html. Но по самому звуку этого не доказать."
+    "gsBASE slowed the beep down and heard only a hum. A measurement for this map showed one steady electronic tone without a code, and the voice under it is cut out. benrt had thought that the end of the address was hidden there, and the page that opened did end in .html. The sound itself does not prove this.",
+    "В замедленном сигнале слышен только гул (gsBASE). Измерение для этой карты показало один ровный электронный тон без кода, а голос под ним вырезан. Была мысль, что там спрятан конец адреса (benrt), и адрес открывшейся страницы правда заканчивается на .html. Но по самому звуку этого не доказать."
    ],
    "text": "",
    "next": [],

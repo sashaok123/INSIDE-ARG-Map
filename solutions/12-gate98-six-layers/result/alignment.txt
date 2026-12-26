@@ -1,0 +1,12 @@
+RGB   x   y   count   grid   left   top
+020206  4  1     560   396    75   111
+030101  4 12     309   121     4     3
+030303  2 11    1153   176     4    54
+050105  3 12   62958   432     3   103
+010401  9  1     467   325    67     5
+030300  5 11   58006   735    72    50
+000000  4 12  443112  3361     4     3
+
+Reading by Algorythm, 14 April 2019:
+REPO/SYS/ACTIVATE_SHUTDOWN_PROT
+OCOL/PROT6y723g90ty9r80234

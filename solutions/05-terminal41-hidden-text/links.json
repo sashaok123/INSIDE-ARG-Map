@@ -1,0 +1,324 @@
+[
+ {
+  "places": [
+   {
+    "find": "aux_hidden",
+    "step": ""
+   },
+   {
+    "find": "dirs_sys_dat",
+    "step": ""
+   }
+  ],
+  "kind": "folder",
+  "title": {
+   "en": "Hidden text on the loading pages of terminal41.link",
+   "da": "Skjult tekst på indlæsningssiderne på terminal41.link",
+   "ru": "Скрытый текст на страницах загрузки terminal41.link"
+  },
+  "address": "solutions/05-terminal41-hidden-text",
+  "home": "ours",
+  "author": "",
+  "origin": "ours",
+  "day": "2018-06-25",
+  "about": {
+   "en": "Read three hidden lines and find two folder names",
+   "da": "Læs tre skjulte linjer, og find navnene på to mapper",
+   "ru": "Найти три скрытые строки и названия двух папок"
+  },
+  "level": "easy",
+  "picture": "result/1_fragments.png"
+ },
+ {
+  "places": [
+   {
+    "find": "aux_hidden",
+    "step": "460640493278199810"
+   },
+   {
+    "find": "aux_hidden",
+    "step": "460644261407490048"
+   },
+   {
+    "find": "aux_hidden",
+    "step": "460937861987041281"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "The source of 19 saved pages, including both versions of the last page",
+   "da": "Kildeteksten til 19 gemte sider med begge udgaver af den sidste side",
+   "ru": "Код 19 сохранённых страниц, включая обе версии последней"
+  },
+  "address": "solutions/05-terminal41-hidden-text/materials/loading.txt",
+  "home": "ours",
+  "author": "Twinysam",
+  "origin": "rebuilt",
+  "day": "2020-04-21",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"
+ },
+ {
+  "places": [
+   {
+    "find": "dirs_sys_dat",
+    "step": "460650638603190275"
+   },
+   {
+    "find": "dirs_sys_dat",
+    "step": "460650651748139009"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "Two paths and the title both pages shared",
+   "da": "To stier og de to siders fælles titel",
+   "ru": "Два пути и общий заголовок страниц"
+  },
+  "address": "solutions/05-terminal41-hidden-text/materials/directories.txt",
+  "home": "ours",
+  "author": "deleted",
+  "origin": "rebuilt",
+  "day": "2018-06-25",
+  "source": "https://discord.com/channels/460626942190813184/460626942190813186/460650890559356938"
+ },
+ {
+  "places": [
+   {
+    "find": "aux_hidden",
+    "step": "460641931802836994"
+   },
+   {
+    "find": "aux_hidden",
+    "step": "460644261407490048"
+   },
+   {
+    "find": "dirs_sys_dat",
+    "step": "460650638603190275"
+   },
+   {
+    "find": "dirs_sys_dat",
+    "step": "460650651748139009"
+   }
+  ],
+  "kind": "script",
+  "title": {
+   "en": "Follow the redirects and extract the hidden lines",
+   "da": "Følg viderestillingerne, og find de skjulte linjer",
+   "ru": "Проследить переходы и найти скрытые строки"
+  },
+  "address": "solutions/05-terminal41-hidden-text/scripts/hidden_text.py",
+  "home": "ours",
+  "author": [
+   "TranceFormation",
+   "gsBASE",
+   "deleted"
+  ],
+  "origin": "rebuilt",
+  "day": "2018-06-25",
+  "source": "https://discord.com/channels/460626942190813184/460626942190813186/460634999683809282"
+ },
+ {
+  "places": [
+   {
+    "find": "aux_hidden",
+    "step": "460641931802836994"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The first two fragments and the end of the long line",
+   "da": "De to første brudstykker og slutningen af den lange linje",
+   "ru": "Два фрагмента слова и конец длинной строки"
+  },
+  "address": "solutions/05-terminal41-hidden-text/result/1_fragments.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/hidden_text.py"
+ },
+ {
+  "places": [
+   {
+    "find": "aux_hidden",
+    "step": "460644261407490048"
+   },
+   {
+    "find": "aux_hidden",
+    "step": "460937861987041281"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The two versions of LOAD_COMPLETE",
+   "da": "De to udgaver af LOAD_COMPLETE",
+   "ru": "Две версии LOAD_COMPLETE"
+  },
+  "address": "solutions/05-terminal41-hidden-text/result/2_last_page.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/hidden_text.py"
+ },
+ {
+  "places": [
+   {
+    "find": "dirs_sys_dat",
+    "step": "460650638603190275"
+   },
+   {
+    "find": "dirs_sys_dat",
+    "step": "460650651748139009"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The paths and the end of the page title",
+   "da": "Stierne og den sidste del af sidetitlen",
+   "ru": "Пути и конец заголовка страниц"
+  },
+  "address": "solutions/05-terminal41-hidden-text/result/3_folders.png",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/hidden_text.py"
+ },
+ {
+  "places": [
+   {
+    "find": "aux_hidden",
+    "step": ""
+   },
+   {
+    "find": "dirs_sys_dat",
+    "step": ""
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "Both routes and the full lines",
+   "da": "Begge forløb og de fulde linjer",
+   "ru": "Обе цепочки переходов и полные строки"
+  },
+  "address": "solutions/05-terminal41-hidden-text/result/lines.txt",
+  "home": "ours",
+  "author": "",
+  "origin": "made",
+  "by": "scripts/hidden_text.py"
+ },
+ {
+  "places": [
+   {
+    "find": "dirs_sys_dat",
+    "step": "702167232503087254"
+   }
+  ],
+  "kind": "result",
+  "title": {
+   "en": "The file list for /sys/",
+   "da": "Fillisten for /sys/",
+   "ru": "Список файлов в /sys/"
+  },
+  "address": "solutions/05-terminal41-hidden-text/result/members/2020-04-21_Panda_Index_of__sys.png",
+  "home": "ours",
+  "author": "Panda",
+  "origin": "original",
+  "day": "2020-04-21",
+  "source": "https://discord.com/channels/460626942190813184/461275582970462209/702167232503087254"
+ },
+ {
+  "places": [
+   {
+    "find": "aux_hidden",
+    "step": ""
+   },
+   {
+    "find": "dirs_sys_dat",
+    "step": ""
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "Archive of terminal41.link",
+   "da": "Arkiv over terminal41.link",
+   "ru": "Архив terminal41.link"
+  },
+  "address": "https://github.com/twinysam/INSIDE-ARG/tree/master/terminal41.link",
+  "home": "own",
+  "author": "Twinysam",
+  "origin": "original",
+  "note": {
+   "en": "Twinysam kept copies of the pages used here.",
+   "da": "Twinysam gemte kopier af siderne i denne gåde.",
+   "ru": "В архиве Twinysam сохранились страницы для этой загадки."
+  }
+ },
+ {
+  "places": [
+   {
+    "find": "aux_hidden",
+    "step": "460641931802836994"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "Two loading pages",
+   "da": "To indlæsningssider",
+   "ru": "Две страницы загрузки"
+  },
+  "address": "https://gist.github.com/ciaran/e9b40b2595a5995e8ca4a2009038f951",
+  "home": "own",
+  "author": "ciarán",
+  "origin": "original",
+  "note": {
+   "en": "ciarán shared the source of the two pages with HI_ and HIDDE.",
+   "da": "ciarán delte kildeteksten med HI_ og HIDDE.",
+   "ru": "В копиях от ciarán остались строки с HI_ и HIDDE."
+  }
+ },
+ {
+  "places": [
+   {
+    "find": "aux_hidden",
+    "step": "460644261407490048"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "The earlier LOAD_COMPLETE page",
+   "da": "Den tidlige udgave af LOAD_COMPLETE",
+   "ru": "Ранняя версия LOAD_COMPLETE"
+  },
+  "address": "https://pastebin.com/Ccxe0WTC",
+  "home": "own",
+  "author": "deleted",
+  "origin": "original",
+  "note": {
+   "en": "A post of 3 July linked to the text before the change.",
+   "da": "Et indlæg fra 3. juli henviste til teksten før ændringen.",
+   "ru": "Ссылка на прежний текст появилась в чате 3 июля."
+  }
+ },
+ {
+  "places": [
+   {
+    "find": "aux_hidden",
+    "step": "460937861987041281"
+   }
+  ],
+  "kind": "material",
+  "title": {
+   "en": "Journal of terminal41",
+   "da": "Logbog for terminal41",
+   "ru": "Журнал terminal41"
+  },
+  "address": "https://docs.google.com/document/d/1V9TsI8D-NG191aNplbQxnteboUc_TYl0IViFtkwDKWA/edit",
+  "home": "own",
+  "author": "",
+  "origin": "original",
+  "note": {
+   "en": "The players recorded the changes to the loading pages.",
+   "da": "Spillerne noterede ændringerne på indlæsningssiderne.",
+   "ru": "Игроки записывали изменения на страницах загрузки."
+  }
+ }
+]

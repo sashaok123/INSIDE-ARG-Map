@@ -1,0 +1,315 @@
+[
+  {
+    "places": [
+      {
+        "find": "ios_strings",
+        "step": ""
+      },
+      {
+        "find": "multipleprobesdispatched",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "The 24 letters from the iOS printer",
+      "da": "De 24 bogstaver fra printeren på iOS",
+      "ru": "24 буквы с принтера на iOS"
+    },
+    "address": "solutions/06-ios-printer-letters",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "day": "2018-07-01",
+    "about": {
+      "en": "Sort 24 printouts by hour and draw one letter from each",
+      "da": "Sortér 24 udskrifter efter klokkeslæt, og tegn et bogstav for hver time",
+      "ru": "Расставить 24 распечатки по часам и собрать из каждой букву"
+    },
+    "level": "easy",
+    "picture": "result/3_message.png"
+  },
+  {
+    "places": [
+      {
+        "find": "ios_strings",
+        "step": "462773676572409866"
+      },
+      {
+        "find": "ios_strings",
+        "step": "463111581035921415"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "All 24 rows in local time order",
+      "da": "Alle 24 rækker i lokal tidsorden",
+      "ru": "Все 24 строки по местному времени"
+    },
+    "address": "solutions/06-ios-printer-letters/materials/members/2018-07-01_deleted-account_iphonestrings8.PNG",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2018-07-01",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/462798455832707093"
+  },
+  {
+    "places": [
+      {
+        "find": "ios_strings",
+        "step": "463121027858300938"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The 15 different rows in groups of five",
+      "da": "De 15 forskellige rækker i grupper af fem",
+      "ru": "15 разных строк по пять групп в каждой"
+    },
+    "address": "solutions/06-ios-printer-letters/materials/members/2018-07-01_deleted-account_firefox_2018-06-30_22-13-17.png",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2018-07-01",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/462803707772403714"
+  },
+  {
+    "places": [
+      {
+        "find": "ios_strings",
+        "step": "463111581035921415"
+      },
+      {
+        "find": "ios_strings",
+        "step": "463121027858300938"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The local hour and 25 sheets per line",
+      "da": "Det lokale timetal og 25 ark pr. linje",
+      "ru": "Местный час и 25 листов в каждой строке"
+    },
+    "address": "solutions/06-ios-printer-letters/materials/sheets.txt",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "rebuilt",
+    "day": "2018-07-02",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/463132183218094090"
+  },
+  {
+    "places": [
+      {
+        "find": "ios_strings",
+        "step": "462773676572409866"
+      },
+      {
+        "find": "ios_strings",
+        "step": "463111581035921415"
+      },
+      {
+        "find": "multipleprobesdispatched",
+        "step": "463121027858300938"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Sort the sheets by hour and read the letters",
+      "da": "Sortér arkene efter time, og læs bogstaverne",
+      "ru": "Расставить листы по часам и прочитать буквы"
+    },
+    "address": "solutions/06-ios-printer-letters/scripts/sheets_to_letters.py",
+    "home": "ours",
+    "author": [
+      "Dodo0303",
+      "thingy",
+      "deleted",
+      "Pitch Bright"
+    ],
+    "origin": "rebuilt",
+    "day": "2018-07-01",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/463121027858300938"
+  },
+  {
+    "places": [
+      {
+        "find": "ios_strings",
+        "step": "462769723248214047"
+      },
+      {
+        "find": "ios_strings",
+        "step": "462773676572409866"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Three successive hours",
+      "da": "Tre timer i træk",
+      "ru": "Три часа подряд"
+    },
+    "address": "solutions/06-ios-printer-letters/result/1_hours.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sheets_to_letters.py"
+  },
+  {
+    "places": [
+      {
+        "find": "multipleprobesdispatched",
+        "step": "463121027858300938"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The five rows of the letter M",
+      "da": "De fem rækker i bogstavet M",
+      "ru": "Пять строк буквы M"
+    },
+    "address": "solutions/06-ios-printer-letters/result/2_fives.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sheets_to_letters.py"
+  },
+  {
+    "places": [
+      {
+        "find": "ios_strings",
+        "step": "463121027858300938"
+      },
+      {
+        "find": "multipleprobesdispatched",
+        "step": "463121027858300938"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "All 24 letters with their hours",
+      "da": "Alle 24 bogstaver med klokkeslæt",
+      "ru": "Все 24 буквы с указанием часа"
+    },
+    "address": "solutions/06-ios-printer-letters/result/3_message.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sheets_to_letters.py"
+  },
+  {
+    "places": [
+      {
+        "find": "multipleprobesdispatched",
+        "step": "463121711760408578"
+      },
+      {
+        "find": "printout_1",
+        "step": "463121711760408578"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The printout from the website",
+      "da": "Udskriften fra hjemmesiden",
+      "ru": "Распечатка с сайта"
+    },
+    "address": "solutions/06-ios-printer-letters/result/members/2018-07-01_hi_multiple_probes_dispatched_printer_response.png",
+    "home": "ours",
+    "author": "hi",
+    "origin": "original",
+    "day": "2018-07-01",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/463121711760408578"
+  },
+  {
+    "places": [
+      {
+        "find": "multipleprobesdispatched",
+        "step": "463121027858300938"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The players’ diagram of the letter M",
+      "da": "Spillernes tegning af bogstavet M",
+      "ru": "Схема буквы M из чата"
+    },
+    "address": "solutions/06-ios-printer-letters/result/members/2018-07-10_deleted-account_iOS.PNG",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2018-07-10",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/466058540696600588"
+  },
+  {
+    "places": [
+      {
+        "find": "ios_strings",
+        "step": "462638288755490837"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "iPhone Morse",
+      "da": "iPhone Morse",
+      "ru": "iPhone Morse"
+    },
+    "address": "https://www.youtube.com/watch?v=xgGshg7gyjE",
+    "home": "own",
+    "author": "AsinoEsel",
+    "origin": "original",
+    "note": {
+      "en": "The players shared this recording of the printer on 30 June.",
+      "da": "Spillerne delte denne optagelse af printeren den 30. juni.",
+      "ru": "30 июня игроки поделились записью работы принтера."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "ios_strings",
+        "step": ""
+      },
+      {
+        "find": "multipleprobesdispatched",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "INSIDE - PRINTER SECRET",
+      "da": "INSIDE - PRINTER SECRET",
+      "ru": "INSIDE - PRINTER SECRET"
+    },
+    "address": "https://docs.google.com/document/d/1vlpah0LdCRpJe-OfhnkaiBIcmepGXust5BMbaFJGGt8/edit",
+    "home": "own",
+    "author": "AsinoEsel",
+    "origin": "original",
+    "note": {
+      "en": "AsinoEsel and other players collected the rows and the solution.",
+      "da": "AsinoEsel og andre spillere samlede rækkerne og løsningen.",
+      "ru": "В общей записи AsinoEsel и других игроков есть строки и решение."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "ios_strings",
+        "step": "463121027858300938"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The 24 rows of zeros and ones",
+      "da": "De 24 rækker med nuller og ettaller",
+      "ru": "24 строки из нулей и единиц"
+    },
+    "address": "https://pastebin.com/RT0puPD4",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "The saved copy matches the rows posted on 1 July. The author is not listed.",
+      "da": "Kopien svarer til rækkerne fra 1. juli. Navnet på forfatteren mangler.",
+      "ru": "Копия совпадает со строками из чата за 1 июля. Имя автора в выгрузке отсутствует."
+    }
+  }
+]

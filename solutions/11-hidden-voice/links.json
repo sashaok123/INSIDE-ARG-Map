@@ -1,0 +1,489 @@
+[
+  {
+    "places": [
+      {
+        "find": "printout_3",
+        "step": ""
+      },
+      {
+        "find": "alpha_channel",
+        "step": ""
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "The voice hidden in the third printout",
+      "da": "Stemmen skjult i den tredje udskrift",
+      "ru": "Голос, спрятанный в третьей распечатке"
+    },
+    "address": "solutions/11-hidden-voice",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Turn part of the transparency into speech.",
+      "da": "Lav en del af gennemsigtigheden om til tale.",
+      "ru": "Превратите полосу на маске прозрачности в речь."
+    },
+    "level": "medium",
+    "day": "2019-04-13",
+    "picture": "result/2_voice.png"
+  },
+  {
+    "places": [
+      {
+        "find": "alpha_channel",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Transparency mask",
+      "da": "Maske for gennemsigtighed",
+      "ru": "Маска прозрачности"
+    },
+    "address": "solutions/11-hidden-voice/materials/members/2019-04-13_thingy_image_3.png",
+    "home": "ours",
+    "author": "thingy",
+    "origin": "original",
+    "day": "2019-04-13",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566476924952772618"
+  },
+  {
+    "places": [
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Input for Photosounder",
+      "da": "Billede til Photosounder",
+      "ru": "Полоса для Photosounder"
+    },
+    "address": "solutions/11-hidden-voice/materials/members/2019-04-13_Rozza_spec2.png",
+    "home": "ours",
+    "author": "Rozza",
+    "origin": "original",
+    "day": "2019-04-13",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566646857229402182"
+  },
+  {
+    "places": [
+      {
+        "find": "alpha_channel",
+        "step": "566646857229402182"
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Read the mask and play the strip",
+      "da": "Læs masken, og afspil strimlen",
+      "ru": "Получить звук из маски"
+    },
+    "address": "solutions/11-hidden-voice/scripts/pdf_alpha_to_sound.py",
+    "home": "ours",
+    "author": [
+      "thingy",
+      "Rozza"
+    ],
+    "origin": "rebuilt",
+    "day": "2019-04-13",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566646857229402182"
+  },
+  {
+    "places": [
+      {
+        "find": "printout_3",
+        "step": ""
+      },
+      {
+        "find": "alpha_channel",
+        "step": ""
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Columns 1739 to 2309",
+      "da": "Kolonne 1739 til 2309",
+      "ru": "Столбцы с 1739 по 2309"
+    },
+    "address": "solutions/11-hidden-voice/result/1_mask.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/pdf_alpha_to_sound.py"
+  },
+  {
+    "places": [
+      {
+        "find": "printout_3",
+        "step": ""
+      },
+      {
+        "find": "alpha_channel",
+        "step": ""
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Strip and enlarged end",
+      "da": "Strimlen og slutningen i stor størrelse",
+      "ru": "Полоса и её конец крупно"
+    },
+    "address": "solutions/11-hidden-voice/result/2_voice.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/pdf_alpha_to_sound.py"
+  },
+  {
+    "places": [
+      {
+        "find": "printout_3",
+        "step": ""
+      },
+      {
+        "find": "alpha_channel",
+        "step": ""
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Volume in the last seconds",
+      "da": "Lydstyrken i de sidste sekunder",
+      "ru": "Громкость в конце записи"
+    },
+    "address": "solutions/11-hidden-voice/result/3_wave.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/pdf_alpha_to_sound.py"
+  },
+  {
+    "places": [
+      {
+        "find": "printout_3",
+        "step": ""
+      },
+      {
+        "find": "alpha_channel",
+        "step": ""
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Exact strip",
+      "da": "Den nøjagtige strimmel",
+      "ru": "Полоса без усиления контраста"
+    },
+    "address": "solutions/11-hidden-voice/result/strip.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/pdf_alpha_to_sound.py"
+  },
+  {
+    "places": [
+      {
+        "find": "printout_3",
+        "step": ""
+      },
+      {
+        "find": "alpha_channel",
+        "step": ""
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Speech from the strip",
+      "da": "Tale fra strimlen",
+      "ru": "Голос из полосы"
+    },
+    "address": "solutions/11-hidden-voice/result/voice.wav",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/pdf_alpha_to_sound.py"
+  },
+  {
+    "places": [
+      {
+        "find": "printout_3",
+        "step": ""
+      },
+      {
+        "find": "alpha_channel",
+        "step": ""
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Pixel and sample counts",
+      "da": "Antal punkter og målinger",
+      "ru": "Число пикселей и отсчётов"
+    },
+    "address": "solutions/11-hidden-voice/result/measurements.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/pdf_alpha_to_sound.py"
+  },
+  {
+    "places": [
+      {
+        "find": "printout_3",
+        "step": ""
+      },
+      {
+        "find": "alpha_channel",
+        "step": ""
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "GIMP",
+      "da": "GIMP",
+      "ru": "GIMP"
+    },
+    "address": "https://www.gimp.org/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Use the menus in the manual steps.",
+      "da": "Brug menuerne i vejledningen.",
+      "ru": "Для ручного повтора по инструкции."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "alpha_channel",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Origami",
+      "da": "Origami",
+      "ru": "Origami"
+    },
+    "address": "https://github.com/gdelugre/origami",
+    "home": "own",
+    "author": "gdelugre",
+    "origin": "original",
+    "note": {
+      "en": "thingy extracted the two images.",
+      "da": "thingy hentede de to billeder fra PDF-filen.",
+      "ru": "thingy извлёк два изображения."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Photosounder",
+      "da": "Photosounder",
+      "ru": "Photosounder"
+    },
+    "address": "https://photosounder.com/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Rozza played the strip.",
+      "da": "Rozza afspillede strimlen.",
+      "ru": "Rozza прослушал полосу."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "hidden_voice",
+        "step": "566645855017369621"
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Photosounder recording",
+      "da": "Optagelse fra Photosounder",
+      "ru": "Запись из Photosounder"
+    },
+    "address": "https://drive.google.com/file/d/18Ue0MB3xlrsoMVE_U9W_rAdXcAFk6Uqt/view",
+    "home": "own",
+    "author": "Rozza",
+    "origin": "original",
+    "note": {
+      "en": "The screen and the voice.",
+      "da": "Skærmen og stemmen.",
+      "ru": "Экран программы и голос."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "printout_3",
+        "step": ""
+      },
+      {
+        "find": "alpha_channel",
+        "step": ""
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "ARSS",
+      "da": "ARSS",
+      "ru": "ARSS"
+    },
+    "address": "https://arss.sourceforge.net/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "gsBASE suggested this program.",
+      "da": "gsBASE foreslog dette program.",
+      "ru": "Программу предложил gsBASE."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "printout_3",
+        "step": ""
+      },
+      {
+        "find": "alpha_channel",
+        "step": ""
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Illustrator",
+      "da": "Illustrator",
+      "ru": "Illustrator"
+    },
+    "address": "https://www.adobe.com/products/illustrator.html",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Pitch Bright saw the transparency. Not tested here (HTTP 403).",
+      "da": "Pitch Bright så det gennemsigtige område. Ikke testet her (HTTP 403).",
+      "ru": "Pitch Bright увидел прозрачную область. Здесь проверить не удалось (HTTP 403)."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "printout_3",
+        "step": ""
+      },
+      {
+        "find": "alpha_channel",
+        "step": ""
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Sonic Visualiser",
+      "da": "Sonic Visualiser",
+      "ru": "Sonic Visualiser"
+    },
+    "address": "https://www.sonicvisualiser.org/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Zet suggested this program to see frequencies.",
+      "da": "Zet foreslog programmet til at vise frekvenser.",
+      "ru": "Zet предложил эту программу для просмотра частот."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "printout_3",
+        "step": ""
+      },
+      {
+        "find": "alpha_channel",
+        "step": ""
+      },
+      {
+        "find": "hidden_voice",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Binwalk",
+      "da": "Binwalk",
+      "ru": "Binwalk"
+    },
+    "address": "https://github.com/ReFirmLabs/binwalk",
+    "home": "own",
+    "author": "ReFirmLabs",
+    "origin": "original",
+    "note": {
+      "en": "thingy suggested a search for embedded files.",
+      "da": "thingy foreslog at søge efter indlejrede filer.",
+      "ru": "thingy предложил поиск вложенных файлов."
+    }
+  }
+]

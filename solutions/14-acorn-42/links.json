@@ -1,0 +1,612 @@
+[
+  {
+    "places": [
+      {
+        "find": "saf_bmp_text",
+        "step": ""
+      },
+      {
+        "find": "acorn_42",
+        "step": ""
+      },
+      {
+        "find": "life_step_42",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "The acorn with the number 42 in a text fragment",
+      "da": "Agernet med tallet 42 i et tekststykke",
+      "ru": "Жёлудь с числом 42 в отрывке текста"
+    },
+    "address": "solutions/14-acorn-42",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Turn the BM8 fragment into a picture. Use generation 42 of the Game of Life to read the letters.",
+      "da": "Lav tekststykket med BM8 om til et billede. Brug generation 42 i Livets spil til at læse bogstaverne.",
+      "ru": "Соберите картинку из отрывка с BM8. Прочитайте буквы с помощью 42-го поколения игры «Жизнь»."
+    },
+    "level": "hard",
+    "picture": "result/4_detail.png",
+    "day": "2019-04-15"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_bmp_text",
+        "step": ""
+      },
+      {
+        "find": "acorn_42",
+        "step": "567203984696410163"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The fragment with 108 pairs of line break bytes",
+      "da": "Tekststykket med 108 par byte ved linjeskift",
+      "ru": "Отрывок со 108 парами байтов перевода строки"
+    },
+    "address": "solutions/14-acorn-42/materials/members/2019-04-15_Rozza_image_data.txt",
+    "home": "ours",
+    "author": "Rozza",
+    "origin": "original",
+    "day": "2019-04-15",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/567175967454396447"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_42",
+        "step": "567434450510807052"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The reference BMP with the same pixels after removal of metadata",
+      "da": "BMP til sammenligning med uændrede billedpunkter efter fjernelse af metadata",
+      "ru": "BMP для сравнения. После очистки метаданных пиксели сохранились"
+    },
+    "address": "solutions/14-acorn-42/materials/members/2019-04-15_Algorythm_image_data_fixed.bmp",
+    "home": "ours",
+    "author": "Algorythm",
+    "origin": "original",
+    "day": "2019-04-15",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/567210807071604756"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_bmp_text",
+        "step": "567110312562524173"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "An early C program as text",
+      "da": "Et tidligt C-program som tekst",
+      "ru": "Ранняя программа на C в виде текста"
+    },
+    "address": "solutions/14-acorn-42/materials/members/2019-04-14_TranceFormation_hello.c.txt",
+    "home": "ours",
+    "author": "TranceFormation",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/567099244855689237"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_bmp_text",
+        "step": "1067959891953717370"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The BM8 fragment in UTF-8",
+      "da": "Tekststykket med BM8 i UTF-8",
+      "ru": "Отрывок с BM8 в UTF-8"
+    },
+    "address": "solutions/14-acorn-42/materials/members/2023-02-04_DarkMatter_4_bmp.txt",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "original",
+    "day": "2023-02-04",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1071563541011775610"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_42",
+        "step": "1074829445015289888"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The 5429 bytes before the red marker",
+      "da": "De 5429 byte før den røde markering",
+      "ru": "5429 байтов до вставки красной метки"
+    },
+    "address": "solutions/14-acorn-42/materials/members/2023-02-13_DarkMatter_4_bmp_fixed.txt",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "original",
+    "day": "2023-02-13",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1074829235702743130"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_bmp_text",
+        "step": ""
+      },
+      {
+        "find": "acorn_42",
+        "step": "567203984696410163"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Build the BMP and compare its pixels",
+      "da": "Dan BMP-filen og sammenlign billedpunkterne",
+      "ru": "Сборка BMP и сравнение пикселей"
+    },
+    "address": "solutions/14-acorn-42/scripts/text_to_bmp.py",
+    "home": "ours",
+    "author": [
+      "LukeFZ",
+      "Rozza",
+      "Algorythm",
+      "DarkMatter"
+    ],
+    "origin": "rebuilt",
+    "day": "2019-04-15",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/567213767083950090"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_42",
+        "step": "567434450510807052"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Mark 31 light grey pixels in red",
+      "da": "Markér 31 lysegrå billedpunkter med rødt",
+      "ru": "Выделение 31 светло-серой точки красным"
+    },
+    "address": "solutions/14-acorn-42/scripts/light_pixels.py",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "rebuilt",
+    "day": "2019-04-15",
+    "source": "https://discord.com/channels/460626942190813184/462637922944811028/567435008654966785"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_42",
+        "step": "852617339303755796"
+      },
+      {
+        "find": "life_step_42",
+        "step": "1067960943809675315"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Find the position of generation 42 and invert its pixels",
+      "da": "Placér generation 42 og vend farverne på dens felter",
+      "ru": "Подбор положения 42-го поколения и инверсия пикселей"
+    },
+    "address": "solutions/14-acorn-42/scripts/life_42.py",
+    "home": "ours",
+    "author": [
+      "4987372",
+      "DarkMatter"
+    ],
+    "origin": "rebuilt",
+    "day": "2023-01-26",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1067960943809675315"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_bmp_text",
+        "step": ""
+      },
+      {
+        "find": "acorn_42",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The 5432 bytes of the 2019 BMP",
+      "da": "De 5432 byte i BMP-filen fra 2019",
+      "ru": "5432 байта BMP образца 2019 года"
+    },
+    "address": "solutions/14-acorn-42/result/1_acorn.bmp",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/text_to_bmp.py"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_42",
+        "step": "567185803176837131"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The acorn at 16 times its size",
+      "da": "Agernet forstørret 16 gange",
+      "ru": "Жёлудь с увеличением в 16 раз"
+    },
+    "address": "solutions/14-acorn-42/result/1_acorn.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/text_to_bmp.py"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_42",
+        "step": "567434450510807052"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The pixels with RGB 245, 245, 245 in red",
+      "da": "Billedpunkter med RGB 245, 245, 245 markeret med rødt",
+      "ru": "Точки с RGB 245, 245, 245 выделены красным"
+    },
+    "address": "solutions/14-acorn-42/result/2_light.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/light_pixels.py"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_42",
+        "step": "1067960544943947897"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The 2023 variant with a red marker",
+      "da": "Udgaven fra 2023 med en rød markering",
+      "ru": "Вариант 2023 года с красной меткой"
+    },
+    "address": "solutions/14-acorn-42/result/3_base.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/life_42.py"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_42",
+        "step": "852617339303755796"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "White cells on a black field, 42 by 42",
+      "da": "Hvide felter på sort bund, 42 gange 42",
+      "ru": "Белые клетки на чёрном поле 42 на 42"
+    },
+    "address": "solutions/14-acorn-42/result/3_mask.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/life_42.py"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_42",
+        "step": "852617339303755796"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The seven starting cells and generation 42",
+      "da": "De syv startfelter og generation 42",
+      "ru": "Семь исходных клеток и 42-е поколение"
+    },
+    "address": "solutions/14-acorn-42/result/3_life.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/life_42.py"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_42",
+        "step": "1067960943809675315"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The letters at the original size",
+      "da": "Bogstaverne i oprindelig størrelse",
+      "ru": "Буквы в исходном размере"
+    },
+    "address": "solutions/14-acorn-42/result/4_inverted.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/life_42.py"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_42",
+        "step": "1067960943809675315"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The two lines enlarged",
+      "da": "De to linjer forstørret",
+      "ru": "Две строки крупным планом"
+    },
+    "address": "solutions/14-acorn-42/result/4_detail.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/life_42.py"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_bmp_text",
+        "step": "567106942657495041"
+      },
+      {
+        "find": "acorn_42",
+        "step": "567106942657495041"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The first BMP",
+      "da": "Den første BMP-fil",
+      "ru": "Первый вариант BMP"
+    },
+    "address": "solutions/14-acorn-42/result/members/2019-04-14_Algorythm_output.bmp",
+    "home": "ours",
+    "author": "Algorythm",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/567106942657495041"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_bmp_text",
+        "step": "567110312562524173"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "A second reading of the bytes",
+      "da": "En anden læsning af bytene",
+      "ru": "Второй вариант прочтения байтов"
+    },
+    "address": "solutions/14-acorn-42/result/members/2019-04-14_TranceFormation_output.bmp",
+    "home": "ours",
+    "author": "TranceFormation",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/567110312562524173"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_42",
+        "step": "567184438535127054"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The grey acorn",
+      "da": "Det grå agern",
+      "ru": "Серый жёлудь"
+    },
+    "address": "solutions/14-acorn-42/result/members/2019-04-15_Rozza_img4.bmp",
+    "home": "ours",
+    "author": "Rozza",
+    "origin": "original",
+    "day": "2019-04-15",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/567184438535127054"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_42",
+        "step": "567434450510807052"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The damaged pixels in blue",
+      "da": "De beskadigede billedpunkter med blåt",
+      "ru": "Повреждённые пиксели отмечены синим"
+    },
+    "address": "solutions/14-acorn-42/result/members/2019-04-15_deleted-account_Gale_2019-04-15_14-44-31.png",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2019-04-15",
+    "source": "https://discord.com/channels/460626942190813184/462637922944811028/567434450510807052"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_42",
+        "step": "852617339303755796"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The live cells in generation 42",
+      "da": "De levende celler i generation 42",
+      "ru": "Живые клетки в поколении 42"
+    },
+    "address": "solutions/14-acorn-42/result/members/2021-06-10_4987372_unknown.png",
+    "home": "ours",
+    "author": "4987372",
+    "origin": "original",
+    "day": "2021-06-10",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/852617339303755796"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_42",
+        "step": "1067960544943947897"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Before inversion",
+      "da": "Før farverne blev vendt",
+      "ru": "До инверсии"
+    },
+    "address": "solutions/14-acorn-42/result/members/2023-01-26_DarkMatter_before_image.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "original",
+    "day": "2023-01-26",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1067960544943947897"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_42",
+        "step": "1067960943809675315"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "After inversion",
+      "da": "Efter at farverne blev vendt",
+      "ru": "После инверсии"
+    },
+    "address": "solutions/14-acorn-42/result/members/2023-01-26_DarkMatter_after_image.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "original",
+    "day": "2023-01-26",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1067960943809675315"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_42",
+        "step": "852617339303755796"
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Acorn in the Game of Life",
+      "da": "Acorn i Livets spil",
+      "ru": "Фигура Acorn в игре «Жизнь»"
+    },
+    "address": "https://playgameoflife.com/lexicon/acorn",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "4987372 linked to the starting pattern.",
+      "da": "4987372 henviste til startmønstret.",
+      "ru": "В сообщении 4987372 есть ссылка на исходную фигуру."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "saf_bmp_text",
+        "step": "1067959891953717370"
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Mathematica",
+      "da": "Mathematica",
+      "ru": "Mathematica"
+    },
+    "address": "https://www.wolfram.com/mathematica/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "DarkMatter showed how to read the bytes.",
+      "da": "DarkMatter viste, hvordan man læser bytene.",
+      "ru": "В сообщении DarkMatter есть пример чтения байтов."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_42",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "GraphicsGale",
+      "da": "GraphicsGale",
+      "ru": "GraphicsGale"
+    },
+    "address": "https://graphicsgale.com/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "A player used it to combine pictures.",
+      "da": "En spiller samlede billeder i programmet.",
+      "ru": "В этой программе игрок соединил изображения."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_42",
+        "step": ""
+      },
+      {
+        "find": "life_step_42",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "GIMP",
+      "da": "GIMP",
+      "ru": "GIMP"
+    },
+    "address": "https://www.gimp.org/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Select the grey pixels and compare two layers.",
+      "da": "Markér de grå billedpunkter og sammenlign to lag.",
+      "ru": "Здесь можно выбрать серые точки и сравнить два слоя."
+    }
+  }
+]

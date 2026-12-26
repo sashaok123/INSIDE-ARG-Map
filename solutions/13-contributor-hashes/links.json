@@ -1,0 +1,308 @@
+[
+  {
+    "places": [
+      {
+        "find": "saf_reg_address",
+        "step": ""
+      },
+      {
+        "find": "contributors",
+        "step": ""
+      },
+      {
+        "find": "new_23",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "Names in the list of contributors",
+      "da": "Navnene på listen over bidragydere",
+      "ru": "Имена в списке участников"
+    },
+    "address": "solutions/13-contributor-hashes",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Compare three copies of the register with the published names.",
+      "da": "Sammenlign tre kopier af listen med de offentliggjorte navne.",
+      "ru": "Сравните три копии списка с опубликованными именами."
+    },
+    "level": "easy",
+    "day": "2019-04-14",
+    "picture": "result/2_records.png"
+  },
+  {
+    "places": [
+      {
+        "find": "contributors",
+        "step": ""
+      },
+      {
+        "find": "new_23",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Extract for 14 April",
+      "da": "Uddrag fra den 14. april",
+      "ru": "Выписка за 14 апреля"
+    },
+    "address": "solutions/13-contributor-hashes/materials/register_20190414.txt",
+    "home": "ours",
+    "author": "Internet Archive",
+    "origin": "rebuilt",
+    "day": "2019-04-14",
+    "source": "https://web.archive.org/web/20190414164226id_/http://terminal41.link/dat/breach_contribution_reg.html"
+  },
+  {
+    "places": [
+      {
+        "find": "contributors",
+        "step": ""
+      },
+      {
+        "find": "new_23",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Extract for 16 April",
+      "da": "Uddrag fra den 16. april",
+      "ru": "Выписка за 16 апреля"
+    },
+    "address": "solutions/13-contributor-hashes/materials/register_20190416.txt",
+    "home": "ours",
+    "author": "Internet Archive",
+    "origin": "rebuilt",
+    "day": "2019-04-16",
+    "source": "https://web.archive.org/web/20190416155952id_/http://terminal41.link/dat/breach_contribution_reg.html"
+  },
+  {
+    "places": [
+      {
+        "find": "contributors",
+        "step": ""
+      },
+      {
+        "find": "new_23",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Extract for 19 April",
+      "da": "Uddrag fra den 19. april",
+      "ru": "Выписка за 19 апреля"
+    },
+    "address": "solutions/13-contributor-hashes/materials/register_20190419.txt",
+    "home": "ours",
+    "author": "Internet Archive",
+    "origin": "rebuilt",
+    "day": "2019-04-19",
+    "source": "https://web.archive.org/web/20190419123835id_/http://terminal41.link:80/dat/breach_contribution_reg.html"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_reg_address",
+        "step": ""
+      },
+      {
+        "find": "contributors",
+        "step": ""
+      },
+      {
+        "find": "new_23",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Public pairs from the map",
+      "da": "Offentlige par fra kortet",
+      "ru": "Опубликованные пары с карты"
+    },
+    "address": "solutions/13-contributor-hashes/materials/published_pairs.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "ours"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_reg_address",
+        "step": ""
+      },
+      {
+        "find": "contributors",
+        "step": ""
+      },
+      {
+        "find": "new_23",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Check the register",
+      "da": "Kontrollér listen",
+      "ru": "Сверить список"
+    },
+    "address": "solutions/13-contributor-hashes/scripts/verify_register.py",
+    "home": "ours",
+    "author": "",
+    "origin": "ours"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_reg_address",
+        "step": ""
+      },
+      {
+        "find": "contributors",
+        "step": ""
+      },
+      {
+        "find": "new_23",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Rows and distinct entries",
+      "da": "Linjer med og uden gentagelser",
+      "ru": "Строки с повторами и без"
+    },
+    "address": "solutions/13-contributor-hashes/result/1_counts.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/verify_register.py"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_reg_address",
+        "step": ""
+      },
+      {
+        "find": "contributors",
+        "step": ""
+      },
+      {
+        "find": "new_23",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Published pairs in green",
+      "da": "Offentliggjorte par med grønt",
+      "ru": "Опубликованные пары отмечены зелёным"
+    },
+    "address": "solutions/13-contributor-hashes/result/2_records.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/verify_register.py"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_reg_address",
+        "step": ""
+      },
+      {
+        "find": "contributors",
+        "step": ""
+      },
+      {
+        "find": "new_23",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "April 16 and 19",
+      "da": "Den 16. og 19. april",
+      "ru": "16 и 19 апреля"
+    },
+    "address": "solutions/13-contributor-hashes/result/3_loss.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/verify_register.py"
+  },
+  {
+    "places": [
+      {
+        "find": "saf_reg_address",
+        "step": ""
+      },
+      {
+        "find": "contributors",
+        "step": ""
+      },
+      {
+        "find": "new_23",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Counts and percentages",
+      "da": "Antal og procenttal",
+      "ru": "Число строк и проценты"
+    },
+    "address": "solutions/13-contributor-hashes/result/counts.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/verify_register.py"
+  },
+  {
+    "places": [
+      {
+        "find": "new_23",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The BACKUP picture",
+      "da": "Billedet BACKUP",
+      "ru": "Снимок BACKUP"
+    },
+    "address": "solutions/13-contributor-hashes/result/members/2020-04-21_Panda_register.png",
+    "home": "ours",
+    "author": "Panda",
+    "origin": "original",
+    "day": "2020-04-21",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/702226669120782407"
+  },
+  {
+    "places": [
+      {
+        "find": "new_23",
+        "step": "702385266337513573"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Two versions together",
+      "da": "To versioner sammen",
+      "ru": "Две версии рядом"
+    },
+    "address": "solutions/13-contributor-hashes/result/members/2020-04-22_Bob_blib_comparison.png",
+    "home": "ours",
+    "author": "Bob_blib",
+    "origin": "original",
+    "day": "2020-04-22",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/702385266337513573"
+  }
+]

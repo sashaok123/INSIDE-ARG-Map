@@ -115,7 +115,7 @@ The same day **4987372** laid step 41 over the acorn ([Discord](https://discord.
 
 Under the pattern dots and dashes change places: a dot goes away, and a dash becomes a dot. Slashes stay. On 25 June 2021 <img src="../../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Pitch Bright** showed this in pictures ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/857981966926217277)). Two hours later 4987372 named the rule ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/858014250923589652)): XOR. A place gets a dot if there was a dot or a living cell, but not both.
 
-- **In GIMP or Photoshop:** lay [4_step_41.png](result/4_step_41.png) as a layer over [3_acorn.png](result/3_acorn.png), both have the same size. Make it half transparent. Rub out every dot under a blue cell, and paint a dot on every dash under one. The slashes may stay, the words can be read between them.
+- **In GIMP or Photoshop:** lay [4_step_41.png](result/4_step_41.png) as a layer over [3_acorn.png](result/3_acorn.png), both have the same size. Make it half transparent. Rub out every dot under a blue cell, and paint a dot on every dash under one. Leave all the slashes in place. The 90 dots spell LIFE DETECTED.
 - **With the script:** `life_41.py` draws both pictures.
 
 <p align="center">

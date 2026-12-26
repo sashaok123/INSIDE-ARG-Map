@@ -1,0 +1,8 @@
+text[i_] := Import["section_"<>ToString[i]<>".txt", "Text"];
+characters[i_] := Characters[text[i]];
+codes[i_] := codes[i] = Partition[characters[i], 14, 1]
+
+allcodes = Tuples[{"U", "R", "L"}, 14];
+missingcodes = Complement @@ Prepend[Array[codes, 20], allcodes]; // Timing
+Length@missingcodes
+StringJoin /@ missingcodes // Column

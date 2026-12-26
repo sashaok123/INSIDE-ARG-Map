@@ -1,0 +1,510 @@
+[
+  {
+    "places": [
+      {
+        "find": "switch_string",
+        "step": ""
+      },
+      {
+        "find": "ctrl_con_discon",
+        "step": ""
+      },
+      {
+        "find": "switch_colour_strings",
+        "step": ""
+      },
+      {
+        "find": "switch_rgb_codes",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "Morse and six colours from the Switch printer",
+      "da": "Morse og seks farver fra printeren på Switch",
+      "ru": "Азбука Морзе и шесть цветов принтера на Switch"
+    },
+    "address": "solutions/07-switch-printer",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "day": "2018-07-01",
+    "about": {
+      "en": "Read 107 sheets and compare the signals for six Joy-Con colours",
+      "da": "Læs 107 ark, og sammenlign signalerne for seks Joy-Con-farver",
+      "ru": "Прочитать 107 листов и сравнить сигналы для шести цветов Joy-Con"
+    },
+    "level": "easy",
+    "picture": "result/4_colours.png"
+  },
+  {
+    "places": [
+      {
+        "find": "switch_string",
+        "step": "462958914321776650"
+      },
+      {
+        "find": "switch_colour_strings",
+        "step": "464878060681035776"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The seven transcriptions, one line per signal",
+      "da": "De syv afskrifter med ét signal pr. linje",
+      "ru": "Семь записей по одному сигналу в строке"
+    },
+    "address": "solutions/07-switch-printer/materials/sheets.txt",
+    "home": "ours",
+    "author": [
+      "Pitch Bright",
+      "TheMysticalBard",
+      "mechler"
+    ],
+    "origin": "rebuilt",
+    "day": "2018-07-06",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/464745252108894211"
+  },
+  {
+    "places": [
+      {
+        "find": "switch_string",
+        "step": "462958914321776650"
+      },
+      {
+        "find": "switch_colour_strings",
+        "step": "464878060681035776"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Morse letters and digits",
+      "da": "Bogstaver og tal i morse",
+      "ru": "Буквы и цифры азбуки Морзе"
+    },
+    "address": "solutions/07-switch-printer/materials/morse.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "ours"
+  },
+  {
+    "places": [
+      {
+        "find": "ctrl_con_discon",
+        "step": "464713678667776000"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The six controller moves",
+      "da": "De seks bevægelser med controllerne",
+      "ru": "Шесть действий с контроллерами"
+    },
+    "address": "solutions/07-switch-printer/materials/members/2018-07-06_Neuralzen_order.txt",
+    "home": "ours",
+    "author": "Neuralzen",
+    "origin": "original",
+    "day": "2018-07-06",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/464713678667776000"
+  },
+  {
+    "places": [
+      {
+        "find": "switch_colour_strings",
+        "step": "464878060681035776"
+      },
+      {
+        "find": "switch_rgb_codes",
+        "step": "464878060681035776"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The list of six codes",
+      "da": "Listen med de seks koder",
+      "ru": "Список шести кодов"
+    },
+    "address": "solutions/07-switch-printer/materials/members/2018-07-06_mechler_colours.txt",
+    "home": "ours",
+    "author": "mechler",
+    "origin": "original",
+    "day": "2018-07-06",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"
+  },
+  {
+    "places": [
+      {
+        "find": "switch_string",
+        "step": "462958914321776650"
+      },
+      {
+        "find": "ctrl_con_discon",
+        "step": "464713678667776000"
+      },
+      {
+        "find": "switch_colour_strings",
+        "step": "464878060681035776"
+      },
+      {
+        "find": "switch_rgb_codes",
+        "step": "464878060681035776"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Read the Morse signals and compare them with the list",
+      "da": "Læs morsesignalerne, og sammenlign med listen",
+      "ru": "Прочитать сигналы Морзе и сверить со списком"
+    },
+    "address": "solutions/07-switch-printer/scripts/sheets_to_morse.py",
+    "home": "ours",
+    "author": [
+      "Sean",
+      "Neuralzen",
+      "TheMysticalBard",
+      "mechler"
+    ],
+    "origin": "rebuilt",
+    "day": "2018-07-06",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"
+  },
+  {
+    "places": [
+      {
+        "find": "switch_string",
+        "step": "462958914321776650"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The first 15 sheets",
+      "da": "De første 15 ark",
+      "ru": "Первые 15 листов"
+    },
+    "address": "solutions/07-switch-printer/result/1_runs.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sheets_to_morse.py"
+  },
+  {
+    "places": [
+      {
+        "find": "ctrl_con_discon",
+        "step": "462958966092070913"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The three words in Morse code",
+      "da": "De tre ord i morse",
+      "ru": "Три слова азбукой Морзе"
+    },
+    "address": "solutions/07-switch-printer/result/2_words.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sheets_to_morse.py"
+  },
+  {
+    "places": [
+      {
+        "find": "ctrl_con_discon",
+        "step": "464713678667776000"
+      },
+      {
+        "find": "ctrl_con_discon",
+        "step": "464725079574577163"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The moves and the printer responses",
+      "da": "Bevægelser og svar fra printeren",
+      "ru": "Действия и ответы принтера"
+    },
+    "address": "solutions/07-switch-printer/result/3_order.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sheets_to_morse.py"
+  },
+  {
+    "places": [
+      {
+        "find": "switch_colour_strings",
+        "step": "464878060681035776"
+      },
+      {
+        "find": "switch_rgb_codes",
+        "step": "464878060681035776"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The six colours and their codes",
+      "da": "De seks farver og deres koder",
+      "ru": "Шесть цветов и их коды"
+    },
+    "address": "solutions/07-switch-printer/result/4_colours.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sheets_to_morse.py"
+  },
+  {
+    "places": [
+      {
+        "find": "switch_string",
+        "step": ""
+      },
+      {
+        "find": "ctrl_con_discon",
+        "step": ""
+      },
+      {
+        "find": "switch_colour_strings",
+        "step": ""
+      },
+      {
+        "find": "switch_rgb_codes",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "All seven signals in Morse and text",
+      "da": "Alle syv signaler i morse og tekst",
+      "ru": "Все семь сигналов азбукой Морзе и текстом"
+    },
+    "address": "solutions/07-switch-printer/result/morse.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sheets_to_morse.py"
+  },
+  {
+    "places": [
+      {
+        "find": "ctrl_con_discon",
+        "step": "464725079574577163"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "A second Switch",
+      "da": "En anden Switch",
+      "ru": "Проверка на другой Switch"
+    },
+    "address": "https://youtu.be/qWvlzS_G7Wc",
+    "home": "own",
+    "author": "TheMysticalBard",
+    "origin": "original",
+    "note": {
+      "en": "TheMysticalBard filmed a second test of the sequence.",
+      "da": "TheMysticalBard filmede endnu et forsøg med rækkefølgen.",
+      "ru": "На записи TheMysticalBard видна повторная проверка порядка."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "switch_colour_strings",
+        "step": "464713370403078145"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "R3G1B1",
+      "da": "R3G1B1",
+      "ru": "R3G1B1"
+    },
+    "address": "https://drive.google.com/file/d/1NJsvw7vaXewfzMNOEtQsG1FJYMF8_UGL/view",
+    "home": "own",
+    "author": "Neuralzen",
+    "origin": "original",
+    "note": {
+      "en": "Neuralzen recorded the answer for red.",
+      "da": "Neuralzen optog svaret for rød.",
+      "ru": "На записи Neuralzen виден ответ для красного."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "switch_colour_strings",
+        "step": "464795443591643156"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Two blue controllers",
+      "da": "To blå controllere",
+      "ru": "Два синих контроллера"
+    },
+    "address": "https://drive.google.com/file/d/1p0cB2_AWsHPyk_C0NTpPLha7mS67sA2G/view",
+    "home": "own",
+    "author": "Neuralzen",
+    "origin": "original",
+    "note": {
+      "en": "Neuralzen recorded the answer for blue.",
+      "da": "Neuralzen optog svaret for blå.",
+      "ru": "На записи Neuralzen виден ответ для синего."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "switch_colour_strings",
+        "step": "464821744830644224"
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Joy-Con Toolkit",
+      "da": "Joy-Con Toolkit",
+      "ru": "Joy-Con Toolkit"
+    },
+    "address": "https://github.com/CTCaer/jc_toolkit",
+    "home": "own",
+    "author": "CTCaer",
+    "origin": "original",
+    "note": {
+      "en": "LukeFZ suggested this program for changing the reported colour. The saved lines suffice here.",
+      "da": "LukeFZ foreslog programmet til at ændre den registrerede farve. Her er de gemte linjer nok.",
+      "ru": "В сообщении LukeFZ предложена программа для изменения цвета в памяти контроллера. Здесь достаточно сохранённых строк."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "switch_string",
+        "step": ""
+      },
+      {
+        "find": "switch_colour_strings",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "INSIDE - PRINTER SECRET",
+      "da": "INSIDE - PRINTER SECRET",
+      "ru": "INSIDE - PRINTER SECRET"
+    },
+    "address": "https://docs.google.com/document/d/1vlpah0LdCRpJe-OfhnkaiBIcmepGXust5BMbaFJGGt8/edit",
+    "home": "own",
+    "author": "AsinoEsel",
+    "origin": "original",
+    "note": {
+      "en": "AsinoEsel and the group recorded the Switch sheets in section 4.",
+      "da": "AsinoEsel og gruppen noterede arkene fra Switch i afsnit 4.",
+      "ru": "В разделе 4 общей записи AsinoEsel и других игроков есть строки Switch."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "switch_string",
+        "step": "462958914321776650"
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Morse Code Translator",
+      "da": "Morseoversætter",
+      "ru": "Переводчик азбуки Морзе"
+    },
+    "address": "https://morsecode.world/international/translator.html",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "thingy shared the translator. The local table covers all the letters and digits here.",
+      "da": "thingy delte oversætteren. Tabellen i mappen dækker alle bogstaver og tal i gåden.",
+      "ru": "Ссылка на переводчик есть в сообщении thingy. В папке есть таблица букв и цифр."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "switch_string",
+        "step": "462830319175991308"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The line of 107 sheets",
+      "da": "Rækken med 107 ark",
+      "ru": "Строка из 107 листов"
+    },
+    "address": "https://pastebin.com/Tgk2stMZ",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "The saved copy matches the first line. The author is not listed.",
+      "da": "Kopien svarer til første linje. Forfatterens navn mangler.",
+      "ru": "Копия совпадает с первой строкой. Автор не указан."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "switch_colour_strings",
+        "step": "464878060681035776"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Another transcription of six lines",
+      "da": "En anden afskrift af seks linjer",
+      "ru": "Другая запись шести строк"
+    },
+    "address": "https://pastebin.com/Q8cCS6d8",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "The saved red line lacks blank sheet 57. The author is not listed.",
+      "da": "I den gemte røde linje mangler det blanke ark nr. 57. Forfatterens navn mangler.",
+      "ru": "В копии для красного не хватает пустого листа номер 57. Автор не указан."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "switch_string",
+        "step": ""
+      },
+      {
+        "find": "ctrl_con_discon",
+        "step": ""
+      },
+      {
+        "find": "switch_colour_strings",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Game Detectives",
+      "da": "Game Detectives",
+      "ru": "Game Detectives"
+    },
+    "address": "https://wiki.gamedetectives.net/index.php?title=Inside_ARG",
+    "home": "own",
+    "author": [
+      "Crash",
+      "Sean",
+      "Layk",
+      "Thingy"
+    ],
+    "origin": "original",
+    "note": {
+      "en": "The group summarised the printer puzzles. Not tested here (HTTP 403).",
+      "da": "Gruppen samlede løsningerne på printergåderne. Ikke testet her (HTTP 403).",
+      "ru": "Группа собрала решения загадок с принтером. Здесь проверить не удалось (HTTP 403)."
+    }
+  }
+]

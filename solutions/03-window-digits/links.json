@@ -1,0 +1,367 @@
+[
+  {
+    "places": [
+      {
+        "find": "polybius",
+        "step": ""
+      },
+      {
+        "find": "glass_03",
+        "step": ""
+      },
+      {
+        "find": "glass_04",
+        "step": ""
+      },
+      {
+        "find": "glass_4",
+        "step": ""
+      },
+      {
+        "find": "pity_this",
+        "step": ""
+      },
+      {
+        "find": "busy_monster",
+        "step": ""
+      },
+      {
+        "find": "manun_kind",
+        "step": ""
+      },
+      {
+        "find": "cummings_poem",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "The numbers on three laboratory windows",
+      "da": "Tallene på laboratoriets tre vinduer",
+      "ru": "Числа на трёх окнах лаборатории"
+    },
+    "address": "solutions/03-window-digits",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Read the pairs on windows 04, 4 and 03 in a five by five square",
+      "da": "Læs tallene på 04, 4 og 03 i et kvadrat med 25 felter",
+      "ru": "Прочитать пары цифр на окнах 04, 4 и 03 по таблице из 25 клеток"
+    },
+    "level": "easy",
+    "day": "2016-07-11",
+    "picture": "result/1_square.png"
+  },
+  {
+    "places": [
+      {
+        "find": "glass_04",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Window 04 with both lines of digits",
+      "da": "Vindue 04 med begge talrækker",
+      "ru": "Окно 04 с двумя рядами цифр"
+    },
+    "address": "solutions/03-window-digits/materials/0_glass_04.png",
+    "home": "ours",
+    "author": "",
+    "origin": "ours"
+  },
+  {
+    "places": [
+      {
+        "find": "glass_04",
+        "step": "2016-07-10 i_hate_drm posted the numbers 21-15-44-55 / 33-53-43-44-54-5"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Digit pairs on window 04",
+      "da": "Cifferpar på vindue 04",
+      "ru": "Пары цифр на окне 04"
+    },
+    "address": "solutions/03-window-digits/materials/glass_04.txt",
+    "home": "ours",
+    "author": "i_hate_drm",
+    "origin": "rebuilt",
+    "day": "2016-07-10",
+    "source": "https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"
+  },
+  {
+    "places": [
+      {
+        "find": "glass_4",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Window 4 with both lines of digits",
+      "da": "Vindue 4 med begge talrækker",
+      "ru": "Окно 4 с двумя рядами цифр"
+    },
+    "address": "solutions/03-window-digits/materials/0_glass_4.png",
+    "home": "ours",
+    "author": "",
+    "origin": "ours"
+  },
+  {
+    "places": [
+      {
+        "find": "glass_4",
+        "step": "2016-07-10 i_hate_drm posted the numbers 33-11-43-15-43 / 13-42-43-41 f"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Digit pairs on window 4",
+      "da": "Cifferpar på vindue 4",
+      "ru": "Пары цифр на окне 4"
+    },
+    "address": "solutions/03-window-digits/materials/glass_4.txt",
+    "home": "ours",
+    "author": "i_hate_drm",
+    "origin": "rebuilt",
+    "day": "2016-07-10",
+    "source": "https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"
+  },
+  {
+    "places": [
+      {
+        "find": "glass_03",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Window 03 with both lines of digits",
+      "da": "Vindue 03 med begge talrækker",
+      "ru": "Окно 03 с двумя рядами цифр"
+    },
+    "address": "solutions/03-window-digits/materials/0_glass_03.png",
+    "home": "ours",
+    "author": "",
+    "origin": "ours"
+  },
+  {
+    "places": [
+      {
+        "find": "glass_03",
+        "step": "https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942101890476"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Digit pairs on window 03",
+      "da": "Cifferpar på vindue 03",
+      "ru": "Пары цифр на окне 03"
+    },
+    "address": "solutions/03-window-digits/materials/glass_03.txt",
+    "home": "ours",
+    "author": "Atøm",
+    "origin": "rebuilt",
+    "day": "2016-07-14",
+    "source": "https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942101890476"
+  },
+  {
+    "places": [
+      {
+        "find": "polybius",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Read each pair as column and row",
+      "da": "Læs kolonnen før rækken",
+      "ru": "Прочитать сначала столбец, затем строку"
+    },
+    "address": "solutions/03-window-digits/scripts/polybius_windows.py",
+    "home": "ours",
+    "author": [
+      "i_hate_drm",
+      "Atøm"
+    ],
+    "origin": "rebuilt",
+    "day": "2016-07-11",
+    "source": "https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"
+  },
+  {
+    "places": [
+      {
+        "find": "polybius",
+        "step": ""
+      },
+      {
+        "find": "glass_03",
+        "step": ""
+      },
+      {
+        "find": "glass_04",
+        "step": ""
+      },
+      {
+        "find": "glass_4",
+        "step": ""
+      },
+      {
+        "find": "pity_this",
+        "step": ""
+      },
+      {
+        "find": "busy_monster",
+        "step": ""
+      },
+      {
+        "find": "manun_kind",
+        "step": ""
+      },
+      {
+        "find": "cummings_poem",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Column 2 and row 1 meet at B",
+      "da": "Kolonne 2 og række 1 mødes i B",
+      "ru": "В столбце 2 на строке 1 стоит B"
+    },
+    "address": "solutions/03-window-digits/result/1_square.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/polybius_windows.py"
+  },
+  {
+    "places": [
+      {
+        "find": "glass_04",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Window 04 reads BUSY MONSTER",
+      "da": "På vindue 04 står der BUSY MONSTER",
+      "ru": "Окно 04 даёт BUSY MONSTER"
+    },
+    "address": "solutions/03-window-digits/result/2_glass_04.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/polybius_windows.py"
+  },
+  {
+    "places": [
+      {
+        "find": "glass_4",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Window 4 reads MANUN KIND",
+      "da": "På vindue 4 står der MANUN KIND",
+      "ru": "Окно 4 даёт MANUN KIND"
+    },
+    "address": "solutions/03-window-digits/result/3_glass_4.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/polybius_windows.py"
+  },
+  {
+    "places": [
+      {
+        "find": "glass_03",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Window 03 reads PITY THIS",
+      "da": "På vindue 03 står der PITY THIS",
+      "ru": "Окно 03 даёт PITY THIS"
+    },
+    "address": "solutions/03-window-digits/result/4_glass_03.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/polybius_windows.py"
+  },
+  {
+    "places": [
+      {
+        "find": "polybius",
+        "step": ""
+      },
+      {
+        "find": "glass_03",
+        "step": ""
+      },
+      {
+        "find": "glass_04",
+        "step": ""
+      },
+      {
+        "find": "glass_4",
+        "step": ""
+      },
+      {
+        "find": "pity_this",
+        "step": ""
+      },
+      {
+        "find": "busy_monster",
+        "step": ""
+      },
+      {
+        "find": "manun_kind",
+        "step": ""
+      },
+      {
+        "find": "cummings_poem",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The three readings in discovery order",
+      "da": "De tre fund i rækkefølge",
+      "ru": "Три надписи в порядке находок"
+    },
+    "address": "solutions/03-window-digits/result/windows.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/polybius_windows.py"
+  },
+  {
+    "places": [
+      {
+        "find": "cummings_poem",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "pity this busy monster, manunkind",
+      "da": "pity this busy monster, manunkind",
+      "ru": "pity this busy monster, manunkind"
+    },
+    "address": "https://web.cs.dal.ca/~johnston/poetry/pitmonster.html",
+    "home": "own",
+    "author": "E. E. Cummings",
+    "origin": "original",
+    "note": {
+      "en": "Compare the words with the first line",
+      "da": "Sammenlign ordene med første linje",
+      "ru": "Сравнить слова с первой строкой"
+    }
+  }
+]

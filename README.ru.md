@@ -24,21 +24,38 @@
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow"><img src=".github/readme/wide-map-ru.avif" width="100%" alt="Карта: 12 групп находок в виде фото на тёмном столе, между ними красные нити"></a>
+<br><sub>Карта на 25 декабря 2026 года. Под снимком приведены числа для текущей версии.</sub>
 </p>
 
 На карте 319 находок в 12 группах. Толстая красная нить показывает, как одна группа привела к другой. Тонкие нити соединяют находки внутри группы. У открытых загадок стоит жёлтый вопросительный знак.
+
+<details>
+<summary><b>Что означают пометки на 319 карточках</b></summary>
+
+| Пометка | Карточек | Что она означает |
+| --- | ---: | --- |
+| Решено | 112 | Ответ подтвердил другой игрок, его принял сайт или он виден в игре. |
+| Есть ответ | 36 | Часть ответа ещё нужно доказать. |
+| Не решено | 30 | Игроки ещё ищут ответ. |
+| Не выяснено | 72 | Идею или деталь пока не доказали и не опровергли. |
+| Опровергнуто | 30 | Известно, почему догадка неверна. |
+| Закрыто | 7 | Проверить догадку уже нельзя. |
+
+Ещё 32 карточки описывают 28 страниц, два источника и два предмета.
+
+</details>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-ru.avif" width="100%" alt="На карте подсвечен путь от INSIDE до жёлудя с числом 41. Справа виден ответ."></a>
 </p>
 
-Нажмите на находку, и загорится путь, который к ней привёл. Рядом с картой будет ответ, имя того, кто его нашёл, и сообщения, откуда всё известно.
+Нажмите на находку, чтобы увидеть, что к ней привело. На карточке видно, что обнаружили игроки, кто об этом сообщил и откуда это известно.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-ru.avif" width="100%" alt="Красная линия показывает, как в жёлуде прочли LIFE DETECTED. Рядом видны другие попытки игроков."></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-ru.avif" width="100%" alt="Как из 32 длинных строк принтера получились жёлудь и число 41. На ветках видны другие попытки."></a>
 </p>
 
-Для 82 находок есть отдельные страницы со всеми шагами и попытками. Красная линия ведёт к ответу. По серым линиям можно проследить неудачные попытки и узнать, что уже проверили игроки.
+Для 213 находок на карте показан весь ход поиска. Откройте [Все шаги](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=game-life-acorn-step-41), чтобы узнать, как игроки прочли LIFE DETECTED. [Знаки на стикерах](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=sticker-symbols-9-12-grid) пока не разгадали. На странице «Все шаги и попытки» видно, какие догадки игроки проверили и что из этого вышло.
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&look=lines"><img src=".github/readme/tile-lines-ru.avif" width="49%" alt="Сюжетные линии. Как одна находка вела к другой"></a>
@@ -53,7 +70,7 @@
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&look=map"><img src=".github/readme/wide-looks-ru.avif" width="100%" alt="Один и тот же кусок карты в двух стилях: «Стол с уликами» и «Место»"></a>
 </p>
 
-Остальное лежит в [Архиве](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=more):
+На карте можно открыть источники и проследить историю находок.
 
 - [Строки принтера и коды](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=materials), их можно сразу скопировать
 - [Сохранённые страницы terminal41.link](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=terminal)
@@ -61,11 +78,13 @@
 - [Хроника всех событий](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=news)
 - [Идеи, которые не подтвердились](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=refuted)
 
+В разделе [Инструменты](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=tools) можно [решить три загадки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=tools&at=solve), [проверить строку принтера](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=tools&at=line) или [узнать, проверяли ли вашу идею](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=tools&at=search).
+
 <details>
 <summary><b>Как пользоваться картой</b></summary>
 
 - Карту можно двигать и приближать. Мелкие находки сложены стопками: нажмите на стопку, и откроется её список.
-- Жёлтая кнопка «Не решено» подсвечивает нерешённые загадки. Переключатель «Только загадка» убирает идеи, проверки, вырезанное и секреты игры.
+- Жёлтая кнопка «Не решено» подсвечивает 30 нерешённых загадок. В разделе [Ещё не решено](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=open) есть ещё 72 вопроса.
 - Кнопка «По годам» показывает, как находки появлялись с 2016 года.
 - В поиске можно набрать название, код, имя игрока или номер стикера. По сообщениям он тоже ищет.
 - У каждой находки своя ссылка. В чате она показывает название и картинку.
@@ -146,7 +165,7 @@
 
 В апреле <img src="media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** нашёл в шуме gate/98 кадр из клипа Рика Эстли. В сентябре вышло [видео Oddheader о нерешённых загадках](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=news), и за неделю на сервер в Discord пришли 329 человек. 20 ноября INSIDE вышла на Android. Принтер в этой версии заклеен и ничего не печатает. 24 ноября **Kappa** показал два жёлудя. Один лежит на принтере, другой под ним. Почему имя общей модели Acorn43 заканчивается числом 43?
 
-**Подробнее:** [Рик Эстли](pages/solved-puzzles.ru.md#rick) · [Два жёлудя на Android](pages/still-open.ru.md#acorn43)
+**Подробнее:** [Рик Эстли](pages/solved-puzzles.ru.md#rick) · [Два жёлудя на Android](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=acorn43-third-acorn-android-printer)
 
 </td>
 </tr>
@@ -160,12 +179,11 @@
 
 <p align="center">
 <a href="pages/stickers.ru.md"><img src=".github/readme/tile-page-stickers-ru.avif" width="49%" alt="Стикеры. Мест без фото: 42, и как помочь"></a>
-<a href="pages/still-open.ru.md"><img src=".github/readme/tile-page-open-ru.avif" width="49%" alt="Ещё не решено. Загадок: 27, и что можно попробовать"></a>
 </p>
 
 У вас есть коллекционное издание? В [этой таблице](pages/stickers.ru.md#missing) видно, каких номеров не хватает. Чтобы увидеть стикер, достаточно вскрыть почтовую коробку.
 
-Всего не решено загадок: 27. Они собраны [на отдельной странице](pages/still-open.ru.md), и для каждой есть следующий шаг, который можно попробовать.
+В разделе [Чего не хватает?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=tools&at=needs) собрано 102 вопроса. В списке [30 нерешённых загадок и 72 других вопроса](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=open). Выберите вопрос, чтобы узнать, где поможет снимок, копия страницы или проверка в игре.
 
 <a id="send"></a>
 
@@ -185,7 +203,7 @@
 
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=people"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/crew-light.avif"><img src=".github/readme/crew-dark.avif" width="100%" alt="Тридцать шесть игроков, которые работали над загадкой, с именами"></picture></a>
 
-С 2016 года в поисках участвовали сотни людей. На странице [Благодарности](pages/thanks.ru.md) можно узнать, кто что нашёл. Для карты изучили обсуждения в Steam и на Reddit с 2016 года и архив Discord с июня 2018 года. В число источников входят видео и комментарии на YouTube, вики Game Detectives, схема DarkMatter и собрания twinysam и gamesbyian на GitHub. Находки также сверяли с файлами игры и копиями страниц terminal41.link и playdead.com.
+С 2016 года в поисках участвовали сотни людей. В апреле 2019 года на terminal41.link появился список благодарностей. Имена в нём записаны в виде кодов. На карте указаны имена для 115 из 118 разных записей. На странице [Благодарности](pages/thanks.ru.md) можно узнать, кто что нашёл. Для карты изучили обсуждения в Steam и на Reddit с 2016 года и архив Discord с июня 2018 года. В число источников входят видео и комментарии на YouTube, вики Game Detectives, схема DarkMatter и собрания twinysam и gamesbyian на GitHub. Находки также сверяли с файлами игры и копиями страниц terminal41.link и playdead.com.
 
 INSIDE и её графика принадлежат Playdead. Это проект поклонников игры, Playdead и iam8bit к нему отношения не имеют.
 
@@ -193,7 +211,9 @@ INSIDE и её графика принадлежат Playdead. Это проек
 
 <h3><img src=".github/readme/head-code-ru.avif" width="100%" alt="Разработчикам"></h3>
 
-В папке [Решите загадки сами](solutions/README.ru.md) лежат файлы и скрипты, с которыми решённую загадку можно пройти заново. Весь сайт можно [запустить на своём компьютере](pages/your-own-copy.ru.md). На странице [Об этой карте](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=about) находки лежат файлами. Если захотите сделать из них что-то своё, берите. А если заметите ошибку, откройте issue.
+В [разделе с решениями](solutions/) 20 папок, по одной на загадку. Нажмите на картинку в [списке решений](solutions/README.ru.md), чтобы открыть файлы и инструкции.
+
+Весь сайт можно [запустить на своём компьютере](pages/your-own-copy.ru.md). На странице [Об этой карте](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=about) находки лежат файлами. Если захотите сделать из них что-то своё, берите. А если заметите ошибку, откройте issue.
 
 Спасибо всем, кто делает программы для этой игры и оставляет код открытым: abarichello за [inside-noclip](https://github.com/abarichello/inside-noclip), PietHelzel за [inside_hacks](https://github.com/PietHelzel/inside_hacks), RedMatterGG за [InsideDevTool](https://github.com/RedMatterGG/InsideDevTool). С ними можно зайти за декорации и посмотреть, как устроена игра.
 

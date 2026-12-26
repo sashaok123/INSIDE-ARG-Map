@@ -1,0 +1,4 @@
+Window x=3 y=2972 width=1409 height=537
+Published RGB counts after the swap: 22612 25422 24791
+Rows 2048 to 4095 compressed to 512 rows
+Reading by eye, 27 April 2026: REPO/SYS/ACTIVATE_SHUTDOWN_PROT

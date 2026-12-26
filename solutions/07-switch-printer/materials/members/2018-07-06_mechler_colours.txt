@@ -1,0 +1,2 @@
+Blue   Red    Grey   Pink   Green  Yellow
+R2G2B6 R3G1B1 R3G3B3 R5G1B5 R1G4B1 R3G3B0

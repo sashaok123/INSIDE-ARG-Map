@@ -24,21 +24,38 @@ Er du ny? Siden [Hvad er det her?](https://sashaok123.github.io/INSIDE-ARG-Map/?
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow"><img src=".github/readme/wide-map-da.avif" width="100%" alt="Kortet: 12 grupper af fund som fotos på et mørkt bord, forbundet af røde snore"></a>
+<br><sub>Kortet den 25. december 2026. Tallene under billedet gælder den aktuelle version.</sub>
 </p>
 
 Kortet viser 319 fund i 12 grupper. En tyk rød tråd viser, hvordan den ene gruppe førte til den næste. Tynde tråde forbinder fundene i hver gruppe. Et gult spørgsmålstegn markerer en uløst gåde.
+
+<details>
+<summary><b>Hvad markeringerne på de 319 kort betyder</b></summary>
+
+| Markering | Kort | Betydning |
+| --- | ---: | --- |
+| Løst | 112 | En anden spiller fik samme resultat, en hjemmeside godkendte svaret, eller svaret kan ses i spillet. |
+| Har et svar | 36 | En del af svaret mangler stadig bevis. |
+| Uløst | 30 | Gåden er stadig uløst. |
+| Uafklaret | 72 | En idé eller en detalje er hverken bekræftet eller afkræftet. |
+| Afvist | 30 | Der er belæg for, at idéen var forkert. |
+| Lukket | 7 | Det er ikke længere muligt at efterprøve idéen. |
+
+De øvrige 32 kort beskriver 28 sider, to kilder og to genstande.
+
+</details>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-da.avif" width="100%" alt="Kortet viser vejen fra INSIDE til agernet med tallet 41. Svaret står til højre."></a>
 </p>
 
-Tryk på et fund. Så lyser vejen til det op, og ved siden af kortet kan du læse svaret, hvem der fandt det, og hvilke beskeder det bygger på.
+Tryk på et fund for at se, hvad der førte til det. På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-da.avif" width="100%" alt="En rød linje viser, hvordan spillerne tydede LIFE DETECTED i agernet. Sidegrenene viser deres andre forsøg."></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-da.avif" width="100%" alt="Sådan dannede 32 lange printerlinjer et agern og tallet 41. Grenene viser andre forsøg."></a>
 </p>
 
-For 82 fund viser en særskilt side alle trin og forsøg. Den røde linje fører til svaret. De grå linjer viser mislykkede forsøg, så du kan se, hvad spillerne allerede har prøvet.
+For 213 fund kan du følge jagten trin for trin. Åbn [Alle trin](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&at=game-life-acorn-step-41) for at se, hvordan spillerne læste LIFE DETECTED. [Tegnene på klistermærkerne](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&at=sticker-symbols-9-12-grid) er stadig en gåde. På siden »Alle trin og forsøg« kan du se, hvilke idéer spillerne prøvede, og hvad de fandt.
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&look=lines"><img src=".github/readme/tile-lines-da.avif" width="49%" alt="Spor i gåden. Sådan førte det ene fund til det næste"></a>
@@ -53,7 +70,7 @@ Kortet har to stilarter, Bord med beviser og Sted. Du kan læse det på engelsk,
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&look=map"><img src=".github/readme/wide-looks-da.avif" width="100%" alt="Det samme stykke af kortet i begge stilarter, Bord med beviser og Sted"></a>
 </p>
 
-Resten ligger i [Arkiv](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=more):
+På kortet kan du også finde kilderne og følge fundenes historie.
 
 - [Printerens tegnrækker og koder](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=materials), lige til at kopiere
 - [De gemte sider fra terminal41.link](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=terminal)
@@ -61,11 +78,13 @@ Resten ligger i [Arkiv](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#vie
 - [En krønike over alt, hvad der er sket](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=news)
 - [De idéer, der ikke holdt](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=refuted)
 
+Under [Værktøjer](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=tools) kan du [prøve tre gåder](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=tools&at=solve), [tjekke en printerlinje](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=tools&at=line) eller [se, om andre har prøvet din idé](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=tools&at=search).
+
 <details>
 <summary><b>Sådan finder du rundt på kortet</b></summary>
 
 - Træk i kortet for at se dig omkring, og zoom ind for at se mere. Små fund ligger i bunker. Tryk på en bunke, så åbner dens liste.
-- Den gule knap "Uløst" fremhæver de åbne gåder. "Kun gåden" skjuler idéer, kontroller, ting klippet ud af spillet og spillets hemmeligheder.
+- Den gule knap “Uløst” fremhæver 30 gåder. Under [Ikke løst endnu](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=open) finder du også 72 andre åbne spørgsmål.
 - "Afspil årene" viser, hvordan fundene kom til fra 2016 til i dag.
 - Du kan søge på navne, koder, personer og numre på klistermærker. Søgningen omfatter også beskederne.
 - Hvert fund har sit eget link. Deler du det i en chat, vises det med titel og billede.
@@ -146,7 +165,7 @@ I juni fandt spillerne ud af, hvordan LIFEDETECTED hænger sammen med agernet. A
 
 I april fandt <img src="media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** et billede fra en musikvideo med Rick Astley i støjen på gate/98. I september udgav **Oddheader** [en video om de åbne gåder](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=news), og på en uge kom der 329 nye med på Discord-serveren. Den 20. november udkom INSIDE til Android. Der er sat tape over printeren, og den udskriver intet. Den 24. november viste **Kappa** to agern, ét på printeren og ét under den. Hvorfor ender navnet på deres fælles model, Acorn43, på 43?
 
-**Læs mere:** [Rick Astley](pages/solved-puzzles.da.md#rick) · [To agern på Android](pages/still-open.da.md#acorn43)
+**Læs mere:** [Rick Astley](pages/solved-puzzles.da.md#rick) · [To agern på Android](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=acorn43-third-acorn-android-printer)
 
 </td>
 </tr>
@@ -160,12 +179,11 @@ Gemmer tegnene på klistermærkerne fra samlerudgaven på en besked? Hvert klist
 
 <p align="center">
 <a href="pages/stickers.da.md"><img src=".github/readme/tile-page-stickers-da.avif" width="49%" alt="Klistermærkerne. 42 pladser mangler et foto"></a>
-<a href="pages/still-open.da.md"><img src=".github/readme/tile-page-open-da.avif" width="49%" alt="Ikke løst endnu. 27 gåder og det næste, du kan prøve"></a>
 </p>
 
 Har du en samlerudgave? I [denne tabel](pages/stickers.da.md#missing) kan du se, hvilke numre der mangler. Du skal kun åbne forsendelseskassen for at se klistermærket.
 
-I alt er 27 gåder ikke løst. [Denne side](pages/still-open.da.md) har dem alle, hver med et næste skridt, du kan prøve.
+Under [Hvad mangler?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=tools&at=needs) finder du 102 spørgsmål. De omfatter [30 uløste gåder og 72 andre åbne spørgsmål](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=open). Vælg et spørgsmål for at se, hvor et foto, en gemt side eller en prøve i spillet kan hjælpe.
 
 <a id="send"></a>
 
@@ -185,7 +203,7 @@ Vil du have din besked eller dit billede fjernet? Brug siden [Om kortet](https:/
 
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=people"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/crew-light.avif"><img src=".github/readme/crew-dark.avif" width="100%" alt="Seksogtredive af de spillere, der har arbejdet på gåden, med navne"></picture></a>
 
-Siden 2016 har hundredvis af spillere deltaget i jagten. På siden [Tak og kilder](pages/thanks.da.md) kan du se, hvem der fandt hvad. Kortet bygger på samtaler på Steam og Reddit siden 2016 og arkivet fra INSIDE-serveren på Discord siden juni 2018. Andre kilder er videoer og kommentarer på YouTube, Game Detectives’ wiki, DarkMatters diagram og samlinger fra twinysam og gamesbyian på GitHub. Spillets filer og gemte sider fra terminal41.link og playdead.com indgår også.
+Siden 2016 har hundredvis af spillere deltaget i jagten. I april 2019 takkede terminal41.link spillerne med en liste over kodede navne. Kortet viser navne ved 115 af de 118 forskellige poster. På siden [Tak og kilder](pages/thanks.da.md) kan du se, hvem der fandt hvad. Kortet bygger på samtaler på Steam og Reddit siden 2016 og arkivet fra INSIDE-serveren på Discord siden juni 2018. Andre kilder er videoer og kommentarer på YouTube, Game Detectives’ wiki, DarkMatters diagram og samlinger fra twinysam og gamesbyian på GitHub. Spillets filer og gemte sider fra terminal41.link og playdead.com indgår også.
 
 INSIDE og spillets grafik tilhører Playdead. Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.
 
@@ -193,7 +211,9 @@ INSIDE og spillets grafik tilhører Playdead. Dette er et fanprojekt uden forbin
 
 <h3><img src=".github/readme/head-code-da.avif" width="100%" alt="Til udviklere"></h3>
 
-Med [Løs gåderne selv](solutions/README.da.md) kan du løse en gåde forfra med filer og scripts. Du kan også [køre hele hjemmesiden på din egen computer](pages/your-own-copy.da.md). På siden [Om kortet](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=about) ligger fundene som filer. Vil du bygge noget med dem, så brug dem bare. Ser du en fejl, så opret gerne et issue.
+I [mappen med løsninger](solutions/) er der 20 mapper, én til hver gåde. Vælg et billede i [oversigten](solutions/README.da.md) for at se filer og vejledninger.
+
+Du kan også [køre hele hjemmesiden på din egen computer](pages/your-own-copy.da.md). På siden [Om kortet](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=about) ligger fundene som filer. Vil du bygge noget med dem, så brug dem bare. Ser du en fejl, så opret gerne et issue.
 
 Tak til dem, der laver værktøjer til INSIDE og lægger koden på GitHub: abarichello for [inside-noclip](https://github.com/abarichello/inside-noclip), PietHelzel for [inside_hacks](https://github.com/PietHelzel/inside_hacks) og RedMatterGG for [InsideDevTool](https://github.com/RedMatterGG/InsideDevTool). Med dem kan du gå om bag kulisserne og se, hvordan spillet er bygget.
 

@@ -1,0 +1,793 @@
+[
+  {
+    "places": [
+      {
+        "find": "z375",
+        "step": ""
+      },
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "The lever code for the bunker door",
+      "da": "Koden til håndtaget ved bunkerdøren",
+      "ru": "Код рычага у двери бункера"
+    },
+    "address": "solutions/01-bunker-door-code",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Match three sounds to lever moves and check all 14 starting points",
+      "da": "Find en bevægelse for hver lyd, og afprøv alle 14 startsteder",
+      "ru": "Сопоставить три звука с движениями рычага и проверить все 14 начал"
+    },
+    "level": "easy",
+    "day": "2016-06-29",
+    "picture": "result/2_starts.png"
+  },
+  {
+    "places": [
+      {
+        "find": "z375",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Open hatch in the cornfield",
+      "da": "Den åbne lem i majsmarken",
+      "ru": "Открытый люк в кукурузном поле"
+    },
+    "address": "solutions/01-bunker-door-code/materials/0_hatch.png",
+    "home": "ours",
+    "author": "Gila",
+    "origin": "original",
+    "day": "2017-07-12",
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=963706434"
+  },
+  {
+    "places": [
+      {
+        "find": "z375",
+        "step": "https://steamcommunity.com/sharedfiles/filedetails/?id=719831162"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Lever and lamp beside the round door",
+      "da": "Håndtaget og lampen ved den runde dør",
+      "ru": "Рычаг и лампа у круглой двери"
+    },
+    "address": "solutions/01-bunker-door-code/materials/1_lever.png",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "day": "2026-12-26"
+  },
+  {
+    "places": [
+      {
+        "find": "z375",
+        "step": "https://www.youtube.com/watch?v=m-faFj_rW8Y&lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"
+      },
+      {
+        "find": "z375",
+        "step": "https://steamcommunity.com/sharedfiles/filedetails/?id=719831162"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The two sequences in U, R and L",
+      "da": "De to rækkefølger skrevet med U, R og L",
+      "ru": "Две записи движений буквами U, R и L"
+    },
+    "address": "solutions/01-bunker-door-code/materials/starts.txt",
+    "home": "ours",
+    "author": [
+      "ZZZZZZach",
+      "fqpl"
+    ],
+    "origin": "rebuilt",
+    "day": "2016-07-07",
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=719831162",
+    "sources": [
+      "https://www.youtube.com/watch?v=m-faFj_rW8Y&lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=719831162"
+    ]
+  },
+  {
+    "places": [
+      {
+        "find": "z375",
+        "step": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/#c359543951720873907"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Letters and arrows from the caption for orbs 5, 12 and 13",
+      "da": "Bogstaver og pile fra billedteksten til kugle 5, 12 og 13",
+      "ru": "Буквы и стрелки из подписи i_hate_drm о звуках у сфер 5, 12 и 13"
+    },
+    "address": "solutions/01-bunker-door-code/materials/tones.txt",
+    "home": "ours",
+    "author": "i_hate_drm",
+    "origin": "rebuilt",
+    "day": "2016-07-23",
+    "source": "https://web.archive.org/web/20180604213403/https://imgur.com/a/TnMsM#O4R1weP"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": "1163151729198628915"
+      },
+      {
+        "find": "z370",
+        "step": "1163167475148541992"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "81 trials with changes in four positions",
+      "da": "81 forsøg med ændringer på fire pladser",
+      "ru": "81 попытка с изменениями на четырёх местах"
+    },
+    "address": "solutions/01-bunker-door-code/materials/members/2023-10-15_BHKR_combos.txt",
+    "home": "ours",
+    "author": "BHKR",
+    "origin": "original",
+    "day": "2023-10-15",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1163142735973335091"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": "1163172168914440202"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The 14 starting points",
+      "da": "Alle 14 startsteder",
+      "ru": "Все 14 начал"
+    },
+    "address": "solutions/01-bunker-door-code/materials/members/2023-10-15_grky_orig_combos.txt",
+    "home": "ours",
+    "author": "grky",
+    "origin": "original",
+    "day": "2023-10-15",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1163172168914440202"
+  },
+  {
+    "places": [
+      {
+        "find": "z375",
+        "step": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/#c359543951720873907"
+      },
+      {
+        "find": "z370",
+        "step": "1163167475148541992"
+      },
+      {
+        "find": "z370",
+        "step": "1163172168914440202"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Convert the letters to moves and check the two trials",
+      "da": "Omsæt bogstaverne til bevægelser, og tjek de to forsøg",
+      "ru": "Перевести буквы в движения и проверить две попытки"
+    },
+    "address": "solutions/01-bunker-door-code/scripts/tones_to_moves.py",
+    "home": "ours",
+    "author": [
+      "i_hate_drm",
+      "BHKR",
+      "grky"
+    ],
+    "origin": "rebuilt",
+    "day": "2023-10-15",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1163167475148541992",
+    "sources": [
+      "https://web.archive.org/web/20180604213403/https://imgur.com/a/TnMsM#O4R1weP",
+      "https://discord.com/channels/460626942190813184/463106924708233216/1163142735973335091",
+      "https://discord.com/channels/460626942190813184/463106924708233216/1163167475148541992",
+      "https://discord.com/channels/460626942190813184/463106924708233216/1163172168914440202"
+    ]
+  },
+  {
+    "places": [
+      {
+        "find": "z375",
+        "step": "https://www.youtube.com/watch?v=m-faFj_rW8Y&lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The 14 moves in the first comment with the answer",
+      "da": "De 14 bevægelser i kommentaren med løsningen",
+      "ru": "14 движений из комментария с ответом"
+    },
+    "address": "solutions/01-bunker-door-code/result/1_moves.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/tones_to_moves.py"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": "https://www.youtube.com/watch?v=8JrxAhIRM3k&lc=Ugik2DlJB2LzHXgCoAEC.8FlrnzXLDzU8Fo0fkomWu5"
+      },
+      {
+        "find": "z370",
+        "step": "https://steamcommunity.com/sharedfiles/filedetails/?id=719831162"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Two starts on the same circle",
+      "da": "To startsteder på samme cirkel",
+      "ru": "Два начала на одном круге"
+    },
+    "address": "solutions/01-bunker-door-code/result/2_starts.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/tones_to_moves.py"
+  },
+  {
+    "places": [
+      {
+        "find": "z375",
+        "step": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/#c359543951720873907"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "One lever move for each letter",
+      "da": "En bevægelse for hvert bogstav",
+      "ru": "Движение рычага для каждой буквы"
+    },
+    "address": "solutions/01-bunker-door-code/result/3_tones.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/tones_to_moves.py"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": "1163167475148541992"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The match across trials 21 and 22",
+      "da": "Koden på tværs af forsøg 21 og 22",
+      "ru": "Код на стыке попыток 21 и 22"
+    },
+    "address": "solutions/01-bunker-door-code/result/4_overlap.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/tones_to_moves.py"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": "1163172168914440202"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The 14 sequences in the order used by grky",
+      "da": "De 14 rækker i den rækkefølge, grky brugte",
+      "ru": "14 вариантов в порядке grky"
+    },
+    "address": "solutions/01-bunker-door-code/result/starts.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/tones_to_moves.py"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Python text for a later search for other codes",
+      "da": "Python-tekst fra den senere søgning efter andre koder",
+      "ru": "Текст программы на Python для поиска других кодов"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-22_BigDusty_sequence.py.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-22",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1165467355292373112"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "First AutoHotkey script as text",
+      "da": "Det første AutoHotkey-script som tekst",
+      "ru": "Первый сценарий AutoHotkey в виде текста"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-22_BigDusty_first.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-22",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1165468098820853811"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for 5B.txt",
+      "da": "AutoHotkey-tekst til 5B.txt",
+      "ru": "Текст сценария AutoHotkey для 5B.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-26_BigDusty_5B.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-26",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167221182525866107"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for test.txt",
+      "da": "AutoHotkey-tekst til test.txt",
+      "ru": "Текст сценария AutoHotkey для test.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-26_BigDusty_test.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-26",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167229249007124510"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Test input for the later search",
+      "da": "Prøvedata fra den senere søgning",
+      "ru": "Пробные движения для поиска других кодов"
+    },
+    "address": "solutions/01-bunker-door-code/materials/members/2023-10-26_BigDusty_test.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-26",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167229249007124510"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Test input for the later search",
+      "da": "Prøvedata fra den senere søgning",
+      "ru": "Пробные движения для поиска других кодов"
+    },
+    "address": "solutions/01-bunker-door-code/materials/members/2023-10-28_BigDusty_test.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-28",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167893173415194756"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_1.txt",
+      "da": "AutoHotkey-tekst til section_1.txt",
+      "ru": "Текст сценария AutoHotkey для section_1.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-28_BigDusty_Inside_1.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-28",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_10.txt",
+      "da": "AutoHotkey-tekst til section_10.txt",
+      "ru": "Текст сценария AutoHotkey для section_10.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-28_BigDusty_Inside_10.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-28",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399",
+    "sources": [
+      "https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399",
+      "https://discord.com/channels/460626942190813184/463106924708233216/1171274278063329393"
+    ]
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_2.txt",
+      "da": "AutoHotkey-tekst til section_2.txt",
+      "ru": "Текст сценария AutoHotkey для section_2.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-28_BigDusty_Inside_2.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-28",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_3.txt",
+      "da": "AutoHotkey-tekst til section_3.txt",
+      "ru": "Текст сценария AutoHotkey для section_3.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-28_BigDusty_Inside_3.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-28",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_4.txt",
+      "da": "AutoHotkey-tekst til section_4.txt",
+      "ru": "Текст сценария AutoHotkey для section_4.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-28_BigDusty_Inside_4.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-28",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_5.txt",
+      "da": "AutoHotkey-tekst til section_5.txt",
+      "ru": "Текст сценария AutoHotkey для section_5.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-28_BigDusty_Inside_5.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-28",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_6.txt",
+      "da": "AutoHotkey-tekst til section_6.txt",
+      "ru": "Текст сценария AutoHotkey для section_6.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-28_BigDusty_Inside_6.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-28",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_7.txt",
+      "da": "AutoHotkey-tekst til section_7.txt",
+      "ru": "Текст сценария AutoHotkey для section_7.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-28_BigDusty_Inside_7.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-28",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_8.txt",
+      "da": "AutoHotkey-tekst til section_8.txt",
+      "ru": "Текст сценария AutoHotkey для section_8.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-28_BigDusty_Inside_8.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-28",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_9.txt",
+      "da": "AutoHotkey-tekst til section_9.txt",
+      "ru": "Текст сценария AutoHotkey для section_9.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-28_BigDusty_Inside_9.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-10-28",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_11.txt",
+      "da": "AutoHotkey-tekst til section_11.txt",
+      "ru": "Текст сценария AutoHotkey для section_11.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-11-07_BigDusty_Inside_11.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-11-07",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1171274278063329393"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_12.txt",
+      "da": "AutoHotkey-tekst til section_12.txt",
+      "ru": "Текст сценария AutoHotkey для section_12.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-11-07_BigDusty_Inside_12.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-11-07",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1171274278063329393"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_13.txt",
+      "da": "AutoHotkey-tekst til section_13.txt",
+      "ru": "Текст сценария AutoHotkey для section_13.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-11-07_BigDusty_Inside_13.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-11-07",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1171274278063329393"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_17.txt",
+      "da": "AutoHotkey-tekst til section_17.txt",
+      "ru": "Текст сценария AutoHotkey для section_17.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-11-07_BigDusty_Inside_17.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-11-07",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1171274278063329393"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "AutoHotkey text for section_18.txt",
+      "da": "AutoHotkey-tekst til section_18.txt",
+      "ru": "Текст сценария AutoHotkey для section_18.txt"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-11-07_BigDusty_Inside_18.ahk.txt",
+    "home": "ours",
+    "author": "BigDusty",
+    "origin": "original",
+    "day": "2023-11-07",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1171274278063329393"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Wolfram code from a screenshot, with the local folder removed",
+      "da": "Wolfram-kode fra et skærmbillede uden den lokale mappesti",
+      "ru": "Код Wolfram со снимка без пути на компьютере участника"
+    },
+    "address": "solutions/01-bunker-door-code/tools/members/2023-10-29_DarkMatter_missing.txt",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "rebuilt",
+    "day": "2023-10-29",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1168241468075421767"
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "AutoHotkey",
+      "da": "AutoHotkey",
+      "ru": "AutoHotkey"
+    },
+    "address": "https://www.autohotkey.com/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "BigDusty used it in the later search for other codes",
+      "da": "BigDusty brugte det til at lede efter andre koder",
+      "ru": "Для поиска других кодов (BigDusty)"
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "z370",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Mathematica",
+      "da": "Mathematica",
+      "ru": "Mathematica"
+    },
+    "address": "https://www.wolfram.com/mathematica/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "DarkMatter compared the trial lists in Wolfram Language",
+      "da": "DarkMatter sammenlignede listerne i Wolfram Language",
+      "ru": "Сравнение списков на Wolfram Language (DarkMatter)"
+    }
+  }
+]

@@ -1,0 +1,15 @@
+import sys
+import cv2 as cv
+import numpy as np
+
+out = open("out", "wb")
+
+img = cv.imread('transmission.png', 1)
+
+
+a = np.array(img)
+for j in range(0, len(a)):
+    sys.stdout.write('\rProgress {0}%'.format(  int(  (j+1)*100/len(a) )  )  )
+    for i in range(0, len(a[0])):
+        out.write( bytes( a[j][i] ) )
+out.close()

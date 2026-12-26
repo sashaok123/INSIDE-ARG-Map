@@ -1,0 +1,5 @@
+Mask 6656 x 6656
+Columns 1739 to 2309 (zero based)
+6656 x 571 = 3800576 matching pixels
+44100 Hz / 256 samples per column
+1703936 samples, 38.638 seconds

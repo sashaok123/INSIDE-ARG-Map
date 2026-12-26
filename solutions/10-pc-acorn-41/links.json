@@ -1,740 +1,740 @@
 [
- {
-  "places": [
-   {
-    "find": "pc_strings",
-    "step": ""
-   },
-   {
-    "find": "acorn_41",
-    "step": ""
-   },
-   {
-    "find": "life_step_41",
-    "step": ""
-   },
-   {
-    "find": "lifedetected",
-    "step": ""
-   }
-  ],
-  "kind": "folder",
-  "title": {
-   "en": "Everything to try it yourself: the acorn of the PC printer",
-   "da": "Alt til at prøve det selv: agernet fra printeren på pc",
-   "ru": "Всё, чтобы повторить самому: жёлудь с принтера на ПК"
+  {
+    "places": [
+      {
+        "find": "pc_strings",
+        "step": ""
+      },
+      {
+        "find": "acorn_41",
+        "step": ""
+      },
+      {
+        "find": "life_step_41",
+        "step": ""
+      },
+      {
+        "find": "lifedetected",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "Everything to try it yourself: the acorn of the PC printer",
+      "da": "Alt til at prøve det selv: agernet fra printeren på pc",
+      "ru": "Всё, чтобы повторить самому: жёлудь с принтера на ПК"
+    },
+    "address": "solutions/10-pc-acorn-41",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "day": "2021-06-10",
+    "level": "medium",
+    "about": {
+      "en": "Put the lines of the printer in order until they draw an acorn, then lay a step of the Game of Life over it",
+      "da": "Sæt printerens tegnrækker i rækkefølge, til de tegner et agern, og læg så et trin af Game of Life ovenpå",
+      "ru": "Расставить строки принтера так, чтобы вышел жёлудь, и наложить на него шаг игры «Жизнь»"
+    }
   },
-  "address": "solutions/10-pc-acorn-41",
-  "home": "ours",
-  "author": "",
-  "origin": "ours",
-  "day": "2021-06-10",
-  "level": "medium",
-  "about": {
-   "en": "Put the lines of the printer in order until they draw an acorn, then lay a step of the Game of Life over it",
-   "da": "Sæt printerens tegnrækker i rækkefølge, til de tegner et agern, og læg så et trin af Game of Life ovenpå",
-   "ru": "Расставить строки принтера так, чтобы вышел жёлудь, и наложить на него шаг игры «Жизнь»"
+  {
+    "places": [
+      {
+        "find": "pc_strings",
+        "step": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=20#c135509412990975656"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "All 41 lines of the printer, sorted by alphabet",
+      "da": "Alle printerens 41 tegnrækker i alfabetisk orden",
+      "ru": "Все 41 строка принтера по алфавиту"
+    },
+    "address": "solutions/10-pc-acorn-41/materials/printer_lines.txt",
+    "home": "ours",
+    "author": [
+      "AsinoEsel",
+      "i_hate_drm"
+    ],
+    "origin": "rebuilt",
+    "day": "2017-02-18",
+    "source": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=20#c135509412990975656"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": "465922901372043297"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "GIMP file: each long line is a layer of its own",
+      "da": "GIMP-fil: Hver lang tegnrække har sit eget lag",
+      "ru": "Файл GIMP: каждая длинная строка на своём слое"
+    },
+    "address": "solutions/10-pc-acorn-41/materials/members/2018-07-08_deleted-account_pc_long2.xcf",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2018-07-08",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/465540289524924417"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": "465922901372043297"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Photoshop file: the 32 rows and the 32 columns as layers",
+      "da": "Photoshop-fil: de 32 rækker og de 32 kolonner som lag",
+      "ru": "Файл Photoshop: 32 ряда и 32 столбца отдельными слоями"
+    },
+    "address": "solutions/10-pc-acorn-41/materials/members/2018-07-08_mechler_pc-code-image.psd",
+    "home": "ours",
+    "author": "mechler",
+    "origin": "original",
+    "day": "2018-07-08",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/465540845161152523"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": "465922901372043297"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "GIMP file with the first order that shows an object",
+      "da": "GIMP-fil med den første rækkefølge, der viser en genstand",
+      "ru": "Файл GIMP с первым порядком, в котором виден предмет"
+    },
+    "address": "solutions/10-pc-acorn-41/materials/members/2018-07-09_Neuralzen_pc_long2_interlaced_object.xcf",
+    "home": "ours",
+    "author": "Neuralzen",
+    "origin": "original",
+    "day": "2018-07-09",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/465923098210992144"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": "465941425566253076"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "GIMP file with the acorn, the order at the bottom still in doubt",
+      "da": "GIMP-fil med agernet, rækkefølgen nederst er endnu usikker",
+      "ru": "Файл GIMP с жёлудем, порядок внизу ещё под вопросом"
+    },
+    "address": "solutions/10-pc-acorn-41/materials/members/2018-07-09_LukeFZ_acorn_pccodes.xcf",
+    "home": "ours",
+    "author": "LukeFZ",
+    "origin": "original",
+    "day": "2018-07-09",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/465966912111902721"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": "465941425566253076"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The 32 lines in the order of the acorn, as text",
+      "da": "De 32 tegnrækker i agernets rækkefølge som tekst",
+      "ru": "32 строки в порядке жёлудя, текстом"
+    },
+    "address": "solutions/10-pc-acorn-41/materials/members/2018-07-09_redclover_inside-pc-long-ascii.txt",
+    "home": "ours",
+    "author": "redclover",
+    "origin": "original",
+    "day": "2018-07-09",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/465979293420224532"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Excel table for rearranging and counting the lines",
+      "da": "Excel-ark til at flytte rundt på tegnrækkerne og tælle",
+      "ru": "Таблица Excel, в которой строки переставляли и считали"
+    },
+    "address": "solutions/10-pc-acorn-41/materials/members/2018-07-09_mechler_pc_codes.xlsx",
+    "home": "ours",
+    "author": "mechler",
+    "origin": "original",
+    "day": "2018-07-09",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/466029826877292553"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": "465941425566253076"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "GIMP file with all long lines in the right order",
+      "da": "GIMP-fil med alle lange tegnrækker i den rigtige rækkefølge",
+      "ru": "Файл GIMP со всеми длинными строками в верном порядке"
+    },
+    "address": "solutions/10-pc-acorn-41/materials/members/2018-07-11_LukeFZ_acorn.xcf",
+    "home": "ours",
+    "author": "LukeFZ",
+    "origin": "original",
+    "day": "2018-07-11",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/466732723097042955"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "GIMP file with the acorn, each line a layer",
+      "da": "GIMP-fil med agernet, hver tegnrække på sit eget lag",
+      "ru": "Файл GIMP с жёлудем, каждая строка на своём слое"
+    },
+    "address": "solutions/10-pc-acorn-41/materials/members/2018-07-11_deleted-account_pc_long2_interlaced_object.xcf",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2018-07-11",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/466732741392597003"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": "465922901372043297"
+      },
+      {
+        "find": "acorn_41",
+        "step": "465941425566253076"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Sorts the lines and draws the acorn",
+      "da": "Sorterer tegnrækkerne og tegner agernet",
+      "ru": "Расставляет строки и рисует жёлудь"
+    },
+    "address": "solutions/10-pc-acorn-41/scripts/sort_acorn.py",
+    "home": "ours",
+    "author": [
+      "Neuralzen",
+      "Pitch Bright",
+      "LukeFZ",
+      "redclover"
+    ],
+    "origin": "rebuilt",
+    "day": "2018-07-09",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/465923574717480961"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_41",
+        "step": "852615473689657384"
+      },
+      {
+        "find": "lifedetected",
+        "step": "852615473689657384"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Runs Acorn for 41 steps and lays it over the acorn",
+      "da": "Kører Acorn i 41 trin og lægger resultatet over agernet",
+      "ru": "Делает 41 шаг фигуры Acorn и накладывает её на жёлудь"
+    },
+    "address": "solutions/10-pc-acorn-41/scripts/life_41.py",
+    "home": "ours",
+    "author": [
+      "4987372",
+      "Pitch Bright"
+    ],
+    "origin": "rebuilt",
+    "day": "2021-06-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/858014250923589652"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": "465922901372043297"
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Page for moving the lines by hand, opens in any browser",
+      "da": "Side til at flytte tegnrækkerne i hånden, åbner i enhver browser",
+      "ru": "Страница, где строки можно двигать руками, открывается в любом браузере"
+    },
+    "address": "solutions/10-pc-acorn-41/tools/move_lines.html",
+    "home": "ours",
+    "author": "",
+    "origin": "ours"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The 32 long lines in alphabetical order",
+      "da": "De 32 lange tegnrækker i alfabetisk orden",
+      "ru": "32 длинные строки по алфавиту"
+    },
+    "address": "solutions/10-pc-acorn-41/result/1_alphabet.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sort_acorn.py"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Draft of the script, 18 lines at the right place",
+      "da": "Scriptets kladde, 18 tegnrækker på den rigtige plads",
+      "ru": "Черновик скрипта, на своих местах 18 строк"
+    },
+    "address": "solutions/10-pc-acorn-41/result/2_draft.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sort_acorn.py"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": "465941425566253076"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The acorn with the number 41",
+      "da": "Agernet med tallet 41",
+      "ru": "Жёлудь с числом 41"
+    },
+    "address": "solutions/10-pc-acorn-41/result/3_acorn.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sort_acorn.py"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_41",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Step 41 of Acorn at its place on the field",
+      "da": "Trin 41 af Acorn på sin plads i feltet",
+      "ru": "41-й шаг фигуры Acorn на своём месте"
+    },
+    "address": "solutions/10-pc-acorn-41/result/4_step_41.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/life_41.py"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_41",
+        "step": "852615473689657384"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Step 41 over the acorn, green where a cell lies on a dot",
+      "da": "Trin 41 over agernet, grønt hvor en celle ligger på en prik",
+      "ru": "41-й шаг поверх жёлудя, зелёные клетки легли на точки"
+    },
+    "address": "solutions/10-pc-acorn-41/result/5_both.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/life_41.py"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_41",
+        "step": "857981966926217277"
+      },
+      {
+        "find": "lifedetected",
+        "step": "852615473689657384"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The words LIFE DETECTED",
+      "da": "Ordene LIFE DETECTED",
+      "ru": "Слова LIFE DETECTED"
+    },
+    "address": "solutions/10-pc-acorn-41/result/6_words.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/life_41.py"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": "465922901372043297"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The first picture, upside down",
+      "da": "Det første billede, på hovedet",
+      "ru": "Первая картинка, вверх ногами"
+    },
+    "address": "solutions/10-pc-acorn-41/result/members/2018-07-09_Neuralzen_pc_codes_object.jpg",
+    "home": "ours",
+    "author": "Neuralzen",
+    "origin": "original",
+    "day": "2018-07-09",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/465922901372043297"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": "465941425566253076"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The whole picture, upright",
+      "da": "Hele billedet, den rigtige vej op",
+      "ru": "Вся картинка в правильном положении"
+    },
+    "address": "solutions/10-pc-acorn-41/result/members/2018-07-09_LukeFZ_unknown.png",
+    "home": "ours",
+    "author": "LukeFZ",
+    "origin": "original",
+    "day": "2018-07-09",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/465941425566253076"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The picture turned by 90 degrees",
+      "da": "Billedet drejet 90 grader",
+      "ru": "Картинка, повёрнутая на 90 градусов"
+    },
+    "address": "solutions/10-pc-acorn-41/result/members/2018-07-09_ftsh_D4.jpg",
+    "home": "ours",
+    "author": "ftsh",
+    "origin": "original",
+    "day": "2018-07-09",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/466015714495430657"
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Only the 103 dots",
+      "da": "Kun de 103 prikker",
+      "ru": "Только 103 точки"
+    },
+    "address": "solutions/10-pc-acorn-41/result/members/2018-07-09_ftsh_D7.jpg",
+    "home": "ours",
+    "author": "ftsh",
+    "origin": "original",
+    "day": "2018-07-09",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/466030214279856142"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_41",
+        "step": "852614217034104892"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Step 41 of Acorn",
+      "da": "Trin 41 af Acorn",
+      "ru": "41-й шаг фигуры Acorn"
+    },
+    "address": "solutions/10-pc-acorn-41/result/members/2021-06-10_4987372_unknown.png",
+    "home": "ours",
+    "author": "4987372",
+    "origin": "original",
+    "day": "2021-06-10",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/852614848104628284"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_41",
+        "step": "852615473689657384"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Step 41 over the acorn",
+      "da": "Trin 41 over agernet",
+      "ru": "41-й шаг поверх жёлудя"
+    },
+    "address": "solutions/10-pc-acorn-41/result/members/2021-06-10_4987372_41.png",
+    "home": "ours",
+    "author": "4987372",
+    "origin": "original",
+    "day": "2021-06-10",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/852615473689657384"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_41",
+        "step": "857981966926217277"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The words, put together from two pictures",
+      "da": "Ordene, sat sammen af to billeder",
+      "ru": "Слова, собранные из двух картинок"
+    },
+    "address": "solutions/10-pc-acorn-41/result/members/2021-06-25_Pitch-Bright_Screen_Shot.png",
+    "home": "ours",
+    "author": "Pitch Bright",
+    "origin": "original",
+    "day": "2021-06-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/857981984713605150"
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_41",
+        "step": "852614217034104892"
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Game of Life in the browser",
+      "da": "Game of Life i browseren",
+      "ru": "Игра «Жизнь» в браузере"
+    },
+    "address": "https://playgameoflife.com/lexicon/acorn",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Opens with the pattern Acorn. 4987372 posted this link in 2021",
+      "da": "Åbner med mønsteret Acorn. 4987372 delte linket i 2021",
+      "ru": "Сразу открывается с фигурой Acorn. Ссылка от 4987372, 2021 год"
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "life_step_41",
+        "step": "852614217034104892"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Acorn in the wiki of the Game of Life",
+      "da": "Acorn i wikien om Game of Life",
+      "ru": "Acorn в вики об игре «Жизнь»"
+    },
+    "address": "https://conwaylife.com/wiki/Acorn",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "4987372 linked this pattern. Not tested here (HTTP 403).",
+      "da": "4987372 delte mønsteret. Ikke testet her (HTTP 403).",
+      "ru": "Ссылку на фигуру дал 4987372. Здесь проверить не удалось (HTTP 403)."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": "465922901372043297"
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "GIMP",
+      "da": "GIMP",
+      "ru": "GIMP"
+    },
+    "address": "https://www.gimp.org/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Free picture editor, opens the xcf files",
+      "da": "Gratis billedprogram, åbner xcf-filerne",
+      "ru": "Бесплатный графический редактор, открывает файлы xcf"
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "pc_strings",
+        "step": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=20#c135509412990975656"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "INSIDE - PRINTER SECRET",
+      "da": "INSIDE - PRINTER SECRET",
+      "ru": "INSIDE - PRINTER SECRET"
+    },
+    "address": "https://docs.google.com/document/d/1vlpah0LdCRpJe-OfhnkaiBIcmepGXust5BMbaFJGGt8/edit",
+    "home": "own",
+    "author": [
+      "AsinoEsel"
+    ],
+    "origin": "original",
+    "note": {
+      "en": "The shared document of the players with all printer lines",
+      "da": "Spillernes fælles dokument med alle tegnrækker fra printeren",
+      "ru": "Общий документ игроков со всеми строками принтера"
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "pc_strings",
+        "step": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=19#c135509314046393987"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Film with 126 printed lines",
+      "da": "Film med 126 udskrevne tegnrækker",
+      "ru": "Видео со 126 напечатанными строками"
+    },
+    "address": "https://www.youtube.com/watch?v=B_u_0o-c3vo",
+    "home": "own",
+    "author": "AsinoEsel",
+    "origin": "original",
+    "note": {
+      "en": "Recorded in the game in February 2017",
+      "da": "Optaget i spillet i februar 2017",
+      "ru": "Записано в игре в феврале 2017 года"
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The dots of the acorn as zeros and ones",
+      "da": "Agernets prikker som nuller og ettaller",
+      "ru": "Точки жёлудя нулями и единицами"
+    },
+    "address": "https://pastebin.com/DAfU67wV",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Posted without a name in July 2018. thingy shared the link in the chat in 2019",
+      "da": "Lagt op uden navn i juli 2018. thingy delte linket i chatten i 2019",
+      "ru": "Выложено без имени в июле 2018 года. В чате ссылка появилась в 2019 году (thingy)"
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "inside_arg.ipynb",
+      "da": "inside_arg.ipynb",
+      "ru": "inside_arg.ipynb"
+    },
+    "address": "https://github.com/shirazkn/puzzles/blob/20a180e/inside-arg/inside_arg.ipynb",
+    "home": "own",
+    "author": "shirazkn",
+    "origin": "original",
+    "note": {
+      "en": "Notebook with the lines of the PC and the Xbox as data",
+      "da": "Notebook med tegnrækkerne fra pc og Xbox som data",
+      "ru": "Блокнот Python, в котором строки ПК и Xbox лежат как данные"
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "acorn_41",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Page for shifting the PC lines",
+      "da": "Side til at forskyde tegnrækkerne fra pc",
+      "ru": "Страница, где строки ПК сдвигают вбок"
+    },
+    "address": "https://output.jsbin.com/xaweyereqo/",
+    "home": "own",
+    "author": "thingy",
+    "origin": "original",
+    "note": {
+      "en": "A trial from June 2020. Not tested here (HTTP 403).",
+      "da": "Et forsøg fra juni 2020. Ikke testet her (HTTP 403).",
+      "ru": "Попытка от июня 2020 года. Здесь проверить не удалось (HTTP 403)."
+    }
   }
- },
- {
-  "places": [
-   {
-    "find": "pc_strings",
-    "step": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=20#c135509412990975656"
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "All 41 lines of the printer, sorted by alphabet",
-   "da": "Alle printerens 41 tegnrækker i alfabetisk orden",
-   "ru": "Все 41 строка принтера по алфавиту"
-  },
-  "address": "solutions/10-pc-acorn-41/materials/printer_lines.txt",
-  "home": "ours",
-  "author": [
-   "AsinoEsel",
-   "i_hate_drm"
-  ],
-  "origin": "rebuilt",
-  "day": "2017-02-18",
-  "source": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=20#c135509412990975656"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": "465922901372043297"
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "GIMP file: each long line is a layer of its own",
-   "da": "GIMP-fil: Hver lang tegnrække har sit eget lag",
-   "ru": "Файл GIMP: каждая длинная строка на своём слое"
-  },
-  "address": "solutions/10-pc-acorn-41/materials/members/2018-07-08_deleted-account_pc_long2.xcf",
-  "home": "ours",
-  "author": "deleted",
-  "origin": "original",
-  "day": "2018-07-08",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/465540289524924417"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": "465922901372043297"
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "Photoshop file: the 32 rows and the 32 columns as layers",
-   "da": "Photoshop-fil: de 32 rækker og de 32 kolonner som lag",
-   "ru": "Файл Photoshop: 32 ряда и 32 столбца отдельными слоями"
-  },
-  "address": "solutions/10-pc-acorn-41/materials/members/2018-07-08_mechler_pc-code-image.psd",
-  "home": "ours",
-  "author": "mechler",
-  "origin": "original",
-  "day": "2018-07-08",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/465540845161152523"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": "465922901372043297"
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "GIMP file with the first order that shows an object",
-   "da": "GIMP-fil med den første rækkefølge, der viser en genstand",
-   "ru": "Файл GIMP с первым порядком, в котором виден предмет"
-  },
-  "address": "solutions/10-pc-acorn-41/materials/members/2018-07-09_Neuralzen_pc_long2_interlaced_object.xcf",
-  "home": "ours",
-  "author": "Neuralzen",
-  "origin": "original",
-  "day": "2018-07-09",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/465923098210992144"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": "465941425566253076"
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "GIMP file with the acorn, the order at the bottom still in doubt",
-   "da": "GIMP-fil med agernet, rækkefølgen nederst er endnu usikker",
-   "ru": "Файл GIMP с жёлудем, порядок внизу ещё под вопросом"
-  },
-  "address": "solutions/10-pc-acorn-41/materials/members/2018-07-09_LukeFZ_acorn_pccodes.xcf",
-  "home": "ours",
-  "author": "LukeFZ",
-  "origin": "original",
-  "day": "2018-07-09",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/465966912111902721"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": "465941425566253076"
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "The 32 lines in the order of the acorn, as text",
-   "da": "De 32 tegnrækker i agernets rækkefølge som tekst",
-   "ru": "32 строки в порядке жёлудя, текстом"
-  },
-  "address": "solutions/10-pc-acorn-41/materials/members/2018-07-09_redclover_inside-pc-long-ascii.txt",
-  "home": "ours",
-  "author": "redclover",
-  "origin": "original",
-  "day": "2018-07-09",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/465979293420224532"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": ""
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "Excel table for rearranging and counting the lines",
-   "da": "Excel-ark til at flytte rundt på tegnrækkerne og tælle",
-   "ru": "Таблица Excel, в которой строки переставляли и считали"
-  },
-  "address": "solutions/10-pc-acorn-41/materials/members/2018-07-09_mechler_pc_codes.xlsx",
-  "home": "ours",
-  "author": "mechler",
-  "origin": "original",
-  "day": "2018-07-09",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/466029826877292553"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": "465941425566253076"
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "GIMP file with all long lines in the right order",
-   "da": "GIMP-fil med alle lange tegnrækker i den rigtige rækkefølge",
-   "ru": "Файл GIMP со всеми длинными строками в верном порядке"
-  },
-  "address": "solutions/10-pc-acorn-41/materials/members/2018-07-11_LukeFZ_acorn.xcf",
-  "home": "ours",
-  "author": "LukeFZ",
-  "origin": "original",
-  "day": "2018-07-11",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/466732723097042955"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": ""
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "GIMP file with the acorn, each line a layer",
-   "da": "GIMP-fil med agernet, hver tegnrække på sit eget lag",
-   "ru": "Файл GIMP с жёлудем, каждая строка на своём слое"
-  },
-  "address": "solutions/10-pc-acorn-41/materials/members/2018-07-11_deleted-account_pc_long2_interlaced_object.xcf",
-  "home": "ours",
-  "author": "deleted",
-  "origin": "original",
-  "day": "2018-07-11",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/466732741392597003"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": "465922901372043297"
-   },
-   {
-    "find": "acorn_41",
-    "step": "465941425566253076"
-   }
-  ],
-  "kind": "script",
-  "title": {
-   "en": "Sorts the lines and draws the acorn",
-   "da": "Sorterer tegnrækkerne og tegner agernet",
-   "ru": "Расставляет строки и рисует жёлудь"
-  },
-  "address": "solutions/10-pc-acorn-41/scripts/sort_acorn.py",
-  "home": "ours",
-  "author": [
-   "Neuralzen",
-   "Pitch Bright",
-   "LukeFZ",
-   "redclover"
-  ],
-  "origin": "rebuilt",
-  "day": "2018-07-09",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/465923574717480961"
- },
- {
-  "places": [
-   {
-    "find": "life_step_41",
-    "step": "852615473689657384"
-   },
-   {
-    "find": "lifedetected",
-    "step": "852615473689657384"
-   }
-  ],
-  "kind": "script",
-  "title": {
-   "en": "Runs Acorn for 41 steps and lays it over the acorn",
-   "da": "Kører Acorn i 41 trin og lægger resultatet over agernet",
-   "ru": "Делает 41 шаг фигуры Acorn и накладывает её на жёлудь"
-  },
-  "address": "solutions/10-pc-acorn-41/scripts/life_41.py",
-  "home": "ours",
-  "author": [
-   "4987372",
-   "Pitch Bright"
-  ],
-  "origin": "rebuilt",
-  "day": "2021-06-25",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/858014250923589652"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": "465922901372043297"
-   }
-  ],
-  "kind": "tool",
-  "title": {
-   "en": "Page for moving the lines by hand, opens in any browser",
-   "da": "Side til at flytte tegnrækkerne i hånden, åbner i enhver browser",
-   "ru": "Страница, где строки можно двигать руками, открывается в любом браузере"
-  },
-  "address": "solutions/10-pc-acorn-41/tools/move_lines.html",
-  "home": "ours",
-  "author": "",
-  "origin": "ours"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": ""
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "The 32 long lines in alphabetical order",
-   "da": "De 32 lange tegnrækker i alfabetisk orden",
-   "ru": "32 длинные строки по алфавиту"
-  },
-  "address": "solutions/10-pc-acorn-41/result/1_alphabet.png",
-  "home": "ours",
-  "author": "",
-  "origin": "made",
-  "by": "scripts/sort_acorn.py"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": ""
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "Draft of the script, 18 lines at the right place",
-   "da": "Scriptets kladde, 18 tegnrækker på den rigtige plads",
-   "ru": "Черновик скрипта, на своих местах 18 строк"
-  },
-  "address": "solutions/10-pc-acorn-41/result/2_draft.png",
-  "home": "ours",
-  "author": "",
-  "origin": "made",
-  "by": "scripts/sort_acorn.py"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": "465941425566253076"
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "The acorn with the number 41",
-   "da": "Agernet med tallet 41",
-   "ru": "Жёлудь с числом 41"
-  },
-  "address": "solutions/10-pc-acorn-41/result/3_acorn.png",
-  "home": "ours",
-  "author": "",
-  "origin": "made",
-  "by": "scripts/sort_acorn.py"
- },
- {
-  "places": [
-   {
-    "find": "life_step_41",
-    "step": ""
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "Step 41 of Acorn at its place on the field",
-   "da": "Trin 41 af Acorn på sin plads i feltet",
-   "ru": "41-й шаг фигуры Acorn на своём месте"
-  },
-  "address": "solutions/10-pc-acorn-41/result/4_step_41.png",
-  "home": "ours",
-  "author": "",
-  "origin": "made",
-  "by": "scripts/life_41.py"
- },
- {
-  "places": [
-   {
-    "find": "life_step_41",
-    "step": "852615473689657384"
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "Step 41 over the acorn, green where a cell lies on a dot",
-   "da": "Trin 41 over agernet, grønt hvor en celle ligger på en prik",
-   "ru": "41-й шаг поверх жёлудя, зелёные клетки легли на точки"
-  },
-  "address": "solutions/10-pc-acorn-41/result/5_both.png",
-  "home": "ours",
-  "author": "",
-  "origin": "made",
-  "by": "scripts/life_41.py"
- },
- {
-  "places": [
-   {
-    "find": "life_step_41",
-    "step": "857981966926217277"
-   },
-   {
-    "find": "lifedetected",
-    "step": "852615473689657384"
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "The words LIFE DETECTED",
-   "da": "Ordene LIFE DETECTED",
-   "ru": "Слова LIFE DETECTED"
-  },
-  "address": "solutions/10-pc-acorn-41/result/6_words.png",
-  "home": "ours",
-  "author": "",
-  "origin": "made",
-  "by": "scripts/life_41.py"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": "465922901372043297"
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "The first picture, upside down",
-   "da": "Det første billede, på hovedet",
-   "ru": "Первая картинка, вверх ногами"
-  },
-  "address": "solutions/10-pc-acorn-41/result/members/2018-07-09_Neuralzen_pc_codes_object.jpg",
-  "home": "ours",
-  "author": "Neuralzen",
-  "origin": "original",
-  "day": "2018-07-09",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/465922901372043297"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": "465941425566253076"
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "The whole picture, upright",
-   "da": "Hele billedet, den rigtige vej op",
-   "ru": "Вся картинка в правильном положении"
-  },
-  "address": "solutions/10-pc-acorn-41/result/members/2018-07-09_LukeFZ_unknown.png",
-  "home": "ours",
-  "author": "LukeFZ",
-  "origin": "original",
-  "day": "2018-07-09",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/465941425566253076"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": ""
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "The picture turned by 90 degrees",
-   "da": "Billedet drejet 90 grader",
-   "ru": "Картинка, повёрнутая на 90 градусов"
-  },
-  "address": "solutions/10-pc-acorn-41/result/members/2018-07-09_ftsh_D4.jpg",
-  "home": "ours",
-  "author": "ftsh",
-  "origin": "original",
-  "day": "2018-07-09",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/466015714495430657"
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": ""
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "Only the 103 dots",
-   "da": "Kun de 103 prikker",
-   "ru": "Только 103 точки"
-  },
-  "address": "solutions/10-pc-acorn-41/result/members/2018-07-09_ftsh_D7.jpg",
-  "home": "ours",
-  "author": "ftsh",
-  "origin": "original",
-  "day": "2018-07-09",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/466030214279856142"
- },
- {
-  "places": [
-   {
-    "find": "life_step_41",
-    "step": "852614217034104892"
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "Step 41 of Acorn",
-   "da": "Trin 41 af Acorn",
-   "ru": "41-й шаг фигуры Acorn"
-  },
-  "address": "solutions/10-pc-acorn-41/result/members/2021-06-10_4987372_unknown.png",
-  "home": "ours",
-  "author": "4987372",
-  "origin": "original",
-  "day": "2021-06-10",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/852614848104628284"
- },
- {
-  "places": [
-   {
-    "find": "life_step_41",
-    "step": "852615473689657384"
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "Step 41 over the acorn",
-   "da": "Trin 41 over agernet",
-   "ru": "41-й шаг поверх жёлудя"
-  },
-  "address": "solutions/10-pc-acorn-41/result/members/2021-06-10_4987372_41.png",
-  "home": "ours",
-  "author": "4987372",
-  "origin": "original",
-  "day": "2021-06-10",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/852615473689657384"
- },
- {
-  "places": [
-   {
-    "find": "life_step_41",
-    "step": "857981966926217277"
-   }
-  ],
-  "kind": "result",
-  "title": {
-   "en": "The words, put together from two pictures",
-   "da": "Ordene, sat sammen af to billeder",
-   "ru": "Слова, собранные из двух картинок"
-  },
-  "address": "solutions/10-pc-acorn-41/result/members/2021-06-25_Pitch-Bright_Screen_Shot.png",
-  "home": "ours",
-  "author": "Pitch Bright",
-  "origin": "original",
-  "day": "2021-06-25",
-  "source": "https://discord.com/channels/460626942190813184/461275582970462209/857981984713605150"
- },
- {
-  "places": [
-   {
-    "find": "life_step_41",
-    "step": "852614217034104892"
-   }
-  ],
-  "kind": "tool",
-  "title": {
-   "en": "Game of Life in the browser",
-   "da": "Game of Life i browseren",
-   "ru": "Игра «Жизнь» в браузере"
-  },
-  "address": "https://playgameoflife.com/lexicon/acorn",
-  "home": "own",
-  "author": "",
-  "origin": "original",
-  "note": {
-   "en": "Opens with the pattern Acorn. 4987372 posted this link in 2021",
-   "da": "Åbner med mønsteret Acorn. 4987372 delte linket i 2021",
-   "ru": "Сразу открывается с фигурой Acorn. Ссылка от 4987372, 2021 год"
-  }
- },
- {
-  "places": [
-   {
-    "find": "life_step_41",
-    "step": "852614217034104892"
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "Acorn in the wiki of the Game of Life",
-   "da": "Acorn i wikien om Game of Life",
-   "ru": "Acorn в вики об игре «Жизнь»"
-  },
-  "address": "https://conwaylife.com/wiki/Acorn",
-  "home": "own",
-  "author": "",
-  "origin": "original",
-  "note": {
-   "en": "Page about the pattern, linked by 4987372. The page checks the browser first",
-   "da": "Side om mønsteret, delt af 4987372. Siden tjekker først browseren",
-   "ru": "Страница о фигуре, ссылка от 4987372. Сначала сайт проверяет браузер"
-  }
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": "465922901372043297"
-   }
-  ],
-  "kind": "tool",
-  "title": {
-   "en": "GIMP",
-   "da": "GIMP",
-   "ru": "GIMP"
-  },
-  "address": "https://www.gimp.org/",
-  "home": "own",
-  "author": "",
-  "origin": "original",
-  "note": {
-   "en": "Free picture editor, opens the xcf files",
-   "da": "Gratis billedprogram, åbner xcf-filerne",
-   "ru": "Бесплатный графический редактор, открывает файлы xcf"
-  }
- },
- {
-  "places": [
-   {
-    "find": "pc_strings",
-    "step": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=20#c135509412990975656"
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "INSIDE - PRINTER SECRET",
-   "da": "INSIDE - PRINTER SECRET",
-   "ru": "INSIDE - PRINTER SECRET"
-  },
-  "address": "https://docs.google.com/document/d/1vlpah0LdCRpJe-OfhnkaiBIcmepGXust5BMbaFJGGt8/edit",
-  "home": "own",
-  "author": [
-   "AsinoEsel"
-  ],
-  "origin": "original",
-  "note": {
-   "en": "The shared document of the players with all printer lines",
-   "da": "Spillernes fælles dokument med alle tegnrækker fra printeren",
-   "ru": "Общий документ игроков со всеми строками принтера"
-  }
- },
- {
-  "places": [
-   {
-    "find": "pc_strings",
-    "step": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=19#c135509314046393987"
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "Film with 126 printed lines",
-   "da": "Film med 126 udskrevne tegnrækker",
-   "ru": "Видео со 126 напечатанными строками"
-  },
-  "address": "https://www.youtube.com/watch?v=B_u_0o-c3vo",
-  "home": "own",
-  "author": "AsinoEsel",
-  "origin": "original",
-  "note": {
-   "en": "Recorded in the game in February 2017",
-   "da": "Optaget i spillet i februar 2017",
-   "ru": "Записано в игре в феврале 2017 года"
-  }
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": ""
-   }
-  ],
-  "kind": "material",
-  "title": {
-   "en": "The dots of the acorn as zeros and ones",
-   "da": "Agernets prikker som nuller og ettaller",
-   "ru": "Точки жёлудя нулями и единицами"
-  },
-  "address": "https://pastebin.com/DAfU67wV",
-  "home": "own",
-  "author": "",
-  "origin": "original",
-  "note": {
-   "en": "Posted without a name in July 2018. thingy shared the link in the chat in 2019",
-   "da": "Lagt op uden navn i juli 2018. thingy delte linket i chatten i 2019",
-   "ru": "Выложено без имени в июле 2018 года. В чате ссылка появилась в 2019 году (thingy)"
-  }
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": ""
-   }
-  ],
-  "kind": "script",
-  "title": {
-   "en": "inside_arg.ipynb",
-   "da": "inside_arg.ipynb",
-   "ru": "inside_arg.ipynb"
-  },
-  "address": "https://github.com/shirazkn/puzzles/blob/20a180e/inside-arg/inside_arg.ipynb",
-  "home": "own",
-  "author": "shirazkn",
-  "origin": "original",
-  "note": {
-   "en": "Notebook with the lines of the PC and the Xbox as data",
-   "da": "Notebook med tegnrækkerne fra pc og Xbox som data",
-   "ru": "Блокнот Python, в котором строки ПК и Xbox лежат как данные"
-  }
- },
- {
-  "places": [
-   {
-    "find": "acorn_41",
-    "step": ""
-   }
-  ],
-  "kind": "tool",
-  "title": {
-   "en": "Page for shifting the PC lines",
-   "da": "Side til at forskyde tegnrækkerne fra pc",
-   "ru": "Страница, где строки ПК сдвигают вбок"
-  },
-  "address": "https://output.jsbin.com/xaweyereqo/",
-  "home": "own",
-  "author": "thingy",
-  "origin": "original",
-  "note": {
-   "en": "A try from June 2020 that did not lead further. The site checks the browser first, so it was not tested here",
-   "da": "Et forsøg fra juni 2020, der ikke førte videre. Siden tjekker først browseren, så den er ikke afprøvet her",
-   "ru": "Опыт июня 2020 года, дальше он не привёл. Сначала сайт проверяет браузер, поэтому здесь страница не проверена"
-  }
- }
 ]

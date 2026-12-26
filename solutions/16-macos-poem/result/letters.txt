@@ -1,0 +1,18 @@
+Line  Mask  Letters
+   1    11  HIBERN
+   2    14  ATI
+   3     8  ONIN
+   4     3  P
+   5    16  RO
+   6     6  G
+   7     2  RES
+   8    13  S
+   9     5  RE
+  10     4  BOO
+  11    12  TPEN
+  12     1  
+  13     9  D
+  14    15  IN
+  15     7  G
+  16    10  
+HIBERNATION IN PROGRESS REBOOT PENDING

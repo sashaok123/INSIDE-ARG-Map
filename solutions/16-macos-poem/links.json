@@ -1,0 +1,291 @@
+[
+  {
+    "places": [
+      {
+        "find": "macos_strings",
+        "step": ""
+      },
+      {
+        "find": "poem_overlay",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "The macOS printer and a poem",
+      "da": "Printeren på macOS og et digt",
+      "ru": "Принтер на macOS и стихотворение"
+    },
+    "address": "solutions/16-macos-poem",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Match 16 lines and read the 34 letters at the dots",
+      "da": "Find de 16 linjepar, og læs de 34 bogstaver ved prikkerne",
+      "ru": "Совместите 16 строк и прочитайте 34 буквы на месте точек"
+    },
+    "level": "easy",
+    "day": "2020-06-25",
+    "picture": "result/2_overlay.png"
+  },
+  {
+    "places": [
+      {
+        "find": "macos_strings",
+        "step": "725501557579317268"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Order of discovery",
+      "da": "Fundrækkefølge",
+      "ru": "Порядок находок"
+    },
+    "address": "solutions/16-macos-poem/materials/members/2020-06-25_aperson1_order.txt",
+    "home": "ours",
+    "author": "aperson1",
+    "origin": "original",
+    "day": "2020-06-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/725501557579317268"
+  },
+  {
+    "places": [
+      {
+        "find": "macos_strings",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "First list",
+      "da": "Første liste",
+      "ru": "Первый список"
+    },
+    "address": "solutions/16-macos-poem/materials/members/2020-06-25_shikshake_codes.txt",
+    "home": "ours",
+    "author": "shikshake",
+    "origin": "original",
+    "day": "2020-06-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/725532913600561162"
+  },
+  {
+    "places": [
+      {
+        "find": "macos_strings",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Zeros and ones",
+      "da": "Nuller og ettaller",
+      "ru": "Нули и единицы"
+    },
+    "address": "solutions/16-macos-poem/materials/members/2020-06-25_Twinysam_bits.txt",
+    "home": "ours",
+    "author": "Twinysam",
+    "origin": "original",
+    "day": "2020-06-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/725545548081528862"
+  },
+  {
+    "places": [
+      {
+        "find": "macos_strings",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Corrected list",
+      "da": "Rettet liste",
+      "ru": "Исправленный список"
+    },
+    "address": "solutions/16-macos-poem/materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt",
+    "home": "ours",
+    "author": "Bob_blib",
+    "origin": "original",
+    "day": "2020-06-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"
+  },
+  {
+    "places": [
+      {
+        "find": "macos_strings",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Dots and dashes in plain text",
+      "da": "Prikker og streger som tekst",
+      "ru": "Точки и тире в текстовом файле"
+    },
+    "address": "solutions/16-macos-poem/materials/masks.txt",
+    "home": "ours",
+    "author": "Bob_blib",
+    "origin": "rebuilt",
+    "day": "2020-06-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"
+  },
+  {
+    "places": [
+      {
+        "find": "poem_overlay",
+        "step": "725849274813906964"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Only the marked letters",
+      "da": "Kun de markerede bogstaver",
+      "ru": "Только отмеченные буквы"
+    },
+    "address": "solutions/16-macos-poem/materials/positions.txt",
+    "home": "ours",
+    "author": "Mykonos",
+    "origin": "rebuilt",
+    "day": "2020-06-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"
+  },
+  {
+    "places": [
+      {
+        "find": "poem_overlay",
+        "step": "725840196490494042"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Match the spaces",
+      "da": "Find de ens mellemrum",
+      "ru": "Совместить пробелы"
+    },
+    "address": "solutions/16-macos-poem/scripts/poem_overlay.py",
+    "home": "ours",
+    "author": [
+      "EitherOr",
+      "Mykonos",
+      "shikshake"
+    ],
+    "origin": "rebuilt",
+    "day": "2020-06-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"
+  },
+  {
+    "places": [
+      {
+        "find": "macos_strings",
+        "step": ""
+      },
+      {
+        "find": "poem_overlay",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The missing space",
+      "da": "Det manglende mellemrum",
+      "ru": "Пропущенный пробел"
+    },
+    "address": "solutions/16-macos-poem/result/1_space.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/poem_overlay.py"
+  },
+  {
+    "places": [
+      {
+        "find": "macos_strings",
+        "step": ""
+      },
+      {
+        "find": "poem_overlay",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Mask 11 gives HIBERN",
+      "da": "Linje 11 giver HIBERN",
+      "ru": "Строка 11 даёт HIBERN"
+    },
+    "address": "solutions/16-macos-poem/result/2_overlay.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/poem_overlay.py"
+  },
+  {
+    "places": [
+      {
+        "find": "macos_strings",
+        "step": ""
+      },
+      {
+        "find": "poem_overlay",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "All 16 pairs",
+      "da": "Alle 16 par",
+      "ru": "Все 16 пар"
+    },
+    "address": "solutions/16-macos-poem/result/3_message.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/poem_overlay.py"
+  },
+  {
+    "places": [
+      {
+        "find": "macos_strings",
+        "step": ""
+      },
+      {
+        "find": "poem_overlay",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The 34 letters",
+      "da": "De 34 bogstaver",
+      "ru": "Все 34 буквы"
+    },
+    "address": "solutions/16-macos-poem/result/letters.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/poem_overlay.py"
+  },
+  {
+    "places": [
+      {
+        "find": "poem_overlay",
+        "step": "725846244966137926"
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "pity this busy monster, manunkind",
+      "da": "pity this busy monster, manunkind",
+      "ru": "pity this busy monster, manunkind"
+    },
+    "address": "https://web.cs.dal.ca/~johnston/poetry/pitmonster.html",
+    "home": "own",
+    "author": "E. E. Cummings",
+    "origin": "original",
+    "note": {
+      "en": "Mykonos used the poem.",
+      "da": "Mykonos brugte digtet.",
+      "ru": "Mykonos взял текст стихотворения."
+    }
+  }
+]

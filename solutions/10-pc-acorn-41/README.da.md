@@ -115,7 +115,7 @@ Samme dag lagde **4987372** det 41. trin oven på agernet ([Discord](https://dis
 
 Under mønsteret bytter prikker og streger plads: En prik forsvinder, og en streg bliver til en prik. Skråstregerne bliver stående. Den 25. juni 2021 viste <img src="../../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Pitch Bright** det i billeder ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/857981966926217277)). To timer senere nævnte 4987372 reglen ([Discord](https://discord.com/channels/460626942190813184/461275582970462209/858014250923589652)): XOR. En plads får en prik, hvis der var en prik eller en levende celle, men ikke begge dele.
 
-- **I GIMP eller Photoshop:** Læg [4_step_41.png](result/4_step_41.png) som et lag oven på [3_acorn.png](result/3_acorn.png), de er lige store. Gør laget halvt gennemsigtigt. Fjern hver prik, der ligger under en blå celle, og mal en prik, hvor der er en streg under en. Skråstregerne kan blive stående, ordene kan læses alligevel.
+- **I GIMP eller Photoshop:** Læg [4_step_41.png](result/4_step_41.png) som et lag oven på [3_acorn.png](result/3_acorn.png), de er lige store. Gør laget halvt gennemsigtigt. Fjern hver prik, der ligger under en blå celle, og mal en prik, hvor der er en streg under en. Lad alle skråstregerne stå. De 90 prikker danner ordene LIFE DETECTED.
 - **Med scriptet:** `life_41.py` tegner begge billeder.
 
 <p align="center">

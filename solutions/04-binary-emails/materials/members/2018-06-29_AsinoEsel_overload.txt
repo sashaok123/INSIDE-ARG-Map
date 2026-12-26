@@ -1,0 +1,10 @@
+gateway: playdead.com
+/////////////////////
+gateway auth.:_______
+___required//////////
+/////////////////////
+gateway auth.:_______
+______rejected///////
+/////////////////////
+rejection reason:____
+_overload__________//

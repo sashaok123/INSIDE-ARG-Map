@@ -1,0 +1,583 @@
+[
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "Rick Astley in the noise from gate/98",
+      "da": "Rick Astley i støjen fra gate/98",
+      "ru": "Рик Эстли в шуме gate/98"
+    },
+    "address": "solutions/18-gate98-rick-astley",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Read eight values from each color channel to recover a portrait",
+      "da": "Læs otte værdier i hver farvekanal for at se et portræt",
+      "ru": "Прочитайте портрет по восьми значениям каждого цветового канала"
+    },
+    "level": "medium",
+    "day": "2026-04-27",
+    "picture": "result/4_hue.png"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Brightness in eighths",
+      "da": "Lysstyrke i ottendedele",
+      "ru": "Яркость в восьмых долях"
+    },
+    "address": "solutions/18-gate98-rick-astley/materials/levels.txt",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "rebuilt",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498351531949297886"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Calculation in Mathematica",
+      "da": "Beregning i Mathematica",
+      "ru": "Расчёт в Mathematica"
+    },
+    "address": "solutions/18-gate98-rick-astley/tools/members/2026-04-27_DarkMatter_selection.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "original",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498352589702693035"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Count values and rotate hue",
+      "da": "Tæl værdier, og drej farvetonen",
+      "ru": "Подсчитать значения и повернуть оттенок"
+    },
+    "address": "solutions/18-gate98-rick-astley/scripts/values_200_207.py",
+    "home": "ours",
+    "author": [
+      "Kappa",
+      "DarkMatter"
+    ],
+    "origin": "rebuilt",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498352589702693035"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Red bits 1 and 2",
+      "da": "Røde bit 1 og 2",
+      "ru": "Биты 1 и 2 красного канала"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/1_planes.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/values_200_207.py"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Five samples of 202",
+      "da": "Fem målinger på 202",
+      "ru": "Пять значений 202"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/2_square.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/values_200_207.py"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Three channel crops",
+      "da": "Udsnit fra tre kanaler",
+      "ru": "Фрагменты трёх каналов"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/3_channels.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/values_200_207.py"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The two scales and the change in hue",
+      "da": "De to skalaer og forskellen i farvetone",
+      "ru": "Две шкалы и поправка оттенка"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/4_hue.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/values_200_207.py"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Red",
+      "da": "Rød",
+      "ru": "Красный"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/red.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/values_200_207.py"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Green",
+      "da": "Grøn",
+      "ru": "Зелёный"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/green.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/values_200_207.py"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Blue",
+      "da": "Blå",
+      "ru": "Синий"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/blue.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/values_200_207.py"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Three channels together",
+      "da": "Tre kanaler samlet",
+      "ru": "Три канала вместе"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/combined.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/values_200_207.py"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Corrected colors",
+      "da": "Rettede farver",
+      "ru": "Исправленные цвета"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/turned.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/values_200_207.py"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Comparison with April",
+      "da": "Sammenligning med april",
+      "ru": "Сравнение с апрельскими рисунками"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/counts.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/values_200_207.py"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "December estimate by Kappa",
+      "da": "Beregning fra december ved Kappa",
+      "ru": "Декабрьский расчёт Kappa"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/december.png",
+    "home": "ours",
+    "author": "",
+    "origin": "ours"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": "1497696086121250987"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "G · 0",
+      "da": "G · 0",
+      "ru": "G · 0"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/members/2026-04-25_Kappa_bitplane_G_b0.png",
+    "home": "ours",
+    "author": "Kappa",
+    "origin": "original",
+    "day": "2026-04-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1497696086121250987"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": "1497696086121250987"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "G · 2",
+      "da": "G · 2",
+      "ru": "G · 2"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/members/2026-04-25_Kappa_bitplane_G_b2.png",
+    "home": "ours",
+    "author": "Kappa",
+    "origin": "original",
+    "day": "2026-04-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1497696086121250987"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": "1497690221154930810"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "R · 1",
+      "da": "R · 1",
+      "ru": "R · 1"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/members/2026-04-25_Kappa_png_R_bitplane_1.png",
+    "home": "ours",
+    "author": "Kappa",
+    "origin": "original",
+    "day": "2026-04-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1497690221154930810"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": "1497690221154930810"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "R · 2",
+      "da": "R · 2",
+      "ru": "R · 2"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/members/2026-04-25_Kappa_png_R_bitplane_2.png",
+    "home": "ours",
+    "author": "Kappa",
+    "origin": "original",
+    "day": "2026-04-25",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1497690221154930810"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": "1498134297209733151"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "RGB · 200...207",
+      "da": "RGB · 200...207",
+      "ru": "RGB · 200...207"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/members/2026-04-27_DarkMatter_200to207.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "original",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498134297209733151"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "R · 200...207",
+      "da": "R · 200...207",
+      "ru": "R · 200...207"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/members/2026-04-27_DarkMatter_red200to207.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "original",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498351531949297886"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": "1498446592938741860"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Hue correction",
+      "da": "Rettet farvetone",
+      "ru": "Поправка оттенка"
+    },
+    "address": "solutions/18-gate98-rick-astley/result/members/2026-04-27_DarkMatter_rick_hue_inverted.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "original",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498446592938741860"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Column labels · RGB · 1/4",
+      "da": "Kolonneoverskrifter · RGB · 1/4",
+      "ru": "Подписи столбцов · RGB · 1/4"
+    },
+    "address": "solutions/18-gate98-rick-astley/materials/headings/detail.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "rebuilt",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498130462999318540"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Column labels · B · 1/8",
+      "da": "Kolonneoverskrifter · B · 1/8",
+      "ru": "Подписи столбцов · B · 1/8"
+    },
+    "address": "solutions/18-gate98-rick-astley/materials/headings/blue.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "rebuilt",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498146577544515785"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Column labels · G · 1/8",
+      "da": "Kolonneoverskrifter · G · 1/8",
+      "ru": "Подписи столбцов · G · 1/8"
+    },
+    "address": "solutions/18-gate98-rick-astley/materials/headings/green.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "rebuilt",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498146577544515785"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Column labels · R · 1/8",
+      "da": "Kolonneoverskrifter · R · 1/8",
+      "ru": "Подписи столбцов · R · 1/8"
+    },
+    "address": "solutions/18-gate98-rick-astley/materials/headings/red.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "rebuilt",
+    "day": "2026-04-27",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/1498146577544515785"
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Mathematica",
+      "da": "Mathematica",
+      "ru": "Mathematica"
+    },
+    "address": "https://www.wolfram.com/mathematica/",
+    "home": "own",
+    "author": "Wolfram",
+    "origin": "original",
+    "note": {
+      "en": "DarkMatter used this program for the calculation.",
+      "da": "DarkMatter brugte programmet til beregningen.",
+      "ru": "В этой программе DarkMatter выполнил расчёт."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "GIMP",
+      "da": "GIMP",
+      "ru": "GIMP"
+    },
+    "address": "https://www.gimp.org/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Use the menus in the manual steps.",
+      "da": "Brug menuerne i vejledningen.",
+      "ru": "Для ручного повтора по инструкции."
+    }
+  },
+  {
+    "address": "solutions/18-gate98-rick-astley/materials/sheets.json",
+    "places": [
+      {
+        "find": "rick_astley",
+        "step": ""
+      }
+    ],
+    "title": {
+      "en": "Checksums for eight original images",
+      "da": "Kontrolsummer for otte originale billeder",
+      "ru": "Контрольные суммы восьми исходных рисунков"
+    },
+    "kind": "material",
+    "origin": "ours",
+    "author": "",
+    "home": "ours"
+  }
+]

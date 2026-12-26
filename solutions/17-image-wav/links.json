@@ -1,0 +1,305 @@
+[
+  {
+    "places": [
+      {
+        "find": "image_wav",
+        "step": ""
+      },
+      {
+        "find": "climber_picture",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "The picture in image.wav",
+      "da": "Billedet i image.wav",
+      "ru": "Картинка в файле image.wav"
+    },
+    "address": "solutions/17-image-wav",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Read three rows of sound samples as one row of pixels",
+      "da": "Læs tre rækker af lydmålinger som én række billedpunkter",
+      "ru": "Прочитайте три ряда отсчётов звука как один ряд пикселей"
+    },
+    "level": "easy",
+    "day": "2026-03-27",
+    "picture": "result/members/2026-03-27_DarkMatter_image_wav.png"
+  },
+  {
+    "places": [
+      {
+        "find": "image_wav",
+        "step": "1487063710500393062"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Five columns of sample values",
+      "da": "Fem kolonner med målinger",
+      "ru": "Пять столбцов отсчётов"
+    },
+    "address": "solutions/17-image-wav/materials/sample.txt",
+    "home": "ours",
+    "author": "ghaith",
+    "origin": "rebuilt",
+    "day": "2026-03-27",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1487063710500393062"
+  },
+  {
+    "places": [
+      {
+        "find": "climber_picture",
+        "step": "1487133040890085407"
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Mathematica steps with filenames only",
+      "da": "Trin i Mathematica uden lokale stier",
+      "ru": "Запись шагов Mathematica без местных путей"
+    },
+    "address": "solutions/17-image-wav/tools/members/2026-03-27_DarkMatter_steps.txt",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "rebuilt",
+    "day": "2026-03-27",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1487133040890085407"
+  },
+  {
+    "places": [
+      {
+        "find": "climber_picture",
+        "step": "1487133040890085407"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Read the sound as colors",
+      "da": "Læs lyden som farver",
+      "ru": "Прочитать цвет по звуку"
+    },
+    "address": "solutions/17-image-wav/scripts/sound_to_picture.py",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "rebuilt",
+    "day": "2026-03-27",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1487133040890085407"
+  },
+  {
+    "places": [
+      {
+        "find": "climber_picture",
+        "step": "1487124807127404586"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Repeating groups of three",
+      "da": "Gentagne grupper på tre",
+      "ru": "Группы из трёх повторов"
+    },
+    "address": "solutions/17-image-wav/result/members/2026-03-27_DarkMatter_wave.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "original",
+    "day": "2026-03-27",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1487124807127404586"
+  },
+  {
+    "places": [
+      {
+        "find": "climber_picture",
+        "step": "1487129873074880613"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "A person with a rope at the edge of a cliff",
+      "da": "En person med et reb ved en klippekant",
+      "ru": "Человек с верёвкой у края обрыва"
+    },
+    "address": "solutions/17-image-wav/result/members/2026-03-27_DarkMatter_image_wav.png",
+    "home": "ours",
+    "author": "DarkMatter",
+    "origin": "original",
+    "day": "2026-03-27",
+    "source": "https://discord.com/channels/460626942190813184/463106924708233216/1487129873074880613"
+  },
+  {
+    "places": [
+      {
+        "find": "image_wav",
+        "step": ""
+      },
+      {
+        "find": "climber_picture",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Rows of 610",
+      "da": "Rækker på 610",
+      "ru": "Ряды по 610"
+    },
+    "address": "solutions/17-image-wav/result/1_rows.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sound_to_picture.py"
+  },
+  {
+    "places": [
+      {
+        "find": "image_wav",
+        "step": ""
+      },
+      {
+        "find": "climber_picture",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "First five pixels",
+      "da": "De første fem punkter",
+      "ru": "Первые пять пикселей"
+    },
+    "address": "solutions/17-image-wav/result/2_pixels.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sound_to_picture.py"
+  },
+  {
+    "places": [
+      {
+        "find": "image_wav",
+        "step": ""
+      },
+      {
+        "find": "climber_picture",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Control values",
+      "da": "Kontroltal",
+      "ru": "Контрольные значения"
+    },
+    "address": "solutions/17-image-wav/result/pixels.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/sound_to_picture.py"
+  },
+  {
+    "places": [
+      {
+        "find": "image_wav",
+        "step": ""
+      },
+      {
+        "find": "climber_picture",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Mathematica",
+      "da": "Mathematica",
+      "ru": "Mathematica"
+    },
+    "address": "https://www.wolfram.com/mathematica/",
+    "home": "own",
+    "author": "Wolfram",
+    "origin": "original",
+    "note": {
+      "en": "DarkMatter used this program for the calculation.",
+      "da": "DarkMatter brugte programmet til beregningen.",
+      "ru": "В этой программе DarkMatter выполнил расчёт."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "image_wav",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Wwise-Unpacker 1.0.3",
+      "da": "Wwise-Unpacker 1.0.3",
+      "ru": "Wwise-Unpacker 1.0.3"
+    },
+    "address": "https://github.com/Vextil/Wwise-Unpacker/releases/tag/1.0.3",
+    "home": "own",
+    "author": "Vextil",
+    "origin": "original",
+    "note": {
+      "en": "ghaith suggested another export tool.",
+      "da": "ghaith foreslog et andet værktøj til eksport.",
+      "ru": "Другая программа для экспорта по совету ghaith."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "image_wav",
+        "step": ""
+      },
+      {
+        "find": "climber_picture",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "foobar2000",
+      "da": "foobar2000",
+      "ru": "foobar2000"
+    },
+    "address": "https://www.foobar2000.org/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "probablynotbEaRd exported WAV files.",
+      "da": "probablynotbEaRd gemte lydene i WAV-filer.",
+      "ru": "В этой программе probablynotbEaRd сохранил звуки в WAV."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "image_wav",
+        "step": ""
+      },
+      {
+        "find": "climber_picture",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "vgmstream",
+      "da": "vgmstream",
+      "ru": "vgmstream"
+    },
+    "address": "https://www.foobar2000.org/components/view/foo_input_vgmstream",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "The input component for foobar2000.",
+      "da": "Tilføjelsen læser spillets lyd i foobar2000.",
+      "ru": "Модуль foobar2000 для чтения звука игры."
+    }
+  }
+]

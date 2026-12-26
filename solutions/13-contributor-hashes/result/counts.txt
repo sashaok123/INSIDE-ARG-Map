@@ -1,0 +1,6 @@
+April 14: 117 rows, 102 distinct, 8 percentages
+April 16: 133 rows, 118 distinct, 12 percentages
+April 19: 133 rows, 118 distinct, 12 percentages
+April 16: 0 1 23 1 12 5 4 32 1 7 93 56
+April 19: 100 100 100 100 100 100 100 100 100 100 100 100
+115 published names verified. 3 rows have no published name.

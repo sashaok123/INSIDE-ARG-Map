@@ -1,0 +1,53 @@
+def de_bruijn(k, n):
+    """Generate de Bruijn sequence for given alphabet size k and subsequences of length n."""
+    a = [0] * k * n
+    forbidden = {
+        "UURLRRRUUURLLL",
+        "URLRRRUUURLLLU",
+        "RLRRRUUURLLLUU",
+        "LRRRUUURLLLUUR",
+        "RRRUUURLLLUURL",
+        "RRUUURLLLUURLR",
+        "RUUURLLLUURLRR",
+        "UUURLLLUURLRRR",
+        "UURLLLUURLRRRU",
+        "URLLLUURLRRRUU",
+        "RLLLUURLRRRUUU",
+        "LLLUURLRRRUUUR",
+        "LLUURLRRRUUURL",
+        "LUURLRRRUUURLL",
+    }
+    sequence = []
+
+    def db(t, p):
+        if t > n:
+            if n % p == 0:
+                for j in range(1, p + 1):
+                    sequence.append(a[j])
+        else:
+            a[t] = a[t - p]
+            db(t + 1, p)
+            for j in range(a[t - p] + 1, k):
+                a[t] = j
+                db(t + 1, t)
+
+    db(1, 1)
+    final_sequence = ''.join(['LRU'[i] for i in sequence])
+
+    for forbidden_seq in forbidden:
+        final_sequence = final_sequence.replace(forbidden_seq, "")
+
+    return final_sequence
+
+# Load affected sequences
+with open("affected_sequences.txt", "r") as file:
+    affected_sequences = [line.strip() for line in file.readlines()]
+
+sequence = de_bruijn(3, 14)
+
+absent_affected_sequences = [seq for seq in affected_sequences if seq not in sequence]
+
+print(f"Number of characters in sequence: {len(sequence)}")
+print(f"Affected sequences not present:")
+for seq in absent_affected_sequences:
+    print(seq)

@@ -1,0 +1,148 @@
+[
+  {
+    "places": [
+      {
+        "find": "new_4",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "How to read GLADBLAD on the wall",
+      "da": "Sådan læser du GLADBLAD på væggen",
+      "ru": "Как прочитать GLADBLAD на стене"
+    },
+    "address": "solutions/02-gladblad-morse-sign",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Read eight groups of Morse code and locate the sign",
+      "da": "Læs otte grupper af morsetegn, og find skiltet",
+      "ru": "Прочитать восемь групп знаков Морзе и найти надпись"
+    },
+    "level": "easy",
+    "day": "2016-07-08",
+    "picture": "result/2_letters.png"
+  },
+  {
+    "places": [
+      {
+        "find": "new_4",
+        "step": "1554086058730459176"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The eight groups as Kappa wrote them",
+      "da": "De otte grupper fra Kappas indlæg",
+      "ru": "Восемь групп в записи Kappa"
+    },
+    "address": "solutions/02-gladblad-morse-sign/materials/sign.txt",
+    "home": "ours",
+    "author": "Kappa",
+    "origin": "rebuilt",
+    "day": "2026-09-28",
+    "source": "https://discord.com/channels/460626942190813184/460626942190813186/1554086058730459176"
+  },
+  {
+    "places": [
+      {
+        "find": "new_4",
+        "step": "2016-07-08 xzs found the picture Sign_SecretMorse in the game files and"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Read the Morse groups",
+      "da": "Læs morsetegnene",
+      "ru": "Прочитать знаки Морзе"
+    },
+    "address": "solutions/02-gladblad-morse-sign/scripts/morse_sign.py",
+    "home": "ours",
+    "author": "xzs",
+    "origin": "rebuilt",
+    "day": "2016-07-08",
+    "source": "https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"
+  },
+  {
+    "places": [
+      {
+        "find": "new_4",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Eight groups with 25 marks in all",
+      "da": "Otte grupper med 25 tegn i alt",
+      "ru": "Восемь групп из 25 знаков"
+    },
+    "address": "solutions/02-gladblad-morse-sign/result/1_groups.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/morse_sign.py"
+  },
+  {
+    "places": [
+      {
+        "find": "new_4",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The eight groups spell GLADBLAD",
+      "da": "De otte grupper danner GLADBLAD",
+      "ru": "Восемь групп дают слово GLADBLAD"
+    },
+    "address": "solutions/02-gladblad-morse-sign/result/2_letters.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/morse_sign.py"
+  },
+  {
+    "places": [
+      {
+        "find": "new_4",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The groups and their letters",
+      "da": "Grupperne og deres bogstaver",
+      "ru": "Группы знаков и буквы"
+    },
+    "address": "solutions/02-gladblad-morse-sign/result/word.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/morse_sign.py"
+  },
+  {
+    "places": [
+      {
+        "find": "new_4",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Morse Code World",
+      "da": "Morse Code World",
+      "ru": "Morse Code World"
+    },
+    "address": "https://morsecode.world/international/translator.html",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Check the spaces and the eight letters",
+      "da": "Tjek mellemrummene og de otte bogstaver",
+      "ru": "Проверить пробелы и восемь букв"
+    }
+  }
+]

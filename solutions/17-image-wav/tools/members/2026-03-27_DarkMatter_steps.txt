@@ -1,0 +1,11 @@
+DarkMatter, 27 March 2026. Transcribed from the screen. Local paths replaced by filenames.
+https://discord.com/channels/460626942190813184/463106924708233216/1487133040890085407
+
+audio = Import["image.wav"];
+data = AudioData[audio][[1]];
+Short[data]
+scaled = (data + 1) / 2;
+rgb = Transpose /@ Partition[Partition[scaled, 610], 3];
+Short@rgb
+Image[rgb]
+Export["image wav.png", Image[rgb]]

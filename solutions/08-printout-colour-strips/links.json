@@ -1,0 +1,516 @@
+[
+  {
+    "places": [
+      {
+        "find": "strip_1",
+        "step": ""
+      },
+      {
+        "find": "factor_1",
+        "step": ""
+      },
+      {
+        "find": "strip_2",
+        "step": ""
+      },
+      {
+        "find": "factor_2",
+        "step": ""
+      },
+      {
+        "find": "printout_1",
+        "step": ""
+      },
+      {
+        "find": "printout_2",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "The coloured strips on two printouts",
+      "da": "De farvede striber på to udskrifter",
+      "ru": "Цветные полосы на двух распечатках"
+    },
+    "address": "solutions/08-printout-colour-strips",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "day": "2018-07-03",
+    "about": {
+      "en": "Turn green and blue marks into two ASCII messages",
+      "da": "Læs to ASCII-beskeder i de grønne og blå felter",
+      "ru": "Прочитать два сообщения в кодировке ASCII по зелёным и синим меткам"
+    },
+    "level": "medium",
+    "picture": "result/2_bits.png"
+  },
+  {
+    "places": [
+      {
+        "find": "printout_1",
+        "step": "463060603234418708"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The first view of the sheet",
+      "da": "Det første billede af arket",
+      "ru": "Первый снимок распечатки"
+    },
+    "address": "solutions/08-printout-colour-strips/materials/members/2018-07-01_Pitch-Bright_Screen_Shot_2018-07-01_at_2.57.55_PM.png",
+    "home": "ours",
+    "author": "Pitch Bright",
+    "origin": "original",
+    "day": "2018-07-01",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/463060603234418708"
+  },
+  {
+    "places": [
+      {
+        "find": "strip_1",
+        "step": "463448276797095948"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "A close view of the two rows",
+      "da": "Et nærbillede af de to rækker",
+      "ru": "Фрагмент двух рядов крупным планом"
+    },
+    "address": "solutions/08-printout-colour-strips/materials/members/2018-07-02____mh____Screen_Shot_2018-07-02_at_4.33.21_PM.png",
+    "home": "ours",
+    "author": "___mh___.",
+    "origin": "original",
+    "day": "2018-07-02",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/463448276797095948"
+  },
+  {
+    "places": [
+      {
+        "find": "strip_1",
+        "step": "463685355514888195"
+      },
+      {
+        "find": "factor_1",
+        "step": "463685169346510868"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The 67 groups as RTF source text",
+      "da": "De 67 grupper som RTF-kildetekst",
+      "ru": "67 групп в исходном тексте RTF"
+    },
+    "address": "solutions/08-printout-colour-strips/materials/members/2018-07-03____mh____MulProDisRGBlines.rtf.txt",
+    "home": "ours",
+    "author": "___mh___.",
+    "origin": "original",
+    "day": "2018-07-03",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/463544054748282892"
+  },
+  {
+    "places": [
+      {
+        "find": "printout_1",
+        "step": "463435654169362481"
+      },
+      {
+        "find": "strip_1",
+        "step": "463685169346510868"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "First printout at 2222 × 2222",
+      "da": "Første udskrift i 2222 × 2222",
+      "ru": "Первая распечатка 2222 × 2222"
+    },
+    "address": "solutions/08-printout-colour-strips/materials/members/2018-07-03_TranceFormation_index.png",
+    "home": "ours",
+    "author": "TranceFormation",
+    "origin": "original",
+    "day": "2018-07-03",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/463806219744706560"
+  },
+  {
+    "places": [
+      {
+        "find": "factor_1",
+        "step": "463685169346510868"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "The 66 groups with one letter missing",
+      "da": "De 66 grupper, hvor ét bogstav mangler",
+      "ru": "66 групп с пропущенной буквой"
+    },
+    "address": "solutions/08-printout-colour-strips/materials/members/2018-07-03_mechler_bits.txt",
+    "home": "ours",
+    "author": "mechler",
+    "origin": "original",
+    "day": "2018-07-03",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/463814660034920450"
+  },
+  {
+    "places": [
+      {
+        "find": "printout_2",
+        "step": "465262898818842624"
+      },
+      {
+        "find": "strip_2",
+        "step": "465262973590437898"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Second printout at 2222 × 2222",
+      "da": "Anden udskrift i 2222 × 2222",
+      "ru": "Вторая распечатка 2222 × 2222"
+    },
+    "address": "solutions/08-printout-colour-strips/materials/members/2018-07-07_Sean_secret2.png",
+    "home": "ours",
+    "author": "Sean",
+    "origin": "original",
+    "day": "2018-07-07",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/465262898818842624"
+  },
+  {
+    "places": [
+      {
+        "find": "strip_1",
+        "step": "463685169346510868"
+      },
+      {
+        "find": "strip_2",
+        "step": "465262973590437898"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Eight bits, decimal number and ASCII character",
+      "da": "Otte bit, decimaltal og ASCII-tegn",
+      "ru": "Восемь битов, десятичное число и знак ASCII"
+    },
+    "address": "solutions/08-printout-colour-strips/materials/ascii.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "ours"
+  },
+  {
+    "places": [
+      {
+        "find": "strip_1",
+        "step": "463685169346510868"
+      },
+      {
+        "find": "factor_1",
+        "step": "463685169346510868"
+      },
+      {
+        "find": "strip_2",
+        "step": "465262973590437898"
+      },
+      {
+        "find": "factor_2",
+        "step": "566703435878105129"
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Find the strips and read the two messages",
+      "da": "Find striberne, og læs de to beskeder",
+      "ru": "Найти полосы и прочитать оба сообщения"
+    },
+    "address": "solutions/08-printout-colour-strips/scripts/strip_to_text.py",
+    "home": "ours",
+    "author": [
+      "___mh___.",
+      "Sean",
+      "mechler",
+      "Pitch Bright",
+      "thingy"
+    ],
+    "origin": "rebuilt",
+    "day": "2019-04-13",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566703090305335297"
+  },
+  {
+    "places": [
+      {
+        "find": "strip_1",
+        "step": "463448276797095948"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The starts of the two rows on sheet one",
+      "da": "Begyndelsen af begge rækker på det første ark",
+      "ru": "Начало двух рядов на первом листе"
+    },
+    "address": "solutions/08-printout-colour-strips/result/1_rows.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/strip_to_text.py"
+  },
+  {
+    "places": [
+      {
+        "find": "strip_1",
+        "step": "463685355514888195"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Eight marks and one separator",
+      "da": "Otte felter og ét skilletegn",
+      "ru": "Восемь меток и один разделитель"
+    },
+    "address": "solutions/08-printout-colour-strips/result/2_bits.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/strip_to_text.py"
+  },
+  {
+    "places": [
+      {
+        "find": "factor_1",
+        "step": "463731645892263946"
+      },
+      {
+        "find": "factor_1",
+        "step": "566709285548195841"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The two brackets and the missing letter",
+      "da": "De to parenteser og det manglende bogstav",
+      "ru": "Две скобки и пропущенная буква"
+    },
+    "address": "solutions/08-printout-colour-strips/result/3_warning.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/strip_to_text.py"
+  },
+  {
+    "places": [
+      {
+        "find": "strip_2",
+        "step": "566702900189855744"
+      },
+      {
+        "find": "factor_2",
+        "step": "566703435878105129"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "The first and fifteenth characters on sheet two",
+      "da": "Første og femtende tegn på det andet ark",
+      "ru": "Первый и пятнадцатый знаки на втором листе"
+    },
+    "address": "solutions/08-printout-colour-strips/result/4_second.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/strip_to_text.py"
+  },
+  {
+    "places": [
+      {
+        "find": "strip_1",
+        "step": ""
+      },
+      {
+        "find": "factor_1",
+        "step": ""
+      },
+      {
+        "find": "strip_2",
+        "step": ""
+      },
+      {
+        "find": "factor_2",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Coordinates, colours and text of all 138 groups",
+      "da": "Koordinater, farver og tekst for alle 138 grupper",
+      "ru": "Координаты, цвета и текст всех 138 групп"
+    },
+    "address": "solutions/08-printout-colour-strips/result/groups.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/strip_to_text.py"
+  },
+  {
+    "places": [
+      {
+        "find": "printout_1",
+        "step": "566709285548195841"
+      },
+      {
+        "find": "strip_1",
+        "step": "566709285548195841"
+      },
+      {
+        "find": "factor_1",
+        "step": "566709285548195841"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "First word in the later test",
+      "da": "Første kodeord i det senere forsøg",
+      "ru": "Первое слово в повторном опыте"
+    },
+    "address": "solutions/08-printout-colour-strips/result/members/2019-04-13_thingy_first_unknown.png",
+    "home": "ours",
+    "author": "thingy",
+    "origin": "original",
+    "day": "2019-04-13",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566709285548195841"
+  },
+  {
+    "places": [
+      {
+        "find": "printout_2",
+        "step": "566709469644455946"
+      },
+      {
+        "find": "strip_2",
+        "step": "566709469644455946"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Second word in the later test",
+      "da": "Andet kodeord i det senere forsøg",
+      "ru": "Второе слово в повторном опыте"
+    },
+    "address": "solutions/08-printout-colour-strips/result/members/2019-04-13_thingy_second_unknown.png",
+    "home": "ours",
+    "author": "thingy",
+    "origin": "original",
+    "day": "2019-04-13",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566709469644455946"
+  },
+  {
+    "places": [
+      {
+        "find": "strip_1",
+        "step": "463905599877283852"
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "RapidTables",
+      "da": "RapidTables",
+      "ru": "RapidTables"
+    },
+    "address": "https://www.rapidtables.com/convert/number/binary-to-ascii.html",
+    "home": "own",
+    "author": "deleted",
+    "origin": "original",
+    "note": {
+      "en": "An unsigned post suggested this binary to ASCII converter.",
+      "da": "Et indlæg uden navn henviste til denne omregner fra binære tal til ASCII.",
+      "ru": "В сообщении без подписи есть ссылка на перевод двоичных чисел в ASCII."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "strip_1",
+        "step": ""
+      },
+      {
+        "find": "strip_2",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Cryptii",
+      "da": "Cryptii",
+      "ru": "Cryptii"
+    },
+    "address": "https://cryptii.com/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "mechler shared the site for grouping bits.",
+      "da": "mechler delte siden til inddeling af bit i grupper.",
+      "ru": "В сообщении mechler есть ссылка на сайт для группировки битов."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "printout_1",
+        "step": ""
+      },
+      {
+        "find": "printout_2",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "INSIDE - PRINTER SECRET",
+      "da": "INSIDE - PRINTER SECRET",
+      "ru": "INSIDE - PRINTER SECRET"
+    },
+    "address": "https://docs.google.com/document/d/1vlpah0LdCRpJe-OfhnkaiBIcmepGXust5BMbaFJGGt8/edit",
+    "home": "own",
+    "author": "AsinoEsel",
+    "origin": "original",
+    "note": {
+      "en": "AsinoEsel and the group recorded the answers from the printer.",
+      "da": "AsinoEsel og gruppen samlede svarene fra printeren.",
+      "ru": "В общей записи AsinoEsel и других игроков есть ответы принтера."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "printout_1",
+        "step": ""
+      },
+      {
+        "find": "printout_2",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Game Detectives",
+      "da": "Game Detectives",
+      "ru": "Game Detectives"
+    },
+    "address": "https://wiki.gamedetectives.net/index.php?title=Inside_ARG",
+    "home": "own",
+    "author": [
+      "Crash",
+      "Sean",
+      "Layk",
+      "Thingy"
+    ],
+    "origin": "original",
+    "note": {
+      "en": "The group summarised the printer puzzles. Not tested here (HTTP 403).",
+      "da": "Gruppen samlede løsningerne på printergåderne. Ikke testet her (HTTP 403).",
+      "ru": "Группа собрала решения загадок с принтером. Здесь проверить не удалось (HTTP 403)."
+    }
+  }
+]

@@ -1,0 +1,1476 @@
+[
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": ""
+      },
+      {
+        "find": "shutdown_address",
+        "step": ""
+      },
+      {
+        "find": "black_pixels",
+        "step": ""
+      },
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "folder",
+    "title": {
+      "en": "Six layers and a path in the gate/98 picture",
+      "da": "Seks lag og en sti i billedet fra gate/98",
+      "ru": "Шесть слоёв и путь на картинке gate/98"
+    },
+    "address": "solutions/12-gate98-six-layers",
+    "home": "ours",
+    "author": "",
+    "origin": "ours",
+    "about": {
+      "en": "Match six circles to read two lines of text.",
+      "da": "Få seks cirkler til at ligge oven i hinanden, og læs to linjer tekst.",
+      "ru": "Совместите шесть кругов и прочитайте две строки."
+    },
+    "level": "medium",
+    "day": "2019-04-14",
+    "picture": "result/2_address.png"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Noise from gate/98",
+      "da": "Støj fra gate/98",
+      "ru": "Шум gate/98"
+    },
+    "address": "solutions/12-gate98-six-layers/materials/gate98.png",
+    "home": "ours",
+    "author": "SSSZmeY",
+    "origin": "original",
+    "day": "2019-04-13",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566713360221995030"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": "566788275755286528"
+      }
+    ],
+    "kind": "material",
+    "title": {
+      "en": "Switch codes",
+      "da": "Koder fra Switch",
+      "ru": "Коды Switch"
+    },
+    "address": "solutions/12-gate98-six-layers/materials/colours.txt",
+    "home": "ours",
+    "author": "Rozza",
+    "origin": "rebuilt",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": ""
+      },
+      {
+        "find": "shutdown_address",
+        "step": ""
+      },
+      {
+        "find": "black_pixels",
+        "step": ""
+      },
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "script",
+    "title": {
+      "en": "Separate and align the layers",
+      "da": "Skil lagene ad, og læg dem sammen",
+      "ru": "Разделить и совместить слои"
+    },
+    "address": "solutions/12-gate98-six-layers/scripts/six_layers.py",
+    "home": "ours",
+    "author": [
+      "Rozza",
+      "gsBASE",
+      "Algorythm",
+      "deleted"
+    ],
+    "origin": "rebuilt",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/462637922944811028/567094079784222774"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": ""
+      },
+      {
+        "find": "shutdown_address",
+        "step": ""
+      },
+      {
+        "find": "black_pixels",
+        "step": ""
+      },
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Letter fragments",
+      "da": "Dele af bogstaver",
+      "ru": "Части букв"
+    },
+    "address": "solutions/12-gate98-six-layers/result/1_colours.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": ""
+      },
+      {
+        "find": "shutdown_address",
+        "step": ""
+      },
+      {
+        "find": "black_pixels",
+        "step": ""
+      },
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Two lines in six colors",
+      "da": "To linjer i seks farver",
+      "ru": "Две строки из шести цветов"
+    },
+    "address": "solutions/12-gate98-six-layers/result/2_address.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": ""
+      },
+      {
+        "find": "shutdown_address",
+        "step": ""
+      },
+      {
+        "find": "black_pixels",
+        "step": ""
+      },
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Seven starting points",
+      "da": "Syv startpunkter",
+      "ru": "Семь точек отсчёта"
+    },
+    "address": "solutions/12-gate98-six-layers/result/3_grids.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": ""
+      },
+      {
+        "find": "shutdown_address",
+        "step": ""
+      },
+      {
+        "find": "black_pixels",
+        "step": ""
+      },
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Six squares together",
+      "da": "Seks kvadrater samlet",
+      "ru": "Шесть квадратов вместе"
+    },
+    "address": "solutions/12-gate98-six-layers/result/4_planet.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": ""
+      },
+      {
+        "find": "shutdown_address",
+        "step": ""
+      },
+      {
+        "find": "black_pixels",
+        "step": ""
+      },
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Black, red and all six colors",
+      "da": "Sort, rød og alle seks farver",
+      "ru": "Чёрный, красный и все шесть цветов"
+    },
+    "address": "solutions/12-gate98-six-layers/result/5_black.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": ""
+      },
+      {
+        "find": "shutdown_address",
+        "step": ""
+      },
+      {
+        "find": "black_pixels",
+        "step": ""
+      },
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Offsets and counts",
+      "da": "Afstande og antal",
+      "ru": "Смещения и числа точек"
+    },
+    "address": "solutions/12-gate98-six-layers/result/alignment.txt",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": ""
+      },
+      {
+        "find": "shutdown_address",
+        "step": ""
+      },
+      {
+        "find": "black_pixels",
+        "step": ""
+      },
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "48 × 48",
+      "da": "48 × 48",
+      "ru": "48 × 48"
+    },
+    "address": "solutions/12-gate98-six-layers/result/planet.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "layer_020206",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "RGB 020206 · 128 × 256",
+      "da": "RGB 020206 · 128 × 256",
+      "ru": "RGB 020206 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/grid_020206.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "layer_030101",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "RGB 030101 · 128 × 256",
+      "da": "RGB 030101 · 128 × 256",
+      "ru": "RGB 030101 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/grid_030101.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "layer_030303",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "RGB 030303 · 128 × 256",
+      "da": "RGB 030303 · 128 × 256",
+      "ru": "RGB 030303 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/grid_030303.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "layer_050105",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "RGB 050105 · 128 × 256",
+      "da": "RGB 050105 · 128 × 256",
+      "ru": "RGB 050105 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/grid_050105.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "layer_010401",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "RGB 010401 · 128 × 256",
+      "da": "RGB 010401 · 128 × 256",
+      "ru": "RGB 010401 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/grid_010401.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "layer_030300",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "RGB 030300 · 128 × 256",
+      "da": "RGB 030300 · 128 × 256",
+      "ru": "RGB 030300 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/grid_030300.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "black_pixels",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "RGB 000000 · 128 × 256",
+      "da": "RGB 000000 · 128 × 256",
+      "ru": "RGB 000000 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/grid_000000.png",
+    "home": "ours",
+    "author": "",
+    "origin": "made",
+    "by": "scripts/six_layers.py"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Codes Group Merged and Inverted · (0, 0)",
+      "da": "Codes Group Merged and Inverted · (0, 0)",
+      "ru": "Codes Group Merged and Inverted · (0, 0)"
+    },
+    "address": "solutions/12-gate98-six-layers/result/layers/merged-inverted.png",
+    "home": "ours",
+    "author": "Pitch Bright",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "White background · (0, 0)",
+      "da": "Hvid bund · (0, 0)",
+      "ru": "Белый фон · (0, 0)"
+    },
+    "address": "solutions/12-gate98-six-layers/result/layers/white.png",
+    "home": "ours",
+    "author": "Pitch Bright",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": "566911700553564161"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Layer 010401 · (678, 2194)",
+      "da": "Lag 010401 · (678, 2194)",
+      "ru": "Слой 010401 · (678, 2194)"
+    },
+    "address": "solutions/12-gate98-six-layers/result/layers/010401.png",
+    "home": "ours",
+    "author": "Pitch Bright",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376",
+    "other_source": "https://discord.com/channels/460626942190813184/461275582970462209/566911700553564161"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": "566911700553564161"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Layer 050105 · (1705, 613)",
+      "da": "Lag 050105 · (1705, 613)",
+      "ru": "Слой 050105 · (1705, 613)"
+    },
+    "address": "solutions/12-gate98-six-layers/result/layers/050105.png",
+    "home": "ours",
+    "author": "Pitch Bright",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376",
+    "other_source": "https://discord.com/channels/460626942190813184/461275582970462209/566911700553564161"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": "566911700553564161"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Layer 000303 · (602, 1464)",
+      "da": "Lag 000303 · (602, 1464)",
+      "ru": "Слой 000303 · (602, 1464)"
+    },
+    "address": "solutions/12-gate98-six-layers/result/layers/000303.png",
+    "home": "ours",
+    "author": "Pitch Bright",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376",
+    "other_source": "https://discord.com/channels/460626942190813184/461275582970462209/566911700553564161"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": "566911700553564161"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Layer 060202 · (568, 496)",
+      "da": "Lag 060202 · (568, 496)",
+      "ru": "Слой 060202 · (568, 496)"
+    },
+    "address": "solutions/12-gate98-six-layers/result/layers/060202.png",
+    "home": "ours",
+    "author": "Pitch Bright",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376",
+    "other_source": "https://discord.com/channels/460626942190813184/461275582970462209/566911700553564161"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": "566911700553564161"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Layer 030303 · (1709, 1400)",
+      "da": "Lag 030303 · (1709, 1400)",
+      "ru": "Слой 030303 · (1709, 1400)"
+    },
+    "address": "solutions/12-gate98-six-layers/result/layers/030303.png",
+    "home": "ours",
+    "author": "Pitch Bright",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376",
+    "other_source": "https://discord.com/channels/460626942190813184/461275582970462209/566911700553564161"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": "566911700553564161"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Layer 010103 · (1707, 2215)",
+      "da": "Lag 010103 · (1707, 2215)",
+      "ru": "Слой 010103 · (1707, 2215)"
+    },
+    "address": "solutions/12-gate98-six-layers/result/layers/010103.png",
+    "home": "ours",
+    "author": "Pitch Bright",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376",
+    "other_source": "https://discord.com/channels/460626942190813184/461275582970462209/566911700553564161"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Layer 1",
+      "da": "Lag 1",
+      "ru": "Слой 1"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_Rozza_1.png",
+    "home": "ours",
+    "author": "Rozza",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Layer 2",
+      "da": "Lag 2",
+      "ru": "Слой 2"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_Rozza_2.png",
+    "home": "ours",
+    "author": "Rozza",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Layer 3",
+      "da": "Lag 3",
+      "ru": "Слой 3"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_Rozza_3.png",
+    "home": "ours",
+    "author": "Rozza",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Layer 4",
+      "da": "Lag 4",
+      "ru": "Слой 4"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_Rozza_4.png",
+    "home": "ours",
+    "author": "Rozza",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Layer 5",
+      "da": "Lag 5",
+      "ru": "Слой 5"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_Rozza_5.png",
+    "home": "ours",
+    "author": "Rozza",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Layer 6",
+      "da": "Lag 6",
+      "ru": "Слой 6"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_Rozza_6.png",
+    "home": "ours",
+    "author": "Rozza",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"
+  },
+  {
+    "places": [
+      {
+        "find": "black_pixels",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "BGR 000000 · 2048 × 4096",
+      "da": "BGR 000000 · 2048 × 4096",
+      "ru": "BGR 000000 · 2048 × 4096"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_deleted-account_out2_000000.png",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566911700553564161"
+  },
+  {
+    "places": [
+      {
+        "find": "black_pixels",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "BGR 000000 · 128 × 256",
+      "da": "BGR 000000 · 128 × 256",
+      "ru": "BGR 000000 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_deleted-account_000000.png",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/462637922944811028/567094079784222774"
+  },
+  {
+    "places": [
+      {
+        "find": "layer_030300",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "BGR 000303 · 128 × 256",
+      "da": "BGR 000303 · 128 × 256",
+      "ru": "BGR 000303 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_deleted-account_000303.png",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/462637922944811028/567094768832741377"
+  },
+  {
+    "places": [
+      {
+        "find": "layer_030101",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "BGR 010103 · 128 × 256",
+      "da": "BGR 010103 · 128 × 256",
+      "ru": "BGR 010103 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_deleted-account_010103.png",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/462637922944811028/567094781310664742"
+  },
+  {
+    "places": [
+      {
+        "find": "layer_010401",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "BGR 010401 · 128 × 256",
+      "da": "BGR 010401 · 128 × 256",
+      "ru": "BGR 010401 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_deleted-account_010401.png",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/462637922944811028/567094788810342402"
+  },
+  {
+    "places": [
+      {
+        "find": "layer_030303",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "BGR 030303 · 128 × 256",
+      "da": "BGR 030303 · 128 × 256",
+      "ru": "BGR 030303 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_deleted-account_030303.png",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/462637922944811028/567094792836612158"
+  },
+  {
+    "places": [
+      {
+        "find": "layer_050105",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "BGR 050105 · 128 × 256",
+      "da": "BGR 050105 · 128 × 256",
+      "ru": "BGR 050105 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_deleted-account_050105.png",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/462637922944811028/567094796179472395"
+  },
+  {
+    "places": [
+      {
+        "find": "layer_020206",
+        "step": ""
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "BGR 060202 · 128 × 256",
+      "da": "BGR 060202 · 128 × 256",
+      "ru": "BGR 060202 · 128 × 256"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_deleted-account_060202.png",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/462637922944811028/567094799065153579"
+  },
+  {
+    "places": [
+      {
+        "find": "planet_48",
+        "step": "567095660801818634"
+      }
+    ],
+    "kind": "result",
+    "title": {
+      "en": "Published composite",
+      "da": "Det samlede billede fra indlægget",
+      "ru": "Сводный рисунок из сообщения"
+    },
+    "address": "solutions/12-gate98-six-layers/result/members/2019-04-14_deleted-account_planet.png",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/462637922944811028/567095660801818634"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Byte values",
+      "da": "Byteværdier",
+      "ru": "Значения байтов"
+    },
+    "address": "solutions/12-gate98-six-layers/tools/members/2019-04-13_thingy_bytes.py.txt",
+    "home": "ours",
+    "author": "thingy",
+    "origin": "original",
+    "day": "2019-04-13",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566741984186990603"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": "566877919629017135"
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "RGB",
+      "da": "RGB",
+      "ru": "RGB"
+    },
+    "address": "solutions/12-gate98-six-layers/tools/members/2019-04-14_thingy_rgb.py.txt",
+    "home": "ours",
+    "author": "thingy",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566877919629017135"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "BGR",
+      "da": "BGR",
+      "ru": "BGR"
+    },
+    "address": "solutions/12-gate98-six-layers/tools/members/2019-04-14_deleted-account_bgr.py.txt",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2019-04-14",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/566911720275312641"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Contrast",
+      "da": "Kontrast",
+      "ru": "Контраст"
+    },
+    "address": "solutions/12-gate98-six-layers/tools/members/2019-04-15_deleted-account_contrast.py.txt",
+    "home": "ours",
+    "author": "deleted",
+    "origin": "original",
+    "day": "2019-04-15",
+    "source": "https://discord.com/channels/460626942190813184/461275582970462209/567490943574474764"
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": ""
+      },
+      {
+        "find": "shutdown_address",
+        "step": ""
+      },
+      {
+        "find": "black_pixels",
+        "step": ""
+      },
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "GIMP",
+      "da": "GIMP",
+      "ru": "GIMP"
+    },
+    "address": "https://www.gimp.org/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Use the menus in the manual steps.",
+      "da": "Brug menuerne i vejledningen.",
+      "ru": "Для ручного повтора по инструкции."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "GraphicsGale",
+      "da": "GraphicsGale",
+      "ru": "GraphicsGale"
+    },
+    "address": "https://graphicsgale.com/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "A participant joined the layers here.",
+      "da": "En deltager samlede lagene her.",
+      "ru": "Участник совместил слои."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Photoshop",
+      "da": "Photoshop",
+      "ru": "Photoshop"
+    },
+    "address": "https://www.adobe.com/products/photoshop.html",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "Rozza selected colors. Not tested here (HTTP 403).",
+      "da": "Rozza valgte farver. Ikke testet her (HTTP 403).",
+      "ru": "Rozza выделил цвета. Здесь проверить не удалось (HTTP 403)."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": ""
+      },
+      {
+        "find": "shutdown_address",
+        "step": ""
+      },
+      {
+        "find": "black_pixels",
+        "step": ""
+      },
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "OpenCV",
+      "da": "OpenCV",
+      "ru": "OpenCV"
+    },
+    "address": "https://github.com/opencv/opencv-python",
+    "home": "own",
+    "author": "OpenCV",
+    "origin": "original",
+    "note": {
+      "en": "thingy used this library.",
+      "da": "thingy brugte biblioteket.",
+      "ru": "Библиотека из программы thingy."
+    }
+  },
+  {
+    "places": [
+      {
+        "find": "colour_layers",
+        "step": ""
+      },
+      {
+        "find": "layer_020206",
+        "step": ""
+      },
+      {
+        "find": "layer_030101",
+        "step": ""
+      },
+      {
+        "find": "layer_030303",
+        "step": ""
+      },
+      {
+        "find": "layer_050105",
+        "step": ""
+      },
+      {
+        "find": "layer_010401",
+        "step": ""
+      },
+      {
+        "find": "layer_030300",
+        "step": ""
+      },
+      {
+        "find": "shutdown_address",
+        "step": ""
+      },
+      {
+        "find": "black_pixels",
+        "step": ""
+      },
+      {
+        "find": "planet_48",
+        "step": ""
+      }
+    ],
+    "kind": "tool",
+    "title": {
+      "en": "Audacity",
+      "da": "Audacity",
+      "ru": "Audacity"
+    },
+    "address": "https://www.audacityteam.org/",
+    "home": "own",
+    "author": "",
+    "origin": "original",
+    "note": {
+      "en": "benrt tried the image as audio.",
+      "da": "benrt prøvede billedet som lyd.",
+      "ru": "benrt прослушал картинку как звук."
+    }
+  }
+]

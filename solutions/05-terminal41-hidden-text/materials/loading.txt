@@ -1,0 +1,195 @@
+=== index.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standard viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=loadSys/" />
+</body></html>
+
+=== loadSys/index.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=_.html" />
+</body></html>
+
+=== loadSys/_.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=__.html" />.
+</body></html>
+
+=== loadSys/__.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=___.html" />..
+<pre>
+[aux. dirs lookup:][HIDDE---..--./-/.-/-/././/////////////////////////////////////////////////////////////////////////////////////////////////////////������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������[error:[dirs exp.][dir sys][dir dat]
+</pre>
+</body></html>
+
+=== loadSys/___.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=____.html" />...
+</body></html>
+
+=== loadSys/____.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=_____.html" />....
+</body></html>
+
+=== loadSys/_____.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=______.html" />.....
+</body></html>
+
+=== loadSys/______.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=_______.html" />......
+</body></html>
+
+=== loadSys/_______.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=________.html" />.......
+</body></html>
+
+=== loadSys/________.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=_________.html" />........
+</body></html>
+
+=== loadSys/_________.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=__________.html" />.........
+</body></html>
+
+=== loadSys/__________.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=___________DONE.html" />..........
+</body></html>
+
+=== loadSys/___________DONE.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=LOAD_____.html" />Done
+<pre>
+.
+.
+.
+.
+.
+.-
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.-
+.
+[aux. dirs lookup:][HI_:.-.-./-./-..............................................................error]
+</pre>
+</body></html>
+
+=== loadSys/LOAD_____.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=LOAD_COM.html" />LOAD
+</body></html>
+
+=== loadSys/LOAD_COM.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=LOAD_COM_____.html" />LOAD_COMPLETE
+</body></html>
+
+=== loadSys/LOAD_COM_____.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=LOAD_COM-----.html" />LOAD_COMPLETE
+</body></html>
+
+=== loadSys/LOAD_COM-----.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=LOAD_COMPLETE.html" />LOAD_COMPLETE
+</body></html>
+
+=== loadSys/LOAD_COMPLETE (june 24).html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=../comms_main_viewgate.html" />LOAD_COMPLETE[Redirect]
+<pre>
+-
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+-
+[aux. dirs - lookup dirs:][HIDDEN]
+</pre>
+</body></html>
+
+=== loadSys/LOAD_COMPLETE.html ===
+<!DOCTYPE html>
+<html><head><title>/emergency terminal link [41]/ comms redir - dest: standar viewgate</title></head><body bgcolor="black">
+<meta http-equiv="refresh" content="0; url=../comms_main_viewgate_002.html" />LOAD_COMPLETE[Redirect]
+</body></html>
