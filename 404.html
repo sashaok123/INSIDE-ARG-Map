@@ -4,9 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c1013">
 <script>
 const old = /^(.*\/)find\/([\w-]+?)(\.ru)?(?:\.html)?$/.exec(location.pathname)
-if (old) location.replace(`${old[1]}?lang=${old[3] ? 'ru' : 'en'}#view=flow&find=${old[2]}`)
+const look = new URLSearchParams(location.search).get('look')
+const chosen = ['place', 'table'].includes(look) ? look : ''
+if (old) {
+  const target = new URL(old[1], location.href)
+  target.searchParams.set('lang', old[3] ? 'ru' : 'en')
+  if (chosen) target.searchParams.set('look', chosen)
+  target.hash = 'view=flow&find=' + old[2]
+  location.replace(target.href)
+}
+if (chosen) document.addEventListener('DOMContentLoaded', () => {
+  for (const link of document.querySelectorAll('nav a')) {
+    const url = new URL(link.href)
+    if (url.pathname === '/INSIDE-ARG-Map/') {
+      url.searchParams.set('look', chosen)
+      link.href = url.href
+    }
+  }
+})
 const picture = /^(.*\/)media\/(large|small|flow)\/([\w-]+?)(-large|-part)?\.(?:avif|webp)$/.exec(location.pathname)
 if (picture) {
   const [, home, folder, key, size = ''] = picture
@@ -20,6 +39,9 @@ if (picture) {
 <title>No such page · INSIDE ARG Map</title>
 <link rel="icon" href="/INSIDE-ARG-Map/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/INSIDE-ARG-Map/find/find.css">
+<style>
+html:root { color-scheme: dark; --ink: #eef2f1; --soft: #c0cbcd; --line: #303a3d; --ground: #07090b; --surface: #0c1013; --link: #69aee0; }
+</style>
 </head>
 <body>
 <main>

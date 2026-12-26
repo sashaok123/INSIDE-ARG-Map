@@ -13817,8 +13817,8 @@
     "Спрятано ли что-нибудь на закрытом квадратами фото со стикером 154?"
    ],
    "answer": [
-    "Most likely not. It's an ordinary photo of a desk with a keyboard, covered with even squares. Only a letter to Playdead with Norwegian stamps, sticker 154 and a few small strokes are sharp. Raezores asked Playdead for the picture, and Andreas from Playdead sent it. No message was found in it.",
-    "Скорее всего, нет. Это обычный снимок стола с клавиатурой, закрытый ровными квадратами. Чёткими остались письмо для Playdead с норвежскими марками, стикер 154 и несколько мелких чёрточек. Фото появилось по просьбе Raezores, а прислал его Андреас из Playdead. Никакого послания в нём не нашли."
+    "The squares probably hide no message. Sticker 154 came with Raezores’s own Collector’s Edition. Raezores sent it to Playdead without explanation as a joke and to see if the studio would reply.\nRaezores had once asked Andreas if the studio had a sticker. The answer was no. Later, in the same email thread, Raezores asked if that had changed and requested a photo. Andreas got permission from Playdead to share the photo. Raezores then posted it in the chat.",
+    "Скорее всего, в квадратах нет послания. Стикер 154 был в коллекционном издании Raezores. В Playdead он пришёл от Raezores без пояснений. Это была шутка. Заодно хотелось проверить, ответит ли студия.\nНа вопрос Raezores о стикере Андреас раньше отвечал, что у студии его нет. Позже в той же переписке от Raezores пришли два вопроса. Изменилось ли это? Можно ли получить фото? Андреас получил разрешение Playdead показать снимок. Затем фото появилось в чате (Raezores)."
    ],
    "text": "",
    "next": [
@@ -13833,16 +13833,16 @@
      "date": "2026-11-24",
      "role": "clue",
      "who": "Raezores",
-     "en": "Raezores wrote about buying the copy with sticker 154 and no longer having the sticker.",
-     "ru": "У Raezores было издание со стикером 154, но самого стикера больше нет.",
+     "en": "Raezores confirmed that sticker 154 with a slash came with their own Collector’s Edition. By November they no longer had the sticker.",
+     "ru": "В коллекционном издании Raezores был стикер 154 с косой чертой. К ноябрю самого стикера у Raezores уже не было.",
      "link": "https://discord.com/channels/460626942190813184/461275526716194818/1574914541756620892"
     },
     {
      "date": "2026-12-02",
      "role": "developer",
      "who": "Raezores",
-     "en": "Raezores showed a heavily covered picture that Andreas from Playdead sent, with permission to share it.",
-     "ru": "Снимок прислал Андреас из Playdead и разрешил его показать (Raezores). Почти всё на нём закрыто.",
+     "en": "Raezores shared a photo from Andreas at Playdead. Squares cover most of the desk. Sticker 154 and an envelope with Norwegian stamps remain sharp.",
+     "ru": "В чате появилось фото от Андреаса из Playdead (Raezores). Квадраты закрывают почти весь стол. Чётко видны стикер 154 и конверт с норвежскими марками.",
      "link": "https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"
     },
     {
@@ -13865,8 +13865,8 @@
      "date": "2026-12-15",
      "role": "correction",
      "who": "Raezores",
-     "en": "Why did Playdead send the photo at all? Raezores wrote that they had simply asked.",
-     "ru": "Почему Playdead вообще прислала фото? Ответ Raezores простой: об этом попросили.",
+     "en": "Raezores confirmed asking for a photo of sticker 154. Raezores later explained that they had sent the sticker to Playdead.\nRaezores, clarification via the map form, 26 December 2026.",
+     "ru": "О фото стикера 154 попросили в письме от Raezores. Позже выяснилось, что и сам стикер пришёл в Playdead от Raezores.\nRaezores, уточнение через форму карты, 26 декабря 2026 года.",
      "link": "https://discord.com/channels/460626942190813184/461275526716194818/1582492555705188403"
     }
    ]
@@ -14540,8 +14540,8 @@
     "Что за буквы видны в помехах на вырезанном листе с кадрами?"
    ],
    "answer": [
-    "They say \"the end\" in lower-case letters. Every frame holds two pieces of them, and each of the four columns of the sheet carries a quarter of their height. The letters look normal only when the square frames are stretched to 16:9. The font is Arial or a very similar one. One slice of the d is in no frame. The finished game never shows the sheet. In Kappa's mod the frames run on four screens, but the words can hardly be made out. What the words are for is not known.",
-    "Там написано «the end» строчными буквами. В каждом кадре по два куска, а на каждый из четырёх столбцов листа приходится четверть высоты букв. Нормальными буквы становятся, если растянуть квадратные кадры до 16:9. Шрифт: Arial или очень похожий. Одного среза буквы d нет ни в одном кадре. В готовой игре этот лист не показан. В моде Kappa кадры идут на четырёх экранах, но слова там почти не разобрать. Зачем нужны эти слова, неизвестно."
+    "Kappa read “the end” in lower case. Another player could check the reading without the script. Each frame holds two pieces. Each column gives a quarter of the letter height. At 16:9 the letters resemble Arial. One slice of the d is missing. The released game does not show the sheet. In Kappa’s mod, the frames play on four screens, but the words are hard to read. Why did Playdead put them there?",
+    "На листе удалось прочесть «the end» строчными буквами (Kappa). Чтение можно проверить независимо, без скрипта. В каждом кадре два фрагмента. Каждый столбец даёт четверть высоты букв. При формате 16:9 буквы похожи на Arial. Одного среза буквы d нет. В готовой игре лист не показывают. В моде Kappa кадры идут на четырёх экранах, но слова трудно разобрать. Зачем Playdead поместила их на лист?"
    ],
    "text": "",
    "next": [
@@ -14683,7 +14683,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "answered",
+   "state": "solved",
    "question": [
     "What does the model landscape in the laboratory show?",
     "Что изображает макет в лаборатории?"
@@ -14856,8 +14856,8 @@
     "Почему во время побега стеклянная комната иногда пустая?"
    ],
    "answer": [
-    "The body does not vanish. It lies on a bed in the background, between two folding screens. If the scene starts from a later load point, the figure sleeps there. If it is played from the moment when the scientists gather at the window, the figure stands in the room (i_hate_drm). Kamineko found the bed nine hours after the question. Why a later start changes it is not known.",
-    "Тело никуда не девается, оно лежит на кровати на заднем плане, между двумя ширмами. Если начать с более поздней точки загрузки, фигура там спит. Если играть с момента, когда учёные собираются у окна, она стоит в комнате (i_hate_drm). Кровать через девять часов после вопроса заметил игрок под ником Kamineko. Почему всё зависит от точки загрузки, неизвестно."
+    "The body does not vanish. It lies on a bed in the background, between two folding screens. If the scene starts from a later load point, the figure sleeps there. If it is played from the moment when the scientists gather at the window, the figure stands in the room (i_hate_drm). Kamineko found the bed nine hours after the question. Why does the scene change with the starting checkpoint?",
+    "Тело никуда не девается, оно лежит на кровати на заднем плане, между двумя ширмами. Если начать с более поздней точки загрузки, фигура там спит. Если играть с момента, когда учёные собираются у окна, она стоит в комнате (i_hate_drm). Кровать через девять часов после вопроса заметил игрок под ником Kamineko. Почему сцена зависит от точки загрузки?"
    ],
    "text": "",
    "next": [
