@@ -18,6 +18,11 @@ Playdead, a Danish studio, released INSIDE in 2016. A boy runs through a forest,
 
 New here? [What is this?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=start) explains the puzzle in two minutes.
 
+<p align="center">
+<a href="https://vimeo.com/1258030671"><img src=".github/readme/video.avif" width="100%" alt="The film: ten years of the puzzle in one minute"></a>
+<br><sub>The site in one minute. The film opens on Vimeo.</sub>
+</p>
+
 <a id="inside"></a>
 
 <h3><img src=".github/readme/head-inside-en.avif" width="100%" alt="What is on the map"></h3>

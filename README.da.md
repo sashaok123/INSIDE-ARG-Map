@@ -18,6 +18,11 @@ Det danske studie Playdead udgav INSIDE i 2016. En dreng løber gennem en skov, 
 
 Er du ny? Siden [Hvad er det her?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=start) forklarer gåden på to minutter.
 
+<p align="center">
+<a href="https://vimeo.com/1258030671"><img src=".github/readme/video.avif" width="100%" alt="Filmen: ti år med gåden på et minut"></a>
+<br><sub>Hele siden på et minut. Filmen åbner på Vimeo.</sub>
+</p>
+
 <a id="inside"></a>
 
 <h3><img src=".github/readme/head-inside-da.avif" width="100%" alt="Det finder du på kortet"></h3>

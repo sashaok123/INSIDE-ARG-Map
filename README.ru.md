@@ -18,6 +18,11 @@
 
 Если вы здесь впервые, начните со страницы [Что это?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=start). Читать её минуты две.
 
+<p align="center">
+<a href="https://vimeo.com/1258030671"><img src=".github/readme/video.avif" width="100%" alt="Ролик: десять лет загадки за одну минуту"></a>
+<br><sub>Весь сайт за одну минуту. Ролик откроется на Vimeo.</sub>
+</p>
+
 <a id="inside"></a>
 
 <h3><img src=".github/readme/head-inside-ru.avif" width="100%" alt="Что есть на карте"></h3>
