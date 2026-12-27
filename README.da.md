@@ -216,14 +216,51 @@ Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
 
 <h3><picture><img src=".github/readme/made/da/readme-head.avif" width="100%" alt="Sådan er projektet lavet"></picture></h3>
 
-<p align="center"><b>Kappa har skabt projektet og leder det. Programmer og AI-modeller var værktøjer i det arbejde.</b></p>
-
 <p align="center">
-<a href="pages/how-it-was-made.da.md"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/readme-widen.avif"><img src=".github/readme/made/da/readme-wide.avif" width="100%" alt="Claude, ChatGPT (Codex), AssetRipper, UnityPy og UABEA, AssetStudio, ILSpy og dnSpyEx, Il2CppDumper og capstone, Process Monitor, vgmstream, Open3D, InsideDevTool, Cheat Engine, C# og Mono.Cecil, MCP, InsideMuter, FFmpeg, Python, Blender og Cycles, rust-blender-mcp, inside_extract, Pillow og OpenCV, NumPy og SciPy, Numba og CUDA, Tkinter, av1gpu og Jpegli, JavaScript og Node.js, cosmos.gl, Playwright, SQLite og LadybugDB, Whisper, Wayback Machine, PyMuPDF og fontTools, Git og GitHub."></picture></a>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/men.avif"><img src=".github/readme/made/da/me.avif" width="100%" alt="Kappa har skabt projektet og leder det. Han valgte, hvad der skulle undersøges, fandt materialet, stillede opgaverne, kontrollerede fundene og besluttede, hvad der skulle med. Programmerne og AI-modellerne herunder var værktøjer i det arbejde."></picture>
 </p>
 
 <p align="center">
-<a href="pages/how-it-was-made.da.md"><img src=".github/readme/made/da/readme-all.avif" width="449" alt="Hvad hvert program blev brugt til"></a>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/pairn.avif"><img src=".github/readme/made/da/pair.avif" width="100%" alt="Claude. Opbygning af hjemmesiden, siderne på GitHub og bøgerne. Analyse af teksten fra alle kilder: samtaler, artikler, kommentarer, arkiverede hjemmesider og spilfiler. Søgning efter forbindelser mellem fund, personer og datoer. Kode til programmer og mods, scripts til Blender. ChatGPT (Codex). Kontrol af teksterne på tre sprog mod kilderne. Test af hjemmesiden på forskellige skærme. Enkelte dele af koden og rettelser i scenerne."></picture>
+</p>
+
+<h3 align="center"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/h2n.avif"><img src=".github/readme/made/da/h2.avif" width="100%" alt="Spillets filer og kode"></picture></h3>
+
+<p align="center">
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc0_0n.avif"><img src=".github/readme/made/da/rc0_0.avif" width="100%" alt="AssetRipper. Genskaber et Unity-projekt ud fra spillets filer. Brugt til at undersøge slukkede objekter, lamper og grupper uden for billedet, også i bunkeren. UnityPy og UABEA. Læser Unitys asset-filer. Teksturer, modeller og lyde er hentet fra udgaverne til Steam, Xbox, PS4, Switch, Mac og iPhone."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc0_2n.avif"><img src=".github/readme/made/da/rc0_2.avif" width="100%" alt="AssetStudio. Eksporterer modeller med skelet og animationer. Figurerne blev flyttet til Blender til de første fraklippede scener. ILSpy og dnSpyEx. Dekompilerer C# fra pc- og Mac-udgaverne. Printeren, pulten, kuglerne og marchen er undersøgt i over 3.500 kodefiler."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc0_4n.avif"><img src=".github/readme/made/da/rc0_4.avif" width="100%" alt="Il2CppDumper og capstone. Funktionsnavne og ARM-disassembler til iPhone og Switch. Brugt til at kontrollere, hvor printeren får sine bogstaver og koden rrlrll fra. Process Monitor. En log over filadgang ved opstart med omkring 146.000 hændelser. Den viste, hvilke filer spillet faktisk læser."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc0_6n.avif"><img src=".github/readme/made/da/rc0_6.avif" width="100%" alt="vgmstream. Afkoder lyde fra Wwise-banker. Lydene er koblet til spillets hændelser og brugt i de fraklippede scener. Open3D. Renderer modeller fra fire sider i ét træk. Tusindvis af modeller blev til billedark, der er hurtige at se igennem."></picture>
+</p>
+
+<h3 align="center"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/h3n.avif"><img src=".github/readme/made/da/h3.avif" width="100%" alt="Mods og optagelser"></picture></h3>
+
+<p align="center">
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc1_0n.avif"><img src=".github/readme/made/da/rc1_0.avif" width="100%" alt="InsideDevTool. En editor inde i spillet, lavet af RedMatterGG. Tilføjet: et atlas over banerne, visning af usynlige zoner, optagelse af scener og film med flere kameraer. Cheat Engine. Finder adresser i hukommelsen og kører Lua-scripts. Brugt til det frie kamera, scenen med direktørens hoved og animationen med snørebåndet."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc1_2n.avif"><img src=".github/readme/made/da/rc1_2.avif" width="100%" alt="C# og Mono.Cecil. Mods i C#, bygget ind i spillets assembly. De åbner den store kugle, stedet under bunkeren og rummet »Sorry«. MCP. En protokol, der lader en AI-model styre spillet. Den læser scenens tilstand, trykker på knapper og gentager testen af et mod."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc1_4n.avif"><img src=".github/readme/made/da/rc1_4.avif" width="100%" alt="InsideMuter. Et program lavet til projektet. Det slår spillets lyd fra i højttalerne, men beholder den i optagelsen. FFmpeg. Klipning og kodning. Vinkler fra flere kameraer er samlet i ét billede, og videoerne er komprimeret til H.265 og H.264."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/c1_6n.avif"><img src=".github/readme/made/da/c1_6.avif" width="100%" alt="Python. Hovedsproget i projektets programmer. Alle 253 baner er læst, 3.803 logiske forbindelser i PlayMaker er samlet, og data til kortet og bøgerne er gjort klar."></picture>
+</p>
+
+<h3 align="center"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/h4n.avif"><img src=".github/readme/made/da/h4.avif" width="100%" alt="Grafik og beregninger"></picture></h3>
+
+<p align="center">
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc2_0n.avif"><img src=".github/readme/made/da/rc2_0.avif" width="100%" alt="Blender og Cycles. Raytracing på grafikkortet med OptiX. Lys og tåge følger spillets shadere. Brugt til filmene og hjemmesidens rum. rust-blender-mcp. Lader en AI-model arbejde i et åbent Blender. Brugt til at placere ting, lys og kameraer i hjemmesidens scener."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc2_2n.avif"><img src=".github/readme/made/da/rc2_2.avif" width="100%" alt="inside_extract. Et program lavet til projektet. Det flytter en bane til Blender: meshes, materialer, lyskilder og koordinater. Pillow og OpenCV. Beskæring, perspektiv og sammenligning af pixels. Fotos af klistermærker er rettet op, og printerens strimler er sat sammen."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc2_4n.avif"><img src=".github/readme/made/da/rc2_4.avif" width="100%" alt="NumPy og SciPy. Regner på rækker af pixels. Billedet gate/98 er delt i 8 bitlag, og støjen fra bunkerens skærme er lagt sammen. Numba og CUDA. Beregninger på grafikkortet. Klistermærkernes opstillinger er prøvet af, og over 16.000 lyde er tjekket for skjulte billeder."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc2_6n.avif"><img src=".github/readme/made/da/rc2_6.avif" width="100%" alt="Tkinter. Et vindue med klistermærkerne i et gitter på 9×12. Det viser de fundne tegn, hullerne og seks mulige opstillinger. av1gpu og Jpegli. Kodning af billeder: AVIF på grafikkortet til hjemmesiden og JPEG til bøgerne. Mørke områder er kontrolleret for sig."></picture>
+</p>
+
+<h3 align="center"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/h5n.avif"><img src=".github/readme/made/da/h5.avif" width="100%" alt="Hjemmeside, bøger, arkiv"></picture></h3>
+
+<p align="center">
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc3_0n.avif"><img src=".github/readme/made/da/rc3_0.avif" width="100%" alt="JavaScript og Node.js. En hjemmeside uden færdig skabelon, bygget med esbuild. Kortet, rummene, søgningen og de tre sprog er skrevet i det. cosmos.gl. En graf tegnet med WebGL. Fund, personer og kilder vises som ét kort over forbindelser."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc3_2n.avif"><img src=".github/readme/made/da/rc3_2.avif" width="100%" alt="Playwright. En automatisk browser. Den tjekker skærmene på tre sprog for afskåret tekst, knapper der ikke virker, og manglende billeder. SQLite og LadybugDB. Tabeller og en grafdatabase. De rummer 130.664 beskeder og forbindelserne mellem fund, personer og kilder."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc3_4n.avif"><img src=".github/readme/made/da/rc3_4.avif" width="100%" alt="Whisper. Talegenkendelse. Talebeskeder er skrevet ud som tekst og kan findes i søgningen. Wayback Machine. Kopier af gamle sider. Trinene på terminal41.link og tidligere udgaver af playdead.com er genskabt."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/rc3_6n.avif"><img src=".github/readme/made/da/rc3_6.avif" width="100%" alt="PyMuPDF og fontTools. Kontrol af PDF og klargøring af skrifttyper. Tomme områder og for lille tekst er fundet i bøgerne på tre sprog. Git og GitHub. Versionshistorik og udgivelse. Her ligger hjemmesiden, bøgerne og 20 løste gåder med trin og scripts."></picture>
+</p>
+
+<p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=made"><img src=".github/readme/made/da/readme-site.avif" width="449" alt="Åbn på hjemmesiden"></a>
 </p>
 
