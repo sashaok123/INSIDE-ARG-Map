@@ -17,14 +17,31 @@ if (old) {
   target.hash = 'view=flow&find=' + old[2]
   location.replace(target.href)
 }
-if (chosen) document.addEventListener('DOMContentLoaded', () => {
-  for (const link of document.querySelectorAll('nav a')) {
-    const url = new URL(link.href)
-    if (url.pathname === '/INSIDE-ARG-Map/') {
-      url.searchParams.set('look', chosen)
-      link.href = url.href
-    }
-  }
+const language = () => {
+  let saved
+  try { saved = localStorage.getItem('language') } catch {}
+  const choices = [new URLSearchParams(location.search).get('lang'), saved, ...(navigator.languages || [navigator.language])]
+  return choices.map((value) => value?.toLowerCase().split('-')[0]).find((code) => ['en','ru','da'].includes(code)) || 'en'
+}
+const lang = language()
+document.documentElement.lang = lang
+document.addEventListener('DOMContentLoaded', () => {
+  const [title, text, map, list] = {
+    en: ['Page not found', 'There is no page at this address. It may have moved.', 'Open the map', 'All finds'],
+    ru: ['Страница не найдена', 'По этому адресу нет страницы. Возможно, она переехала.', 'Открыть карту', 'Все находки'],
+    da: ['Siden blev ikke fundet', 'Der er ingen side på denne adresse. Den er måske flyttet.', 'Åbn kortet', 'Alle fund']
+  }[lang]
+  document.title = title + ' · INSIDE ARG Map'
+  document.querySelector('h1').textContent = title
+  document.querySelector('p').textContent = text
+  const [home, finds] = document.querySelectorAll('nav a')
+  const url = new URL(home.href)
+  url.searchParams.set('lang', lang)
+  if (chosen) url.searchParams.set('look', chosen)
+  home.href = url.href
+  home.textContent = map
+  finds.href = '/INSIDE-ARG-Map/find/index' + (lang === 'en' ? '' : '.' + lang) + '.html'
+  finds.textContent = list
 })
 const picture = /^(.*\/)media\/(large|small|flow)\/([\w-]+?)(-large|-part)?\.(?:avif|webp)$/.exec(location.pathname)
 if (picture) {
@@ -48,14 +65,22 @@ if (picture) {
 <link rel="stylesheet" href="/INSIDE-ARG-Map/find/find.css">
 <style>
 html:root { color-scheme: dark; --ink: #eef2f1; --soft: #c0cbcd; --line: #303a3d; --ground: #07090b; --surface: #0c1013; --link: #69aee0; }
+main { display: grid; align-content: center; justify-items: center; gap: 16px; padding: 32px 20px; background: none; }
+header { display: flex; align-items: center; gap: 10px; font: 750 24px/1 Head,sans-serif; }
+h1 { font-size: clamp(40px, 6vw, 64px); }
+p { text-align: center; color: var(--soft); max-width: 40em; }
+nav { justify-content: center; gap: 12px; }
+nav a { display: inline-flex; align-items: center; min-height: 46px; padding: 8px 18px; background: #252c30; color: var(--ink); border-radius: 4px; font-weight: 650; text-decoration: none; }
+nav a:first-child { color: #161616; background: #f6f3ec; }
+nav a:is(:hover,:focus-visible) { text-decoration: underline; }
 </style>
 </head>
 <body>
 <main>
-<h1>No such page</h1>
-<p>The map has no page at this address. It may have moved.</p>
-<p lang="ru">По этому адресу на карте ничего нет. Возможно, страница переехала.</p>
-<nav><a href="/INSIDE-ARG-Map/">Open the map</a><a href="/INSIDE-ARG-Map/find/index.html">All finds as a list</a><a href="/INSIDE-ARG-Map/?lang=ru" lang="ru">Открыть карту</a><a href="/INSIDE-ARG-Map/find/index.ru.html" lang="ru">Все находки списком</a></nav>
+<header><img src="/INSIDE-ARG-Map/mark.svg" width="30" height="30" alt=""> INSIDE ARG Map</header>
+<h1>Page not found</h1>
+<p>There is no page at this address. It may have moved.</p>
+<nav><a href="/INSIDE-ARG-Map/">Open the map</a><a href="/INSIDE-ARG-Map/find/index.html">All finds</a></nav>
 </main>
 </body>
 </html>
