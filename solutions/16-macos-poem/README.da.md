@@ -8,9 +8,14 @@
 
 </div>
 
-Printeren i INSIDE til macOS giver prikker og streger. Mellemrummene viser, hvor hver linje passer i et digt af **E. E. Cummings**. Prikkerne markerer en besked.
+<p align="center"><b>Printeren i INSIDE til macOS giver prikker og streger.</b></p>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=macos-printer-16-strings"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/book.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Mellemrummene viser, hvor hver linje passer i et digt af <b>E. E. Cummings</b>.</b><br>
+Prikkerne markerer en besked.</td></tr>
+</table>
+
+<p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=macos-printer-16-strings"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
 
@@ -20,14 +25,31 @@ Printeren i INSIDE til macOS giver prikker og streger. Mellemrummene viser, hvor
 
 </div>
 
-**I hånden.** Åbn digtet ved siden af `materials/masks.txt`. Brug en skrifttype med fast tegnbredde. Gem kun de 16 linjer som `poem.txt` i UTF-8. Bevar tegnsætning og mellemrum.<br>digtet <a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · digtet"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · digtet"></a></td><td width="880" colspan="2"><b>I hånden.</b><br>
+Åbn digtet ved siden af <code>materials/masks.txt</code>.<br>
+Brug en skrifttype med fast tegnbredde.<br>
+Gem kun de 16 linjer som <code>poem.txt</code> i UTF-8.<br>
+Bevar tegnsætning og mellemrum.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>Med Python 3.</b><br>
+Åbn PowerShell i <code>16-macos-poem</code>, og kør disse kommandoer.</td></tr>
+</table>
 
-**Med Python 3.**<br><a href="../README.da.md#one-folder"><img src="../../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a><br>Åbn PowerShell i `16-macos-poem`, og kør disse kommandoer.
+<p align="center"><a href="../README.da.md#one-folder"><img src="../../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a></p>
 
-    python -m pip install "Pillow>=10.1.0"
-    python scripts/poem_overlay.py poem.txt
+```powershell
+python -m pip install "Pillow>=10.1.0"
+python scripts/poem_overlay.py poem.txt
+```
 
-Sammenlign `out` med facit. Udelad `poem.txt`, hvis du ikke har teksten. Så tjekker programmet kun de gemte placeringer og de 34 markerede bogstaver.<br><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Godt råd</b><br>
+Sammenlign <code>out</code> med facit.<br>
+Udelad <code>poem.txt</code>, hvis du ikke har teksten.<br>
+Så tjekker programmet kun de gemte placeringer og de 34 markerede bogstaver.</td></tr>
+</table>
+
+<p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-printer-2.svg" width="100%" alt="">
 
@@ -37,7 +59,18 @@ Sammenlign `out` med facit. Udelad `poem.txt`, hvis du ikke har teksten. Så tje
 
 </div>
 
-Den 24. juni 2020 skrev kobutsu om udgivelsen til macOS. oliver delte første linje. Den 25. juni talte <img src="../../media/faces/2e7da4591d4f451d.avif" width="20" height="20" align="absmiddle" alt="Avatar for shikshake">&nbsp;**shikshake** 16 forskellige linjer i 100 forsøg. Brug rækkefølgen fra <img src="../../media/faces/5dcaf663ebaca40a.avif" width="20" height="20" align="absmiddle" alt="Avatar for aperson1">&nbsp;**aperson1**.<br>24. juni 2020, kobutsu <a href="https://discord.com/channels/460626942190813184/461275582970462209/725178095811821578"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 24. juni 2020, kobutsu"></a><br>24. juni 2020, oliver <a href="https://discord.com/channels/460626942190813184/461275582970462209/725227325750378506"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 24. juni 2020, oliver"></a><br>25. juni 2020, shikshake <a href="https://discord.com/channels/460626942190813184/461275582970462209/725528444762456227"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, shikshake"></a><br>25. juni 2020, aperson1 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725501557579317268"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, aperson1"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725178095811821578"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 24. juni 2020, kobutsu"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725227325750378506"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 24. juni 2020, oliver"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725528444762456227"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, shikshake"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725501557579317268"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, aperson1"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-kobutsu.avif" width="24" align="absmiddle" alt="kobutsu">&nbsp;<b>kobutsu</b> &nbsp;<sub>24. juni 2020</sub><br>
+<img src="../../.github/readme/people-discord-oliver.avif" width="24" align="absmiddle" alt="oliver">&nbsp;<b>oliver</b> &nbsp;<sub>24. juni 2020</sub><br>
+<img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake">&nbsp;<b>shikshake</b> &nbsp;<sub>25. juni 2020</sub><br>
+<img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>25. juni 2020</sub><br>
+Den 24. juni 2020 skrev kobutsu om udgivelsen til macOS. oliver delte første linje.<br>
+Den 25. juni talte shikshake 16 forskellige linjer i 100 forsøg.<br>
+Brug rækkefølgen fra aperson1.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
 
@@ -47,25 +80,52 @@ Den 24. juni 2020 skrev kobutsu om udgivelsen til macOS. oliver delte første li
 
 </div>
 
-### 1. Genskab et mellemrum
-
-Den 25. juni 2020 savnede <img src="../../media/faces/14403a659c7cab34.avif" width="20" height="20" align="absmiddle" alt="Avatar for Bob_blib">&nbsp;**Bob_blib** et mellemrum og tjekkede regnearket. Del de første 12 streger efter streg 4. Sammenlign med `masks.txt`. Programmet tjekker denne ene ændring.<br>25. juni 2020, Bob&#95;blib <a href="https://discord.com/channels/460626942190813184/461275582970462209/725643425138999346"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Bob_blib"></a><br>25. juni 2020, Bob&#95;blib <a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Bob_blib"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Genskab et mellemrum</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725643425138999346"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Bob_blib"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Bob_blib"></a></td><td colspan="2"><img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib">&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25. juni 2020</sub><br>
+Den 25. juni 2020 savnede Bob_blib et mellemrum og tjekkede regnearket.<br>
+Del de første 12 streger efter streg 4.<br>
+Sammenlign med <code>masks.txt</code>.<br>
+Programmet tjekker denne ene ændring.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/1_space.png" width="760" alt="Det manglende mellemrum">
 </p>
 
-### 2. Få mellemrummene til at passe
-
-Den 25. juni 2020 foreslog **EitherOr** at lægge prikkerne over tekst. <img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="20" height="20" align="absmiddle" alt="Avatar for Mykonos">&nbsp;**Mykonos** valgte digtet fra ruderne i mappe 03. Tæl også tegnsætningen med. Første linje har grupper på 4, 4, 4, 8 og 10 tegn. Læg printerens linje 11 under den. Læs bogstaverne over de seks prikker. Programmet sammenligner gruppernes længder for hver linje.<br>25. juni 2020, EitherOr <a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, EitherOr"></a><br>25. juni 2020, Mykonos <a href="https://discord.com/channels/460626942190813184/461275582970462209/725846244966137926"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Mykonos"></a><br>25. juni 2020, Mykonos <a href="https://discord.com/channels/460626942190813184/461275582970462209/725847045314707517"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Mykonos"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Få mellemrummene til at passe</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, EitherOr"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725846244966137926"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Mykonos"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725847045314707517"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Mykonos"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr">&nbsp;<b>EitherOr</b> &nbsp;<sub>25. juni 2020</sub><br>
+<img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos">&nbsp;<b>Mykonos</b> &nbsp;<sub>25. juni 2020</sub><br>
+Den 25. juni 2020 foreslog <b>EitherOr</b> at lægge prikkerne over tekst.<br>
+Mykonos valgte digtet fra ruderne i mappe 03.<br>
+Tæl også tegnsætningen med.<br>
+Første linje har grupper på 4, 4, 4, 8 og 10 tegn.<br>
+Læg printerens linje 11 under den.<br>
+Læs bogstaverne over de seks prikker.<br>
+Programmet sammenligner gruppernes længder for hver linje.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/2_overlay.png" width="760" alt="Linje 11 giver HIBERN">
 </p>
 
-### 3. Læs i digtets rækkefølge
-
-<img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="20" height="20" align="absmiddle" alt="Avatar for Mykonos">&nbsp;**Mykonos** fandt alle 16 par den 25. juni 2020. <img src="../../media/faces/2e7da4591d4f451d.avif" width="20" height="20" align="absmiddle" alt="Avatar for shikshake">&nbsp;**shikshake** delte tabellen. Læs fra venstre mod højre. Linje 12 og 16 giver ingen bogstaver. Mykonos delte svaret. Hver kolonne viser digtets linje, printerens linje og bogstaverne. Programmet tjekker dem mod svaret.<br>25. juni 2020, Mykonos <a href="https://discord.com/channels/460626942190813184/461275582970462209/725846904172314716"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Mykonos"></a><br>25. juni 2020, shikshake <a href="https://discord.com/channels/460626942190813184/461275582970462209/725847363868033115"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, shikshake"></a><br>25. juni 2020, Mykonos <a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Mykonos"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Læs i digtets rækkefølge</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725846904172314716"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Mykonos"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725847363868033115"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, shikshake"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Mykonos"></a></td><td colspan="2"><img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos">&nbsp;<b>Mykonos</b> &nbsp;<sub>25. juni 2020</sub><br>
+<img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake">&nbsp;<b>shikshake</b> &nbsp;<sub>25. juni 2020</sub><br>
+Mykonos fandt alle 16 par den 25. juni 2020. shikshake delte tabellen.<br>
+Læs fra venstre mod højre.<br>
+Linje 12 og 16 giver ingen bogstaver.<br>
+Mykonos delte svaret.<br>
+Hver kolonne viser digtets linje, printerens linje og bogstaverne.<br>
+Programmet tjekker dem mod svaret.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/3_message.png" width="760" alt="Alle 16 par">
@@ -79,7 +139,19 @@ Den 25. juni 2020 foreslog **EitherOr** at lægge prikkerne over tekst. <img src
 
 </div>
 
-Den 25. juni 2020 tvivlede <img src="../../media/faces/5dcaf663ebaca40a.avif" width="20" height="20" align="absmiddle" alt="Avatar for aperson1">&nbsp;**aperson1** på, at mellemrummene hjalp. Uden dem kan man ikke skelne alle par på længden. Tabellen giver nu HTTP 410. <img src="../../media/faces/5833876bf81b9af0.avif" width="20" height="20" align="absmiddle" alt="Avatar for Santi">&nbsp;**Santi** gemte linjerne den 25. juni. Kopien er identisk med den rettede fil fra Bob_blib.<br>25. juni 2020, aperson1 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725653427564052530"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, aperson1"></a><br>25. juni 2020, Santi <a href="https://discord.com/channels/460626942190813184/462637922944811028/725815907951050852"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Santi"></a><br>25. juni 2020, Bob&#95;blib · <code>2020-06-25_<wbr>Bob_<wbr>blib_<wbr>macos_<wbr>printer_<wbr>codes_<wbr>corrected.txt</code> <a href="materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · den rettede fil fra Bob_blib · materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725653427564052530"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, aperson1"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/725815907951050852"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Santi"></a><br>
+<a href="materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · den rettede fil fra Bob_blib · materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"></a></td><td width="880" colspan="2"><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>25. juni 2020</sub><br>
+<img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi">&nbsp;<b>Santi</b> &nbsp;<sub>25. juni 2020</sub><br>
+<img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib">&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25. juni 2020</sub><br>
+Den 25. juni 2020 tvivlede aperson1 på, at mellemrummene hjalp.<br>
+Uden dem kan man ikke skelne alle par på længden.<br>
+Tabellen giver nu HTTP 410.<br>
+Santi gemte linjerne den 25. juni.<br>
+Kopien er identisk med den rettede fil fra Bob_blib.<br>
+<code>2020-06-25_Bob_​blib_macos_​printer_codes_​corrected.txt</code></td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
 
@@ -89,7 +161,16 @@ Den 25. juni 2020 tvivlede <img src="../../media/faces/5dcaf663ebaca40a.avif" wi
 
 </div>
 
-Var mellemrummene med på udskriften? Det spurgte **thingy** om den 25. juni 2020. <img src="../../media/faces/5dcaf663ebaca40a.avif" width="20" height="20" align="absmiddle" alt="Avatar for aperson1">&nbsp;**aperson1** svarede ja. Den 26. juni viste <img src="../../media/faces/5833876bf81b9af0.avif" width="20" height="20" align="absmiddle" alt="Avatar for Santi">&nbsp;**Santi**, hvordan linjerne lå over hinanden.<br>25. juni 2020, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/725653736130740294"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, thingy"></a><br>25. juni 2020, aperson1 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725653767571374203"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, aperson1"></a><br>26. juni 2020, Santi <a href="https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 26. juni 2020, Santi"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725653736130740294"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, thingy"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725653767571374203"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, aperson1"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 26. juni 2020, Santi"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>25. juni 2020</sub><br>
+<img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>25. juni 2020</sub><br>
+<img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi">&nbsp;<b>Santi</b> &nbsp;<sub>26. juni 2020</sub><br>
+Var mellemrummene med på udskriften?<br>
+Det spurgte <b>thingy</b> om den 25. juni 2020. aperson1 svarede ja.<br>
+Den 26. juni viste Santi, hvordan linjerne lå over hinanden.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-printer-2.svg" width="100%" alt="">
 
@@ -104,23 +185,53 @@ Var mellemrummene med på udskriften? Det spurgte **thingy** om den 25. juni 202
 <details>
 <summary><b>Vis alle 11 filer</b></summary>
 
-<div align="center">
-
-| Fil · Hvad det er · Hvor den kommer fra |
-| :--- |
-| <code>materials/<wbr>members/<wbr>2020-06-25_<wbr>aperson1_<wbr>order.txt</code> <a href="materials/members/2020-06-25_aperson1_order.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/members/2020-06-25_aperson1_order.txt"></a><br>Fundrækkefølge<br>Original · 25. juni 2020, aperson1 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725501557579317268"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, aperson1"></a> |
-| <code>materials/<wbr>members/<wbr>2020-06-25_<wbr>shikshake_<wbr>codes.txt</code> <a href="materials/members/2020-06-25_shikshake_codes.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/members/2020-06-25_shikshake_codes.txt"></a><br>Første liste<br>Original · 25. juni 2020, shikshake <a href="https://discord.com/channels/460626942190813184/461275582970462209/725532913600561162"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, shikshake"></a> |
-| <code>materials/<wbr>members/<wbr>2020-06-25_<wbr>Twinysam_<wbr>bits.txt</code> <a href="materials/members/2020-06-25_Twinysam_bits.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/members/2020-06-25_Twinysam_bits.txt"></a><br>Nuller og ettaller<br>Original af Twinysam<br>25. juni 2020, twinysam <a href="https://discord.com/channels/460626942190813184/461275582970462209/725545548081528862"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, twinysam"></a> |
-| <code>materials/<wbr>members/<wbr>2020-06-25_<wbr>Bob_<wbr>blib_<wbr>macos_<wbr>printer_<wbr>codes_<wbr>corrected.txt</code> <a href="materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"></a><br>Rettet liste<br>Original · 25. juni 2020, Bob&#95;blib <a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Bob_blib"></a> |
-| <code>materials/<wbr>masks.txt</code> <a href="materials/masks.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/masks.txt"></a><br>Prikker og streger som tekst<br>Genskabt til kortet efter Bob_blib<br>25. juni 2020, Bob&#95;blib <a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Bob_blib"></a> |
-| <code>materials/<wbr>positions.txt</code> <a href="materials/positions.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/positions.txt"></a><br>Kun de markerede bogstaver<br>Genskabt til kortet efter Mykonos<br>25. juni 2020, Mykonos <a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Mykonos"></a> |
-| <code>scripts/<wbr>poem_<wbr>overlay.py</code> <a href="scripts/poem_overlay.py"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · scripts/poem_overlay.py"></a><br>Find de ens mellemrum<br>Genskabt til kortet efter EitherOr, Mykonos og shikshake<br>25. juni 2020, EitherOr <a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, EitherOr"></a> |
-| <code>result/<wbr>1_<wbr>space.png</code> <a href="result/1_space.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/1_space.png"></a><br>Det manglende mellemrum<br>Resultat af `scripts/poem_overlay.py` |
-| <code>result/<wbr>2_<wbr>overlay.png</code> <a href="result/2_overlay.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/2_overlay.png"></a><br>Linje 11 giver HIBERN<br>Resultat af `scripts/poem_overlay.py` |
-| <code>result/<wbr>3_<wbr>message.png</code> <a href="result/3_message.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/3_message.png"></a><br>Alle 16 par<br>Resultat af `scripts/poem_overlay.py` |
-| <code>result/<wbr>letters.txt</code> <a href="result/letters.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · result/letters.txt"></a><br>De 34 bogstaver<br>Resultat af `scripts/poem_overlay.py` |
-
-</div>
+<table>
+<thead><tr><th>Fil</th><th colspan="2">Hvad det er · Hvor den kommer fra</th></tr></thead>
+<tr><td width="132" align="center"><a href="materials/members/2020-06-25_aperson1_order.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/members/2020-06-25_aperson1_order.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725501557579317268"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, aperson1"></a></td><td width="880" colspan="2"><b><code>materials/members/​2020-06-25_​aperson1_order.txt</code></b><br>
+Fundrækkefølge<br>
+Original · <img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>25. juni 2020</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2020-06-25_shikshake_codes.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/members/2020-06-25_shikshake_codes.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725532913600561162"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, shikshake"></a></td><td colspan="2"><b><code>materials/members/​2020-06-25_​shikshake_codes.txt</code></b><br>
+Første liste<br>
+Original · <img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake">&nbsp;<b>shikshake</b> &nbsp;<sub>25. juni 2020</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2020-06-25_Twinysam_bits.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/members/2020-06-25_Twinysam_bits.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725545548081528862"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, twinysam"></a></td><td colspan="2"><b><code>materials/members/​2020-06-25_​Twinysam_bits.txt</code></b><br>
+Nuller og ettaller<br>
+Original af Twinysam<br>
+<img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam">&nbsp;<b>twinysam</b> &nbsp;<sub>25. juni 2020</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Bob_blib"></a></td><td colspan="2"><b><code>materials/members/​2020-06-25_Bob_​blib_macos_​printer_codes_​corrected.txt</code></b><br>
+Rettet liste<br>
+Original · <img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib">&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25. juni 2020</sub></td></tr>
+<tr><td align="center"><a href="materials/masks.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/masks.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Bob_blib"></a></td><td colspan="2"><b><code>materials/masks.txt</code></b><br>
+Prikker og streger som tekst<br>
+Genskabt til kortet efter Bob_blib<br>
+<img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib">&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25. juni 2020</sub></td></tr>
+<tr><td align="center"><a href="materials/positions.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/positions.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Mykonos"></a></td><td colspan="2"><b><code>materials/​positions.txt</code></b><br>
+Kun de markerede bogstaver<br>
+Genskabt til kortet efter Mykonos<br>
+<img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos">&nbsp;<b>Mykonos</b> &nbsp;<sub>25. juni 2020</sub></td></tr>
+<tr><td align="center"><a href="scripts/poem_overlay.py"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · scripts/poem_overlay.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, EitherOr"></a></td><td colspan="2"><b><code>scripts/poem_​overlay.py</code></b><br>
+Find de ens mellemrum<br>
+Genskabt til kortet efter EitherOr, Mykonos og shikshake<br>
+<img src="../../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr">&nbsp;<b>EitherOr</b> &nbsp;<sub>25. juni 2020</sub></td></tr>
+<tr><td align="center"><a href="result/1_space.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/1_space.png"></a></td><td colspan="2"><b><code>result/1_space.png</code></b><br>
+Det manglende mellemrum<br>
+Resultat af <code>scripts/poem_​overlay.py</code></td></tr>
+<tr><td align="center"><a href="result/2_overlay.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/2_overlay.png"></a></td><td colspan="2"><b><code>result/2_overlay.​png</code></b><br>
+Linje 11 giver HIBERN<br>
+Resultat af <code>scripts/poem_​overlay.py</code></td></tr>
+<tr><td align="center"><a href="result/3_message.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/3_message.png"></a></td><td colspan="2"><b><code>result/3_message.​png</code></b><br>
+Alle 16 par<br>
+Resultat af <code>scripts/poem_​overlay.py</code></td></tr>
+<tr><td align="center"><a href="result/letters.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · result/letters.txt"></a></td><td colspan="2"><b><code>result/letters.txt</code></b><br>
+De 34 bogstaver<br>
+Resultat af <code>scripts/poem_​overlay.py</code></td></tr>
+</table>
 
 </details>
 
@@ -136,13 +247,12 @@ Var mellemrummene med på udskriften? Det spurgte **thingy** om den 25. juni 202
 
 <!-- links -->
 
-<div align="center">
-
-| Link · Af · Hvad det er |
-| :--- |
-| **pity this busy monster, manunkind** · E. E. Cummings <a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · pity this busy monster, manunkind"></a><br>Mykonos brugte digtet. |
-
-</div>
+<table>
+<thead><tr><th>Link</th><th colspan="2">Af · Hvad det er</th></tr></thead>
+<tr><td width="132" align="center"><a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · pity this busy monster, manunkind"></a></td><td width="880" colspan="2"><b>pity this busy monster, manunkind</b><br>
+<img src="../../.github/readme/initials/45.svg" width="24" align="absmiddle" alt="E. E. Cummings">&nbsp;<b>E. E. Cummings</b><br>
+Mykonos brugte digtet.</td></tr>
+</table>
 
 <!-- /links -->
 

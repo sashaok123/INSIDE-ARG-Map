@@ -6,54 +6,62 @@
 
 <h1><img src="../.github/readme/banner-copy-ru.avif" width="100%" alt="Запустить у себя. Весь сайт на своём компьютере"></h1>
 
-Для сайта нужен локальный веб-сервер.<br>
-Сначала установите Git и Python.
+<p align="center"><b>Для сайта нужен локальный веб-сервер.</b></p>
 
-Выполните команды в PowerShell.
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="940" colspan="2"><b>Сначала установите Git и Python.</b></td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Выполните команды в PowerShell.</b></td></tr>
+</table>
 
-1. `git clone --depth 1 https://github.com/sashaok123/INSIDE-ARG-Map.git`
-2. `Set-Location INSIDE-ARG-Map`
-3. `python -m http.server --bind 127.0.0.1`
+```powershell
+git clone --depth 1 https://github.com/sashaok123/INSIDE-ARG-Map.git
+Set-Location INSIDE-ARG-Map
+python -m http.server --bind 127.0.0.1
+```
 
-`http://127.0.0.1:8000/`
+<p align="center"><b><code>http://127.0.0.1:8000/</code></b></p>
 
 <p align="center">
 <a href="http://127.0.0.1:8000/"><img src="../.github/readme/links/jump-map-ru.avif" width="449" alt="Откройте карту на своём компьютере."></a>
 </p>
 
-На macOS и Linux после загрузки выполните `cd INSIDE-ARG-Map` и `python3 -m http.server --bind 127.0.0.1`.
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></td><td width="940" colspan="2"><b>macOS · Linux</b><br>
+На macOS и Linux после загрузки выполните <code>cd INSIDE-ARG-Map</code> и <code>python3 -m http.server --bind 127.0.0.1</code>.</td></tr>
+</table>
 
 <a id="folders"></a>
 
-## Что лежит в папках
+<h2 align="center">Что лежит в папках</h2>
 
-- `data/`<br>
-  находки, сообщения и связи в JSON, сжатом gzip
-- `data/files/`<br>
-  файлы для скачивания, о них ниже
-- `find/`, `sticker/`<br>
-  по маленькой странице на каждую находку и каждый стикер
-- `media/`<br>
-  Картинки и звуки.<br>
-У роликов и полноразмерных картинок отдельное хранилище.
-- `pages/`<br>
-  страницы, которые можно читать прямо на GitHub
-- `solutions/`<br>
-  решённые загадки, которые можно пройти заново, с файлами и скриптами
-- `js/`, `css/`, `fonts/`, `start/`<br>
-  скрипты, оформление, шрифты и фоновые картинки
-- `live/`<br>
-  список стикеров, который игроки ведут на GitHub, он проверяется раз в день
+<table>
+<tr><td width="132" align="center"><code>data/</code></td><td width="880" colspan="2">находки, сообщения и связи в JSON, сжатом gzip</td></tr>
+<tr><td align="center"><code>data/files/</code></td><td colspan="2">файлы для скачивания, о них ниже</td></tr>
+<tr><td align="center"><code>find/</code><br>
+<code>sticker/</code></td><td colspan="2">по маленькой странице на каждую находку и каждый стикер</td></tr>
+<tr><td align="center"><code>media/</code></td><td colspan="2">Картинки и звуки.<br>
+У роликов и полноразмерных картинок отдельное хранилище.</td></tr>
+<tr><td align="center"><code>pages/</code></td><td colspan="2">страницы, которые можно читать прямо на GitHub</td></tr>
+<tr><td align="center"><code>solutions/</code></td><td colspan="2">решённые загадки, которые можно пройти заново, с файлами и скриптами</td></tr>
+<tr><td align="center"><code>js/</code><br>
+<code>css/</code><br>
+<code>fonts/</code><br>
+<code>start/</code></td><td colspan="2">скрипты, оформление, шрифты и фоновые картинки</td></tr>
+<tr><td align="center"><code>live/</code></td><td colspan="2">список стикеров, который игроки ведут на GitHub, он проверяется раз в день</td></tr>
+</table>
 
 <img src="../.github/readme/links/divider-your-own-copy-1.svg" width="100%" alt="">
 
 <a id="files"></a>
 
-## Только находки
+<h2 align="center">Только находки</h2>
 
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/code.svg" width="44" alt=""></td><td width="940" colspan="2"><b>JSON</b><br>
 Чтобы работать с находками, весь сайт не нужен.<br>
-На странице **Об этой карте** они лежат в JSON, там же строки принтера простым текстом и все находки в виде книги.<br>
-Если захотите сделать из этого что-то своё, берите.
+На странице <b>Об этой карте</b> они лежат в JSON, там же строки принтера простым текстом и все находки в виде книги.<br>
+Если захотите сделать из этого что-то своё, берите.</td></tr>
+</table>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=about"><img src="../.github/readme/links/jump-about-ru.avif" width="449" alt="Об этой карте"></a>
@@ -61,34 +69,32 @@
 
 <a id="data"></a>
 
-## Данные для роликов
+<h2 align="center">Данные для роликов</h2>
 
-### `data/people.json`
+<h3 align="center"><code>data/people.json</code></h3>
 
-У каждого участника один ключ `id`.<br>
-В `lists.stickers` дела сгруппированы по площадкам.<br>
-В `lists.arg.items` перечислены шаги участника.<br>
-Для каждого шага указаны загадка, вклад и источник.<br>
-Массив `arg_order` задаёт порядок имён.
+<table>
+<tr><td width="132" align="center"><a href="../data/people.json"><img src="../.github/readme/links/link-inline-file-ru.avif" height="28" alt="data/people.json"></a></td><td width="880" colspan="2">У каждого участника один ключ <b><code>id</code></b>.<br>
+В <b><code>lists.stickers</code></b> дела сгруппированы по площадкам.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></td><td colspan="2">В <b><code>lists.arg.items</code></b> перечислены шаги участника.<br>
+Для каждого шага указаны загадка, вклад и источник.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/people.svg" width="44" alt=""></td><td colspan="2">Массив <b><code>arg_order</code></b> задаёт порядок имён.<br>
+Участники из начала страницы ARG отмечены значением <b><code>true</code></b> в поле <b><code>lists.arg.core</code></b>.<br>
+В поле <b><code>lists.arg.text</code></b> кратко описан вклад участника.</td></tr>
+</table>
 
-<a href="../data/people.json"><img src="../.github/readme/links/link-file-ru.avif" height="28" alt="data/people.json"></a>
+<h3 align="center"><code>data/hunt.json</code></h3>
 
-Участники из начала страницы ARG отмечены значением `true` в поле `lists.arg.core`.<br>
-В поле `lists.arg.text` кратко описан вклад участника.
-
-### `data/hunt.json`
-
-В `arrivals` указаны номер стикера, знак, место, дата и источник.<br>
-В `sum` номера и места посчитаны отдельно.<br>
-В `reported` собраны сообщения без фото.<br>
-В `cards` описаны потери и случаи без ответа.<br>
-Имена для титров есть в `credits`.
-
-<a href="../data/hunt.json"><img src="../.github/readme/links/link-file-ru.avif" height="28" alt="data/hunt.json"></a>
-
-Оба файла JSON записаны в UTF-8.<br>
-В полях с переводами выберите `en`, `ru` или `da`.<br>
-Если данных нет, стоит `null` или пустой список.
+<table>
+<tr><td width="132" align="center"><a href="../data/hunt.json"><img src="../.github/readme/links/link-inline-file-ru.avif" height="28" alt="data/hunt.json"></a></td><td width="880" colspan="2">В <b><code>arrivals</code></b> указаны номер стикера, знак, место, дата и источник.<br>
+В <b><code>sum</code></b> номера и места посчитаны отдельно.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></td><td colspan="2">В <b><code>reported</code></b> собраны сообщения без фото.<br>
+В <b><code>cards</code></b> описаны потери и случаи без ответа.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/book.svg" width="44" alt=""></td><td colspan="2">Имена для титров есть в <b><code>credits</code></b>.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2">Оба файла JSON записаны в UTF-8.<br>
+В полях с переводами выберите <b><code>en</code></b>, <b><code>ru</code></b> или <b><code>da</code></b>.<br>
+Если данных нет, стоит <b><code>null</code></b> или пустой список.</td></tr>
+</table>
 
 <p align="center">
 <a href="sticker-hunters.ru.md"><img src="../.github/readme/links/jump-hunters-ru.avif" width="449" alt="Вклад в охоту на стикеры"></a>

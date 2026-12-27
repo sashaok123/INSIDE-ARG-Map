@@ -6,54 +6,62 @@
 
 <h1><img src="../.github/readme/banner-copy-en.avif" width="100%" alt="Run your own copy. The site on your own computer"></h1>
 
-The site needs a local web server.<br>
-Install Git and Python first.
+<p align="center"><b>The site needs a local web server.</b></p>
 
-Run these commands in PowerShell.
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="940" colspan="2"><b>Install Git and Python first.</b></td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Run these commands in PowerShell.</b></td></tr>
+</table>
 
-1. `git clone --depth 1 https://github.com/sashaok123/INSIDE-ARG-Map.git`
-2. `Set-Location INSIDE-ARG-Map`
-3. `python -m http.server --bind 127.0.0.1`
+```powershell
+git clone --depth 1 https://github.com/sashaok123/INSIDE-ARG-Map.git
+Set-Location INSIDE-ARG-Map
+python -m http.server --bind 127.0.0.1
+```
 
-`http://127.0.0.1:8000/`
+<p align="center"><b><code>http://127.0.0.1:8000/</code></b></p>
 
 <p align="center">
 <a href="http://127.0.0.1:8000/"><img src="../.github/readme/links/jump-map-en.avif" width="449" alt="Open the local map."></a>
 </p>
 
-On macOS and Linux, use `cd INSIDE-ARG-Map` and `python3 -m http.server --bind 127.0.0.1` after the download.
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></td><td width="940" colspan="2"><b>macOS · Linux</b><br>
+On macOS and Linux, use <code>cd INSIDE-ARG-Map</code> and <code>python3 -m http.server --bind 127.0.0.1</code> after the download.</td></tr>
+</table>
 
 <a id="folders"></a>
 
-## What the folders hold
+<h2 align="center">What the folders hold</h2>
 
-- `data/`<br>
-  finds, messages and connections as gzipped JSON
-- `data/files/`<br>
-  the files to download, see below
-- `find/`, `sticker/`<br>
-  one small page for each find and each sticker
-- `media/`<br>
-  Pictures and sounds.<br>
-The videos and full-size pictures have a separate repository.
-- `pages/`<br>
-  the pages that you can read here on GitHub
-- `solutions/`<br>
-  solved puzzles to do again, with files and scripts
-- `js/`, `css/`, `fonts/`, `start/`<br>
-  scripts, styles, fonts and background pictures
-- `live/`<br>
-  the players' sticker list from GitHub, checked once a day
+<table>
+<tr><td width="132" align="center"><code>data/</code></td><td width="880" colspan="2">finds, messages and connections as gzipped JSON</td></tr>
+<tr><td align="center"><code>data/files/</code></td><td colspan="2">the files to download, see below</td></tr>
+<tr><td align="center"><code>find/</code><br>
+<code>sticker/</code></td><td colspan="2">one small page for each find and each sticker</td></tr>
+<tr><td align="center"><code>media/</code></td><td colspan="2">Pictures and sounds.<br>
+The videos and full-size pictures have a separate repository.</td></tr>
+<tr><td align="center"><code>pages/</code></td><td colspan="2">the pages that you can read here on GitHub</td></tr>
+<tr><td align="center"><code>solutions/</code></td><td colspan="2">solved puzzles to do again, with files and scripts</td></tr>
+<tr><td align="center"><code>js/</code><br>
+<code>css/</code><br>
+<code>fonts/</code><br>
+<code>start/</code></td><td colspan="2">scripts, styles, fonts and background pictures</td></tr>
+<tr><td align="center"><code>live/</code></td><td colspan="2">the players' sticker list from GitHub, checked once a day</td></tr>
+</table>
 
 <img src="../.github/readme/links/divider-your-own-copy-1.svg" width="100%" alt="">
 
 <a id="files"></a>
 
-## Only the finds
+<h2 align="center">Only the finds</h2>
 
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/code.svg" width="44" alt=""></td><td width="940" colspan="2"><b>JSON</b><br>
 You don't need the whole site to work with the finds.<br>
-The page **About this map** has them as JSON, the printer strings as plain text and all finds as a book.<br>
-If you want to build something with them, go ahead.
+The page <b>About this map</b> has them as JSON, the printer strings as plain text and all finds as a book.<br>
+If you want to build something with them, go ahead.</td></tr>
+</table>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=about"><img src="../.github/readme/links/jump-about-en.avif" width="449" alt="About this map"></a>
@@ -61,34 +69,32 @@ If you want to build something with them, go ahead.
 
 <a id="data"></a>
 
-## Data for videos
+<h2 align="center">Data for videos</h2>
 
-### `data/people.json`
+<h3 align="center"><code>data/people.json</code></h3>
 
-Each person has one `id`.<br>
-The `lists.stickers` field groups their contributions by platform.<br>
-The `lists.arg.items` field lists the steps they took.<br>
-Each item includes a puzzle, the person's contribution and a source.<br>
-The `arg_order` array sets the order of names.
+<table>
+<tr><td width="132" align="center"><a href="../data/people.json"><img src="../.github/readme/links/link-inline-file-en.avif" height="28" alt="data/people.json"></a></td><td width="880" colspan="2">Each person has one <b><code>id</code></b>.<br>
+The <b><code>lists.stickers</code></b> field groups their contributions by platform.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></td><td colspan="2">The <b><code>lists.arg.items</code></b> field lists the steps they took.<br>
+Each item includes a puzzle, the person's contribution and a source.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/people.svg" width="44" alt=""></td><td colspan="2">The <b><code>arg_order</code></b> array sets the order of names.<br>
+The names at the top of the ARG page have <b><code>lists.arg.core</code></b> set to <b><code>true</code></b>.<br>
+The <b><code>lists.arg.text</code></b> field summarizes each person’s contribution.</td></tr>
+</table>
 
-<a href="../data/people.json"><img src="../.github/readme/links/link-file-en.avif" height="28" alt="data/people.json"></a>
+<h3 align="center"><code>data/hunt.json</code></h3>
 
-The names at the top of the ARG page have `lists.arg.core` set to `true`.<br>
-The `lists.arg.text` field summarizes each person’s contribution.
-
-### `data/hunt.json`
-
-The `arrivals` list gives each sticker number, sign, place, date and source.<br>
-The `sum` field counts numbers and places separately.<br>
-The `reported` list covers signs without photos.<br>
-The `cards` list tracks losses and unresolved cases.<br>
-Use `credits` to name contributors.
-
-<a href="../data/hunt.json"><img src="../.github/readme/links/link-file-en.avif" height="28" alt="data/hunt.json"></a>
-
-Both JSON files use UTF-8.<br>
-Choose `en`, `ru` or `da` for translated fields.<br>
-A missing value appears as `null` or an empty list.
+<table>
+<tr><td width="132" align="center"><a href="../data/hunt.json"><img src="../.github/readme/links/link-inline-file-en.avif" height="28" alt="data/hunt.json"></a></td><td width="880" colspan="2">The <b><code>arrivals</code></b> list gives each sticker number, sign, place, date and source.<br>
+The <b><code>sum</code></b> field counts numbers and places separately.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></td><td colspan="2">The <b><code>reported</code></b> list covers signs without photos.<br>
+The <b><code>cards</code></b> list tracks losses and unresolved cases.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/book.svg" width="44" alt=""></td><td colspan="2">Use <b><code>credits</code></b> to name contributors.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2">Both JSON files use UTF-8.<br>
+Choose <b><code>en</code></b>, <b><code>ru</code></b> or <b><code>da</code></b> for translated fields.<br>
+A missing value appears as <b><code>null</code></b> or an empty list.</td></tr>
+</table>
 
 <p align="center">
 <a href="sticker-hunters.md"><img src="../.github/readme/links/jump-hunters-en.avif" width="449" alt="Sticker hunt contributors"></a>

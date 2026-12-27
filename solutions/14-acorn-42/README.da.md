@@ -8,9 +8,14 @@
 
 </div>
 
-På siden `saf_dat_col` førte tre tegn spillerne til et billede. På et agern læste de `42`. Brug det gemte tekststykke til at se, hvordan tallet hjalp dem med at læse to linjer.
+<p align="center"><b>På siden <code>saf_dat_col</code> førte tre tegn spillerne til et billede.</b></p>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=restored-picture-42-42"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/number.svg" width="44" alt=""></td><td width="940" colspan="2"><b>På et agern læste de <code>42</code>.</b><br>
+Brug det gemte tekststykke til at se, hvordan tallet hjalp dem med at læse to linjer.</td></tr>
+</table>
+
+<p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=restored-picture-42-42"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-saf_dat-1.svg" width="100%" alt="">
 
@@ -20,19 +25,31 @@ På siden `saf_dat_col` førte tre tegn spillerne til et billede. På et agern l
 
 </div>
 
-**I hånden.** Brug en hexeditor som HxD til at ændre enkelte byte. Forstør billedet i GIMP, og arbejd med lag. Begynd ved trin 2, hvis du vil starte med billedet.
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></td><td width="940" colspan="2"><b>I hånden.</b><br>
+Brug en hexeditor som HxD til at ændre enkelte byte.<br>
+Forstør billedet i GIMP, og arbejd med lag.<br>
+Begynd ved trin 2, hvis du vil starte med billedet.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>Med Python 3 og Pillow.</b><br>
+Åbn PowerShell i <code>14-acorn-42</code>, og kør kommandoerne.</td></tr>
+</table>
 
-**Med Python 3 og Pillow.**<br><a href="../README.da.md#one-folder"><img src="../../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a>
+<p align="center"><a href="../README.da.md#one-folder"><img src="../../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a></p>
 
-Åbn PowerShell i `14-acorn-42`, og kør kommandoerne.
+```powershell
+python -m pip install Pillow
+python scripts/text_to_bmp.py
+python scripts/light_pixels.py
+python scripts/life_42.py
+```
 
-    python -m pip install Pillow
-    python scripts/text_to_bmp.py
-    python scripts/light_pixels.py
-    python scripts/life_42.py
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Godt råd</b><br>
+Sammenlign filerne i <code>out</code> med resultaterne.<br>
+Scripterne virker uden netforbindelse.</td></tr>
+</table>
 
-Sammenlign filerne i `out` med resultaterne.<br><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a><br>
-Scripterne virker uden netforbindelse.
+<p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-saf_dat-2.svg" width="100%" alt="">
 
@@ -42,9 +59,23 @@ Scripterne virker uden netforbindelse.
 
 </div>
 
-Den 14. april 2019 henviste thingy2 til siden. Tegnene mindede <img src="../../media/faces/a8c77a3127784000.avif" width="20" height="20" align="absmiddle" alt="Avatar for gsBASE">&nbsp;**gsBASE** om et billede åbnet som tekst. <img src="../../media/faces/e7d9d524bf7ba965.avif" width="20" height="20" align="absmiddle" alt="Avatar for Algorythm">&nbsp;**Algorythm** så et stykke mellem rækker af skråstreger, hvor tegnene så anderledes ud.<br>14. april 2019, thingy2 <a href="https://discord.com/channels/460626942190813184/461275582970462209/567001702725713965"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, thingy2"></a><br>14. april 2019, gsBASE <a href="https://discord.com/channels/460626942190813184/461275582970462209/567003098988412939"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, gsBASE"></a><br>14. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/567027211454906378"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a>
-
-Brug en kopi af tekststykket fra Rozza fra den 15. april 2019. Find `BM8` i starten. Tæl byte fra nul. To hexadecimale cifre står for én byte.<br>15. april 2019, Rozza · <code>2019-04-15_<wbr>Rozza_<wbr>image_<wbr>data.txt</code> <a href="materials/members/2019-04-15_Rozza_image_data.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · tekststykket fra Rozza · materials/members/2019-04-15_Rozza_image_data.txt"></a><br>15. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/567175967454396447"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567001702725713965"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, thingy2"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567003098988412939"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, gsBASE"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567027211454906378"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/54.svg" width="24" align="absmiddle" alt="thingy2">&nbsp;<b>thingy2</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../media/faces/a8c77a3127784000.avif" width="24" align="absmiddle" alt="gsBASE">&nbsp;<b>gsBASE</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b> &nbsp;<sub>14. april 2019</sub><br>
+Den 14. april 2019 henviste thingy2 til siden.<br>
+Tegnene mindede gsBASE om et billede åbnet som tekst.<br>
+Algorythm så et stykke mellem rækker af skråstreger, hvor tegnene så anderledes ud.</td></tr>
+<tr><td align="center"><a href="materials/members/2019-04-15_Rozza_image_data.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · tekststykket fra Rozza · materials/members/2019-04-15_Rozza_image_data.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567175967454396447"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a></td><td colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>15. april 2019</sub><br>
+Brug en kopi af tekststykket fra Rozza fra den 15. april 2019.<br>
+Find <code>BM8</code> i starten.<br>
+Tæl byte fra nul.<br>
+To hexadecimale cifre står for én byte.<br>
+<code>2019-04-15_Rozza_​image_data.txt</code></td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-saf_dat-1.svg" width="100%" alt="">
 
@@ -54,66 +85,150 @@ Brug en kopi af tekststykket fra Rozza fra den 15. april 2019. Find `BM8` i star
 
 </div>
 
-### 1. Lav BM8 om til et billede
-
-Den 14. april 2019 genkendte <img src="../../media/faces/99b969ec486f0bf3.avif" width="20" height="20" align="absmiddle" alt="Avatar for LukeFZ">&nbsp;**LukeFZ** starten på et BMP-billede. <img src="../../media/faces/e7d9d524bf7ba965.avif" width="20" height="20" align="absmiddle" alt="Avatar for Algorythm">&nbsp;**Algorythm** foreslog 42 gange 42 billedpunkter og viste det første billede. <img src="../../media/faces/167f8301db70f2b0.avif" width="20" height="20" align="absmiddle" alt="Avatar for TranceFormation">&nbsp;**TranceFormation** viste en anden udgave. <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Avatar for Rozza">&nbsp;**Rozza** genkendte et agern.<br>14. april 2019, LukeFZ <a href="https://discord.com/channels/460626942190813184/461275582970462209/567030446966177804"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, LukeFZ"></a><br>14. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/567083290096304138"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>14. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/567106942657495041"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>14. april 2019, TranceFormation <a href="https://discord.com/channels/460626942190813184/461275582970462209/567110312562524173"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, TranceFormation"></a><br>14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/567114131271057418"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a>
-
-Den 15. april nævnte Rozza en hexeditor og viste det grå billede. I en Discord-besked uden navn står der `42`. Rozza knyttede de ekstra byte til linjeskift i Windows. Algorythm ændrede kun mellemrum i filhovedet og bevarede tre par i træk.<br>15. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/567160545954758686"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a><br>15. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/567184438535127054"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a><br>15. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/461275582970462209/567185803176837131"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a><br>15. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/567203984696410163"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a><br>15. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/567213767083950090"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Algorythm"></a><br>15. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/567214192575119370"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Algorythm"></a>
-
-**I hånden i HxD.** Sådan får du billedet fra Algorythm.<br>15. april 2019, Algorythm · <code>2019-04-15_<wbr>Algorythm_<wbr>image_<wbr>data_<wbr>fixed.bmp</code> <a href="materials/members/2019-04-15_Algorythm_image_data_fixed.bmp"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · billedet fra Algorythm · materials/members/2019-04-15_Algorythm_image_data_fixed.bmp"></a><br>15. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/567210807071604756"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Algorythm"></a>
-
-1. Åbn kopien på 5537 byte. Tryk Ctrl+R, vælg Hex-values, og erstat alle 108 par `0D 0A` med `0A`.
-2. Markér fra `00` til og med `35` i hexadecimal. Erstat `20` med `00` kun i markeringen. Der er 38 mellemrum.
-3. Tryk Ctrl+G, og gå til `E07` i hexadecimal (3591). Markér tre byte, `0A 0A 0A`. Erstat dem med `0D 0A 0D 0A 0D 0A`.
-4. Gem filen som `acorn.bmp`. Tjek størrelsen på 5432 byte. Åbn filen i GIMP, og forstør til 1600 %.
-
-**Med scriptet.** `text_to_bmp.py` bevarer 542 mellemrum efter filhovedet. Alle 5432 byte svarer til den oprindelige fil. Kopien her har de samme billedpunkter. Da vi fjernede metadata, ændrede filhovedet og fyldet efter rækkerne sig.
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Lav BM8 om til et billede</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567030446966177804"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, LukeFZ"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567083290096304138"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567106942657495041"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567110312562524173"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, TranceFormation"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567114131271057418"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a></td><td colspan="2"><img src="../../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ">&nbsp;<b>LukeFZ</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../media/faces/167f8301db70f2b0.avif" width="24" align="absmiddle" alt="TranceFormation">&nbsp;<b>TranceFormation</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub><br>
+Den 14. april 2019 genkendte LukeFZ starten på et BMP-billede.<br>
+Algorythm foreslog 42 gange 42 billedpunkter og viste det første billede.<br>
+TranceFormation viste en anden udgave.<br>
+Rozza genkendte et agern.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567160545954758686"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567184438535127054"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567185803176837131"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567203984696410163"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567213767083950090"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Algorythm"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567214192575119370"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Algorythm"></a></td><td colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>15. april 2019</sub><br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>15. april 2019</sub><br>
+<img src="../../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b> &nbsp;<sub>15. april 2019</sub><br>
+Den 15. april nævnte Rozza en hexeditor og viste det grå billede.<br>
+I en Discord-besked uden navn står der <code>42</code>.<br>
+Rozza knyttede de ekstra byte til linjeskift i Windows.<br>
+Algorythm ændrede kun mellemrum i filhovedet og bevarede tre par i træk.</td></tr>
+<tr><td align="center"><a href="materials/members/2019-04-15_Algorythm_image_data_fixed.bmp"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · billedet fra Algorythm · materials/members/2019-04-15_Algorythm_image_data_fixed.bmp"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567210807071604756"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Algorythm"></a></td><td colspan="2"><img src="../../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b> &nbsp;<sub>15. april 2019</sub><br>
+<b>I hånden i HxD.</b><br>
+Sådan får du billedet fra Algorythm.<br>
+<code>2019-04-15_​Algorythm_image_​data_fixed.bmp</code></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td colspan="2"><b>Åbn kopien på 5537 byte.</b><br>
+Tryk Ctrl+R, vælg Hex-values, og erstat alle 108 par <code>0D 0A</code> med <code>0A</code>.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Markér fra <code>00</code> til og med <code>35</code> i hexadecimal.</b><br>
+Erstat <code>20</code> med <code>00</code> kun i markeringen.<br>
+Der er 38 mellemrum.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td colspan="2"><b>Tryk Ctrl+G, og gå til <code>E07</code> i hexadecimal (3591).</b><br>
+Markér tre byte, <code>0A 0A 0A</code>.<br>
+Erstat dem med <code>0D 0A 0D 0A 0D 0A</code>.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-4.svg" width="44" alt="4"></td><td colspan="2"><b>Gem filen som <code>acorn.bmp</code>.</b><br>
+Tjek størrelsen på 5432 byte.<br>
+Åbn filen i GIMP, og forstør til 1600 %.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>Med scriptet.</b><br>
+<code>text_to_bmp.py</code> bevarer 542 mellemrum efter filhovedet.<br>
+Alle 5432 byte svarer til den oprindelige fil.<br>
+Kopien her har de samme billedpunkter.<br>
+Da vi fjernede metadata, ændrede filhovedet og fyldet efter rækkerne sig.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/1_acorn.png" width="420" alt="Et gråt agern, tallet 42 og spredte prikker">
 </p>
 
-### 2. Markér de lysegrå prikker
-
-Den 15. april 2019 viste en Discord-besked uden navn beskadigede punkter med blåt. En anden besked uden navn viste lysegrå prikker med rødt og foreslog læsningen `F O R _   C I P H E R`.<br>15. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567434450510807052"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a><br>15. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567435008654966785"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a>
-
-**I hånden.** Åbn BMP-filen i GIMP. Vælg Tools → Selection Tools → By Color Select. Slå kantudjævning fra, og sæt Threshold til 0. Klik på (5, 19) fra øverst til venstre med start ved nul. Vælg `ff0000` som forgrundsfarve. Vælg Edit → Fill with FG Color.
-
-**Med scriptet.** `light_pixels.py` markerer kun de 31 punkter med RGB-værdierne (245, 245, 245).
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Markér de lysegrå prikker</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/462637922944811028/567434450510807052"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567435008654966785"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>15. april 2019</sub><br>
+Den 15. april 2019 viste en Discord-besked uden navn beskadigede punkter med blåt.<br>
+En anden besked uden navn viste lysegrå prikker med rødt og foreslog læsningen <code>F O R _   C I P H E R</code>.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></td><td colspan="2"><b>I hånden.</b><br>
+Åbn BMP-filen i GIMP.<br>
+Vælg Tools → Selection Tools → By Color Select.<br>
+Slå kantudjævning fra, og sæt Threshold til 0.<br>
+Klik på (5, 19) fra øverst til venstre med start ved nul.<br>
+Vælg <code>ff0000</code> som forgrundsfarve.<br>
+Vælg Edit → Fill with FG Color.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>Med scriptet.</b><br>
+<code>light_pixels.py</code> markerer kun de 31 punkter med RGB-værdierne (245, 245, 245).</td></tr>
+</table>
 
 <p align="center">
 <img src="result/2_light.png" width="420" alt="De 31 lysegrå punkter markeret med rødt">
 </p>
 
-### 3. Lad Acorn vokse i 42 generationer
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Lad Acorn vokse i 42 generationer</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/852614217034104892"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 10. juni 2021, 4987372"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/852616367806873611"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 10. juni 2021, Discord-indlæg uden navn"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/852617339303755796"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 10. juni 2021, 4987372"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-4987372.avif" width="24" align="absmiddle" alt="4987372">&nbsp;<b>4987372</b> &nbsp;<sub>10. juni 2021</sub><br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>10. juni 2021</sub><br>
+Den 10. juni 2021 genkendte <b>4987372</b> Acorn, et startmønster i Conways Livets spil.<br>
+En Discord-besked uden navn foreslog generation 42.<br>
+Mønstret fra 4987372 passede til det andet agern.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></td><td colspan="2"><b>I hånden.</b><br>
+Tegn de syv levende celler (<code>#</code>) på ternet papir.<br>
+Lad 42 felter stå tomme på hver side.<br>
+Det er generation nul.</td></tr>
+</table>
 
-Den 10. juni 2021 genkendte **4987372** Acorn, et startmønster i Conways Livets spil. En Discord-besked uden navn foreslog generation 42. Mønstret fra 4987372 passede til det andet agern.<br>10. juni 2021, 4987372 <a href="https://discord.com/channels/460626942190813184/461275582970462209/852614217034104892"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 10. juni 2021, 4987372"></a><br>10. juni 2021, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/461275582970462209/852616367806873611"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 10. juni 2021, Discord-indlæg uden navn"></a><br>10. juni 2021, 4987372 <a href="https://discord.com/channels/460626942190813184/461275582970462209/852617339303755796"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 10. juni 2021, 4987372"></a>
+```text
+.#.....
+...#...
+##..###
+```
 
-**I hånden.** Tegn de syv levende celler (`#`) på ternet papir. Lad 42 felter stå tomme på hver side. Det er generation nul.
-
-    .#.....
-    ...#...
-    ##..###
-
-Tæl de otte naboer til hver celle, også på skrå. Markér alle celler med tre levende naboer på et nyt ark. Behold også levende celler med to levende naboer. Lad resten stå tomme. Fortsæt til generation 42. De 92 levende celler fylder et rektangel på 30 gange 15 felter.
-
-**Med scriptet.** `life_42.py` starter med de samme syv celler og danner en maske. Hvidt angiver en levende celle. Næste trin viser placeringen.<br><code>3_<wbr>mask.png</code> <a href="result/3_mask.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · maske · result/3_mask.png"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/number.svg" width="44" alt=""></td><td width="880" colspan="2"><b>Tæl de otte naboer til hver celle, også på skrå.</b><br>
+Markér alle celler med tre levende naboer på et nyt ark.<br>
+Behold også levende celler med to levende naboer.<br>
+Lad resten stå tomme.<br>
+Fortsæt til generation 42.<br>
+De 92 levende celler fylder et rektangel på 30 gange 15 felter.</td></tr>
+<tr><td align="center"><a href="result/3_mask.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · maske · result/3_mask.png"></a></td><td colspan="2"><b>Med scriptet.</b><br>
+<code>life_42.py</code> starter med de samme syv celler og danner en maske.<br>
+Hvidt angiver en levende celle.<br>
+Næste trin viser placeringen.<br>
+<code>3_mask.png</code></td></tr>
+</table>
 
 <p align="center">
 <img src="result/3_life.png" width="640" alt="Syv celler ved starten og 92 i generation 42">
 </p>
 
-### 4. Vend farverne under de levende celler
-
-Den 26. januar 2023 markerede <img src="../../media/faces/ed6235fbab268f3c.avif" width="20" height="20" align="absmiddle" alt="Avatar for DarkMatter">&nbsp;**DarkMatter** et manglende billedpunkt med rødt. Da DarkMatter vendte farverne under generation 42, kom `FO` og `CIPHER` frem. Brug udgaven fra 2023 her. Masken dækker 31 lyse prikker i den og 29 i BMP-filen fra 2019.<br>26. januar 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1067960544943947897"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a><br>26. januar 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1067960943809675315"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a>
-
-**I hånden.** Brug billedet fra 2023, eller lav det af filen fra DarkMatter fra den 13. februar 2023.<br><code>3_<wbr>base.png</code> <a href="result/3_base.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · billedet fra 2023 · result/3_base.png"></a><br>13. februar 2023, DarkMatter · <code>2023-02-13_<wbr>DarkMatter_<wbr>4_<wbr>bmp_<wbr>fixed.txt</code> <a href="materials/members/2023-02-13_DarkMatter_4_bmp_fixed.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · filen fra DarkMatter · materials/members/2023-02-13_DarkMatter_4_bmp_fixed.txt"></a><br>13. februar 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1074829235702743130"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. februar 2023, DarkMatter"></a>
-
-1. Vælger du filen, så åbn en kopi i HxD. Indsæt `00 00 FF` før byte 3493 i titalssystemet. Gem som BMP. Det placerer mærket ved (37, 15) som på billedet fra DarkMatter. Den oprindelige placering er usikker.
-2. Åbn billedet på 42 gange 42 punkter i GIMP. Vælg File → Open as Layers, og vælg `3_mask.png`. De hvide punkters ramme begynder to felter fra venstre og 13 fra toppen.
-3. Sæt det øverste lag til Difference (legacy) og opaciteten til 100 %. Hvidt erstatter hver farveværdi `v` med `255 − v`. Sort lader punktet være uændret.
-
-**Med scriptet.** `life_42.py` prøver alle 364 placeringer af rektanglet. Kun (2, 13) dækker alle 31 lyse prikker. Scriptet vender farverne i 92 punkter.
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-4.svg" width="44" alt="4"></td><td width="880" colspan="2"><b>Vend farverne under de levende celler</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1067960544943947897"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1067960943809675315"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a></td><td colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>26. januar 2023</sub><br>
+Den 26. januar 2023 markerede DarkMatter et manglende billedpunkt med rødt.<br>
+Da DarkMatter vendte farverne under generation 42, kom <code>FO</code> og <code>CIPHER</code> frem.<br>
+Brug udgaven fra 2023 her.<br>
+Masken dækker 31 lyse prikker i den og 29 i BMP-filen fra 2019.</td></tr>
+<tr><td align="center"><a href="result/3_base.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · billedet fra 2023 · result/3_base.png"></a><br>
+<a href="materials/members/2023-02-13_DarkMatter_4_bmp_fixed.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · filen fra DarkMatter · materials/members/2023-02-13_DarkMatter_4_bmp_fixed.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1074829235702743130"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 13. februar 2023, DarkMatter"></a></td><td colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>13. februar 2023</sub><br>
+<b>I hånden.</b><br>
+Brug billedet fra 2023, eller lav det af filen fra DarkMatter fra den 13. februar 2023.<br>
+<code>3_base.png</code><br>
+<code>2023-02-13_​DarkMatter_4_bmp_​fixed.txt</code></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td colspan="2"><b>Vælger du filen, så åbn en kopi i HxD.</b><br>
+Indsæt <code>00 00 FF</code> før byte 3493 i titalssystemet.<br>
+Gem som BMP.<br>
+Det placerer mærket ved (37, 15) som på billedet fra DarkMatter.<br>
+Den oprindelige placering er usikker.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Åbn billedet på 42 gange 42 punkter i GIMP.</b><br>
+Vælg File → Open as Layers, og vælg <code>3_mask.png</code>.<br>
+De hvide punkters ramme begynder to felter fra venstre og 13 fra toppen.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td colspan="2"><b>Sæt det øverste lag til Difference (legacy) og opaciteten til 100 %.</b><br>
+Hvidt erstatter hver farveværdi <code>v</code> med <code>255 − v</code>.<br>
+Sort lader punktet være uændret.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>Med scriptet.</b><br>
+<code>life_42.py</code> prøver alle 364 placeringer af rektanglet.<br>
+Kun (2, 13) dækker alle 31 lyse prikker.<br>
+Scriptet vender farverne i 92 punkter.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/4_detail.png" width="420" alt="FO på første linje, CIPHER nedenunder og et rødt mærke til højre">
@@ -127,8 +242,13 @@ Den 26. januar 2023 markerede <img src="../../media/faces/ed6235fbab268f3c.avif"
 
 </div>
 
-- Den 14. april 2019 fandt <img src="../../media/faces/167f8301db70f2b0.avif" width="20" height="20" align="absmiddle" alt="Avatar for TranceFormation">&nbsp;**TranceFormation** fejl i en kopi af den viste tekst. Kildeteksten var anderledes.<br>14. april 2019, TranceFormation <a href="https://discord.com/channels/460626942190813184/461275582970462209/567118532568023050"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, TranceFormation"></a>
-- Den 15. april 2019 mistede <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Avatar for Rozza">&nbsp;**Rozza** et billedpunkt ved at forkorte tre linjeskift i træk.<br>15. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/567214225710252043"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567118532568023050"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, TranceFormation"></a></td><td width="880" colspan="2"><img src="../../media/faces/167f8301db70f2b0.avif" width="24" align="absmiddle" alt="TranceFormation">&nbsp;<b>TranceFormation</b> &nbsp;<sub>14. april 2019</sub><br>
+Den 14. april 2019 fandt TranceFormation fejl i en kopi af den viste tekst.<br>
+Kildeteksten var anderledes.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567214225710252043"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a></td><td colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>15. april 2019</sub><br>
+Den 15. april 2019 mistede Rozza et billedpunkt ved at forkorte tre linjeskift i træk.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-saf_dat-1.svg" width="100%" alt="">
 
@@ -138,9 +258,23 @@ Den 26. januar 2023 markerede <img src="../../media/faces/ed6235fbab268f3c.avif"
 
 </div>
 
-Den 5. juli 2020 placerede mixedracecouplegood farverne på hver sit lag i GIMP.<br>5. juli 2020, mixedracecouplegood <a href="https://discord.com/channels/460626942190813184/461275582970462209/729411806526701680"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 5. juli 2020, mixedracecouplegood"></a>
-
-Den 26. januar 2023 beskrev <img src="../../media/faces/ed6235fbab268f3c.avif" width="20" height="20" align="absmiddle" alt="Avatar for DarkMatter">&nbsp;**DarkMatter** omregningen fra UTF-8 til enkelte byte. Den 4. februar 2023 delte DarkMatter teksten i UTF-8. Det første script omsætter den til Windows-1252 og bevarer værdierne `81 8D 8F 9D`. De 5429 byte svarer til teksten fra <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Avatar for Rozza">&nbsp;**Rozza** efter første erstatning. Den 13. februar sammenlignede DarkMatter længden med 5432 i filhovedet. Forskellen er tre byte, ét farvepunkt.<br>26. januar 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1067959891953717370"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a><br>4. februar 2023, DarkMatter · <code>2023-02-04_<wbr>DarkMatter_<wbr>4_<wbr>bmp.txt</code> <a href="materials/members/2023-02-04_DarkMatter_4_bmp.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · teksten i UTF-8 · materials/members/2023-02-04_DarkMatter_4_bmp.txt"></a><br>4. februar 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1071563541011775610"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 4. februar 2023, DarkMatter"></a><br>13. februar 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1074829445015289888"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. februar 2023, DarkMatter"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/729411806526701680"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 5. juli 2020, mixedracecouplegood"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/4d.svg" width="24" align="absmiddle" alt="mixedracecouplegood">&nbsp;<b>mixedracecouplegood</b> &nbsp;<sub>5. juli 2020</sub><br>
+Den 5. juli 2020 placerede mixedracecouplegood farverne på hver sit lag i GIMP.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1067959891953717370"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a><br>
+<a href="materials/members/2023-02-04_DarkMatter_4_bmp.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · teksten i UTF-8 · materials/members/2023-02-04_DarkMatter_4_bmp.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1071563541011775610"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 4. februar 2023, DarkMatter"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1074829445015289888"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 13. februar 2023, DarkMatter"></a></td><td colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>26. januar 2023</sub><br>
+<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>4. februar 2023</sub><br>
+<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>13. februar 2023</sub><br>
+Den 26. januar 2023 beskrev DarkMatter omregningen fra UTF-8 til enkelte byte.<br>
+Den 4. februar 2023 delte DarkMatter teksten i UTF-8.<br>
+Det første script omsætter den til Windows-1252 og bevarer værdierne <code>81 8D 8F 9D</code>.<br>
+De 5429 byte svarer til teksten fra <img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> efter første erstatning.<br>
+Den 13. februar sammenlignede DarkMatter længden med 5432 i filhovedet.<br>
+Forskellen er tre byte, ét farvepunkt.<br>
+<code>2023-02-04_​DarkMatter_4_bmp.​txt</code></td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-saf_dat-2.svg" width="100%" alt="">
 
@@ -150,9 +284,27 @@ Den 26. januar 2023 beskrev <img src="../../media/faces/ed6235fbab268f3c.avif" w
 
 </div>
 
-Den 17. april 2019 spurgte <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Avatar for Rozza">&nbsp;**Rozza**, hvorfor det nye agern bar tallet 42. Den 10. juni 2021 viste **4987372**, hvad tallet kunne bruges til. Den 26. juni 2021 skrev PitchBright om `LIFE DETECTED` på det første agern. Indlægget giver ingen læsning af 42.<br>17. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/568190205929062405"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 17. april 2019, Rozza"></a><br>10. juni 2021, 4987372 <a href="https://discord.com/channels/460626942190813184/461275582970462209/852617339303755796"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 10. juni 2021, 4987372"></a><br>26. juni 2021, PitchBright <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=69#c3046104336675238049"><img src="../../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 26. juni 2021, PitchBright"></a>
-
-Den 25. juni 2021 pegede <img src="../../media/faces/5833876bf81b9af0.avif" width="20" height="20" align="absmiddle" alt="Avatar for Santi">&nbsp;**Santi** på `FORD CIPHER`. Twinysam spurgte, om spillerne havde gættet det. <img src="../../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="Avatar for Pitch Bright">&nbsp;**Pitch Bright** kaldte det den læsning, spillerne var enige om. Slutningen af første ord er utydelig. Beskederne giver ingen sikker forklaring på, hvad ordene skal bruges til.<br>25. juni 2021, Santi <a href="https://discord.com/channels/460626942190813184/462637922944811028/857824267743657994"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2021, Santi"></a><br>25. juni 2021, twinysam <a href="https://discord.com/channels/460626942190813184/461275582970462209/857841215688802354"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2021, twinysam"></a><br>25. juni 2021, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/857841714419728386"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2021, Pitch Bright"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/568190205929062405"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 17. april 2019, Rozza"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/852617339303755796"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 10. juni 2021, 4987372"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=69#c3046104336675238049"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 26. juni 2021, PitchBright"></a></td><td width="880" colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>17. april 2019</sub><br>
+<img src="../../.github/readme/people-discord-4987372.avif" width="24" align="absmiddle" alt="4987372">&nbsp;<b>4987372</b> &nbsp;<sub>10. juni 2021</sub><br>
+<img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="PitchBright">&nbsp;<b>PitchBright</b> &nbsp;<sub>26. juni 2021</sub><br>
+Den 17. april 2019 spurgte Rozza, hvorfor det nye agern bar tallet 42.<br>
+Den 10. juni 2021 viste <b>4987372</b>, hvad tallet kunne bruges til.<br>
+Den 26. juni 2021 skrev PitchBright om <code>LIFE DETECTED</code> på det første agern.<br>
+Indlægget giver ingen læsning af 42.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/462637922944811028/857824267743657994"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2021, Santi"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/857841215688802354"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2021, twinysam"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/857841714419728386"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2021, Pitch Bright"></a></td><td colspan="2"><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi">&nbsp;<b>Santi</b> &nbsp;<sub>25. juni 2021</sub><br>
+<img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam">&nbsp;<b>twinysam</b> &nbsp;<sub>25. juni 2021</sub><br>
+<img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>25. juni 2021</sub><br>
+Den 25. juni 2021 pegede Santi på <code>FORD CIPHER</code>.<br>
+Twinysam spurgte, om spillerne havde gættet det.<br>
+Pitch Bright kaldte det den læsning, spillerne var enige om.<br>
+Slutningen af første ord er utydelig.<br>
+Beskederne giver ingen sikker forklaring på, hvad ordene skal bruges til.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-saf_dat-1.svg" width="100%" alt="">
 
@@ -167,35 +319,97 @@ Den 25. juni 2021 pegede <img src="../../media/faces/5833876bf81b9af0.avif" widt
 <details>
 <summary><b>Vis alle 23 filer</b></summary>
 
-<div align="center">
-
-| Fil · Hvad det er · Hvor den kommer fra |
-| :--- |
-| <code>materials/<wbr>members/<wbr>2019-04-15_<wbr>Rozza_<wbr>image_<wbr>data.txt</code> <a href="materials/members/2019-04-15_Rozza_image_data.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/members/2019-04-15_Rozza_image_data.txt"></a><br>Tekststykket med 108 par byte ved linjeskift<br>Original · 15. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/567175967454396447"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a> |
-| <code>materials/<wbr>members/<wbr>2019-04-15_<wbr>Algorythm_<wbr>image_<wbr>data_<wbr>fixed.bmp</code> <a href="materials/members/2019-04-15_Algorythm_image_data_fixed.bmp"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · materials/members/2019-04-15_Algorythm_image_data_fixed.bmp"></a><br>BMP til sammenligning med uændrede billedpunkter efter fjernelse af metadata<br>Original · 15. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/567210807071604756"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Algorythm"></a> |
-| <code>materials/<wbr>members/<wbr>2019-04-14_<wbr>TranceFormation_<wbr>hello.c.txt</code> <a href="materials/members/2019-04-14_TranceFormation_hello.c.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/members/2019-04-14_TranceFormation_hello.c.txt"></a><br>Et tidligt C-program som tekst<br>Original · 14. april 2019, TranceFormation <a href="https://discord.com/channels/460626942190813184/461275582970462209/567099244855689237"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, TranceFormation"></a> |
-| <code>materials/<wbr>members/<wbr>2023-02-04_<wbr>DarkMatter_<wbr>4_<wbr>bmp.txt</code> <a href="materials/members/2023-02-04_DarkMatter_4_bmp.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/members/2023-02-04_DarkMatter_4_bmp.txt"></a><br>Tekststykket med BM8 i UTF-8<br>Original · 4. februar 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1071563541011775610"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 4. februar 2023, DarkMatter"></a> |
-| <code>materials/<wbr>members/<wbr>2023-02-13_<wbr>DarkMatter_<wbr>4_<wbr>bmp_<wbr>fixed.txt</code> <a href="materials/members/2023-02-13_DarkMatter_4_bmp_fixed.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/members/2023-02-13_DarkMatter_4_bmp_fixed.txt"></a><br>De 5429 byte før den røde markering<br>Original · 13. februar 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1074829235702743130"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. februar 2023, DarkMatter"></a> |
-| <code>scripts/<wbr>text_<wbr>to_<wbr>bmp.py</code> <a href="scripts/text_to_bmp.py"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · scripts/text_to_bmp.py"></a><br>Dan BMP-filen og sammenlign billedpunkterne<br>Genskabt til kortet efter LukeFZ, Rozza, Algorythm og DarkMatter<br>15. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/567213767083950090"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Algorythm"></a> |
-| <code>scripts/<wbr>light_<wbr>pixels.py</code> <a href="scripts/light_pixels.py"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · scripts/light_pixels.py"></a><br>Markér 31 lysegrå billedpunkter med rødt<br>Genskabt til kortet efter en deltager uden navn<br>15. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567435008654966785"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a> |
-| <code>scripts/<wbr>life_<wbr>42.py</code> <a href="scripts/life_42.py"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · scripts/life_42.py"></a><br>Placér generation 42 og vend farverne på dens felter<br>Genskabt til kortet efter 4987372 og DarkMatter<br>26. januar 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1067960943809675315"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a> |
-| <code>result/<wbr>1_<wbr>acorn.bmp</code> <a href="result/1_acorn.bmp"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/1_acorn.bmp"></a><br>De 5432 byte i BMP-filen fra 2019<br>Resultat af `scripts/text_to_bmp.py` |
-| <code>result/<wbr>1_<wbr>acorn.png</code> <a href="result/1_acorn.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/1_acorn.png"></a><br>Agernet forstørret 16 gange<br>Resultat af `scripts/text_to_bmp.py` |
-| <code>result/<wbr>2_<wbr>light.png</code> <a href="result/2_light.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/2_light.png"></a><br>Billedpunkter med RGB 245, 245, 245 markeret med rødt<br>Resultat af `scripts/light_pixels.py` |
-| <code>result/<wbr>3_<wbr>base.png</code> <a href="result/3_base.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/3_base.png"></a><br>Udgaven fra 2023 med en rød markering<br>Resultat af `scripts/life_42.py` |
-| <code>result/<wbr>3_<wbr>mask.png</code> <a href="result/3_mask.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/3_mask.png"></a><br>Hvide felter på sort bund, 42 gange 42<br>Resultat af `scripts/life_42.py` |
-| <code>result/<wbr>3_<wbr>life.png</code> <a href="result/3_life.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/3_life.png"></a><br>De syv startfelter og generation 42<br>Resultat af `scripts/life_42.py` |
-| <code>result/<wbr>4_<wbr>inverted.png</code> <a href="result/4_inverted.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/4_inverted.png"></a><br>Bogstaverne i oprindelig størrelse<br>Resultat af `scripts/life_42.py` |
-| <code>result/<wbr>4_<wbr>detail.png</code> <a href="result/4_detail.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/4_detail.png"></a><br>De to linjer forstørret<br>Resultat af `scripts/life_42.py` |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>Algorythm_<wbr>output.bmp</code> <a href="result/members/2019-04-14_Algorythm_output.bmp"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Algorythm_output.bmp"></a><br>Den første BMP-fil<br>Original · 14. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/567106942657495041"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>TranceFormation_<wbr>output.bmp</code> <a href="result/members/2019-04-14_TranceFormation_output.bmp"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_TranceFormation_output.bmp"></a><br>En anden læsning af bytene<br>Original · 14. april 2019, TranceFormation <a href="https://discord.com/channels/460626942190813184/461275582970462209/567110312562524173"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, TranceFormation"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-15_<wbr>Rozza_<wbr>img4.bmp</code> <a href="result/members/2019-04-15_Rozza_img4.bmp"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-15_Rozza_img4.bmp"></a><br>Det grå agern<br>Original · 15. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/567184438535127054"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-15_<wbr>deleted-account_<wbr>Gale_<wbr>2019-04-15_<wbr>14-44-31.png</code> <a href="result/members/2019-04-15_deleted-account_Gale_2019-04-15_14-44-31.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-15_deleted-account_Gale_2019-04-15_14-44-31.png"></a><br>De beskadigede billedpunkter med blåt<br>Original af en deltager uden navn<br>15. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567434450510807052"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a> |
-| <code>result/<wbr>members/<wbr>2021-06-10_<wbr>4987372_<wbr>unknown.png</code> <a href="result/members/2021-06-10_4987372_unknown.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2021-06-10_4987372_unknown.png"></a><br>De levende celler i generation 42<br>Original · 10. juni 2021, 4987372 <a href="https://discord.com/channels/460626942190813184/461275582970462209/852617339303755796"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 10. juni 2021, 4987372"></a> |
-| <code>result/<wbr>members/<wbr>2023-01-26_<wbr>DarkMatter_<wbr>before_<wbr>image.png</code> <a href="result/members/2023-01-26_DarkMatter_before_image.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2023-01-26_DarkMatter_before_image.png"></a><br>Før farverne blev vendt<br>Original · 26. januar 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1067960544943947897"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a> |
-| <code>result/<wbr>members/<wbr>2023-01-26_<wbr>DarkMatter_<wbr>after_<wbr>image.png</code> <a href="result/members/2023-01-26_DarkMatter_after_image.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2023-01-26_DarkMatter_after_image.png"></a><br>Efter at farverne blev vendt<br>Original · 26. januar 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1067960943809675315"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a> |
-
-</div>
+<table>
+<thead><tr><th>Fil</th><th colspan="2">Hvad det er · Hvor den kommer fra</th></tr></thead>
+<tr><td width="132" align="center"><a href="materials/members/2019-04-15_Rozza_image_data.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/members/2019-04-15_Rozza_image_data.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567175967454396447"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a></td><td width="880" colspan="2"><b><code>materials/members/​2019-04-15_Rozza_​image_data.txt</code></b><br>
+Tekststykket med 108 par byte ved linjeskift<br>
+Original · <img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>15. april 2019</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2019-04-15_Algorythm_image_data_fixed.bmp"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · materials/members/2019-04-15_Algorythm_image_data_fixed.bmp"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567210807071604756"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Algorythm"></a></td><td colspan="2"><b><code>materials/members/​2019-04-15_​Algorythm_image_​data_fixed.bmp</code></b><br>
+BMP til sammenligning med uændrede billedpunkter efter fjernelse af metadata<br>
+Original · <img src="../../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b> &nbsp;<sub>15. april 2019</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2019-04-14_TranceFormation_hello.c.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/members/2019-04-14_TranceFormation_hello.c.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567099244855689237"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, TranceFormation"></a></td><td colspan="2"><b><code>materials/members/​2019-04-14_​TranceFormation_​hello.c.txt</code></b><br>
+Et tidligt C-program som tekst<br>
+Original · <img src="../../media/faces/167f8301db70f2b0.avif" width="24" align="absmiddle" alt="TranceFormation">&nbsp;<b>TranceFormation</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2023-02-04_DarkMatter_4_bmp.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/members/2023-02-04_DarkMatter_4_bmp.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1071563541011775610"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 4. februar 2023, DarkMatter"></a></td><td colspan="2"><b><code>materials/members/​2023-02-04_​DarkMatter_4_bmp.​txt</code></b><br>
+Tekststykket med BM8 i UTF-8<br>
+Original · <img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>4. februar 2023</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2023-02-13_DarkMatter_4_bmp_fixed.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/members/2023-02-13_DarkMatter_4_bmp_fixed.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1074829235702743130"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 13. februar 2023, DarkMatter"></a></td><td colspan="2"><b><code>materials/members/​2023-02-13_​DarkMatter_4_bmp_​fixed.txt</code></b><br>
+De 5429 byte før den røde markering<br>
+Original · <img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>13. februar 2023</sub></td></tr>
+<tr><td align="center"><a href="scripts/text_to_bmp.py"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · scripts/text_to_bmp.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567213767083950090"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Algorythm"></a></td><td colspan="2"><b><code>scripts/text_to_​bmp.py</code></b><br>
+Dan BMP-filen og sammenlign billedpunkterne<br>
+Genskabt til kortet efter LukeFZ, Rozza, Algorythm og DarkMatter<br>
+<img src="../../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b> &nbsp;<sub>15. april 2019</sub></td></tr>
+<tr><td align="center"><a href="scripts/light_pixels.py"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · scripts/light_pixels.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567435008654966785"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>scripts/light_​pixels.py</code></b><br>
+Markér 31 lysegrå billedpunkter med rødt<br>
+Genskabt til kortet efter en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>15. april 2019</sub></td></tr>
+<tr><td align="center"><a href="scripts/life_42.py"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · scripts/life_42.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1067960943809675315"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a></td><td colspan="2"><b><code>scripts/life_42.py</code></b><br>
+Placér generation 42 og vend farverne på dens felter<br>
+Genskabt til kortet efter 4987372 og DarkMatter<br>
+<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>26. januar 2023</sub></td></tr>
+<tr><td align="center"><a href="result/1_acorn.bmp"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/1_acorn.bmp"></a></td><td colspan="2"><b><code>result/1_acorn.bmp</code></b><br>
+De 5432 byte i BMP-filen fra 2019<br>
+Resultat af <code>scripts/text_to_​bmp.py</code></td></tr>
+<tr><td align="center"><a href="result/1_acorn.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/1_acorn.png"></a></td><td colspan="2"><b><code>result/1_acorn.png</code></b><br>
+Agernet forstørret 16 gange<br>
+Resultat af <code>scripts/text_to_​bmp.py</code></td></tr>
+<tr><td align="center"><a href="result/2_light.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/2_light.png"></a></td><td colspan="2"><b><code>result/2_light.png</code></b><br>
+Billedpunkter med RGB 245, 245, 245 markeret med rødt<br>
+Resultat af <code>scripts/light_​pixels.py</code></td></tr>
+<tr><td align="center"><a href="result/3_base.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/3_base.png"></a></td><td colspan="2"><b><code>result/3_base.png</code></b><br>
+Udgaven fra 2023 med en rød markering<br>
+Resultat af <code>scripts/life_42.py</code></td></tr>
+<tr><td align="center"><a href="result/3_mask.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/3_mask.png"></a></td><td colspan="2"><b><code>result/3_mask.png</code></b><br>
+Hvide felter på sort bund, 42 gange 42<br>
+Resultat af <code>scripts/life_42.py</code></td></tr>
+<tr><td align="center"><a href="result/3_life.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/3_life.png"></a></td><td colspan="2"><b><code>result/3_life.png</code></b><br>
+De syv startfelter og generation 42<br>
+Resultat af <code>scripts/life_42.py</code></td></tr>
+<tr><td align="center"><a href="result/4_inverted.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/4_inverted.png"></a></td><td colspan="2"><b><code>result/4_inverted.​png</code></b><br>
+Bogstaverne i oprindelig størrelse<br>
+Resultat af <code>scripts/life_42.py</code></td></tr>
+<tr><td align="center"><a href="result/4_detail.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/4_detail.png"></a></td><td colspan="2"><b><code>result/4_detail.png</code></b><br>
+De to linjer forstørret<br>
+Resultat af <code>scripts/life_42.py</code></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_Algorythm_output.bmp"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Algorythm_output.bmp"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567106942657495041"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_​Algorythm_output.​bmp</code></b><br>
+Den første BMP-fil<br>
+Original · <img src="../../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_TranceFormation_output.bmp"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_TranceFormation_output.bmp"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567110312562524173"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, TranceFormation"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_​TranceFormation_​output.bmp</code></b><br>
+En anden læsning af bytene<br>
+Original · <img src="../../media/faces/167f8301db70f2b0.avif" width="24" align="absmiddle" alt="TranceFormation">&nbsp;<b>TranceFormation</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-15_Rozza_img4.bmp"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-15_Rozza_img4.bmp"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567184438535127054"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a></td><td colspan="2"><b><code>result/members/​2019-04-15_Rozza_​img4.bmp</code></b><br>
+Det grå agern<br>
+Original · <img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>15. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-15_deleted-account_Gale_2019-04-15_14-44-31.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-15_deleted-account_Gale_2019-04-15_14-44-31.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567434450510807052"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>result/members/​2019-04-15_​deleted-account_​Gale_2019-04-15_​14-44-31.png</code></b><br>
+De beskadigede billedpunkter med blåt<br>
+Original af en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>15. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2021-06-10_4987372_unknown.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2021-06-10_4987372_unknown.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/852617339303755796"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 10. juni 2021, 4987372"></a></td><td colspan="2"><b><code>result/members/​2021-06-10_​4987372_unknown.png</code></b><br>
+De levende celler i generation 42<br>
+Original · <img src="../../.github/readme/people-discord-4987372.avif" width="24" align="absmiddle" alt="4987372">&nbsp;<b>4987372</b> &nbsp;<sub>10. juni 2021</sub></td></tr>
+<tr><td align="center"><a href="result/members/2023-01-26_DarkMatter_before_image.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2023-01-26_DarkMatter_before_image.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1067960544943947897"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a></td><td colspan="2"><b><code>result/members/​2023-01-26_​DarkMatter_before_​image.png</code></b><br>
+Før farverne blev vendt<br>
+Original · <img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>26. januar 2023</sub></td></tr>
+<tr><td align="center"><a href="result/members/2023-01-26_DarkMatter_after_image.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2023-01-26_DarkMatter_after_image.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1067960943809675315"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a></td><td colspan="2"><b><code>result/members/​2023-01-26_​DarkMatter_after_​image.png</code></b><br>
+Efter at farverne blev vendt<br>
+Original · <img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>26. januar 2023</sub></td></tr>
+</table>
 
 </details>
 
@@ -211,16 +425,17 @@ Den 25. juni 2021 pegede <img src="../../media/faces/5833876bf81b9af0.avif" widt
 
 <!-- links -->
 
-<div align="center">
-
-| Link · Af · Hvad det er |
-| :--- |
-| **Acorn i Livets spil** <a href="https://playgameoflife.com/lexicon/acorn"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · Acorn i Livets spil"></a><br>4987372 henviste til startmønstret. |
-| **Mathematica** <a href="https://www.wolfram.com/mathematica/"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · Mathematica"></a><br>DarkMatter viste, hvordan man læser bytene. |
-| **GraphicsGale** <a href="https://graphicsgale.com/"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · GraphicsGale"></a><br>En spiller samlede billeder i programmet. |
-| **GIMP** <a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · GIMP"></a><br>Markér de grå billedpunkter og sammenlign to lag. |
-
-</div>
+<table>
+<thead><tr><th>Link</th><th colspan="2">Af · Hvad det er</th></tr></thead>
+<tr><td width="132" align="center"><a href="https://playgameoflife.com/lexicon/acorn"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Acorn i Livets spil"></a></td><td width="880" colspan="2"><b>Acorn i Livets spil</b><br>
+4987372 henviste til startmønstret.</td></tr>
+<tr><td align="center"><a href="https://www.wolfram.com/mathematica/"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Mathematica"></a></td><td colspan="2"><b>Mathematica</b><br>
+DarkMatter viste, hvordan man læser bytene.</td></tr>
+<tr><td align="center"><a href="https://graphicsgale.com/"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · GraphicsGale"></a></td><td colspan="2"><b>GraphicsGale</b><br>
+En spiller samlede billeder i programmet.</td></tr>
+<tr><td align="center"><a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · GIMP"></a></td><td colspan="2"><b>GIMP</b><br>
+Markér de grå billedpunkter og sammenlign to lag.</td></tr>
+</table>
 
 <!-- /links -->
 

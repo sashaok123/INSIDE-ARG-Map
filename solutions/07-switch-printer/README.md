@@ -8,10 +8,14 @@
 
 </div>
 
-In INSIDE on Nintendo Switch the printer gives a message in Morse code. The next message depends on the controllers.
-Read the saved sheets and see how the printer showed the players which controller to move.
+<p align="center"><b>In INSIDE on Nintendo Switch the printer gives a message in Morse code.</b></p>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=switch-printer-first-string"><img src="../../.github/readme/links/jump-puzzle-map-en.avif" width="449" alt="This puzzle on the map"></a> <a href="../README.md"><img src="../../.github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/controller.svg" width="44" alt=""></td><td width="940" colspan="2"><b>The next message depends on the controllers.</b><br>
+Read the saved sheets and see how the printer showed the players which controller to move.</td></tr>
+</table>
+
+<p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=switch-printer-first-string"><img src="../../.github/readme/links/jump-puzzle-map-en.avif" width="449" alt="This puzzle on the map"></a> <a href="../README.md"><img src="../../.github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
 
@@ -21,17 +25,31 @@ Read the saved sheets and see how the printer showed the players which controlle
 
 </div>
 
-**By hand.** Open the seven lines and the Morse table. You need a Switch only to repeat the physical test in step 3.<br><code>sheets.txt</code> <a href="materials/sheets.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · the seven lines · materials/sheets.txt"></a><br><code>morse.txt</code> <a href="materials/morse.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · the Morse table · materials/morse.txt"></a>
+<table>
+<tr><td width="132" align="center"><a href="materials/sheets.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · the seven lines · materials/sheets.txt"></a><br>
+<a href="materials/morse.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · the Morse table · materials/morse.txt"></a></td><td width="880" colspan="2"><b>By hand.</b><br>
+Open the seven lines and the Morse table.<br>
+You need a Switch only to repeat the physical test in step 3.<br>
+<code>sheets.txt</code><br>
+<code>morse.txt</code></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>With Python 3 and Pillow.</b><br>
+Open PowerShell in <code>07-switch-printer</code> and run both commands.</td></tr>
+</table>
 
-**With Python 3 and Pillow.**<br><a href="../README.md#one-folder"><img src="../../.github/readme/links/jump-folder-en.avif" width="449" alt="Download one folder"></a>
+<p align="center"><a href="../README.md#one-folder"><img src="../../.github/readme/links/jump-folder-en.avif" width="449" alt="Download one folder"></a></p>
 
-Open PowerShell in `07-switch-printer` and run both commands.
+```powershell
+python -m pip install Pillow
+python scripts/sheets_to_morse.py
+```
 
-    python -m pip install Pillow
-    python scripts/sheets_to_morse.py
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Tip</b><br>
+Compare the files in <code>out</code> with the results.<br>
+The script works offline.</td></tr>
+</table>
 
-Compare the files in `out` with the results.<br><a href="result"><img src="../../.github/readme/links/jump-results-en.avif" width="449" alt="Results"></a><br>
-The script works offline.
+<p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-en.avif" width="449" alt="Results"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-printer-2.svg" width="100%" alt="">
 
@@ -41,9 +59,18 @@ The script works offline.
 
 </div>
 
-On 1 July 2018 police chief kojima saw black squares and then grey sheets. **AsinoEsel** counted 108 sheets. On Discord gareB3AR corrected the count to 107.<br>1 July 2018, police chief kojima <a href="https://discord.com/channels/460626942190813184/461275526716194818/462804389254529054"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, police chief kojima"></a><br>1 July 2018, AsinoEsel <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=64#c1727575977561899467"><img src="../../.github/readme/links/link-discussion-en.avif" height="28" alt="Discussion · Steam, 1 July 2018, AsinoEsel"></a><br>1 July 2018, gareB3AR <a href="https://discord.com/channels/460626942190813184/461275582970462209/462840348930998277"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, gareB3AR"></a>
-
-In `sheets.txt`, `1` is a sheet with a black square and `0` is a blank sheet. The trailing grey sheets are outside the message.
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/462804389254529054"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, police chief kojima"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=64#c1727575977561899467"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 1 July 2018, AsinoEsel"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/462840348930998277"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, gareB3AR"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="police chief kojima">&nbsp;<b>police chief kojima</b> &nbsp;<sub>1 July 2018</sub><br>
+<img src="../../.github/readme/people-steam-asinoesel.avif" width="24" align="absmiddle" alt="AsinoEsel">&nbsp;<b>AsinoEsel</b> &nbsp;<sub>1 July 2018</sub><br>
+<img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="gareB3AR">&nbsp;<b>gareB3AR</b> &nbsp;<sub>1 July 2018</sub><br>
+On 1 July 2018 police chief kojima saw black squares and then grey sheets.<br>
+<b>AsinoEsel</b> counted 108 sheets.<br>
+On Discord gareB3AR corrected the count to 107.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2"><b>In <code>sheets.txt</code>, <code>1</code> is a sheet with a black square and <code>0</code> is a blank sheet.</b><br>
+The trailing grey sheets are outside the message.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
 
@@ -53,55 +80,108 @@ In `sheets.txt`, `1` is a sheet with a black square and `0` is a blank sheet. Th
 
 </div>
 
-### 1. Count black sheets and gaps
-
-On 1 July 2018 **Sean** described the runs of black sheets and the pauses. The diagram shows the first 15 sheets of `start`.<br>1 July 2018, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/462958401232699392"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, Sean"></a>
-
-1. Mark every `000` as a word break. Mark each remaining `00` as a letter break.
-2. Read a single `1` as a dot and `11` as a dash. A single `0` separates signs within one letter.
-3. Split `110101101` into `11 1 11 1` at the single zeros. This gives `-.-.`. The next letter is `11`, a single dash.
-
-`sheets_to_morse.py` counts 56 black sheets and 51 blank sheets in the first line.
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Count black sheets and gaps</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/462958401232699392"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, Sean"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> &nbsp;<sub>1 July 2018</sub><br>
+On 1 July 2018 <b>Sean</b> described the runs of black sheets and the pauses.<br>
+The diagram shows the first 15 sheets of <code>start</code>.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td colspan="2"><b>Mark every <code>000</code> as a word break.</b><br>
+Mark each remaining <code>00</code> as a letter break.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Read a single <code>1</code> as a dot and <code>11</code> as a dash.</b><br>
+A single <code>0</code> separates signs within one letter.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td colspan="2"><b>Split <code>110101101</code> into <code>11 1 11 1</code> at the single zeros.</b><br>
+This gives <code>-.-.</code>.<br>
+The next letter is <code>11</code>, a single dash.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b><code>sheets_to_morse.py</code> counts 56 black sheets and 51 blank sheets in the first line.</b></td></tr>
+</table>
 
 <p align="center">
 <img src="result/1_runs.png" width="650" alt="The first four marks spell C. Two blank sheets separate C from T.">
 </p>
 
-### 2. Read the three words
-
-On 1 July 2018 **Sean** posted the Morse signs and read `CTRL CON DISCON`. gareB3AR thought of the Joy-Con controllers. <img src="../../media/faces/a8c77a3127784000.avif" width="20" height="20" align="absmiddle" alt="Avatar of gsBASE">&nbsp;**gsBASE** asked about disconnecting them.<br>1 July 2018, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/462958914321776650"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, Sean"></a><br>1 July 2018, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/462958966092070913"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, Sean"></a><br>1 July 2018, gareB3AR <a href="https://discord.com/channels/460626942190813184/461275582970462209/463014191511633930"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, gareB3AR"></a><br>1 July 2018, gsBASE <a href="https://discord.com/channels/460626942190813184/461275582970462209/463014435322331136"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, gsBASE"></a>
-
-Use the Morse table to match each group to one letter. Keep the three groups of 4, 3 and 6 letters. Compare your reading with morse.txt from the script.<br><code>morse.txt</code> <a href="result/morse.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · morse.txt from the script · result/morse.txt"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Read the three words</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/462958914321776650"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, Sean"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/462958966092070913"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, Sean"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/463014191511633930"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, gareB3AR"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/463014435322331136"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, gsBASE"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> &nbsp;<sub>1 July 2018</sub><br>
+<img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="gareB3AR">&nbsp;<b>gareB3AR</b> &nbsp;<sub>1 July 2018</sub><br>
+<img src="../../media/faces/a8c77a3127784000.avif" width="24" align="absmiddle" alt="gsBASE">&nbsp;<b>gsBASE</b> &nbsp;<sub>1 July 2018</sub><br>
+On 1 July 2018 <b>Sean</b> posted the Morse signs and read <code>CTRL CON DISCON</code>. gareB3AR thought of the Joy-Con controllers. gsBASE asked about disconnecting them.</td></tr>
+<tr><td align="center"><a href="result/morse.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · morse.txt from the script · result/morse.txt"></a></td><td colspan="2"><b>Use the Morse table to match each group to one letter.</b><br>
+Keep the three groups of 4, 3 and 6 letters.<br>
+Compare your reading with morse.txt from the script.<br>
+<code>morse.txt</code></td></tr>
+</table>
 
 <p align="center">
 <img src="result/2_words.png" width="610" alt="The signs above the letters give CTRL, CON and DISCON.">
 </p>
 
-### 3. Follow the printer’s cues
-
-On 6 July 2018 **Neuralzen** saw white or black sheets among the grey ones. Five successive moves gave one, two, three, four and five white sheets. The next signal read `R3G1B1` twice.<br>6 July 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464712918106374155"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a><br>6 July 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464713203553665046"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a><br>6 July 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464713370403078145"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a><br>
-Neuralzen posted the order. The messages do not list each trial. <img src="../../media/faces/e3da96295c88f734.avif" width="20" height="20" align="absmiddle" alt="Avatar of TheMysticalBard">&nbsp;**TheMysticalBard** repeated the sequence on another Switch.<br>6 July 2018, Neuralzen · <code>2018-07-06_<wbr>Neuralzen_<wbr>order.txt</code> <a href="materials/members/2018-07-06_Neuralzen_order.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · the order · materials/members/2018-07-06_Neuralzen_order.txt"></a><br>6 July 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464713678667776000"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a><br>6 July 2018, TheMysticalBard <a href="https://discord.com/channels/460626942190813184/461275582970462209/464725079574577163"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, TheMysticalBard"></a>
-
-Read the marked sides from left to right. `R` means right and `L` means left. The arrow marks the new signal.
-
-1. At the printer, wait for the first signal to end and the grey sheets to return.<br>6 July 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464713830228820008"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a>
-2. For each move, press the release button, slide the marked controller halfway out and slide it back.<br>6 July 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464724268652036096"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a>
-3. Use `R R L R L L`. If a black sheet appears during the moves, start the sequence again.<br>6 July 2018, TheMysticalBard <a href="https://discord.com/channels/460626942190813184/461275582970462209/464724828612722699"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, TheMysticalBard"></a>
-
-The script reads the order from the post. It cannot determine the moves from the 107 sheets.
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Follow the printer’s cues</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464712918106374155"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464713203553665046"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464713370403078145"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> &nbsp;<sub>6 July 2018</sub><br>
+On 6 July 2018 <b>Neuralzen</b> saw white or black sheets among the grey ones.<br>
+Five successive moves gave one, two, three, four and five white sheets.<br>
+The next signal read <code>R3G1B1</code> twice.</td></tr>
+<tr><td align="center"><a href="materials/members/2018-07-06_Neuralzen_order.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · the order · materials/members/2018-07-06_Neuralzen_order.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464713678667776000"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464725079574577163"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, TheMysticalBard"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> &nbsp;<sub>6 July 2018</sub><br>
+<img src="../../media/faces/e3da96295c88f734.avif" width="24" align="absmiddle" alt="TheMysticalBard">&nbsp;<b>TheMysticalBard</b> &nbsp;<sub>6 July 2018</sub><br>
+Neuralzen posted the order.<br>
+The messages do not list each trial.<br>
+TheMysticalBard repeated the sequence on another Switch.<br>
+<code>2018-07-06_​Neuralzen_order.txt</code></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/eye.svg" width="44" alt=""></td><td colspan="2"><b>Read the marked sides from left to right.</b><br>
+<code>R</code> means right and <code>L</code> means left.<br>
+The arrow marks the new signal.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464713830228820008"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a></td><td colspan="2"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"><br>
+<img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> &nbsp;<sub>6 July 2018</sub><br>
+At the printer, wait for the first signal to end and the grey sheets to return.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464724268652036096"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a></td><td colspan="2"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"><br>
+<img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> &nbsp;<sub>6 July 2018</sub><br>
+For each move, press the release button, slide the marked controller halfway out and slide it back.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464724828612722699"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, TheMysticalBard"></a></td><td colspan="2"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"><br>
+<img src="../../media/faces/e3da96295c88f734.avif" width="24" align="absmiddle" alt="TheMysticalBard">&nbsp;<b>TheMysticalBard</b> &nbsp;<sub>6 July 2018</sub><br>
+Use <code>R R L R L L</code>.<br>
+If a black sheet appears during the moves, start the sequence again.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>The script reads the order from the post.</b><br>
+It cannot determine the moves from the 107 sheets.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/3_order.png" width="670" alt="The highlighted sides are R R L R L L. One to five white sheets precede the new code.">
 </p>
 
-### 4. Match six signals to colours
-
-On 6 July 2018 <img src="../../media/faces/a8c77a3127784000.avif" width="20" height="20" align="absmiddle" alt="Avatar of gsBASE">&nbsp;**gsBASE** suggested red, green and blue for `R G B`. <img src="../../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="Avatar of Pitch Bright">&nbsp;**Pitch Bright** asked about the controller colours. **Neuralzen** had two red ones and later reported a match between code and colour.<br>6 July 2018, gsBASE <a href="https://discord.com/channels/460626942190813184/461275582970462209/464715564842221571"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, gsBASE"></a><br>6 July 2018, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/464746132569063435"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Pitch Bright"></a><br>6 July 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464746322239553536"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a><br>6 July 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464795443591643156"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a><br>
-<img src="../../media/faces/99b969ec486f0bf3.avif" width="20" height="20" align="absmiddle" alt="Avatar of LukeFZ">&nbsp;**LukeFZ** suggested a tool for changing the stored colour. <img src="../../media/faces/3f77af80ab876a9d.avif" width="20" height="20" align="absmiddle" alt="Avatar of mechler">&nbsp;**mechler** posted all six codes. A Discord message without a name said that a program had supplied the yellow setting.<br>6 July 2018, LukeFZ <a href="https://discord.com/channels/460626942190813184/461275582970462209/464821744830644224"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, LukeFZ"></a><br>6 July 2018, mechler · <code>2018-07-06_<wbr>mechler_<wbr>colours.txt</code> <a href="materials/members/2018-07-06_mechler_colours.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · all six codes · materials/members/2018-07-06_mechler_colours.txt"></a><br>6 July 2018, mechler <a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, mechler"></a><br>6 July 2018, Discord message without a name <a href="https://discord.com/channels/460626942190813184/461275582970462209/464897402013220864"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Discord message without a name"></a>
-
-Read each remaining line of `sheets.txt` as in steps 1 and 2. Each line gives one controller’s code. For `blue`, `.-. ..---` gives `R2`. Check the other four characters against the diagram.
-
-The script checks the six readings against mechler’s list. The colour samples use 38 times each RGB value so you can see the differences.
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-4.svg" width="44" alt="4"></td><td width="880" colspan="2"><b>Match six signals to colours</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464715564842221571"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, gsBASE"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464746132569063435"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Pitch Bright"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464746322239553536"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464795443591643156"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a></td><td colspan="2"><img src="../../media/faces/a8c77a3127784000.avif" width="24" align="absmiddle" alt="gsBASE">&nbsp;<b>gsBASE</b> &nbsp;<sub>6 July 2018</sub><br>
+<img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>6 July 2018</sub><br>
+<img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> &nbsp;<sub>6 July 2018</sub><br>
+On 6 July 2018 gsBASE suggested red, green and blue for <code>R G B</code>.<br>
+Pitch Bright asked about the controller colours.<br>
+<b>Neuralzen</b> had two red ones and later reported a match between code and colour.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464821744830644224"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, LukeFZ"></a><br>
+<a href="materials/members/2018-07-06_mechler_colours.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · all six codes · materials/members/2018-07-06_mechler_colours.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, mechler"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464897402013220864"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Discord message without a name"></a></td><td colspan="2"><img src="../../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ">&nbsp;<b>LukeFZ</b> &nbsp;<sub>6 July 2018</sub><br>
+<img src="../../media/faces/3f77af80ab876a9d.avif" width="24" align="absmiddle" alt="mechler">&nbsp;<b>mechler</b> &nbsp;<sub>6 July 2018</sub><br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord message without a name">&nbsp;<b>Discord message without a name</b> &nbsp;<sub>6 July 2018</sub><br>
+LukeFZ suggested a tool for changing the stored colour. mechler posted all six codes.<br>
+A Discord message without a name said that a program had supplied the yellow setting.<br>
+<code>2018-07-06_​mechler_colours.txt</code></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2"><b>Read each remaining line of <code>sheets.txt</code> as in steps 1 and 2.</b><br>
+Each line gives one controller’s code.<br>
+For <code>blue</code>, <code>.-. ..---</code> gives <code>R2</code>.<br>
+Check the other four characters against the diagram.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>The script checks the six readings against mechler’s list.</b><br>
+The colour samples use 38 times each RGB value so you can see the differences.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/4_colours.png" width="690" alt="Blue, red, grey, pink, green and yellow appear above the six codes.">
@@ -115,8 +195,17 @@ The script checks the six readings against mechler’s list. The colour samples 
 
 </div>
 
-On 1 July 2018 gareB3AR changed the date and time. The first signal stayed the same. A Discord message without a name reported the usual response to `CTRL CON DISCON` on the website.<br>1 July 2018, gareB3AR <a href="https://discord.com/channels/460626942190813184/461275582970462209/462889540437409793"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, gareB3AR"></a><br>1 July 2018, Discord message without a name <a href="https://discord.com/channels/460626942190813184/461275582970462209/463031522958770197"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, Discord message without a name"></a><br>
-The archived Pastebin list lacks sheet 57 of `red`. The 68-sheet line here matches the first code in the post by <img src="../../media/faces/e3da96295c88f734.avif" width="20" height="20" align="absmiddle" alt="Avatar of TheMysticalBard">&nbsp;**TheMysticalBard** on 6 July.<br>6 July 2018, TheMysticalBard <a href="https://discord.com/channels/460626942190813184/461275582970462209/464745252108894211"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, TheMysticalBard"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/462889540437409793"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, gareB3AR"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/463031522958770197"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, Discord message without a name"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="gareB3AR">&nbsp;<b>gareB3AR</b> &nbsp;<sub>1 July 2018</sub><br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord message without a name">&nbsp;<b>Discord message without a name</b> &nbsp;<sub>1 July 2018</sub><br>
+On 1 July 2018 gareB3AR changed the date and time.<br>
+The first signal stayed the same.<br>
+A Discord message without a name reported the usual response to <code>CTRL CON DISCON</code> on the website.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464745252108894211"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, TheMysticalBard"></a></td><td colspan="2"><img src="../../media/faces/e3da96295c88f734.avif" width="24" align="absmiddle" alt="TheMysticalBard">&nbsp;<b>TheMysticalBard</b> &nbsp;<sub>6 July 2018</sub><br>
+The archived Pastebin list lacks sheet 57 of <code>red</code>.<br>
+The 68-sheet line here matches the first code in the post by TheMysticalBard on 6 July.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
 
@@ -126,8 +215,18 @@ The archived Pastebin list lacks sheet 57 of `red`. The 68-sheet line here match
 
 </div>
 
-On 7 July 2018 hofstee got `R5G1B5 R1G4B1` with pink and green together. An unsigned summary linked the six codes to new status pages.<br>7 July 2018, hofstee <a href="https://discord.com/channels/460626942190813184/461275582970462209/465100936193507338"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 7 July 2018, hofstee"></a><br>7 July 2018, Discord message without a name <a href="https://discord.com/channels/460626942190813184/462637922944811028/465122444949323777"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 7 July 2018, Discord message without a name"></a><br>
-On 14 April 2019 <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Avatar of Rozza">&nbsp;**Rozza** wrote the RGB values as six digits, including `020206` for `R2G2B6`. On 27 September 2026 Kira reported the same `rrlrll` order in the game.<br>14 April 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 14 April 2019, Rozza"></a><br>27 September 2026, Kira <a href="https://discord.com/channels/460626942190813184/460626942190813186/1553635225790058530"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 September 2026, Kira"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/465100936193507338"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 7 July 2018, hofstee"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/465122444949323777"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 7 July 2018, Discord message without a name"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-hofstee.avif" width="24" align="absmiddle" alt="hofstee">&nbsp;<b>hofstee</b> &nbsp;<sub>7 July 2018</sub><br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord message without a name">&nbsp;<b>Discord message without a name</b> &nbsp;<sub>7 July 2018</sub><br>
+On 7 July 2018 hofstee got <code>R5G1B5 R1G4B1</code> with pink and green together.<br>
+An unsigned summary linked the six codes to new status pages.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 14 April 2019, Rozza"></a><br>
+<a href="https://discord.com/channels/460626942190813184/460626942190813186/1553635225790058530"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 September 2026, Kira"></a></td><td colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14 April 2019</sub><br>
+<img src="../../.github/readme/people-discord-kira.avif" width="24" align="absmiddle" alt="Kira">&nbsp;<b>Kira</b> &nbsp;<sub>27 September 2026</sub><br>
+On 14 April 2019 Rozza wrote the RGB values as six digits, including <code>020206</code> for <code>R2G2B6</code>.<br>
+On 27 September 2026 Kira reported the same <code>rrlrll</code> order in the game.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-printer-2.svg" width="100%" alt="">
 
@@ -137,9 +236,21 @@ On 14 April 2019 <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" h
 
 </div>
 
-On 4 July 2018 Oakmoss asked about a wired Pro Controller. On 14 April 2019 <img src="../../media/faces/de8f55a7a0135889.avif" width="20" height="20" align="absmiddle" alt="Avatar of DAD3ANK">&nbsp;**DAD3ANK** reported only the first signal.<br>4 July 2018, Oakmoss <a href="https://discord.com/channels/460626942190813184/461275582970462209/463866911445352459"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 4 July 2018, Oakmoss"></a><br>14 April 2019, DAD3ANK <a href="https://discord.com/channels/460626942190813184/461275582970462209/566792941860028416"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 14 April 2019, DAD3ANK"></a>
-
-On 6 July 2018 <img src="../../media/faces/e3da96295c88f734.avif" width="20" height="20" align="absmiddle" alt="Avatar of TheMysticalBard">&nbsp;**TheMysticalBard** got the pink code for a custom purple. <img src="../../media/faces/3f77af80ab876a9d.avif" width="20" height="20" align="absmiddle" alt="Avatar of mechler">&nbsp;**mechler** asked if the game chose the nearest colour. An unsigned reply mentioned white giving grey. These examples do not establish the rule for every colour.<br>6 July 2018, TheMysticalBard <a href="https://discord.com/channels/460626942190813184/461275582970462209/464914305696137218"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, TheMysticalBard"></a><br>6 July 2018, mechler <a href="https://discord.com/channels/460626942190813184/461275582970462209/464926909386588161"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, mechler"></a><br>6 July 2018, Discord message without a name <a href="https://discord.com/channels/460626942190813184/461275582970462209/464931665056235572"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Discord message without a name"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/463866911445352459"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 4 July 2018, Oakmoss"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566792941860028416"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 14 April 2019, DAD3ANK"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/4f.svg" width="24" align="absmiddle" alt="Oakmoss">&nbsp;<b>Oakmoss</b> &nbsp;<sub>4 July 2018</sub><br>
+<img src="../../media/faces/de8f55a7a0135889.avif" width="24" align="absmiddle" alt="DAD3ANK">&nbsp;<b>DAD3ANK</b> &nbsp;<sub>14 April 2019</sub><br>
+On 4 July 2018 Oakmoss asked about a wired Pro Controller.<br>
+On 14 April 2019 DAD3ANK reported only the first signal.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464914305696137218"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, TheMysticalBard"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464926909386588161"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, mechler"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464931665056235572"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Discord message without a name"></a></td><td colspan="2"><img src="../../media/faces/e3da96295c88f734.avif" width="24" align="absmiddle" alt="TheMysticalBard">&nbsp;<b>TheMysticalBard</b> &nbsp;<sub>6 July 2018</sub><br>
+<img src="../../media/faces/3f77af80ab876a9d.avif" width="24" align="absmiddle" alt="mechler">&nbsp;<b>mechler</b> &nbsp;<sub>6 July 2018</sub><br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord message without a name">&nbsp;<b>Discord message without a name</b> &nbsp;<sub>6 July 2018</sub><br>
+On 6 July 2018 TheMysticalBard got the pink code for a custom purple. mechler asked if the game chose the nearest colour.<br>
+An unsigned reply mentioned white giving grey.<br>
+These examples do not establish the rule for every colour.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
 
@@ -151,22 +262,45 @@ On 6 July 2018 <img src="../../media/faces/e3da96295c88f734.avif" width="20" hei
 
 <!-- files -->
 
-<div align="center">
-
-| File · What it is · Where it comes from |
-| :--- |
-| <code>materials/<wbr>sheets.txt</code> <a href="materials/sheets.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · materials/sheets.txt"></a><br>The seven transcriptions, one line per signal<br>Rebuilt for this map after Pitch Bright, TheMysticalBard and mechler<br>6 July 2018, TheMysticalBard <a href="https://discord.com/channels/460626942190813184/461275582970462209/464745252108894211"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, TheMysticalBard"></a> |
-| <code>materials/<wbr>morse.txt</code> <a href="materials/morse.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · materials/morse.txt"></a><br>Morse letters and digits<br>Made for this map |
-| <code>materials/<wbr>members/<wbr>2018-07-06_<wbr>Neuralzen_<wbr>order.txt</code> <a href="materials/members/2018-07-06_Neuralzen_order.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · materials/members/2018-07-06_Neuralzen_order.txt"></a><br>The six controller moves<br>Original · 6 July 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464713678667776000"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a> |
-| <code>materials/<wbr>members/<wbr>2018-07-06_<wbr>mechler_<wbr>colours.txt</code> <a href="materials/members/2018-07-06_mechler_colours.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · materials/members/2018-07-06_mechler_colours.txt"></a><br>The list of six codes<br>Original · 6 July 2018, mechler <a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, mechler"></a> |
-| <code>scripts/<wbr>sheets_<wbr>to_<wbr>morse.py</code> <a href="scripts/sheets_to_morse.py"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · scripts/sheets_to_morse.py"></a><br>Read the Morse signals and compare them with the list<br>Rebuilt for this map after Sean, Neuralzen, TheMysticalBard and mechler<br>6 July 2018, mechler <a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, mechler"></a> |
-| <code>result/<wbr>1_<wbr>runs.png</code> <a href="result/1_runs.png"><img src="../../.github/readme/links/link-image-en.avif" height="28" alt="Image · result/1_runs.png"></a><br>The first 15 sheets<br>Comes out of `scripts/sheets_to_morse.py` |
-| <code>result/<wbr>2_<wbr>words.png</code> <a href="result/2_words.png"><img src="../../.github/readme/links/link-image-en.avif" height="28" alt="Image · result/2_words.png"></a><br>The three words in Morse code<br>Comes out of `scripts/sheets_to_morse.py` |
-| <code>result/<wbr>3_<wbr>order.png</code> <a href="result/3_order.png"><img src="../../.github/readme/links/link-image-en.avif" height="28" alt="Image · result/3_order.png"></a><br>The moves and the printer responses<br>Comes out of `scripts/sheets_to_morse.py` |
-| <code>result/<wbr>4_<wbr>colours.png</code> <a href="result/4_colours.png"><img src="../../.github/readme/links/link-image-en.avif" height="28" alt="Image · result/4_colours.png"></a><br>The six colours and their codes<br>Comes out of `scripts/sheets_to_morse.py` |
-| <code>result/<wbr>morse.txt</code> <a href="result/morse.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · result/morse.txt"></a><br>All seven signals in Morse and text<br>Comes out of `scripts/sheets_to_morse.py` |
-
-</div>
+<table>
+<thead><tr><th>File</th><th colspan="2">What it is · Where it comes from</th></tr></thead>
+<tr><td width="132" align="center"><a href="materials/sheets.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/sheets.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464745252108894211"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, TheMysticalBard"></a></td><td width="880" colspan="2"><b><code>materials/sheets.​txt</code></b><br>
+The seven transcriptions, one line per signal<br>
+Rebuilt for this map after Pitch Bright, TheMysticalBard and mechler<br>
+<img src="../../media/faces/e3da96295c88f734.avif" width="24" align="absmiddle" alt="TheMysticalBard">&nbsp;<b>TheMysticalBard</b> &nbsp;<sub>6 July 2018</sub></td></tr>
+<tr><td align="center"><a href="materials/morse.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/morse.txt"></a></td><td colspan="2"><b><code>materials/morse.txt</code></b><br>
+Morse letters and digits<br>
+Made for this map</td></tr>
+<tr><td align="center"><a href="materials/members/2018-07-06_Neuralzen_order.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/members/2018-07-06_Neuralzen_order.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464713678667776000"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, Neuralzen"></a></td><td colspan="2"><b><code>materials/members/​2018-07-06_​Neuralzen_order.txt</code></b><br>
+The six controller moves<br>
+Original · <img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> &nbsp;<sub>6 July 2018</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2018-07-06_mechler_colours.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/members/2018-07-06_mechler_colours.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, mechler"></a></td><td colspan="2"><b><code>materials/members/​2018-07-06_​mechler_colours.txt</code></b><br>
+The list of six codes<br>
+Original · <img src="../../media/faces/3f77af80ab876a9d.avif" width="24" align="absmiddle" alt="mechler">&nbsp;<b>mechler</b> &nbsp;<sub>6 July 2018</sub></td></tr>
+<tr><td align="center"><a href="scripts/sheets_to_morse.py"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · scripts/sheets_to_morse.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, mechler"></a></td><td colspan="2"><b><code>scripts/sheets_to_​morse.py</code></b><br>
+Read the Morse signals and compare them with the list<br>
+Rebuilt for this map after Sean, Neuralzen, TheMysticalBard and mechler<br>
+<img src="../../media/faces/3f77af80ab876a9d.avif" width="24" align="absmiddle" alt="mechler">&nbsp;<b>mechler</b> &nbsp;<sub>6 July 2018</sub></td></tr>
+<tr><td align="center"><a href="result/1_runs.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/1_runs.png"></a></td><td colspan="2"><b><code>result/1_runs.png</code></b><br>
+The first 15 sheets<br>
+Comes out of <code>scripts/sheets_to_​morse.py</code></td></tr>
+<tr><td align="center"><a href="result/2_words.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/2_words.png"></a></td><td colspan="2"><b><code>result/2_words.png</code></b><br>
+The three words in Morse code<br>
+Comes out of <code>scripts/sheets_to_​morse.py</code></td></tr>
+<tr><td align="center"><a href="result/3_order.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/3_order.png"></a></td><td colspan="2"><b><code>result/3_order.png</code></b><br>
+The moves and the printer responses<br>
+Comes out of <code>scripts/sheets_to_​morse.py</code></td></tr>
+<tr><td align="center"><a href="result/4_colours.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/4_colours.png"></a></td><td colspan="2"><b><code>result/4_colours.​png</code></b><br>
+The six colours and their codes<br>
+Comes out of <code>scripts/sheets_to_​morse.py</code></td></tr>
+<tr><td align="center"><a href="result/morse.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · result/morse.txt"></a></td><td colspan="2"><b><code>result/morse.txt</code></b><br>
+All seven signals in Morse and text<br>
+Comes out of <code>scripts/sheets_to_​morse.py</code></td></tr>
+</table>
 
 <!-- /files -->
 
@@ -180,21 +314,37 @@ On 6 July 2018 <img src="../../media/faces/e3da96295c88f734.avif" width="20" hei
 
 <!-- links -->
 
-<div align="center">
-
-| Link · By · What it is |
-| :--- |
-| **A second Switch** 6 July 2018, TheMysticalBard <a href="https://youtu.be/qWvlzS_G7Wc"><img src="../../.github/readme/links/link-video-en.avif" height="28" alt="Video · YouTube, 6 July 2018, TheMysticalBard"></a><br>TheMysticalBard filmed a second test of the sequence. |
-| **R3G1B1** · Neuralzen <a href="https://drive.google.com/file/d/1NJsvw7vaXewfzMNOEtQsG1FJYMF8_UGL/view"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · R3G1B1"></a><br>Neuralzen recorded the answer for red. |
-| **Two blue controllers** · Neuralzen <a href="https://drive.google.com/file/d/1p0cB2_AWsHPyk_C0NTpPLha7mS67sA2G/view"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · Two blue controllers"></a><br>Neuralzen recorded the answer for blue. |
-| **Joy-Con Toolkit** · CTCaer <a href="https://github.com/CTCaer/jc_toolkit"><img src="../../.github/readme/links/link-github-en.avif" height="28" alt="GitHub · Joy-Con Toolkit"></a><br>LukeFZ suggested this program for changing the reported colour. The saved lines suffice here. |
-| **INSIDE - PRINTER SECRET** · AsinoEsel <a href="https://docs.google.com/document/d/1vlpah0LdCRpJe-OfhnkaiBIcmepGXust5BMbaFJGGt8/edit"><img src="../../.github/readme/links/link-web-en.avif" height="28" alt="Web page · INSIDE - PRINTER SECRET"></a><br>AsinoEsel and the group recorded the Switch sheets in section 4. |
-| **Morse Code Translator** <a href="https://morsecode.world/international/translator.html"><img src="../../.github/readme/links/link-web-en.avif" height="28" alt="Web page · Morse Code Translator"></a><br>thingy shared the translator. The local table covers all the letters and digits here. |
-| **The line of 107 sheets** <a href="https://pastebin.com/Tgk2stMZ"><img src="../../.github/readme/links/link-web-en.avif" height="28" alt="Web page · The line of 107 sheets"></a><br>The saved copy matches the first line. The author is not listed. |
-| **Another transcription of six lines** <a href="https://pastebin.com/Q8cCS6d8"><img src="../../.github/readme/links/link-web-en.avif" height="28" alt="Web page · Another transcription of six lines"></a><br>The saved red line lacks blank sheet 57. The author is not listed. |
-| **Game Detectives** · Crash, Sean, Layk and Thingy <a href="https://wiki.gamedetectives.net/index.php?title=Inside_ARG"><img src="../../.github/readme/links/link-web-en.avif" height="28" alt="Web page · Game Detectives"></a><br>The group summarised the printer puzzles. Not tested here (HTTP 403). |
-
-</div>
+<table>
+<thead><tr><th>Link</th><th colspan="2">By · What it is</th></tr></thead>
+<tr><td width="132" align="center"><a href="https://youtu.be/qWvlzS_G7Wc"><img src="../../.github/readme/links/link-inline-video-en.avif" height="28" alt="Video · YouTube, 6 July 2018, TheMysticalBard"></a></td><td width="880" colspan="2"><b>A second Switch</b> <img src="../../media/faces/e3da96295c88f734.avif" width="24" align="absmiddle" alt="TheMysticalBard">&nbsp;<b>TheMysticalBard</b> &nbsp;<sub>6 July 2018</sub><br>
+TheMysticalBard filmed a second test of the sequence.</td></tr>
+<tr><td align="center"><a href="https://drive.google.com/file/d/1NJsvw7vaXewfzMNOEtQsG1FJYMF8_UGL/view"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · R3G1B1"></a></td><td colspan="2"><b>R3G1B1</b><br>
+<img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b><br>
+Neuralzen recorded the answer for red.</td></tr>
+<tr><td align="center"><a href="https://drive.google.com/file/d/1p0cB2_AWsHPyk_C0NTpPLha7mS67sA2G/view"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · Two blue controllers"></a></td><td colspan="2"><b>Two blue controllers</b><br>
+<img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b><br>
+Neuralzen recorded the answer for blue.</td></tr>
+<tr><td align="center"><a href="https://github.com/CTCaer/jc_toolkit"><img src="../../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Joy-Con Toolkit"></a></td><td colspan="2"><b>Joy-Con Toolkit</b><br>
+<img src="../../.github/readme/initials/43.svg" width="24" align="absmiddle" alt="CTCaer">&nbsp;<b>CTCaer</b><br>
+LukeFZ suggested this program for changing the reported colour.<br>
+The saved lines suffice here.</td></tr>
+<tr><td align="center"><a href="https://docs.google.com/document/d/1vlpah0LdCRpJe-OfhnkaiBIcmepGXust5BMbaFJGGt8/edit"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · INSIDE - PRINTER SECRET"></a></td><td colspan="2"><b>INSIDE - PRINTER SECRET</b><br>
+<img src="../../.github/readme/people-steam-asinoesel.avif" width="24" align="absmiddle" alt="AsinoEsel">&nbsp;<b>AsinoEsel</b><br>
+AsinoEsel and the group recorded the Switch sheets in section 4.</td></tr>
+<tr><td align="center"><a href="https://morsecode.world/international/translator.html"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · Morse Code Translator"></a></td><td colspan="2"><b>Morse Code Translator</b><br>
+thingy shared the translator.<br>
+The local table covers all the letters and digits here.</td></tr>
+<tr><td align="center"><a href="https://pastebin.com/Tgk2stMZ"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · The line of 107 sheets"></a></td><td colspan="2"><b>The line of 107 sheets</b><br>
+The saved copy matches the first line.<br>
+The author is not listed.</td></tr>
+<tr><td align="center"><a href="https://pastebin.com/Q8cCS6d8"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · Another transcription of six lines"></a></td><td colspan="2"><b>Another transcription of six lines</b><br>
+The saved red line lacks blank sheet 57.<br>
+The author is not listed.</td></tr>
+<tr><td align="center"><a href="https://wiki.gamedetectives.net/index.php?title=Inside_ARG"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · Game Detectives"></a></td><td colspan="2"><b>Game Detectives</b><br>
+<img src="../../.github/readme/initials/43.svg" width="24" align="absmiddle" alt="Crash">&nbsp;<b>Crash</b>, <img src="../../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b>, <img src="../../.github/readme/people-discord-layk.avif" width="24" align="absmiddle" alt="Layk">&nbsp;<b>Layk</b> and <img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="Thingy">&nbsp;<b>Thingy</b><br>
+The group summarised the printer puzzles.<br>
+Not tested here (HTTP 403).</td></tr>
+</table>
 
 <!-- /links -->
 

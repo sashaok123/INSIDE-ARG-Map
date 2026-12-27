@@ -8,9 +8,14 @@
 
 </div>
 
-Seks koder fra Switch giver seks farver i støjen fra gate/98. Hver farve viser dele af bogstaver. Efter at have læst teksten fandt spillerne endnu et billede i prikkerne.
+<p align="center"><b>Seks koder fra Switch giver seks farver i støjen fra gate/98.</b></p>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=six-hidden-colour-layers"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/key.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Hver farve viser dele af bogstaver.</b><br>
+Efter at have læst teksten fandt spillerne endnu et billede i prikkerne.</td></tr>
+</table>
+
+<p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=six-hidden-colour-layers"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
 
@@ -20,14 +25,30 @@ Seks koder fra Switch giver seks farver i støjen fra gate/98. Hver farve viser 
 
 </div>
 
-**I hånden.** Brug Photoshop, eller åbn de gemte lag i GIMP. Tæl fra nul i øverste venstre hjørne. Brug en kopi.
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></td><td width="940" colspan="2"><b>I hånden.</b><br>
+Brug Photoshop, eller åbn de gemte lag i GIMP.<br>
+Tæl fra nul i øverste venstre hjørne.<br>
+Brug en kopi.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>Med Python 3.</b><br>
+Åbn PowerShell i <code>12-gate98-six-​layers</code>, og kør disse kommandoer.</td></tr>
+</table>
 
-**Med Python 3.**<br><a href="../README.da.md#one-folder"><img src="../../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a><br>Åbn PowerShell i `12-gate98-six-layers`, og kør disse kommandoer.
+<p align="center"><a href="../README.da.md#one-folder"><img src="../../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a></p>
 
-    python -m pip install "Pillow>=10.1.0" numpy
-    python scripts/six_layers.py
+```powershell
+python -m pip install "Pillow>=10.1.0" numpy
+python scripts/six_layers.py
+```
 
-Sammenlign `out` med facit. Læs selv `2_address.png`. Programmet tjekker syv gitre og alle 2.304 felter i det lille billede.<br><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Godt råd</b><br>
+Sammenlign <code>out</code> med facit.<br>
+Læs selv <code>2_address.png</code>.<br>
+Programmet tjekker syv gitre og alle 2.304 felter i det lille billede.</td></tr>
+</table>
+
+<p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
 
@@ -37,7 +58,18 @@ Sammenlign `out` med facit. Læs selv `2_address.png`. Programmet tjekker syv gi
 
 </div>
 
-Den 13. april 2019 delte <img src="../../media/faces/827003be76db8e46.avif" width="20" height="20" align="absmiddle" alt="Avatar for SSSZmeY">&nbsp;**SSSZmeY** stien til billedet. <img src="../../media/faces/167f8301db70f2b0.avif" width="20" height="20" align="absmiddle" alt="Avatar for TranceFormation">&nbsp;**TranceFormation** så forskellige mørke nuancer. <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Avatar for Rozza">&nbsp;**Rozza** viste de helt sorte punkter med hvidt. Åbn `materials/gate98.png` på 2048 × 4096 punkter. De seks linjer i `colours.txt` kommer fra Switch i mappe 07.<br>13. april 2019, SSSZmeY <a href="https://discord.com/channels/460626942190813184/461275582970462209/566713360221995030"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, SSSZmeY"></a><br>13. april 2019, TranceFormation <a href="https://discord.com/channels/460626942190813184/461275582970462209/566769525563850813"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, TranceFormation"></a><br>13. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566774079198330881"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, Rozza"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566713360221995030"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, SSSZmeY"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566769525563850813"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, TranceFormation"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566774079198330881"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, Rozza"></a></td><td width="880" colspan="2"><img src="../../media/faces/827003be76db8e46.avif" width="24" align="absmiddle" alt="SSSZmeY">&nbsp;<b>SSSZmeY</b> &nbsp;<sub>13. april 2019</sub><br>
+<img src="../../media/faces/167f8301db70f2b0.avif" width="24" align="absmiddle" alt="TranceFormation">&nbsp;<b>TranceFormation</b> &nbsp;<sub>13. april 2019</sub><br>
+<img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13. april 2019</sub><br>
+Den 13. april 2019 delte SSSZmeY stien til billedet.<br>
+TranceFormation så forskellige mørke nuancer.<br>
+Rozza viste de helt sorte punkter med hvidt.<br>
+Åbn <code>materials/gate98.​png</code> på 2048 × 4096 punkter.<br>
+De seks linjer i <code>colours.txt</code> kommer fra Switch i mappe 07.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
 
@@ -47,33 +79,65 @@ Den 13. april 2019 delte <img src="../../media/faces/827003be76db8e46.avif" widt
 
 </div>
 
-### 1. Skil farverne ad
-
-Den 14. april 2019 brugte <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Avatar for Rozza">&nbsp;**Rozza** Select → Color Range. <img src="../../media/faces/a8c77a3127784000.avif" width="20" height="20" align="absmiddle" alt="Avatar for gsBASE">&nbsp;**gsBASE** foreslog farverne fra Switch. Rozza skrev de seks koder. Sæt forgrundsfarven til `#020206` i Photoshop. Vælg Color Range, Sampled Colors og Fuzziness 0. Kopiér markeringen til et nyt lag. Gentag fra originalen for hver kode. Programmet vælger præcise RGB-værdier. Figuren viser kun udsnittene med bogstaver.<br>14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566780848020389888"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a><br>14. april 2019, gsBASE <a href="https://discord.com/channels/460626942190813184/461275582970462209/566787714188312587"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, gsBASE"></a><br>14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Skil farverne ad</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566780848020389888"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566787714188312587"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, gsBASE"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a></td><td colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../media/faces/a8c77a3127784000.avif" width="24" align="absmiddle" alt="gsBASE">&nbsp;<b>gsBASE</b> &nbsp;<sub>14. april 2019</sub><br>
+Den 14. april 2019 brugte Rozza Select → Color Range. gsBASE foreslog farverne fra Switch.<br>
+Rozza skrev de seks koder.<br>
+Sæt forgrundsfarven til <code>#020206</code> i Photoshop.<br>
+Vælg Color Range, Sampled Colors og Fuzziness 0.<br>
+Kopiér markeringen til et nyt lag.<br>
+Gentag fra originalen for hver kode.<br>
+Programmet vælger præcise RGB-værdier.<br>
+Figuren viser kun udsnittene med bogstaver.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/1_colours.png" width="760" alt="Dele af bogstaver">
 </p>
 
-Åbn de otte PNG-filer fra Pitch Brights Codes.psd fra 14. april 2019. Fillisten viser det øverste venstre hjørne af hvert lag på et lærred på 4096 × 8192. De tre talpar i navnene angiver blå, grøn og rød i den rækkefølge.<br><code>layers</code> <a href="result/layers"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · de otte PNG-filer · result/layers"></a><br>14. april 2019, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a>
-
-De seks nummererede lag svarer til PNG-filerne i et Discord-indlæg uden navn fra 14. april 2019.<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/461275582970462209/566911700553564161"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a>
-
-### 2. Læg cirklerne over hinanden
-
-Den 14. april 2019 lagde <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Avatar for Rozza">&nbsp;**Rozza** cirklerne oven i hinanden og viste resultatet. Vi målte disse punkter til kortet. Hvert par angiver kolonne og række i originalen. Flyt de seks punkter til samme sted.<br>14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566797180032122883"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a><br>14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566796503092559875"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a>
-
-`020206 (1204,1777)`, `030101 (68,60)`, `030303 (66,875)`, `050105 (51,1660)`, `010401 (1081,81)`, `030300 (1157,811)`.
-
-Begynd 45 punkter til venstre og 757 ned fra dette punkt. Markér 887 × 114 punkter. Programmet viser hvert punkt som 3 × 3 på figuren.
+<table>
+<tr><td width="132" align="center"><a href="result/layers"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · de otte PNG-filer · result/layers"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a></td><td width="880" colspan="2"><img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>14. april 2019</sub><br>
+Åbn de otte PNG-filer fra Pitch Brights Codes.psd fra 14. april 2019.<br>
+Fillisten viser det øverste venstre hjørne af hvert lag på et lærred på 4096 × 8192.<br>
+De tre talpar i navnene angiver blå, grøn og rød i den rækkefølge.<br>
+<code>layers</code></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566911700553564161"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub><br>
+De seks nummererede lag svarer til PNG-filerne i et Discord-indlæg uden navn fra 14. april 2019.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Læg cirklerne over hinanden</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566797180032122883"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566796503092559875"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a></td><td colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub><br>
+Den 14. april 2019 lagde Rozza cirklerne oven i hinanden og viste resultatet.<br>
+Vi målte disse punkter til kortet.<br>
+Hvert par angiver kolonne og række i originalen.<br>
+Flyt de seks punkter til samme sted.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/location.svg" width="44" alt=""></td><td colspan="2"><b><code>020206 (1204,1777)</code>, <code>030101 (68,60)</code>, <code>030303 (66,875)</code>, <code>050105 (51,1660)</code>, <code>010401 (1081,81)</code>, <code>030300 (1157,811)</code>.</b></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/photo.svg" width="44" alt=""></td><td colspan="2"><b>Begynd 45 punkter til venstre og 757 ned fra dette punkt.</b><br>
+Markér 887 × 114 punkter.<br>
+Programmet viser hvert punkt som 3 × 3 på figuren.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/2_address.png" width="760" alt="To linjer i seks farver">
 </p>
 
-### 3. Læs videre på næste linje
-
-Den 14. april 2019 læste <img src="../../media/faces/e7d9d524bf7ba965.avif" width="20" height="20" align="absmiddle" alt="Avatar for Algorythm">&nbsp;**Algorythm** teksten og foreslog `sys` med små bogstaver. Læs `REPO/SYS/ACTIVATE_SHUTDOWN_PROT` og derefter `OCOL/PROT6y723g90ty9r80234`. Sæt `PROT` og `OCOL` sammen. <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Avatar for Rozza">&nbsp;**Rozza** bekræftede stien samme dag. Bevar store og små bogstaver i sidste del. Programmet gengiver denne læsning i `alignment.txt`.<br>14. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/566796690384748554"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>14. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/566801621208530944"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566801809272995844"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Læs videre på næste linje</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566796690384748554"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566801621208530944"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566801809272995844"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a></td><td colspan="2"><img src="../../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub><br>
+Den 14. april 2019 læste Algorythm teksten og foreslog <code>sys</code> med små bogstaver.<br>
+Læs <code>REPO/SYS/ACTIVATE_​SHUTDOWN_PROT</code> og derefter <code>OCOL/PROT6y723g90​ty9r80234</code>.<br>
+Sæt <code>PROT</code> og <code>OCOL</code> sammen.<br>
+Rozza bekræftede stien samme dag.<br>
+Bevar store og små bogstaver i sidste del.<br>
+Programmet gengiver denne læsning i <code>alignment.txt</code>.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
 
@@ -83,7 +147,24 @@ Den 14. april 2019 læste <img src="../../media/faces/e7d9d524bf7ba965.avif" wid
 
 </div>
 
-Den 14. april 2019 så <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Avatar for Rozza">&nbsp;**Rozza** en afstand på 16 punkter. <img src="../../media/faces/e7d9d524bf7ba965.avif" width="20" height="20" align="absmiddle" alt="Avatar for Algorythm">&nbsp;**Algorythm** tog hvert 16. punkt. Begynd ved hvert talpar herunder. Tæl 16 punkter mod højre og ned mellem prøverne. Programmet vælger det gitter, der har flest punkter i hver farve. Åbn gitrene på 128 × 256 i `result/members`. Filnavnene angiver blå, grøn og rød i den rækkefølge. Så `060202` er RGB `020206`. I indlægget er hver værdi ganget med 30. Sort vises med hvidt.<br>14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566859289361252375"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a><br>14. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/566878534539280404"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/461275582970462209/566906662234095618"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a><br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567095069728047105"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566859289361252375"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566878534539280404"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566906662234095618"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567095069728047105"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td width="880" colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub><br>
+Den 14. april 2019 så Rozza en afstand på 16 punkter.<br>
+Algorythm tog hvert 16. punkt.<br>
+Begynd ved hvert talpar herunder.<br>
+Tæl 16 punkter mod højre og ned mellem prøverne.<br>
+Programmet vælger det gitter, der har flest punkter i hver farve.<br>
+Åbn gitrene på 128 × 256 i <code>result/members</code>.<br>
+Filnavnene angiver blå, grøn og rød i den rækkefølge.<br>
+Så <code>060202</code> er RGB <code>020206</code>.<br>
+I indlægget er hver værdi ganget med 30.<br>
+Sort vises med hvidt.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/3_grids.png" width="760" alt="Syv startpunkter">
@@ -97,7 +178,19 @@ Den 14. april 2019 så <img src="../../media/faces/a564a9019b71ee1b.avif" width=
 
 </div>
 
-Et indlæg fra den 14. april 2019 viser de seks lag samlet. Formen mindede skribenten om en planet. Et indlæg fra den 15. april nævner GraphicsGale. Markér 48 × 48 punkter ved `left, top` i `alignment.txt` i GIMP for hvert gitter undtagen sort. Indsæt dem som lag i et billede på 48 × 48. Vælg Lighten only. Vi målte hjørnerne på det færdige billede. Programmet tjekker, at alle 1.660 farvede prikker har hvert sit felt.<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567095660801818634"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a><br>15. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/461275582970462209/567488016244015120"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/462637922944811028/567095660801818634"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567488016244015120"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>15. april 2019</sub><br>
+Et indlæg fra den 14. april 2019 viser de seks lag samlet.<br>
+Formen mindede skribenten om en planet.<br>
+Et indlæg fra den 15. april nævner GraphicsGale.<br>
+Markér 48 × 48 punkter ved <code>left, top</code> i <code>alignment.txt</code> i GIMP for hvert gitter undtagen sort.<br>
+Indsæt dem som lag i et billede på 48 × 48.<br>
+Vælg Lighten only.<br>
+Vi målte hjørnerne på det færdige billede.<br>
+Programmet tjekker, at alle 1.660 farvede prikker har hvert sit felt.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/4_planet.png" width="760" alt="Seks kvadrater samlet">
@@ -111,7 +204,15 @@ Et indlæg fra den 14. april 2019 viser de seks lag samlet. Formen mindede skrib
 
 </div>
 
-Det sorte gitter kom den 14. april 2019. Tag et kvadrat fra kolonne 4, række 3. Vores kontrol viser 1.540 fælles felter med fem farver. De to ekstra felter ligger ved `(3,0)` og `(14,0)`. De 120 røde prikker mangler. Sammenlign felterne herunder.<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567094079784222774"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/462637922944811028/567094079784222774"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub><br>
+Det sorte gitter kom den 14. april 2019.<br>
+Tag et kvadrat fra kolonne 4, række 3.<br>
+Vores kontrol viser 1.540 fælles felter med fem farver.<br>
+De to ekstra felter ligger ved <code>(3,0)</code> og <code>(14,0)</code>.<br>
+De 120 røde prikker mangler.<br>
+Sammenlign felterne herunder.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/5_black.png" width="760" alt="Sort, rød og alle seks farver">
@@ -125,7 +226,11 @@ Det sorte gitter kom den 14. april 2019. Tag et kvadrat fra kolonne 4, række 3.
 
 </div>
 
-Den 14. april 2019 prøvede benrt at lytte til filen i Audacity. Det gav ingen bogstaver.<br>14. april 2019, benrt <a href="https://discord.com/channels/460626942190813184/461275582970462209/566791273781002240"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, benrt"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566791273781002240"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, benrt"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/42.svg" width="24" align="absmiddle" alt="benrt">&nbsp;<b>benrt</b> &nbsp;<sub>14. april 2019</sub><br>
+Den 14. april 2019 prøvede benrt at lytte til filen i Audacity.<br>
+Det gav ingen bogstaver.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
 
@@ -135,7 +240,20 @@ Den 14. april 2019 prøvede benrt at lytte til filen i Audacity. Det gav ingen b
 
 </div>
 
-Hvor begynder hvert gitter? <img src="../../media/faces/e7d9d524bf7ba965.avif" width="20" height="20" align="absmiddle" alt="Avatar for Algorythm">&nbsp;**Algorythm** spurgte den 14. april 2019 og delte de seks par samme dag. Et andet indlæg knyttede hvert par til en farve. Den 15. april spurgte <img src="../../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="Avatar for Pitch Bright">&nbsp;**Pitch Bright**, hvilket billede på 48 × 48 gruppen mente. Det står i indlægget fra den 14. april.<br>14. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/566878628898537490"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>14. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/566883716723638303"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/461275582970462209/566933400100012032"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a><br>15. april 2019, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/567244578751774733"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Pitch Bright"></a><br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567095660801818634"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566878628898537490"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566883716723638303"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566933400100012032"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567244578751774733"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Pitch Bright"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567095660801818634"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td width="880" colspan="2"><img src="../../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>15. april 2019</sub><br>
+Hvor begynder hvert gitter?<br>
+Algorythm spurgte den 14. april 2019 og delte de seks par samme dag.<br>
+Et andet indlæg knyttede hvert par til en farve.<br>
+Den 15. april spurgte Pitch Bright, hvilket billede på 48 × 48 gruppen mente.<br>
+Det står i indlægget fra den 14. april.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
 
@@ -150,56 +268,184 @@ Hvor begynder hvert gitter? <img src="../../media/faces/e7d9d524bf7ba965.avif" w
 <details>
 <summary><b>Vis alle 44 filer</b></summary>
 
-<div align="center">
-
-| Fil · Hvad det er · Hvor den kommer fra |
-| :--- |
-| <code>materials/<wbr>gate98.png</code> <a href="materials/gate98.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · materials/gate98.png"></a><br>Støj fra gate/98<br>Original · 13. april 2019, SSSZmeY <a href="https://discord.com/channels/460626942190813184/461275582970462209/566713360221995030"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, SSSZmeY"></a> |
-| <code>materials/<wbr>colours.txt</code> <a href="materials/colours.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/colours.txt"></a><br>Koder fra Switch<br>Genskabt til kortet efter Rozza<br>14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a> |
-| <code>scripts/<wbr>six_<wbr>layers.py</code> <a href="scripts/six_layers.py"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · scripts/six_layers.py"></a><br>Skil lagene ad, og læg dem sammen<br>Genskabt til kortet efter Rozza, gsBASE, Algorythm og en deltager uden navn<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567094079784222774"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a> |
-| <code>result/<wbr>1_<wbr>colours.png</code> <a href="result/1_colours.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/1_colours.png"></a><br>Dele af bogstaver<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>2_<wbr>address.png</code> <a href="result/2_address.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/2_address.png"></a><br>To linjer i seks farver<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>3_<wbr>grids.png</code> <a href="result/3_grids.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/3_grids.png"></a><br>Syv startpunkter<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>4_<wbr>planet.png</code> <a href="result/4_planet.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/4_planet.png"></a><br>Seks kvadrater samlet<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>5_<wbr>black.png</code> <a href="result/5_black.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/5_black.png"></a><br>Sort, rød og alle seks farver<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>alignment.txt</code> <a href="result/alignment.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · result/alignment.txt"></a><br>Afstande og antal<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>planet.png</code> <a href="result/planet.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/planet.png"></a><br>48 × 48<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>grid_<wbr>020206.png</code> <a href="result/grid_020206.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/grid_020206.png"></a><br>RGB 020206 · 128 × 256<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>grid_<wbr>030101.png</code> <a href="result/grid_030101.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/grid_030101.png"></a><br>RGB 030101 · 128 × 256<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>grid_<wbr>030303.png</code> <a href="result/grid_030303.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/grid_030303.png"></a><br>RGB 030303 · 128 × 256<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>grid_<wbr>050105.png</code> <a href="result/grid_050105.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/grid_050105.png"></a><br>RGB 050105 · 128 × 256<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>grid_<wbr>010401.png</code> <a href="result/grid_010401.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/grid_010401.png"></a><br>RGB 010401 · 128 × 256<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>grid_<wbr>030300.png</code> <a href="result/grid_030300.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/grid_030300.png"></a><br>RGB 030300 · 128 × 256<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>grid_<wbr>000000.png</code> <a href="result/grid_000000.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/grid_000000.png"></a><br>RGB 000000 · 128 × 256<br>Resultat af `scripts/six_layers.py` |
-| <code>result/<wbr>layers/<wbr>merged-inverted.png</code> <a href="result/layers/merged-inverted.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/layers/merged-inverted.png"></a><br>Codes Group Merged and Inverted · (0, 0)<br>Original · 14. april 2019, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a> |
-| <code>result/<wbr>layers/<wbr>white.png</code> <a href="result/layers/white.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/layers/white.png"></a><br>Hvid bund · (0, 0)<br>Original · 14. april 2019, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a> |
-| <code>result/<wbr>layers/<wbr>010401.png</code> <a href="result/layers/010401.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/layers/010401.png"></a><br>Lag 010401 · (678, 2194)<br>Original · 14. april 2019, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a> |
-| <code>result/<wbr>layers/<wbr>050105.png</code> <a href="result/layers/050105.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/layers/050105.png"></a><br>Lag 050105 · (1705, 613)<br>Original · 14. april 2019, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a> |
-| <code>result/<wbr>layers/<wbr>000303.png</code> <a href="result/layers/000303.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/layers/000303.png"></a><br>Lag 000303 · (602, 1464)<br>Original · 14. april 2019, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a> |
-| <code>result/<wbr>layers/<wbr>060202.png</code> <a href="result/layers/060202.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/layers/060202.png"></a><br>Lag 060202 · (568, 496)<br>Original · 14. april 2019, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a> |
-| <code>result/<wbr>layers/<wbr>030303.png</code> <a href="result/layers/030303.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/layers/030303.png"></a><br>Lag 030303 · (1709, 1400)<br>Original · 14. april 2019, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a> |
-| <code>result/<wbr>layers/<wbr>010103.png</code> <a href="result/layers/010103.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/layers/010103.png"></a><br>Lag 010103 · (1707, 2215)<br>Original · 14. april 2019, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>Rozza_<wbr>1.png</code> <a href="result/members/2019-04-14_Rozza_1.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Rozza_1.png"></a><br>Lag 1<br>Original · 14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>Rozza_<wbr>2.png</code> <a href="result/members/2019-04-14_Rozza_2.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Rozza_2.png"></a><br>Lag 2<br>Original · 14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>Rozza_<wbr>3.png</code> <a href="result/members/2019-04-14_Rozza_3.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Rozza_3.png"></a><br>Lag 3<br>Original · 14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>Rozza_<wbr>4.png</code> <a href="result/members/2019-04-14_Rozza_4.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Rozza_4.png"></a><br>Lag 4<br>Original · 14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>Rozza_<wbr>5.png</code> <a href="result/members/2019-04-14_Rozza_5.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Rozza_5.png"></a><br>Lag 5<br>Original · 14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>Rozza_<wbr>6.png</code> <a href="result/members/2019-04-14_Rozza_6.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Rozza_6.png"></a><br>Lag 6<br>Original · 14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>deleted-account_<wbr>out2_<wbr>000000.png</code> <a href="result/members/2019-04-14_deleted-account_out2_000000.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_out2_000000.png"></a><br>BGR 000000 · 2048 × 4096<br>Original af en deltager uden navn<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/461275582970462209/566911700553564161"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>deleted-account_<wbr>000000.png</code> <a href="result/members/2019-04-14_deleted-account_000000.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_000000.png"></a><br>BGR 000000 · 128 × 256<br>Original af en deltager uden navn<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567094079784222774"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>deleted-account_<wbr>000303.png</code> <a href="result/members/2019-04-14_deleted-account_000303.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_000303.png"></a><br>BGR 000303 · 128 × 256<br>Original af en deltager uden navn<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567094768832741377"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>deleted-account_<wbr>010103.png</code> <a href="result/members/2019-04-14_deleted-account_010103.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_010103.png"></a><br>BGR 010103 · 128 × 256<br>Original af en deltager uden navn<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567094781310664742"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>deleted-account_<wbr>010401.png</code> <a href="result/members/2019-04-14_deleted-account_010401.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_010401.png"></a><br>BGR 010401 · 128 × 256<br>Original af en deltager uden navn<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567094788810342402"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>deleted-account_<wbr>030303.png</code> <a href="result/members/2019-04-14_deleted-account_030303.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_030303.png"></a><br>BGR 030303 · 128 × 256<br>Original af en deltager uden navn<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567094792836612158"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>deleted-account_<wbr>050105.png</code> <a href="result/members/2019-04-14_deleted-account_050105.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_050105.png"></a><br>BGR 050105 · 128 × 256<br>Original af en deltager uden navn<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567094796179472395"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>deleted-account_<wbr>060202.png</code> <a href="result/members/2019-04-14_deleted-account_060202.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_060202.png"></a><br>BGR 060202 · 128 × 256<br>Original af en deltager uden navn<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567094799065153579"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a> |
-| <code>result/<wbr>members/<wbr>2019-04-14_<wbr>deleted-account_<wbr>planet.png</code> <a href="result/members/2019-04-14_deleted-account_planet.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_planet.png"></a><br>Det samlede billede fra indlægget<br>Original af en deltager uden navn<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/462637922944811028/567095660801818634"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a> |
-| <code>tools/<wbr>members/<wbr>2019-04-13_<wbr>thingy_<wbr>bytes.py.txt</code> <a href="tools/members/2019-04-13_thingy_bytes.py.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · tools/members/2019-04-13_thingy_bytes.py.txt"></a><br>Byteværdier<br>Original · 13. april 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566741984186990603"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, thingy"></a> |
-| <code>tools/<wbr>members/<wbr>2019-04-14_<wbr>thingy_<wbr>rgb.py.txt</code> <a href="tools/members/2019-04-14_thingy_rgb.py.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · tools/members/2019-04-14_thingy_rgb.py.txt"></a><br>RGB<br>Original · 14. april 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566877919629017135"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, thingy"></a> |
-| <code>tools/<wbr>members/<wbr>2019-04-14_<wbr>deleted-account_<wbr>bgr.py.txt</code> <a href="tools/members/2019-04-14_deleted-account_bgr.py.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · tools/members/2019-04-14_deleted-account_bgr.py.txt"></a><br>BGR<br>Original af en deltager uden navn<br>14. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/461275582970462209/566911720275312641"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a> |
-| <code>tools/<wbr>members/<wbr>2019-04-15_<wbr>deleted-account_<wbr>contrast.py.txt</code> <a href="tools/members/2019-04-15_deleted-account_contrast.py.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · tools/members/2019-04-15_deleted-account_contrast.py.txt"></a><br>Kontrast<br>Original af en deltager uden navn<br>15. april 2019, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/461275582970462209/567490943574474764"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a> |
-
-</div>
+<table>
+<thead><tr><th>Fil</th><th colspan="2">Hvad det er · Hvor den kommer fra</th></tr></thead>
+<tr><td width="132" align="center"><a href="materials/gate98.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · materials/gate98.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566713360221995030"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, SSSZmeY"></a></td><td width="880" colspan="2"><b><code>materials/gate98.​png</code></b><br>
+Støj fra gate/98<br>
+Original · <img src="../../media/faces/827003be76db8e46.avif" width="24" align="absmiddle" alt="SSSZmeY">&nbsp;<b>SSSZmeY</b> &nbsp;<sub>13. april 2019</sub></td></tr>
+<tr><td align="center"><a href="materials/colours.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/colours.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a></td><td colspan="2"><b><code>materials/colours.​txt</code></b><br>
+Koder fra Switch<br>
+Genskabt til kortet efter Rozza<br>
+<img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="scripts/six_layers.py"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · scripts/six_layers.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567094079784222774"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>scripts/six_​layers.py</code></b><br>
+Skil lagene ad, og læg dem sammen<br>
+Genskabt til kortet efter Rozza, gsBASE, Algorythm og en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/1_colours.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/1_colours.png"></a></td><td colspan="2"><b><code>result/1_colours.​png</code></b><br>
+Dele af bogstaver<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/2_address.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/2_address.png"></a></td><td colspan="2"><b><code>result/2_address.​png</code></b><br>
+To linjer i seks farver<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/3_grids.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/3_grids.png"></a></td><td colspan="2"><b><code>result/3_grids.png</code></b><br>
+Syv startpunkter<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/4_planet.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/4_planet.png"></a></td><td colspan="2"><b><code>result/4_planet.png</code></b><br>
+Seks kvadrater samlet<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/5_black.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/5_black.png"></a></td><td colspan="2"><b><code>result/5_black.png</code></b><br>
+Sort, rød og alle seks farver<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/alignment.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · result/alignment.txt"></a></td><td colspan="2"><b><code>result/alignment.​txt</code></b><br>
+Afstande og antal<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/planet.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/planet.png"></a></td><td colspan="2"><b><code>result/planet.png</code></b><br>
+48 × 48<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/grid_020206.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/grid_020206.png"></a></td><td colspan="2"><b><code>result/grid_​020206.png</code></b><br>
+RGB 020206 · 128 × 256<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/grid_030101.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/grid_030101.png"></a></td><td colspan="2"><b><code>result/grid_​030101.png</code></b><br>
+RGB 030101 · 128 × 256<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/grid_030303.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/grid_030303.png"></a></td><td colspan="2"><b><code>result/grid_​030303.png</code></b><br>
+RGB 030303 · 128 × 256<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/grid_050105.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/grid_050105.png"></a></td><td colspan="2"><b><code>result/grid_​050105.png</code></b><br>
+RGB 050105 · 128 × 256<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/grid_010401.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/grid_010401.png"></a></td><td colspan="2"><b><code>result/grid_​010401.png</code></b><br>
+RGB 010401 · 128 × 256<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/grid_030300.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/grid_030300.png"></a></td><td colspan="2"><b><code>result/grid_​030300.png</code></b><br>
+RGB 030300 · 128 × 256<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/grid_000000.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/grid_000000.png"></a></td><td colspan="2"><b><code>result/grid_​000000.png</code></b><br>
+RGB 000000 · 128 × 256<br>
+Resultat af <code>scripts/six_​layers.py</code></td></tr>
+<tr><td align="center"><a href="result/layers/merged-inverted.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/layers/merged-inverted.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a></td><td colspan="2"><b><code>result/layers/​merged-inverted.png</code></b><br>
+Codes Group Merged and Inverted · (0, 0)<br>
+Original · <img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/layers/white.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/layers/white.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a></td><td colspan="2"><b><code>result/layers/​white.png</code></b><br>
+Hvid bund · (0, 0)<br>
+Original · <img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/layers/010401.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/layers/010401.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a></td><td colspan="2"><b><code>result/layers/​010401.png</code></b><br>
+Lag 010401 · (678, 2194)<br>
+Original · <img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/layers/050105.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/layers/050105.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a></td><td colspan="2"><b><code>result/layers/​050105.png</code></b><br>
+Lag 050105 · (1705, 613)<br>
+Original · <img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/layers/000303.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/layers/000303.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a></td><td colspan="2"><b><code>result/layers/​000303.png</code></b><br>
+Lag 000303 · (602, 1464)<br>
+Original · <img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/layers/060202.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/layers/060202.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a></td><td colspan="2"><b><code>result/layers/​060202.png</code></b><br>
+Lag 060202 · (568, 496)<br>
+Original · <img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/layers/030303.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/layers/030303.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a></td><td colspan="2"><b><code>result/layers/​030303.png</code></b><br>
+Lag 030303 · (1709, 1400)<br>
+Original · <img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/layers/010103.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/layers/010103.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566931859788005376"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Pitch Bright"></a></td><td colspan="2"><b><code>result/layers/​010103.png</code></b><br>
+Lag 010103 · (1707, 2215)<br>
+Original · <img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_Rozza_1.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Rozza_1.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_Rozza_​1.png</code></b><br>
+Lag 1<br>
+Original · <img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_Rozza_2.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Rozza_2.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_Rozza_​2.png</code></b><br>
+Lag 2<br>
+Original · <img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_Rozza_3.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Rozza_3.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_Rozza_​3.png</code></b><br>
+Lag 3<br>
+Original · <img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_Rozza_4.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Rozza_4.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_Rozza_​4.png</code></b><br>
+Lag 4<br>
+Original · <img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_Rozza_5.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Rozza_5.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_Rozza_​5.png</code></b><br>
+Lag 5<br>
+Original · <img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_Rozza_6.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_Rozza_6.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566855990734094337"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_Rozza_​6.png</code></b><br>
+Lag 6<br>
+Original · <img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_deleted-account_out2_000000.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_out2_000000.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566911700553564161"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_​deleted-account_​out2_000000.png</code></b><br>
+BGR 000000 · 2048 × 4096<br>
+Original af en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_deleted-account_000000.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_000000.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567094079784222774"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_​deleted-account_​000000.png</code></b><br>
+BGR 000000 · 128 × 256<br>
+Original af en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_deleted-account_000303.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_000303.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567094768832741377"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_​deleted-account_​000303.png</code></b><br>
+BGR 000303 · 128 × 256<br>
+Original af en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_deleted-account_010103.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_010103.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567094781310664742"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_​deleted-account_​010103.png</code></b><br>
+BGR 010103 · 128 × 256<br>
+Original af en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_deleted-account_010401.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_010401.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567094788810342402"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_​deleted-account_​010401.png</code></b><br>
+BGR 010401 · 128 × 256<br>
+Original af en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_deleted-account_030303.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_030303.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567094792836612158"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_​deleted-account_​030303.png</code></b><br>
+BGR 030303 · 128 × 256<br>
+Original af en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_deleted-account_050105.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_050105.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567094796179472395"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_​deleted-account_​050105.png</code></b><br>
+BGR 050105 · 128 × 256<br>
+Original af en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_deleted-account_060202.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_060202.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567094799065153579"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_​deleted-account_​060202.png</code></b><br>
+BGR 060202 · 128 × 256<br>
+Original af en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="result/members/2019-04-14_deleted-account_planet.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2019-04-14_deleted-account_planet.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/567095660801818634"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>result/members/​2019-04-14_​deleted-account_​planet.png</code></b><br>
+Det samlede billede fra indlægget<br>
+Original af en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="tools/members/2019-04-13_thingy_bytes.py.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · tools/members/2019-04-13_thingy_bytes.py.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566741984186990603"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, thingy"></a></td><td colspan="2"><b><code>tools/members/​2019-04-13_thingy_​bytes.py.txt</code></b><br>
+Byteværdier<br>
+Original · <img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13. april 2019</sub></td></tr>
+<tr><td align="center"><a href="tools/members/2019-04-14_thingy_rgb.py.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · tools/members/2019-04-14_thingy_rgb.py.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566877919629017135"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, thingy"></a></td><td colspan="2"><b><code>tools/members/​2019-04-14_thingy_​rgb.py.txt</code></b><br>
+RGB<br>
+Original · <img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="tools/members/2019-04-14_deleted-account_bgr.py.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · tools/members/2019-04-14_deleted-account_bgr.py.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566911720275312641"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>tools/members/​2019-04-14_​deleted-account_​bgr.py.txt</code></b><br>
+BGR<br>
+Original af en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="tools/members/2019-04-15_deleted-account_contrast.py.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · tools/members/2019-04-15_deleted-account_contrast.py.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567490943574474764"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Discord-indlæg uden navn"></a></td><td colspan="2"><b><code>tools/members/​2019-04-15_​deleted-account_​contrast.py.txt</code></b><br>
+Kontrast<br>
+Original af en deltager uden navn<br>
+<img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>15. april 2019</sub></td></tr>
+</table>
 
 </details>
 
@@ -215,17 +461,20 @@ Hvor begynder hvert gitter? <img src="../../media/faces/e7d9d524bf7ba965.avif" w
 
 <!-- links -->
 
-<div align="center">
-
-| Link · Af · Hvad det er |
-| :--- |
-| **GIMP** <a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · GIMP"></a><br>Brug menuerne i vejledningen. |
-| **GraphicsGale** <a href="https://graphicsgale.com/"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · GraphicsGale"></a><br>En deltager samlede lagene her. |
-| **Photoshop** <a href="https://www.adobe.com/products/photoshop.html"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · Photoshop"></a><br>Rozza valgte farver. Ikke testet her (HTTP 403). |
-| **OpenCV** <a href="https://github.com/opencv/opencv-python"><img src="../../.github/readme/links/link-github-en.avif" height="28" alt="GitHub · OpenCV"></a><br>thingy brugte biblioteket. |
-| **Audacity** <a href="https://www.audacityteam.org/"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · Audacity"></a><br>benrt prøvede billedet som lyd. |
-
-</div>
+<table>
+<thead><tr><th>Link</th><th colspan="2">Af · Hvad det er</th></tr></thead>
+<tr><td width="132" align="center"><a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · GIMP"></a></td><td width="880" colspan="2"><b>GIMP</b><br>
+Brug menuerne i vejledningen.</td></tr>
+<tr><td align="center"><a href="https://graphicsgale.com/"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · GraphicsGale"></a></td><td colspan="2"><b>GraphicsGale</b><br>
+En deltager samlede lagene her.</td></tr>
+<tr><td align="center"><a href="https://www.adobe.com/products/photoshop.html"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Photoshop"></a></td><td colspan="2"><b>Photoshop</b><br>
+Rozza valgte farver.<br>
+Ikke testet her (HTTP 403).</td></tr>
+<tr><td align="center"><a href="https://github.com/opencv/opencv-python"><img src="../../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · OpenCV"></a></td><td colspan="2"><b>OpenCV</b><br>
+thingy brugte biblioteket.</td></tr>
+<tr><td align="center"><a href="https://www.audacityteam.org/"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Audacity"></a></td><td colspan="2"><b>Audacity</b><br>
+benrt prøvede billedet som lyd.</td></tr>
+</table>
 
 <!-- /links -->
 

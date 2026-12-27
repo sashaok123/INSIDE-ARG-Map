@@ -8,9 +8,14 @@
 
 </div>
 
-На третьей распечатке виден космонавт. У рисунка есть маска, которая задаёт прозрачность каждой точки. Если прочитать часть маски как звук, можно услышать путь к gate/98.
+<p align="center"><b>На третьей распечатке виден космонавт.</b></p>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=third-printout-new-art"><img src="../../.github/readme/links/jump-puzzle-map-ru.avif" width="449" alt="Эта загадка на карте"></a> <a href="../README.ru.md"><img src="../../.github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/audio.svg" width="44" alt=""></td><td width="940" colspan="2"><b>У рисунка есть маска, которая задаёт прозрачность каждой точки.</b><br>
+Если прочитать часть маски как звук, можно услышать путь к gate/98.</td></tr>
+</table>
+
+<p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=third-printout-new-art"><img src="../../.github/readme/links/jump-puzzle-map-ru.avif" width="449" alt="Эта загадка на карте"></a> <a href="../README.ru.md"><img src="../../.github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt="">
 
@@ -20,14 +25,31 @@
 
 </div>
 
-**Вручную.** Откройте маску в GIMP. Прослушайте полосу в Photosounder или включите нашу запись с 29-й секунды.<br><code>voice.wav</code> <a href="result/voice.wav"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · нашу запись · result/voice.wav"></a>
+<table>
+<tr><td width="132" align="center"><a href="result/voice.wav"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · нашу запись · result/voice.wav"></a></td><td width="880" colspan="2"><b>Вручную.</b><br>
+Откройте маску в GIMP.<br>
+Прослушайте полосу в Photosounder или включите нашу запись с 29-й секунды.<br>
+<code>voice.wav</code></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>С помощью Python 3.</b><br>
+Откройте PowerShell в <code>11-hidden-voice</code> и выполните команды.</td></tr>
+</table>
 
-**С помощью Python 3.**<br><a href="../README.ru.md#one-folder"><img src="../../.github/readme/links/jump-folder-ru.avif" width="449" alt="Скачать одну папку"></a><br>Откройте PowerShell в `11-hidden-voice` и выполните команды.
+<p align="center"><a href="../README.ru.md#one-folder"><img src="../../.github/readme/links/jump-folder-ru.avif" width="449" alt="Скачать одну папку"></a></p>
 
-    python -m pip install "Pillow>=10.1.0" numpy
-    python scripts/pdf_alpha_to_sound.py
+```powershell
+python -m pip install "Pillow>=10.1.0" numpy
+python scripts/pdf_alpha_to_sound.py
+```
 
-Сравните файлы в `out` с образцами. Сверьте 3 800 576 точек полосы. Прослушайте слова сами. Сценарий не распознаёт речь.<br><a href="result"><img src="../../.github/readme/links/jump-results-ru.avif" width="449" alt="Результаты"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Совет</b><br>
+Сравните файлы в <code>out</code> с образцами.<br>
+Сверьте 3 800 576 точек полосы.<br>
+Прослушайте слова сами.<br>
+Сценарий не распознаёт речь.</td></tr>
+</table>
+
+<p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-ru.avif" width="449" alt="Результаты"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-website-2.svg" width="100%" alt="">
 
@@ -37,7 +59,16 @@
 
 </div>
 
-13 апреля 2019 года **thingy** нашёл в PDF два изображения и использовал Origami. Чёрно-белое изображение оказалось маской прозрачности. Возьмите копию маски из сообщения thingy. Все сообщения ниже относятся к 13 апреля 2019 года.<br>13 апреля 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566476576229687316"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>13 апреля 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566476863187320862"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>13 апреля 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566710882235580427"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>13 апреля 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566476924952772618"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566476576229687316"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566476863187320862"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566710882235580427"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566476924952772618"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13 апреля 2019</sub><br>
+13 апреля 2019 года <b>thingy</b> нашёл в PDF два изображения и использовал Origami.<br>
+Чёрно-белое изображение оказалось маской прозрачности.<br>
+Возьмите копию маски из сообщения thingy.<br>
+Все сообщения ниже относятся к 13 апреля 2019 года.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt="">
 
@@ -47,25 +78,53 @@
 
 </div>
 
-### 1. Выделите полосу
-
-**thingy** спросил, не показывает ли узор частоты звука. <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Аватар Rozza">&nbsp;**Rozza** заметил прозрачный участок вверху. Откройте `image_3.png` в `materials/members`. Выберите прямоугольное выделение. Задайте позицию `1739, 0` и размер `571, 6656` в пикселях. Выберите «Изображение → Кадрировать в выделение». Сценарий находит первый непустой столбец. Ширину мы определили по рисунку из шага 2.<br>13 апреля 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566617353639559191"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>13 апреля 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566631920268607509"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Rozza"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Выделите полосу</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566617353639559191"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566631920268607509"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Rozza"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13 апреля 2019</sub><br>
+<img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13 апреля 2019</sub><br>
+<b>thingy</b> спросил, не показывает ли узор частоты звука.<br>
+Rozza заметил прозрачный участок вверху.<br>
+Откройте <code>image_3.png</code> в <code>materials/members</code>.<br>
+Выберите прямоугольное выделение.<br>
+Задайте позицию <code>1739, 0</code> и размер <code>571, 6656</code> в пикселях.<br>
+Выберите «Изображение → Кадрировать в выделение».<br>
+Сценарий находит первый непустой столбец.<br>
+Ширину мы определили по рисунку из шага 2.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/1_mask.png" width="760" alt="Столбцы с 1739 по 2309">
 </p>
 
-### 2. Повторите рисунок Rozza
-
-<img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Аватар Rozza">&nbsp;**Rozza** показал исходник для программы. Выберите «Изображение → Преобразования → Повернуть на 90° против часовой стрелки», затем «Цвет → Инвертировать». Сохраните в PNG. Сравните с `spec2.png`. Время идёт вправо, высокие частоты находятся вверху. Сценарий сверяет каждую точку. Контраст увеличен только на схеме.<br>13 апреля 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566646857229402182"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Rozza"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Повторите рисунок Rozza</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566646857229402182"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Rozza"></a></td><td colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13 апреля 2019</sub><br>
+Rozza показал исходник для программы.<br>
+Выберите «Изображение → Преобразования → Повернуть на 90° против часовой стрелки», затем «Цвет → Инвертировать».<br>
+Сохраните в PNG.<br>
+Сравните с <code>spec2.png</code>.<br>
+Время идёт вправо, высокие частоты находятся вверху.<br>
+Сценарий сверяет каждую точку.<br>
+Контраст увеличен только на схеме.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/2_voice.png" width="760" alt="Полоса и её конец крупно">
 </p>
 
-### 3. Прослушайте полосу
-
-<img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Аватар Rozza">&nbsp;**Rozza** записал голос. Откройте `strip.png` в Photosounder и нажмите Play. <img src="../../media/faces/4a27f4103e527971.avif" width="20" height="20" align="absmiddle" alt="Аватар Juicy">&nbsp;**Juicy** записал слова. Найдите на слух `repo`, `comms`, `gate`, `98`, `connect` и короткий сигнал. Сценарий создаёт `voice.wav`. Конец записи выделен оранжевым.<br>13 апреля 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566645855017369621"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Rozza"></a><br>13 апреля 2019, Juicy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566649693267034136"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Juicy"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Прослушайте полосу</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566645855017369621"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Rozza"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566649693267034136"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Juicy"></a></td><td colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13 апреля 2019</sub><br>
+<img src="../../media/faces/4a27f4103e527971.avif" width="24" align="absmiddle" alt="Juicy">&nbsp;<b>Juicy</b> &nbsp;<sub>13 апреля 2019</sub><br>
+Rozza записал голос.<br>
+Откройте <code>strip.png</code> в Photosounder и нажмите Play.<br>
+Juicy записал слова.<br>
+Найдите на слух <code>repo</code>, <code>comms</code>, <code>gate</code>, <code>98</code>, <code>connect</code> и короткий сигнал.<br>
+Сценарий создаёт <code>voice.wav</code>.<br>
+Конец записи выделен оранжевым.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/3_wave.png" width="760" alt="Громкость в конце записи">
@@ -79,7 +138,17 @@
 
 </div>
 
-<img src="../../media/faces/827003be76db8e46.avif" width="20" height="20" align="absmiddle" alt="Аватар SSSZmeY">&nbsp;**SSSZmeY** указал путь `comms/gate/98/connect.html`. <img src="../../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="Аватар Pitch Bright">&nbsp;**Pitch Bright** включил в него `repo`. SSSZmeY показал другую запись, где `repo` стояло перед путём. Сопоставьте слова на бумаге. Картинка сохранена в следующей папке.<br>13 апреля 2019, SSSZmeY <a href="https://discord.com/channels/460626942190813184/461275582970462209/566713360221995030"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, SSSZmeY"></a><br>13 апреля 2019, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/566714219131699230"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Pitch Bright"></a><br>13 апреля 2019, SSSZmeY <a href="https://discord.com/channels/460626942190813184/461275582970462209/566715678804017182"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, SSSZmeY"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566713360221995030"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, SSSZmeY"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566714219131699230"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Pitch Bright"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566715678804017182"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, SSSZmeY"></a></td><td width="880" colspan="2"><img src="../../media/faces/827003be76db8e46.avif" width="24" align="absmiddle" alt="SSSZmeY">&nbsp;<b>SSSZmeY</b> &nbsp;<sub>13 апреля 2019</sub><br>
+<img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>13 апреля 2019</sub><br>
+SSSZmeY указал путь <code>comms/gate/98/​connect.html</code>.<br>
+Pitch Bright включил в него <code>repo</code>.<br>
+SSSZmeY показал другую запись, где <code>repo</code> стояло перед путём.<br>
+Сопоставьте слова на бумаге.<br>
+Картинка сохранена в следующей папке.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt="">
 
@@ -89,7 +158,15 @@
 
 </div>
 
-У **thingy** первая попытка с Photosounder не удалась. Позже thingy услышал голос в BeepMap. Файл `Playdead1.pdf` относится к LIFEDETECTED. Ширина его маски всего 2222 пикселя.<br>13 апреля 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566623034320879636"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>13 апреля 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566656510789287946"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>13 апреля 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566692545531346975"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566623034320879636"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566656510789287946"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566692545531346975"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13 апреля 2019</sub><br>
+У <b>thingy</b> первая попытка с Photosounder не удалась.<br>
+Позже thingy услышал голос в BeepMap.<br>
+Файл <code>Playdead1.pdf</code> относится к LIFEDETECTED.<br>
+Ширина его маски всего 2222 пикселя.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-website-2.svg" width="100%" alt="">
 
@@ -99,7 +176,17 @@
 
 </div>
 
-Какие настройки использовал <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Аватар Rozza">&nbsp;**Rozza**? 13 апреля 2019 года об этом спросил **thingy**. В тот же день Rozza ответил «just normal settings». Точной скорости и диапазона частот в выгрузках нет. Мы выбрали 44 100 отсчётов в секунду и 256 на столбец. Запись длится 38,638 секунды.<br>13 апреля 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566646754733195284"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>13 апреля 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566646782562402307"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Rozza"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566646754733195284"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566646782562402307"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Rozza"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13 апреля 2019</sub><br>
+<img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13 апреля 2019</sub><br>
+Какие настройки использовал Rozza?<br>
+13 апреля 2019 года об этом спросил <b>thingy</b>.<br>
+В тот же день Rozza ответил «just normal settings».<br>
+Точной скорости и диапазона частот в выгрузках нет.<br>
+Мы выбрали 44 100 отсчётов в секунду и 256 на столбец.<br>
+Запись длится 38,638 секунды.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt="">
 
@@ -111,21 +198,40 @@
 
 <!-- files -->
 
-<div align="center">
-
-| Файл · Что это · Откуда |
-| :--- |
-| <code>materials/<wbr>members/<wbr>2019-04-13_<wbr>thingy_<wbr>image_<wbr>3.png</code> <a href="materials/members/2019-04-13_thingy_image_3.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · materials/members/2019-04-13_thingy_image_3.png"></a><br>Маска прозрачности<br>Оригинал · 13 апреля 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566476924952772618"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a> |
-| <code>materials/<wbr>members/<wbr>2019-04-13_<wbr>Rozza_<wbr>spec2.png</code> <a href="materials/members/2019-04-13_Rozza_spec2.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · materials/members/2019-04-13_Rozza_spec2.png"></a><br>Полоса для Photosounder<br>Оригинал · 13 апреля 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566646857229402182"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Rozza"></a> |
-| <code>scripts/<wbr>pdf_<wbr>alpha_<wbr>to_<wbr>sound.py</code> <a href="scripts/pdf_alpha_to_sound.py"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · scripts/pdf_alpha_to_sound.py"></a><br>Получить звук из маски<br>Восстановлено для этой карты, основа: thingy и Rozza<br>13 апреля 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566646857229402182"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Rozza"></a> |
-| <code>result/<wbr>1_<wbr>mask.png</code> <a href="result/1_mask.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/1_mask.png"></a><br>Столбцы с 1739 по 2309<br>Результат `scripts/pdf_alpha_to_sound.py` |
-| <code>result/<wbr>2_<wbr>voice.png</code> <a href="result/2_voice.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/2_voice.png"></a><br>Полоса и её конец крупно<br>Результат `scripts/pdf_alpha_to_sound.py` |
-| <code>result/<wbr>3_<wbr>wave.png</code> <a href="result/3_wave.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/3_wave.png"></a><br>Громкость в конце записи<br>Результат `scripts/pdf_alpha_to_sound.py` |
-| <code>result/<wbr>strip.png</code> <a href="result/strip.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/strip.png"></a><br>Полоса без усиления контраста<br>Результат `scripts/pdf_alpha_to_sound.py` |
-| <code>result/<wbr>voice.wav</code> <a href="result/voice.wav"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · result/voice.wav"></a><br>Голос из полосы<br>Результат `scripts/pdf_alpha_to_sound.py` |
-| <code>result/<wbr>measurements.txt</code> <a href="result/measurements.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · result/measurements.txt"></a><br>Число пикселей и отсчётов<br>Результат `scripts/pdf_alpha_to_sound.py` |
-
-</div>
+<table>
+<thead><tr><th>Файл</th><th colspan="2">Что это · Откуда</th></tr></thead>
+<tr><td width="132" align="center"><a href="materials/members/2019-04-13_thingy_image_3.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · materials/members/2019-04-13_thingy_image_3.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566476924952772618"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, thingy"></a></td><td width="880" colspan="2"><b><code>materials/members/​2019-04-13_thingy_​image_3.png</code></b><br>
+Маска прозрачности<br>
+Оригинал · <img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13 апреля 2019</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2019-04-13_Rozza_spec2.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · materials/members/2019-04-13_Rozza_spec2.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566646857229402182"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Rozza"></a></td><td colspan="2"><b><code>materials/members/​2019-04-13_Rozza_​spec2.png</code></b><br>
+Полоса для Photosounder<br>
+Оригинал · <img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13 апреля 2019</sub></td></tr>
+<tr><td align="center"><a href="scripts/pdf_alpha_to_sound.py"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · scripts/pdf_alpha_to_sound.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566646857229402182"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2019, Rozza"></a></td><td colspan="2"><b><code>scripts/pdf_alpha_​to_sound.py</code></b><br>
+Получить звук из маски<br>
+Восстановлено для этой карты, основа: thingy и Rozza<br>
+<img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13 апреля 2019</sub></td></tr>
+<tr><td align="center"><a href="result/1_mask.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/1_mask.png"></a></td><td colspan="2"><b><code>result/1_mask.png</code></b><br>
+Столбцы с 1739 по 2309<br>
+Результат <code>scripts/pdf_alpha_​to_sound.py</code></td></tr>
+<tr><td align="center"><a href="result/2_voice.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/2_voice.png"></a></td><td colspan="2"><b><code>result/2_voice.png</code></b><br>
+Полоса и её конец крупно<br>
+Результат <code>scripts/pdf_alpha_​to_sound.py</code></td></tr>
+<tr><td align="center"><a href="result/3_wave.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/3_wave.png"></a></td><td colspan="2"><b><code>result/3_wave.png</code></b><br>
+Громкость в конце записи<br>
+Результат <code>scripts/pdf_alpha_​to_sound.py</code></td></tr>
+<tr><td align="center"><a href="result/strip.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/strip.png"></a></td><td colspan="2"><b><code>result/strip.png</code></b><br>
+Полоса без усиления контраста<br>
+Результат <code>scripts/pdf_alpha_​to_sound.py</code></td></tr>
+<tr><td align="center"><a href="result/voice.wav"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · result/voice.wav"></a></td><td colspan="2"><b><code>result/voice.wav</code></b><br>
+Голос из полосы<br>
+Результат <code>scripts/pdf_alpha_​to_sound.py</code></td></tr>
+<tr><td align="center"><a href="result/measurements.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · result/measurements.txt"></a></td><td colspan="2"><b><code>result/measuremen​ts.txt</code></b><br>
+Число пикселей и отсчётов<br>
+Результат <code>scripts/pdf_alpha_​to_sound.py</code></td></tr>
+</table>
 
 <!-- /files -->
 
@@ -139,20 +245,29 @@
 
 <!-- links -->
 
-<div align="center">
-
-| Ссылка · Автор · Что это |
-| :--- |
-| **GIMP** <a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-web-ru.avif" height="28" alt="Страница · GIMP"></a><br>Для ручного повтора по инструкции. |
-| **Origami** · gdelugre <a href="https://github.com/gdelugre/origami"><img src="../../.github/readme/links/link-github-en.avif" height="28" alt="GitHub · Origami"></a><br>thingy извлёк два изображения. |
-| **Photosounder** <a href="https://photosounder.com/"><img src="../../.github/readme/links/link-web-ru.avif" height="28" alt="Страница · Photosounder"></a><br>Rozza прослушал полосу. |
-| **Запись из Photosounder** · Rozza <a href="https://drive.google.com/file/d/18Ue0MB3xlrsoMVE_U9W_rAdXcAFk6Uqt/view"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · Запись из Photosounder"></a><br>Экран программы и голос. |
-| **ARSS** <a href="https://arss.sourceforge.net/"><img src="../../.github/readme/links/link-web-ru.avif" height="28" alt="Страница · ARSS"></a><br>Программу предложил gsBASE. |
-| **Illustrator** <a href="https://www.adobe.com/products/illustrator.html"><img src="../../.github/readme/links/link-web-ru.avif" height="28" alt="Страница · Illustrator"></a><br>Pitch Bright увидел прозрачную область. Здесь проверить не удалось (HTTP 403). |
-| **Sonic Visualiser** <a href="https://www.sonicvisualiser.org/"><img src="../../.github/readme/links/link-web-ru.avif" height="28" alt="Страница · Sonic Visualiser"></a><br>Zet предложил эту программу для просмотра частот. |
-| **Binwalk** · ReFirmLabs <a href="https://github.com/ReFirmLabs/binwalk"><img src="../../.github/readme/links/link-github-en.avif" height="28" alt="GitHub · Binwalk"></a><br>thingy предложил поиск вложенных файлов. |
-
-</div>
+<table>
+<thead><tr><th>Ссылка</th><th colspan="2">Автор · Что это</th></tr></thead>
+<tr><td width="132" align="center"><a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · GIMP"></a></td><td width="880" colspan="2"><b>GIMP</b><br>
+Для ручного повтора по инструкции.</td></tr>
+<tr><td align="center"><a href="https://github.com/gdelugre/origami"><img src="../../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Origami"></a></td><td colspan="2"><b>Origami</b><br>
+<img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="gdelugre">&nbsp;<b>gdelugre</b><br>
+thingy извлёк два изображения.</td></tr>
+<tr><td align="center"><a href="https://photosounder.com/"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · Photosounder"></a></td><td colspan="2"><b>Photosounder</b><br>
+Rozza прослушал полосу.</td></tr>
+<tr><td align="center"><a href="https://drive.google.com/file/d/18Ue0MB3xlrsoMVE_U9W_rAdXcAFk6Uqt/view"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · Запись из Photosounder"></a></td><td colspan="2"><b>Запись из Photosounder</b><br>
+<img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b><br>
+Экран программы и голос.</td></tr>
+<tr><td align="center"><a href="https://arss.sourceforge.net/"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · ARSS"></a></td><td colspan="2"><b>ARSS</b><br>
+Программу предложил gsBASE.</td></tr>
+<tr><td align="center"><a href="https://www.adobe.com/products/illustrator.html"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · Illustrator"></a></td><td colspan="2"><b>Illustrator</b><br>
+Pitch Bright увидел прозрачную область.<br>
+Здесь проверить не удалось (HTTP 403).</td></tr>
+<tr><td align="center"><a href="https://www.sonicvisualiser.org/"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · Sonic Visualiser"></a></td><td colspan="2"><b>Sonic Visualiser</b><br>
+Zet предложил эту программу для просмотра частот.</td></tr>
+<tr><td align="center"><a href="https://github.com/ReFirmLabs/binwalk"><img src="../../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Binwalk"></a></td><td colspan="2"><b>Binwalk</b><br>
+<img src="../../.github/readme/initials/52.svg" width="24" align="absmiddle" alt="ReFirmLabs">&nbsp;<b>ReFirmLabs</b><br>
+thingy предложил поиск вложенных файлов.</td></tr>
+</table>
 
 <!-- /links -->
 

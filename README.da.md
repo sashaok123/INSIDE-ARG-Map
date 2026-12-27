@@ -8,7 +8,7 @@
 <picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/hero-da-still.avif"><img src=".github/readme/hero-da.avif" width="100%" alt="INSIDE ARG Map. Printerens tegnrækker danner et agern og tallet 41."></picture>
 </p>
 
-Kortet viser, hvordan spillere siden 2016 har arbejdet med gåderne i Playdeads INSIDE.
+<p align="center"><b>Kortet viser, hvordan spillere siden 2016 har arbejdet med gåderne i Playdeads INSIDE.</b></p>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow"><img src=".github/readme/links/card-map-da.avif" width="32%" alt="Åbn kortet"></a> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=add"><img src=".github/readme/links/card-send-da.avif" width="32%" alt="Send et fund"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-ru.avif" width="32%" alt="Gå til Playdead Unofficial på Discord"></a>
@@ -18,10 +18,15 @@ Kortet viser, hvordan spillere siden 2016 har arbejdet med gåderne i Playdeads 
 
 <h3><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/head-hunt-da-light.avif"><img src=".github/readme/head-hunt-da-dark.avif" width="100%" alt="Jagten på klistermærker"></picture></h3>
 
-I hver æske med samlerudgaven af INSIDE lå et nummereret klistermærke med en skråstreg, en streg eller en prik.<br>
-Vi mangler stadig fotos til 42 af de 108 pladser i rækken af tegn.<br>
+<p align="center"><b>I hver æske med samlerudgaven af INSIDE lå et nummereret klistermærke med en skråstreg, en streg eller en prik.</b></p>
+
+<p align="center">Vi mangler stadig fotos til 42 af de 108 pladser i rækken af tegn.</p>
+
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Vigtigt</b><br>
 Lad det sorte papir være lukket, og tag ét foto, der viser både tegn og nummer.<br>
-Er æsken forseglet, så skriv bare til os.
+Er æsken forseglet, så skriv bare til os.</td></tr>
+</table>
 
 <p align="center">
 <a href="pages/sticker-hunt.da.md#send"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/hunt-box-da-light.avif"><img src=".github/readme/hunt-box-da-dark.avif" width="49%" alt="Find mærket ved siden af disken"></picture></a>
@@ -43,15 +48,21 @@ Er æsken forseglet, så skriv bare til os.
 
 <img src=".github/readme/links/divider-readme-1.svg" width="100%" alt="">
 
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/game.svg" width="44" alt="Spillet"></td><td width="940" colspan="2"><b>Spillet</b><br>
 Det danske studie Playdead udgav INSIDE i 2016.<br>
-En dreng løber gennem en skov, en gård og en by til et laboratorium.<br>
+En dreng løber gennem en skov, en gård og en by til et laboratorium.</td></tr>
+<tr><td align="center"><img src=".github/readme/icons/printer.svg" width="44" alt="Gåden"></td><td colspan="2"><b>Gåden</b><br>
 En printer i laboratoriet er begyndelsen på en gåde.<br>
-Den fortsætter på en hemmelig hjemmeside, i en YouTube-stream og på klistermærker fra samlerudgaven.<br>
-Sådan en gåde kaldes en ARG, et alternate reality game.<br>
-Kortet viser, hvad spillerne fandt, hvordan fundene hænger sammen, og hvilke spørgsmål der står åbne.
+Den fortsætter på en hemmelig hjemmeside, i en YouTube-stream og på klistermærker fra samlerudgaven.</td></tr>
+<tr><td align="center"><img src=".github/readme/icons/arg.svg" width="44" alt="Hvad betyder ARG?"></td><td colspan="2"><b>Hvad betyder ARG?</b><br>
+Sådan en gåde kaldes en ARG, et alternate reality game.</td></tr>
+<tr><td align="center"><img src=".github/readme/icons/map.svg" width="44" alt="Kortet"></td><td colspan="2"><b>Kortet</b><br>
+Kortet viser, hvad spillerne fandt, hvordan fundene hænger sammen, og hvilke spørgsmål der står åbne.</td></tr>
+</table>
 
 <p align="center">
-<a href="https://vimeo.com/1258030671"><img src=".github/readme/video.avif" width="100%" alt="Se filmen om kortet på Vimeo på ét minut"></a>
+<a href="https://vimeo.com/1258030671"><img src=".github/readme/video-da.avif" width="100%" alt="Se filmen om kortet på Vimeo på ét minut"></a>
 </p>
 
 <a id="inside"></a>
@@ -64,28 +75,29 @@ Kortet viser, hvad spillerne fandt, hvordan fundene hænger sammen, og hvilke sp
 Tallene under billedet gælder den aktuelle version.</sub>
 </p>
 
-Kortet viser 319 fund i 12 grupper.<br>
+<p align="center"><b>Kortet viser 319 fund i 12 grupper.</b></p>
+
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/thread.svg" width="44" alt="Tråde"></td><td width="940" colspan="2"><b>Tråde</b><br>
 En tyk rød tråd viser, hvordan den ene gruppe førte til den næste.<br>
-Tynde tråde forbinder fundene i hver gruppe.<br>
-Et gult spørgsmålstegn markerer en uløst gåde.
+Tynde tråde forbinder fundene i hver gruppe.</td></tr>
+<tr><td align="center"><img src=".github/readme/icons/question.svg" width="44" alt="Gult spørgsmålstegn"></td><td colspan="2"><b>Gult spørgsmålstegn</b><br>
+Et gult spørgsmålstegn markerer en uløst gåde.</td></tr>
+</table>
 
 <details>
 <summary><b>Hvad markeringerne på de 319 kort betyder</b></summary>
 
-- **Løst · 113**<br>
-  En anden spiller fik samme resultat, en hjemmeside godkendte svaret, eller svaret kan ses i spillet.
-- **Har et svar · 35**<br>
-  En del af svaret mangler stadig bevis.
-- **Uløst · 30**<br>
-  Gåden er stadig uløst.
-- **Uafklaret · 72**<br>
-  En idé eller en detalje er hverken bekræftet eller afkræftet.
-- **Afvist · 30**<br>
-  Der er belæg for, at idéen var forkert.
-- **Lukket · 7**<br>
-  Det er ikke længere muligt at efterprøve idéen.
+<table>
+<tr><td><b>Løst · 113</b></td><td>En anden spiller fik samme resultat, en hjemmeside godkendte svaret, eller svaret kan ses i spillet.</td></tr>
+<tr><td><b>Har et svar · 35</b></td><td>En del af svaret mangler stadig bevis.</td></tr>
+<tr><td><b>Uløst · 30</b></td><td>Gåden er stadig uløst.</td></tr>
+<tr><td><b>Uafklaret · 72</b></td><td>En idé eller en detalje er hverken bekræftet eller afkræftet.</td></tr>
+<tr><td><b>Afvist · 30</b></td><td>Der er belæg for, at idéen var forkert.</td></tr>
+<tr><td><b>Lukket · 7</b></td><td>Det er ikke længere muligt at efterprøve idéen.</td></tr>
+</table>
 
-De øvrige 32 kort beskriver 28 sider, to kilder og to genstande.
+<p><sub>De øvrige 32 kort beskriver 28 sider, to kilder og to genstande.</sub></p>
 
 </details>
 
@@ -93,8 +105,11 @@ De øvrige 32 kort beskriver 28 sider, to kilder og to genstande.
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=acorn-number-41"><img src=".github/readme/wide-find-da.avif" width="100%" alt="Åbn fundet med agernet og tallet 41"></a>
 </p>
 
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/card.svg" width="44" alt="Fundkort"></td><td width="940" colspan="2"><b>Fundkort</b><br>
 Tryk på et fund for at se, hvad der førte til det.<br>
-På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.
+På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.</td></tr>
+</table>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=acorn-number-41"><img src=".github/readme/wide-steps-da.avif" width="100%" alt="Se, hvordan spillerne dannede agernet af printerens linjer"></a>
@@ -120,47 +135,47 @@ På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.
 
 <table>
 <tr>
-<td width="37%" valign="top"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="300" alt="2016 · Digtet på ruderne"></a></td>
-<td>På udgivelsesdagen beskrev ZZZZZZach i en kommentar på YouTube, hvilke 14 bevægelser med håndtaget der åbner bunkerdøren.<br>
+<td width="132" valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="300" alt="2016 · Digtet på ruderne"></a><br>
+<a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src=".github/readme/links/link-inline-youtube-da.avif" height="28" alt="ZZZZZZachs kommentar om håndtaget på YouTube"></a></td>
+<td width="880" colspan="2">På udgivelsesdagen beskrev ZZZZZZach i en kommentar på YouTube, hvilke 14 bevægelser med håndtaget der åbner bunkerdøren.<br>
 I juli tydede spillerne tallene på vinduerne i laboratoriet: De står for bogstaver og giver den første linje i et digt af E. E. Cummings.<br>
-Derefter tog spillerne fat på printeren, som udskriver rækker af prikker, streger og skråstreger.<br>
-<a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src=".github/readme/links/link-youtube-da.avif" height="28" alt="ZZZZZZachs kommentar om håndtaget på YouTube"></a></td>
+Derefter tog spillerne fat på printeren, som udskriver rækker af prikker, streger og skråstreger.</td>
 </tr>
 <tr>
-<td width="37%" valign="top"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="300" alt="2018 · Terminalsiden"></a></td>
-<td>Titlen på en YouTube-stream førte til terminal41.link, en hjemmeside, der lignede en gammel terminal.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="300" alt="2018 · Terminalsiden"></a></td>
+<td colspan="2">Titlen på en YouTube-stream førte til terminal41.link, en hjemmeside, der lignede en gammel terminal.<br>
 I juli viste det sig, at de lange tegnrækker fra printeren i pc-versionen danner et billede: et agern med tallet 41.</td>
 </tr>
 <tr>
-<td width="37%" valign="top"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="300" alt="2019 · Billedet på gate/98"></a></td>
-<td>Studiets hjemmeside, playdead.com, havde et felt til kodeord.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="300" alt="2019 · Billedet på gate/98"></a></td>
+<td colspan="2">Studiets hjemmeside, playdead.com, havde et felt til kodeord.<br>
 I april gættede spillerne et af dem, LIFEDETECTED.<br>
 Sammen med to ord fra printerne gav det et billede med en skjult stemme.<br>
 Stemmen nævnte siden gate/98 på terminal41.link.<br>
 Her lå et stort billede fuldt af støj, og i støjen gemte der sig en planet og endnu en adresse.</td>
 </tr>
 <tr>
-<td width="37%" valign="top"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="300" alt="2020 · Nedlukningen"></a></td>
-<td>På klistermærkerne fra samlerudgaven er der blege stykker af et billede i baggrunden.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="300" alt="2020 · Nedlukningen"></a></td>
+<td colspan="2">På klistermærkerne fra samlerudgaven er der blege stykker af et billede i baggrunden.<br>
 Der er ni forskellige, og tilsammen viser de en adresse på terminal41.link.<br>
 Den førte til et spørgsmål: Skal terminalen lukkes ned, ja eller nej?<br>
 Den 21. april blev svaret ja, og hjemmesiden lukkede.</td>
 </tr>
 <tr>
-<td width="37%" valign="top"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="300" alt="2021 · Trin 41 i Livets spil"></a></td>
-<td>I juni fandt spillerne ud af, hvordan LIFEDETECTED hænger sammen med agernet.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="300" alt="2021 · Trin 41 i Livets spil"></a></td>
+<td colspan="2">I juni fandt spillerne ud af, hvordan LIFEDETECTED hænger sammen med agernet.<br>
 Acorn, altså agern, er også navnet på et startmønster i Conways Game of Life, hvor celler lever og dør efter enkle regler.<br>
 Lægger man mønsterets 41. trin oven på billedet fra printeren, står der LIFE DETECTED.</td>
 </tr>
 <tr>
-<td width="37%" valign="top"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026 · Printeren på Android"></a></td>
-<td>I april fandt Kappa et billede fra en musikvideo med Rick Astley i støjen på gate/98.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026 · Printeren på Android"></a><br>
+<a href="https://www.youtube.com/watch?v=ZqYhhptmhmo"><img src=".github/readme/links/link-inline-video-en.avif" height="28" alt="Oddheaders video om INSIDE fra 2026"></a></td>
+<td colspan="2">I april fandt Kappa et billede fra en musikvideo med Rick Astley i støjen på gate/98.<br>
 I september udgav Oddheader en video om de åbne gåder, og på en uge kom der 329 nye med på Discord-serveren.<br>
 Den 20. november udkom INSIDE til Android.<br>
 Der er sat tape over printeren, og den udskriver intet.<br>
 Den 24. november viste Kappa to agern, ét på printeren og ét under den.<br>
-Hvorfor ender navnet på deres fælles model, Acorn43, på 43?<br>
-<a href="https://www.youtube.com/watch?v=ZqYhhptmhmo"><img src=".github/readme/links/link-video-en.avif" height="28" alt="Oddheaders video om INSIDE fra 2026"></a></td>
+Hvorfor ender navnet på deres fælles model, Acorn43, på 43?</td>
 </tr>
 </table>
 
@@ -168,11 +183,14 @@ Hvorfor ender navnet på deres fælles model, Acorn43, på 43?<br>
 
 <h3><img src=".github/readme/head-open-da.avif" width="100%" alt="Ikke løst endnu"></h3>
 
-Hvad betyder tegnene på klistermærkerne?<br>
-Spillerne har endnu ikke tydet rækken.
+<p align="center"><b>Hvad betyder tegnene på klistermærkerne?</b><br>
+Spillerne har endnu ikke tydet rækken.</p>
 
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/photo.svg" width="44" alt="Fotos"></td><td width="940" colspan="2"><b>Fotos</b><br>
 Fotos af 84 klistermærker dækker 66 af 108 pladser.<br>
-Der mangler fotos til 42 pladser.
+Der mangler fotos til 42 pladser.</td></tr>
+</table>
 
 <p align="center">
 <a href="pages/stickers.da.md#missing"><img src=".github/readme/links/jump-numbers-da.avif" width="449" alt="Hvilke numre mangler vi?"></a>
@@ -183,9 +201,12 @@ Der mangler fotos til 42 pladser.
 
 <h3><img src=".github/readme/head-send-da.avif" width="100%" alt="Send et fund"></h3>
 
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/review.svg" width="44" alt="Gennemgang"></td><td width="940" colspan="2"><b>Gennemgang</b><br>
 Du kan sende en fil, en idé eller en rettelse via kortet uden en konto.<br>
 Kun kortets ejer ser dit fund, indtil det er tjekket.<br>
-Hvis ejeren godkender fundet, kan du vælge at vise dit navn.
+Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
+</table>
 
 <p align="center">
 <a href="CONTRIBUTING.da.md"><img src=".github/readme/links/jump-contribute-da.avif" width="449" alt="Sådan sender du et fund"></a>
@@ -195,7 +216,7 @@ Hvis ejeren godkender fundet, kan du vælge at vise dit navn.
 
 <h3><img src=".github/readme/head-code-da.avif" width="100%" alt="Til udviklere"></h3>
 
-I din egen kopi kan du se kortet, kildefilerne og vejledningerne til at efterprøve løsningerne.
+<p align="center"><b>I din egen kopi kan du se kortet, kildefilerne og vejledningerne til at efterprøve løsningerne.</b></p>
 
 <p align="center">
 <a href="pages/your-own-copy.da.md"><img src=".github/readme/links/jump-copy-da.avif" width="449" alt="Kør din egen kopi"></a>
@@ -223,5 +244,8 @@ I din egen kopi kan du se kortet, kildefilerne og vejledningerne til at efterpr�
 
 <a id="playdead"></a>
 
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/project.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Om projektet</b><br>
 Playdead skabte INSIDE og ejer spillet og dets grafik.<br>
-Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.
+Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.</td></tr>
+</table>

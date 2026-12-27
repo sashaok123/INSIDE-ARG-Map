@@ -8,10 +8,14 @@
 
 </div>
 
-В INSIDE на Nintendo Switch принтер передаёт сообщение азбукой Морзе. Следующее сообщение зависит от контроллеров.
-Прочитайте записи и узнайте, как принтер подсказывал игрокам, какой контроллер сдвинуть.
+<p align="center"><b>В INSIDE на Nintendo Switch принтер передаёт сообщение азбукой Морзе.</b></p>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=switch-printer-first-string"><img src="../../.github/readme/links/jump-puzzle-map-ru.avif" width="449" alt="Эта загадка на карте"></a> <a href="../README.ru.md"><img src="../../.github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/controller.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Следующее сообщение зависит от контроллеров.</b><br>
+Прочитайте записи и узнайте, как принтер подсказывал игрокам, какой контроллер сдвинуть.</td></tr>
+</table>
+
+<p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=switch-printer-first-string"><img src="../../.github/readme/links/jump-puzzle-map-ru.avif" width="449" alt="Эта загадка на карте"></a> <a href="../README.ru.md"><img src="../../.github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
 
@@ -21,17 +25,31 @@
 
 </div>
 
-**Вручную.** Откройте семь строк и таблицу Морзе. Консоль понадобится только для повторения опыта с контроллерами на шаге 3.<br><code>sheets.txt</code> <a href="materials/sheets.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · семь строк · materials/sheets.txt"></a><br><code>morse.txt</code> <a href="materials/morse.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · таблицу Морзе · materials/morse.txt"></a>
+<table>
+<tr><td width="132" align="center"><a href="materials/sheets.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · семь строк · materials/sheets.txt"></a><br>
+<a href="materials/morse.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · таблицу Морзе · materials/morse.txt"></a></td><td width="880" colspan="2"><b>Вручную.</b><br>
+Откройте семь строк и таблицу Морзе.<br>
+Консоль понадобится только для повторения опыта с контроллерами на шаге 3.<br>
+<code>sheets.txt</code><br>
+<code>morse.txt</code></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>С помощью Python 3 и Pillow.</b><br>
+Откройте PowerShell в папке <code>07-switch-printer</code> и выполните обе команды.</td></tr>
+</table>
 
-**С помощью Python 3 и Pillow.**<br><a href="../README.ru.md#one-folder"><img src="../../.github/readme/links/jump-folder-ru.avif" width="449" alt="Скачать одну папку"></a>
+<p align="center"><a href="../README.ru.md#one-folder"><img src="../../.github/readme/links/jump-folder-ru.avif" width="449" alt="Скачать одну папку"></a></p>
 
-Откройте PowerShell в папке `07-switch-printer` и выполните обе команды.
+```powershell
+python -m pip install Pillow
+python scripts/sheets_to_morse.py
+```
 
-    python -m pip install Pillow
-    python scripts/sheets_to_morse.py
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Совет</b><br>
+Сравните файлы в <code>out</code> с результатами.<br>
+Сценарий работает без сети.</td></tr>
+</table>
 
-Сравните файлы в `out` с результатами.<br><a href="result"><img src="../../.github/readme/links/jump-results-ru.avif" width="449" alt="Результаты"></a><br>
-Сценарий работает без сети.
+<p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-ru.avif" width="449" alt="Результаты"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-printer-2.svg" width="100%" alt="">
 
@@ -41,9 +59,19 @@
 
 </div>
 
-1 июля 2018 года в сообщении police chief kojima упомянуты чёрные квадраты, а затем серые листы. В записи **AsinoEsel** указано 108 листов. В тот же день в чате появилась поправка gareB3AR. Листов было 107.<br>1 июля 2018, police chief kojima <a href="https://discord.com/channels/460626942190813184/461275526716194818/462804389254529054"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, police chief kojima"></a><br>1 июля 2018, AsinoEsel <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=64#c1727575977561899467"><img src="../../.github/readme/links/link-discussion-ru.avif" height="28" alt="Обсуждение · Steam, 1 июля 2018, AsinoEsel"></a><br>1 июля 2018, gareB3AR <a href="https://discord.com/channels/460626942190813184/461275582970462209/462840348930998277"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, gareB3AR"></a>
-
-В `sheets.txt` единица означает лист с чёрным квадратом, ноль означает пустой лист. Серые листы после сигнала в запись не входят.
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/462804389254529054"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, police chief kojima"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=64#c1727575977561899467"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 1 июля 2018, AsinoEsel"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/462840348930998277"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, gareB3AR"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="police chief kojima">&nbsp;<b>police chief kojima</b> &nbsp;<sub>1 июля 2018</sub><br>
+<img src="../../.github/readme/people-steam-asinoesel.avif" width="24" align="absmiddle" alt="AsinoEsel">&nbsp;<b>AsinoEsel</b> &nbsp;<sub>1 июля 2018</sub><br>
+<img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="gareB3AR">&nbsp;<b>gareB3AR</b> &nbsp;<sub>1 июля 2018</sub><br>
+1 июля 2018 года в сообщении police chief kojima упомянуты чёрные квадраты, а затем серые листы.<br>
+В записи <b>AsinoEsel</b> указано 108 листов.<br>
+В тот же день в чате появилась поправка gareB3AR.<br>
+Листов было 107.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2"><b>В <code>sheets.txt</code> единица означает лист с чёрным квадратом, ноль означает пустой лист.</b><br>
+Серые листы после сигнала в запись не входят.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
 
@@ -53,55 +81,114 @@
 
 </div>
 
-### 1. Посчитайте чёрные листы и паузы
-
-1 июля 2018 года в сообщении **Sean** описаны группы чёрных листов и паузы. Схема показывает первые 15 листов строки `start`.<br>1 июля 2018, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/462958401232699392"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, Sean"></a>
-
-1. Отметьте каждую группу `000` как границу слов. Оставшиеся пары `00` отделяют буквы.
-2. Замените одиночную `1` точкой, а `11` тире. Одиночный `0` разделяет знаки внутри буквы.
-3. Разделите `110101101` по одиночным нулям на `11 1 11 1`. Получится `-.-.`. Следующая буква состоит из группы `11`, одного тире.
-
-Сценарий `sheets_to_morse.py` насчитывает в первой строке 56 листов с чёрным квадратом и 51 пустой лист.
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Посчитайте чёрные листы и паузы</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/462958401232699392"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, Sean"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> &nbsp;<sub>1 июля 2018</sub><br>
+1 июля 2018 года в сообщении <b>Sean</b> описаны группы чёрных листов и паузы.<br>
+Схема показывает первые 15 листов строки <code>start</code>.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td colspan="2"><b>Отметьте каждую группу <code>000</code> как границу слов.</b><br>
+Оставшиеся пары <code>00</code> отделяют буквы.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Замените одиночную <code>1</code> точкой, а <code>11</code> тире.</b><br>
+Одиночный <code>0</code> разделяет знаки внутри буквы.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td colspan="2"><b>Разделите <code>110101101</code> по одиночным нулям на <code>11 1 11 1</code>.</b><br>
+Получится <code>-.-.</code>.<br>
+Следующая буква состоит из группы <code>11</code>, одного тире.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>Сценарий <code>sheets_to_morse.py</code> насчитывает в первой строке 56 листов с чёрным квадратом и 51 пустой лист.</b></td></tr>
+</table>
 
 <p align="center">
 <img src="result/1_runs.png" width="650" alt="Первые четыре знака дают C. Два пустых листа отделяют C от T.">
 </p>
 
-### 2. Прочитайте три слова
-
-1 июля 2018 года в чате появились две записи **Sean**. В первой стояли знаки Морзе, во второй слова `CTRL CON DISCON`. В сообщении gareB3AR упомянуты контроллеры Joy-Con. Затем от <img src="../../media/faces/a8c77a3127784000.avif" width="20" height="20" align="absmiddle" alt="Аватар gsBASE">&nbsp;**gsBASE** поступило предложение отсоединить их.<br>1 июля 2018, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/462958914321776650"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, Sean"></a><br>1 июля 2018, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/462958966092070913"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, Sean"></a><br>1 июля 2018, gareB3AR <a href="https://discord.com/channels/460626942190813184/461275582970462209/463014191511633930"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, gareB3AR"></a><br>1 июля 2018, gsBASE <a href="https://discord.com/channels/460626942190813184/461275582970462209/463014435322331136"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, gsBASE"></a>
-
-Найдите каждую группу в таблице Морзе и выпишите соответствующую букву. Сохраните три слова из 4, 3 и 6 букв. Сверьте ответ с выводом сценария.<br><code>morse.txt</code> <a href="result/morse.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · выводом сценария · result/morse.txt"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Прочитайте три слова</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/462958914321776650"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, Sean"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/462958966092070913"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, Sean"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/463014191511633930"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, gareB3AR"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/463014435322331136"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, gsBASE"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> &nbsp;<sub>1 июля 2018</sub><br>
+<img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="gareB3AR">&nbsp;<b>gareB3AR</b> &nbsp;<sub>1 июля 2018</sub><br>
+<img src="../../media/faces/a8c77a3127784000.avif" width="24" align="absmiddle" alt="gsBASE">&nbsp;<b>gsBASE</b> &nbsp;<sub>1 июля 2018</sub><br>
+1 июля 2018 года в чате появились две записи <b>Sean</b>.<br>
+В первой стояли знаки Морзе, во второй слова <code>CTRL CON DISCON</code>.<br>
+В сообщении gareB3AR упомянуты контроллеры Joy-Con.<br>
+Затем от gsBASE поступило предложение отсоединить их.</td></tr>
+<tr><td align="center"><a href="result/morse.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · выводом сценария · result/morse.txt"></a></td><td colspan="2"><b>Найдите каждую группу в таблице Морзе и выпишите соответствующую букву.</b><br>
+Сохраните три слова из 4, 3 и 6 букв.<br>
+Сверьте ответ с выводом сценария.<br>
+<code>morse.txt</code></td></tr>
+</table>
 
 <p align="center">
 <img src="result/2_words.png" width="610" alt="Знаки над буквами дают CTRL, CON и DISCON.">
 </p>
 
-### 3. Проследите за ответами принтера
-
-6 июля 2018 года в сообщении **Neuralzen** упомянуты белые и чёрные листы среди серых. Число белых листов после каждого из первых пяти действий росло от одного до пяти. Следом дважды пришло `R3G1B1`.<br>6 июля 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464712918106374155"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a><br>6 июля 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464713203553665046"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a><br>6 июля 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464713370403078145"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a><br>
-В чате сохранился порядок действий от Neuralzen. В сообщениях нет списка всех попыток. На другой Switch опыт повторился у <img src="../../media/faces/e3da96295c88f734.avif" width="20" height="20" align="absmiddle" alt="Аватар TheMysticalBard">&nbsp;**TheMysticalBard**.<br>6 июля 2018, Neuralzen · <code>2018-07-06_<wbr>Neuralzen_<wbr>order.txt</code> <a href="materials/members/2018-07-06_Neuralzen_order.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · порядок действий · materials/members/2018-07-06_Neuralzen_order.txt"></a><br>6 июля 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464713678667776000"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a><br>6 июля 2018, TheMysticalBard <a href="https://discord.com/channels/460626942190813184/461275582970462209/464725079574577163"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, TheMysticalBard"></a>
-
-Читайте выделенные стороны слева направо. `R` означает правый контроллер, `L` означает левый. Стрелка отмечает начало нового сигнала.
-
-1. Дождитесь у принтера конца первого сигнала и возвращения серых листов.<br>6 июля 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464713830228820008"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a>
-2. Для каждого действия нажмите кнопку отсоединения. Сдвиньте выделенный контроллер до половины и верните на место.<br>6 июля 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464724268652036096"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a>
-3. Выполните `R R L R L L`. Если во время этих действий выйдет чёрный лист, начните последовательность заново.<br>6 июля 2018, TheMysticalBard <a href="https://discord.com/channels/460626942190813184/461275582970462209/464724828612722699"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, TheMysticalBard"></a>
-
-Сценарий берёт порядок из сообщения Neuralzen. По 107 листам он определяет только слова.
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Проследите за ответами принтера</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464712918106374155"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464713203553665046"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464713370403078145"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> &nbsp;<sub>6 июля 2018</sub><br>
+6 июля 2018 года в сообщении <b>Neuralzen</b> упомянуты белые и чёрные листы среди серых.<br>
+Число белых листов после каждого из первых пяти действий росло от одного до пяти.<br>
+Следом дважды пришло <code>R3G1B1</code>.</td></tr>
+<tr><td align="center"><a href="materials/members/2018-07-06_Neuralzen_order.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · порядок действий · materials/members/2018-07-06_Neuralzen_order.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464713678667776000"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464725079574577163"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, TheMysticalBard"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> &nbsp;<sub>6 июля 2018</sub><br>
+<img src="../../media/faces/e3da96295c88f734.avif" width="24" align="absmiddle" alt="TheMysticalBard">&nbsp;<b>TheMysticalBard</b> &nbsp;<sub>6 июля 2018</sub><br>
+В чате сохранился порядок действий от Neuralzen.<br>
+В сообщениях нет списка всех попыток.<br>
+На другой Switch опыт повторился у TheMysticalBard.<br>
+<code>2018-07-06_​Neuralzen_order.txt</code></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/eye.svg" width="44" alt=""></td><td colspan="2"><b>Читайте выделенные стороны слева направо.</b><br>
+<code>R</code> означает правый контроллер, <code>L</code> означает левый.<br>
+Стрелка отмечает начало нового сигнала.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464713830228820008"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a></td><td colspan="2"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"><br>
+<img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> &nbsp;<sub>6 июля 2018</sub><br>
+Дождитесь у принтера конца первого сигнала и возвращения серых листов.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464724268652036096"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a></td><td colspan="2"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"><br>
+<img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> &nbsp;<sub>6 июля 2018</sub><br>
+Для каждого действия нажмите кнопку отсоединения.<br>
+Сдвиньте выделенный контроллер до половины и верните на место.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464724828612722699"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, TheMysticalBard"></a></td><td colspan="2"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"><br>
+<img src="../../media/faces/e3da96295c88f734.avif" width="24" align="absmiddle" alt="TheMysticalBard">&nbsp;<b>TheMysticalBard</b> &nbsp;<sub>6 июля 2018</sub><br>
+Выполните <code>R R L R L L</code>.<br>
+Если во время этих действий выйдет чёрный лист, начните последовательность заново.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>Сценарий берёт порядок из сообщения Neuralzen.</b><br>
+По 107 листам он определяет только слова.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/3_order.png" width="670" alt="Выделены стороны R R L R L L. Перед новым кодом выходит от одного до пяти белых листов.">
 </p>
 
-### 4. Сопоставьте шесть сигналов с цветами
-
-6 июля 2018 года в чате появилась версия <img src="../../media/faces/a8c77a3127784000.avif" width="20" height="20" align="absmiddle" alt="Аватар gsBASE">&nbsp;**gsBASE**. Знаки `R G B` могли означать красный, зелёный и синий. В ответе **Neuralzen** на вопрос <img src="../../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="Аватар Pitch Bright">&nbsp;**Pitch Bright** о цвете контроллеров указано, что оба красные. Позже в сообщении Neuralzen появилась связь между кодом и цветом.<br>6 июля 2018, gsBASE <a href="https://discord.com/channels/460626942190813184/461275582970462209/464715564842221571"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, gsBASE"></a><br>6 июля 2018, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/464746132569063435"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Pitch Bright"></a><br>6 июля 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464746322239553536"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a><br>6 июля 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464795443591643156"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a><br>
-В сообщении <img src="../../media/faces/99b969ec486f0bf3.avif" width="20" height="20" align="absmiddle" alt="Аватар LukeFZ">&nbsp;**LukeFZ** предложена программа для смены цвета в памяти контроллера. Затем появилась таблица шести кодов от <img src="../../media/faces/3f77af80ab876a9d.avif" width="20" height="20" align="absmiddle" alt="Аватар mechler">&nbsp;**mechler**. В сообщении без подписи уточнили, что жёлтый цвет задали программой.<br>6 июля 2018, LukeFZ <a href="https://discord.com/channels/460626942190813184/461275582970462209/464821744830644224"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, LukeFZ"></a><br>6 июля 2018, mechler · <code>2018-07-06_<wbr>mechler_<wbr>colours.txt</code> <a href="materials/members/2018-07-06_mechler_colours.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · таблица шести кодов · materials/members/2018-07-06_mechler_colours.txt"></a><br>6 июля 2018, mechler <a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, mechler"></a><br>6 июля 2018, Сообщение в Discord без имени <a href="https://discord.com/channels/460626942190813184/461275582970462209/464897402013220864"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Сообщение в Discord без имени"></a>
-
-Прочитайте оставшиеся строки `sheets.txt` по шагам 1 и 2. В каждой строке записан код одного контроллера. Для `blue` группы `.-. ..---` дают `R2`. Сверьте остальные четыре знака со схемой.
-
-Сценарий сверяет шесть кодов с таблицей mechler. На схеме каждое значение RGB увеличено в 38 раз, чтобы различить цвета.
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-4.svg" width="44" alt="4"></td><td width="880" colspan="2"><b>Сопоставьте шесть сигналов с цветами</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464715564842221571"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, gsBASE"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464746132569063435"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Pitch Bright"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464746322239553536"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464795443591643156"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a></td><td colspan="2"><img src="../../media/faces/a8c77a3127784000.avif" width="24" align="absmiddle" alt="gsBASE">&nbsp;<b>gsBASE</b> &nbsp;<sub>6 июля 2018</sub><br>
+<img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>6 июля 2018</sub><br>
+<img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> &nbsp;<sub>6 июля 2018</sub><br>
+6 июля 2018 года в чате появилась версия gsBASE.<br>
+Знаки <code>R G B</code> могли означать красный, зелёный и синий.<br>
+В ответе <b>Neuralzen</b> на вопрос Pitch Bright о цвете контроллеров указано, что оба красные.<br>
+Позже в сообщении Neuralzen появилась связь между кодом и цветом.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464821744830644224"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, LukeFZ"></a><br>
+<a href="materials/members/2018-07-06_mechler_colours.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · таблица шести кодов · materials/members/2018-07-06_mechler_colours.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, mechler"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464897402013220864"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Сообщение в Discord без имени"></a></td><td colspan="2"><img src="../../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ">&nbsp;<b>LukeFZ</b> &nbsp;<sub>6 июля 2018</sub><br>
+<img src="../../media/faces/3f77af80ab876a9d.avif" width="24" align="absmiddle" alt="mechler">&nbsp;<b>mechler</b> &nbsp;<sub>6 июля 2018</sub><br>
+<img src="../../.github/readme/initials/421.svg" width="24" align="absmiddle" alt="Сообщение в Discord без имени">&nbsp;<b>Сообщение в Discord без имени</b> &nbsp;<sub>6 июля 2018</sub><br>
+В сообщении LukeFZ предложена программа для смены цвета в памяти контроллера.<br>
+Затем появилась таблица шести кодов от mechler.<br>
+В сообщении без подписи уточнили, что жёлтый цвет задали программой.<br>
+<code>2018-07-06_​mechler_colours.txt</code></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2"><b>Прочитайте оставшиеся строки <code>sheets.txt</code> по шагам 1 и 2.</b><br>
+В каждой строке записан код одного контроллера.<br>
+Для <code>blue</code> группы <code>.-. ..---</code> дают <code>R2</code>.<br>
+Сверьте остальные четыре знака со схемой.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>Сценарий сверяет шесть кодов с таблицей mechler.</b><br>
+На схеме каждое значение RGB увеличено в 38 раз, чтобы различить цвета.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/4_colours.png" width="690" alt="Над кодами видны синий, красный, серый, розовый, зелёный и жёлтый цвета.">
@@ -115,8 +202,16 @@
 
 </div>
 
-1 июля 2018 года в опыте gareB3AR смена даты и времени не изменила первый сигнал. По сообщению без подписи сайт дал обычный ответ на `CTRL CON DISCON`.<br>1 июля 2018, gareB3AR <a href="https://discord.com/channels/460626942190813184/461275582970462209/462889540437409793"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, gareB3AR"></a><br>1 июля 2018, Сообщение в Discord без имени <a href="https://discord.com/channels/460626942190813184/461275582970462209/463031522958770197"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, Сообщение в Discord без имени"></a><br>
-В копии списка с Pastebin у `red` нет листа номер 57. Здесь все 68 листов совпадают с первым кодом в сообщении <img src="../../media/faces/e3da96295c88f734.avif" width="20" height="20" align="absmiddle" alt="Аватар TheMysticalBard">&nbsp;**TheMysticalBard** от 6 июля.<br>6 июля 2018, TheMysticalBard <a href="https://discord.com/channels/460626942190813184/461275582970462209/464745252108894211"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, TheMysticalBard"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/462889540437409793"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, gareB3AR"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/463031522958770197"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 1 июля 2018, Сообщение в Discord без имени"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="gareB3AR">&nbsp;<b>gareB3AR</b> &nbsp;<sub>1 июля 2018</sub><br>
+<img src="../../.github/readme/initials/421.svg" width="24" align="absmiddle" alt="Сообщение в Discord без имени">&nbsp;<b>Сообщение в Discord без имени</b> &nbsp;<sub>1 июля 2018</sub><br>
+1 июля 2018 года в опыте gareB3AR смена даты и времени не изменила первый сигнал.<br>
+По сообщению без подписи сайт дал обычный ответ на <code>CTRL CON DISCON</code>.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464745252108894211"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, TheMysticalBard"></a></td><td colspan="2"><img src="../../media/faces/e3da96295c88f734.avif" width="24" align="absmiddle" alt="TheMysticalBard">&nbsp;<b>TheMysticalBard</b> &nbsp;<sub>6 июля 2018</sub><br>
+В копии списка с Pastebin у <code>red</code> нет листа номер 57.<br>
+Здесь все 68 листов совпадают с первым кодом в сообщении TheMysticalBard от 6 июля.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
 
@@ -126,8 +221,19 @@
 
 </div>
 
-7 июля 2018 года у hofstee пара розового и зелёного контроллеров дала `R5G1B5 R1G4B1`. В сводке без подписи шесть кодов связали с появлением новых страниц состояния.<br>7 июля 2018, hofstee <a href="https://discord.com/channels/460626942190813184/461275582970462209/465100936193507338"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 7 июля 2018, hofstee"></a><br>7 июля 2018, Сообщение в Discord без имени <a href="https://discord.com/channels/460626942190813184/462637922944811028/465122444949323777"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 7 июля 2018, Сообщение в Discord без имени"></a><br>
-14 апреля 2019 года в таблице <img src="../../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Аватар Rozza">&nbsp;**Rozza** значения RGB записаны шестью цифрами. Для `R2G2B6` это `020206`. 27 сентября 2026 года в сообщении Kira появился тот же порядок `rrlrll` из игры.<br>14 апреля 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 14 апреля 2019, Rozza"></a><br>27 сентября 2026, Kira <a href="https://discord.com/channels/460626942190813184/460626942190813186/1553635225790058530"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 сентября 2026, Kira"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/465100936193507338"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 7 июля 2018, hofstee"></a><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/465122444949323777"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 7 июля 2018, Сообщение в Discord без имени"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-hofstee.avif" width="24" align="absmiddle" alt="hofstee">&nbsp;<b>hofstee</b> &nbsp;<sub>7 июля 2018</sub><br>
+<img src="../../.github/readme/initials/421.svg" width="24" align="absmiddle" alt="Сообщение в Discord без имени">&nbsp;<b>Сообщение в Discord без имени</b> &nbsp;<sub>7 июля 2018</sub><br>
+7 июля 2018 года у hofstee пара розового и зелёного контроллеров дала <code>R5G1B5 R1G4B1</code>.<br>
+В сводке без подписи шесть кодов связали с появлением новых страниц состояния.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 14 апреля 2019, Rozza"></a><br>
+<a href="https://discord.com/channels/460626942190813184/460626942190813186/1553635225790058530"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 сентября 2026, Kira"></a></td><td colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14 апреля 2019</sub><br>
+<img src="../../.github/readme/people-discord-kira.avif" width="24" align="absmiddle" alt="Kira">&nbsp;<b>Kira</b> &nbsp;<sub>27 сентября 2026</sub><br>
+14 апреля 2019 года в таблице Rozza значения RGB записаны шестью цифрами.<br>
+Для <code>R2G2B6</code> это <code>020206</code>.<br>
+27 сентября 2026 года в сообщении Kira появился тот же порядок <code>rrlrll</code> из игры.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-printer-2.svg" width="100%" alt="">
 
@@ -137,9 +243,23 @@
 
 </div>
 
-4 июля 2018 года в чате появился вопрос Oakmoss о проводном Pro Controller. В опыте <img src="../../media/faces/de8f55a7a0135889.avif" width="20" height="20" align="absmiddle" alt="Аватар DAD3ANK">&nbsp;**DAD3ANK** 14 апреля 2019 года вышел только первый сигнал.<br>4 июля 2018, Oakmoss <a href="https://discord.com/channels/460626942190813184/461275582970462209/463866911445352459"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 4 июля 2018, Oakmoss"></a><br>14 апреля 2019, DAD3ANK <a href="https://discord.com/channels/460626942190813184/461275582970462209/566792941860028416"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 14 апреля 2019, DAD3ANK"></a>
-
-6 июля 2018 года в опыте <img src="../../media/faces/e3da96295c88f734.avif" width="20" height="20" align="absmiddle" alt="Аватар TheMysticalBard">&nbsp;**TheMysticalBard** фиолетовый дал код розового. Выбирает ли игра ближайший цвет? Так звучал вопрос <img src="../../media/faces/3f77af80ab876a9d.avif" width="20" height="20" align="absmiddle" alt="Аватар mechler">&nbsp;**mechler**. В ответе без подписи упомянули, что белый дал серый. Эти примеры не устанавливают правило для всех цветов.<br>6 июля 2018, TheMysticalBard <a href="https://discord.com/channels/460626942190813184/461275582970462209/464914305696137218"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, TheMysticalBard"></a><br>6 июля 2018, mechler <a href="https://discord.com/channels/460626942190813184/461275582970462209/464926909386588161"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, mechler"></a><br>6 июля 2018, Сообщение в Discord без имени <a href="https://discord.com/channels/460626942190813184/461275582970462209/464931665056235572"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Сообщение в Discord без имени"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/463866911445352459"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 4 июля 2018, Oakmoss"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566792941860028416"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 14 апреля 2019, DAD3ANK"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/4f.svg" width="24" align="absmiddle" alt="Oakmoss">&nbsp;<b>Oakmoss</b> &nbsp;<sub>4 июля 2018</sub><br>
+<img src="../../media/faces/de8f55a7a0135889.avif" width="24" align="absmiddle" alt="DAD3ANK">&nbsp;<b>DAD3ANK</b> &nbsp;<sub>14 апреля 2019</sub><br>
+4 июля 2018 года в чате появился вопрос Oakmoss о проводном Pro Controller.<br>
+В опыте DAD3ANK 14 апреля 2019 года вышел только первый сигнал.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/464914305696137218"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, TheMysticalBard"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464926909386588161"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, mechler"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464931665056235572"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Сообщение в Discord без имени"></a></td><td colspan="2"><img src="../../media/faces/e3da96295c88f734.avif" width="24" align="absmiddle" alt="TheMysticalBard">&nbsp;<b>TheMysticalBard</b> &nbsp;<sub>6 июля 2018</sub><br>
+<img src="../../media/faces/3f77af80ab876a9d.avif" width="24" align="absmiddle" alt="mechler">&nbsp;<b>mechler</b> &nbsp;<sub>6 июля 2018</sub><br>
+<img src="../../.github/readme/initials/421.svg" width="24" align="absmiddle" alt="Сообщение в Discord без имени">&nbsp;<b>Сообщение в Discord без имени</b> &nbsp;<sub>6 июля 2018</sub><br>
+6 июля 2018 года в опыте TheMysticalBard фиолетовый дал код розового.<br>
+Выбирает ли игра ближайший цвет?<br>
+Так звучал вопрос mechler.<br>
+В ответе без подписи упомянули, что белый дал серый.<br>
+Эти примеры не устанавливают правило для всех цветов.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
 
@@ -151,22 +271,45 @@
 
 <!-- files -->
 
-<div align="center">
-
-| Файл · Что это · Откуда |
-| :--- |
-| <code>materials/<wbr>sheets.txt</code> <a href="materials/sheets.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · materials/sheets.txt"></a><br>Семь записей по одному сигналу в строке<br>Восстановлено для этой карты, основа: Pitch Bright, TheMysticalBard и mechler<br>6 июля 2018, TheMysticalBard <a href="https://discord.com/channels/460626942190813184/461275582970462209/464745252108894211"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, TheMysticalBard"></a> |
-| <code>materials/<wbr>morse.txt</code> <a href="materials/morse.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · materials/morse.txt"></a><br>Буквы и цифры азбуки Морзе<br>Сделано для этой карты |
-| <code>materials/<wbr>members/<wbr>2018-07-06_<wbr>Neuralzen_<wbr>order.txt</code> <a href="materials/members/2018-07-06_Neuralzen_order.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · materials/members/2018-07-06_Neuralzen_order.txt"></a><br>Шесть действий с контроллерами<br>Оригинал · 6 июля 2018, Neuralzen <a href="https://discord.com/channels/460626942190813184/461275582970462209/464713678667776000"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a> |
-| <code>materials/<wbr>members/<wbr>2018-07-06_<wbr>mechler_<wbr>colours.txt</code> <a href="materials/members/2018-07-06_mechler_colours.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · materials/members/2018-07-06_mechler_colours.txt"></a><br>Список шести кодов<br>Оригинал · 6 июля 2018, mechler <a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, mechler"></a> |
-| <code>scripts/<wbr>sheets_<wbr>to_<wbr>morse.py</code> <a href="scripts/sheets_to_morse.py"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · scripts/sheets_to_morse.py"></a><br>Прочитать сигналы Морзе и сверить со списком<br>Восстановлено для этой карты, основа: Sean, Neuralzen, TheMysticalBard и mechler<br>6 июля 2018, mechler <a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, mechler"></a> |
-| <code>result/<wbr>1_<wbr>runs.png</code> <a href="result/1_runs.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/1_runs.png"></a><br>Первые 15 листов<br>Результат `scripts/sheets_to_morse.py` |
-| <code>result/<wbr>2_<wbr>words.png</code> <a href="result/2_words.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/2_words.png"></a><br>Три слова азбукой Морзе<br>Результат `scripts/sheets_to_morse.py` |
-| <code>result/<wbr>3_<wbr>order.png</code> <a href="result/3_order.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/3_order.png"></a><br>Действия и ответы принтера<br>Результат `scripts/sheets_to_morse.py` |
-| <code>result/<wbr>4_<wbr>colours.png</code> <a href="result/4_colours.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/4_colours.png"></a><br>Шесть цветов и их коды<br>Результат `scripts/sheets_to_morse.py` |
-| <code>result/<wbr>morse.txt</code> <a href="result/morse.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · result/morse.txt"></a><br>Все семь сигналов азбукой Морзе и текстом<br>Результат `scripts/sheets_to_morse.py` |
-
-</div>
+<table>
+<thead><tr><th>Файл</th><th colspan="2">Что это · Откуда</th></tr></thead>
+<tr><td width="132" align="center"><a href="materials/sheets.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/sheets.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464745252108894211"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, TheMysticalBard"></a></td><td width="880" colspan="2"><b><code>materials/sheets.​txt</code></b><br>
+Семь записей по одному сигналу в строке<br>
+Восстановлено для этой карты, основа: Pitch Bright, TheMysticalBard и mechler<br>
+<img src="../../media/faces/e3da96295c88f734.avif" width="24" align="absmiddle" alt="TheMysticalBard">&nbsp;<b>TheMysticalBard</b> &nbsp;<sub>6 июля 2018</sub></td></tr>
+<tr><td align="center"><a href="materials/morse.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/morse.txt"></a></td><td colspan="2"><b><code>materials/morse.txt</code></b><br>
+Буквы и цифры азбуки Морзе<br>
+Сделано для этой карты</td></tr>
+<tr><td align="center"><a href="materials/members/2018-07-06_Neuralzen_order.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/members/2018-07-06_Neuralzen_order.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464713678667776000"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, Neuralzen"></a></td><td colspan="2"><b><code>materials/members/​2018-07-06_​Neuralzen_order.txt</code></b><br>
+Шесть действий с контроллерами<br>
+Оригинал · <img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> &nbsp;<sub>6 июля 2018</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2018-07-06_mechler_colours.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/members/2018-07-06_mechler_colours.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, mechler"></a></td><td colspan="2"><b><code>materials/members/​2018-07-06_​mechler_colours.txt</code></b><br>
+Список шести кодов<br>
+Оригинал · <img src="../../media/faces/3f77af80ab876a9d.avif" width="24" align="absmiddle" alt="mechler">&nbsp;<b>mechler</b> &nbsp;<sub>6 июля 2018</sub></td></tr>
+<tr><td align="center"><a href="scripts/sheets_to_morse.py"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · scripts/sheets_to_morse.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 6 июля 2018, mechler"></a></td><td colspan="2"><b><code>scripts/sheets_to_​morse.py</code></b><br>
+Прочитать сигналы Морзе и сверить со списком<br>
+Восстановлено для этой карты, основа: Sean, Neuralzen, TheMysticalBard и mechler<br>
+<img src="../../media/faces/3f77af80ab876a9d.avif" width="24" align="absmiddle" alt="mechler">&nbsp;<b>mechler</b> &nbsp;<sub>6 июля 2018</sub></td></tr>
+<tr><td align="center"><a href="result/1_runs.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/1_runs.png"></a></td><td colspan="2"><b><code>result/1_runs.png</code></b><br>
+Первые 15 листов<br>
+Результат <code>scripts/sheets_to_​morse.py</code></td></tr>
+<tr><td align="center"><a href="result/2_words.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/2_words.png"></a></td><td colspan="2"><b><code>result/2_words.png</code></b><br>
+Три слова азбукой Морзе<br>
+Результат <code>scripts/sheets_to_​morse.py</code></td></tr>
+<tr><td align="center"><a href="result/3_order.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/3_order.png"></a></td><td colspan="2"><b><code>result/3_order.png</code></b><br>
+Действия и ответы принтера<br>
+Результат <code>scripts/sheets_to_​morse.py</code></td></tr>
+<tr><td align="center"><a href="result/4_colours.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/4_colours.png"></a></td><td colspan="2"><b><code>result/4_colours.​png</code></b><br>
+Шесть цветов и их коды<br>
+Результат <code>scripts/sheets_to_​morse.py</code></td></tr>
+<tr><td align="center"><a href="result/morse.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · result/morse.txt"></a></td><td colspan="2"><b><code>result/morse.txt</code></b><br>
+Все семь сигналов азбукой Морзе и текстом<br>
+Результат <code>scripts/sheets_to_​morse.py</code></td></tr>
+</table>
 
 <!-- /files -->
 
@@ -180,21 +323,37 @@
 
 <!-- links -->
 
-<div align="center">
-
-| Ссылка · Автор · Что это |
-| :--- |
-| **Проверка на другой Switch** 6 июля 2018, TheMysticalBard <a href="https://youtu.be/qWvlzS_G7Wc"><img src="../../.github/readme/links/link-video-ru.avif" height="28" alt="Ролик · YouTube, 6 июля 2018, TheMysticalBard"></a><br>На записи TheMysticalBard видна повторная проверка порядка. |
-| **R3G1B1** · Neuralzen <a href="https://drive.google.com/file/d/1NJsvw7vaXewfzMNOEtQsG1FJYMF8_UGL/view"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · R3G1B1"></a><br>На записи Neuralzen виден ответ для красного. |
-| **Два синих контроллера** · Neuralzen <a href="https://drive.google.com/file/d/1p0cB2_AWsHPyk_C0NTpPLha7mS67sA2G/view"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · Два синих контроллера"></a><br>На записи Neuralzen виден ответ для синего. |
-| **Joy-Con Toolkit** · CTCaer <a href="https://github.com/CTCaer/jc_toolkit"><img src="../../.github/readme/links/link-github-en.avif" height="28" alt="GitHub · Joy-Con Toolkit"></a><br>В сообщении LukeFZ предложена программа для изменения цвета в памяти контроллера. Здесь достаточно сохранённых строк. |
-| **INSIDE - PRINTER SECRET** · AsinoEsel <a href="https://docs.google.com/document/d/1vlpah0LdCRpJe-OfhnkaiBIcmepGXust5BMbaFJGGt8/edit"><img src="../../.github/readme/links/link-web-ru.avif" height="28" alt="Страница · INSIDE - PRINTER SECRET"></a><br>В разделе 4 общей записи AsinoEsel и других игроков есть строки Switch. |
-| **Переводчик азбуки Морзе** <a href="https://morsecode.world/international/translator.html"><img src="../../.github/readme/links/link-web-ru.avif" height="28" alt="Страница · Переводчик азбуки Морзе"></a><br>Ссылка на переводчик есть в сообщении thingy. В папке есть таблица букв и цифр. |
-| **Строка из 107 листов** <a href="https://pastebin.com/Tgk2stMZ"><img src="../../.github/readme/links/link-web-ru.avif" height="28" alt="Страница · Строка из 107 листов"></a><br>Копия совпадает с первой строкой. Автор не указан. |
-| **Другая запись шести строк** <a href="https://pastebin.com/Q8cCS6d8"><img src="../../.github/readme/links/link-web-ru.avif" height="28" alt="Страница · Другая запись шести строк"></a><br>В копии для красного не хватает пустого листа номер 57. Автор не указан. |
-| **Game Detectives** · Crash, Sean, Layk и Thingy <a href="https://wiki.gamedetectives.net/index.php?title=Inside_ARG"><img src="../../.github/readme/links/link-web-ru.avif" height="28" alt="Страница · Game Detectives"></a><br>Группа собрала решения загадок с принтером. Здесь проверить не удалось (HTTP 403). |
-
-</div>
+<table>
+<thead><tr><th>Ссылка</th><th colspan="2">Автор · Что это</th></tr></thead>
+<tr><td width="132" align="center"><a href="https://youtu.be/qWvlzS_G7Wc"><img src="../../.github/readme/links/link-inline-video-ru.avif" height="28" alt="Ролик · YouTube, 6 июля 2018, TheMysticalBard"></a></td><td width="880" colspan="2"><b>Проверка на другой Switch</b> <img src="../../media/faces/e3da96295c88f734.avif" width="24" align="absmiddle" alt="TheMysticalBard">&nbsp;<b>TheMysticalBard</b> &nbsp;<sub>6 июля 2018</sub><br>
+На записи TheMysticalBard видна повторная проверка порядка.</td></tr>
+<tr><td align="center"><a href="https://drive.google.com/file/d/1NJsvw7vaXewfzMNOEtQsG1FJYMF8_UGL/view"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · R3G1B1"></a></td><td colspan="2"><b>R3G1B1</b><br>
+<img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b><br>
+На записи Neuralzen виден ответ для красного.</td></tr>
+<tr><td align="center"><a href="https://drive.google.com/file/d/1p0cB2_AWsHPyk_C0NTpPLha7mS67sA2G/view"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · Два синих контроллера"></a></td><td colspan="2"><b>Два синих контроллера</b><br>
+<img src="../../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b><br>
+На записи Neuralzen виден ответ для синего.</td></tr>
+<tr><td align="center"><a href="https://github.com/CTCaer/jc_toolkit"><img src="../../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Joy-Con Toolkit"></a></td><td colspan="2"><b>Joy-Con Toolkit</b><br>
+<img src="../../.github/readme/initials/43.svg" width="24" align="absmiddle" alt="CTCaer">&nbsp;<b>CTCaer</b><br>
+В сообщении LukeFZ предложена программа для изменения цвета в памяти контроллера.<br>
+Здесь достаточно сохранённых строк.</td></tr>
+<tr><td align="center"><a href="https://docs.google.com/document/d/1vlpah0LdCRpJe-OfhnkaiBIcmepGXust5BMbaFJGGt8/edit"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · INSIDE - PRINTER SECRET"></a></td><td colspan="2"><b>INSIDE - PRINTER SECRET</b><br>
+<img src="../../.github/readme/people-steam-asinoesel.avif" width="24" align="absmiddle" alt="AsinoEsel">&nbsp;<b>AsinoEsel</b><br>
+В разделе 4 общей записи AsinoEsel и других игроков есть строки Switch.</td></tr>
+<tr><td align="center"><a href="https://morsecode.world/international/translator.html"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · Переводчик азбуки Морзе"></a></td><td colspan="2"><b>Переводчик азбуки Морзе</b><br>
+Ссылка на переводчик есть в сообщении thingy.<br>
+В папке есть таблица букв и цифр.</td></tr>
+<tr><td align="center"><a href="https://pastebin.com/Tgk2stMZ"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · Строка из 107 листов"></a></td><td colspan="2"><b>Строка из 107 листов</b><br>
+Копия совпадает с первой строкой.<br>
+Автор не указан.</td></tr>
+<tr><td align="center"><a href="https://pastebin.com/Q8cCS6d8"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · Другая запись шести строк"></a></td><td colspan="2"><b>Другая запись шести строк</b><br>
+В копии для красного не хватает пустого листа номер 57.<br>
+Автор не указан.</td></tr>
+<tr><td align="center"><a href="https://wiki.gamedetectives.net/index.php?title=Inside_ARG"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · Game Detectives"></a></td><td colspan="2"><b>Game Detectives</b><br>
+<img src="../../.github/readme/initials/43.svg" width="24" align="absmiddle" alt="Crash">&nbsp;<b>Crash</b>, <img src="../../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b>, <img src="../../.github/readme/people-discord-layk.avif" width="24" align="absmiddle" alt="Layk">&nbsp;<b>Layk</b> и <img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="Thingy">&nbsp;<b>Thingy</b><br>
+Группа собрала решения загадок с принтером.<br>
+Здесь проверить не удалось (HTTP 403).</td></tr>
+</table>
 
 <!-- /links -->
 

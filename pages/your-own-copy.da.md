@@ -6,54 +6,62 @@
 
 <h1><img src="../.github/readme/banner-copy-da.avif" width="100%" alt="Kør din egen kopi. Hjemmesiden på din egen computer"></h1>
 
-Hjemmesiden kræver en lokal webserver.<br>
-Installér først Git og Python.
+<p align="center"><b>Hjemmesiden kræver en lokal webserver.</b></p>
 
-Kør kommandoerne i PowerShell.
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="940" colspan="2"><b>Installér først Git og Python.</b></td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Kør kommandoerne i PowerShell.</b></td></tr>
+</table>
 
-1. `git clone --depth 1 https://github.com/sashaok123/INSIDE-ARG-Map.git`
-2. `Set-Location INSIDE-ARG-Map`
-3. `python -m http.server --bind 127.0.0.1`
+```powershell
+git clone --depth 1 https://github.com/sashaok123/INSIDE-ARG-Map.git
+Set-Location INSIDE-ARG-Map
+python -m http.server --bind 127.0.0.1
+```
 
-`http://127.0.0.1:8000/`
+<p align="center"><b><code>http://127.0.0.1:8000/</code></b></p>
 
 <p align="center">
 <a href="http://127.0.0.1:8000/"><img src="../.github/readme/links/jump-map-da.avif" width="449" alt="Åbn kortet på din computer."></a>
 </p>
 
-På macOS og Linux skal du efter overførslen køre `cd INSIDE-ARG-Map` og `python3 -m http.server --bind 127.0.0.1`.
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></td><td width="940" colspan="2"><b>macOS · Linux</b><br>
+På macOS og Linux skal du efter overførslen køre <code>cd INSIDE-ARG-Map</code> og <code>python3 -m http.server --bind 127.0.0.1</code>.</td></tr>
+</table>
 
 <a id="folders"></a>
 
-## Det ligger der i mapperne
+<h2 align="center">Det ligger der i mapperne</h2>
 
-- `data/`<br>
-  fund, beskeder og forbindelser som gzip-komprimeret JSON
-- `data/files/`<br>
-  de filer, du kan hente, se nedenfor
-- `find/`, `sticker/`<br>
-  en lille side til hvert fund og hvert klistermærke
-- `media/`<br>
-  Billeder og lyde.<br>
-Videoer og billeder i fuld størrelse ligger i et andet arkiv.
-- `pages/`<br>
-  de sider, du kan læse her på GitHub
-- `solutions/`<br>
-  løste gåder, du kan løse forfra, med filer og scripts
-- `js/`, `css/`, `fonts/`, `start/`<br>
-  scripts, stylesheets, skrifttyper og baggrundsbilleder
-- `live/`<br>
-  spillernes liste over klistermærker fra GitHub, som tjekkes én gang om dagen
+<table>
+<tr><td width="132" align="center"><code>data/</code></td><td width="880" colspan="2">fund, beskeder og forbindelser som gzip-komprimeret JSON</td></tr>
+<tr><td align="center"><code>data/files/</code></td><td colspan="2">de filer, du kan hente, se nedenfor</td></tr>
+<tr><td align="center"><code>find/</code><br>
+<code>sticker/</code></td><td colspan="2">en lille side til hvert fund og hvert klistermærke</td></tr>
+<tr><td align="center"><code>media/</code></td><td colspan="2">Billeder og lyde.<br>
+Videoer og billeder i fuld størrelse ligger i et andet arkiv.</td></tr>
+<tr><td align="center"><code>pages/</code></td><td colspan="2">de sider, du kan læse her på GitHub</td></tr>
+<tr><td align="center"><code>solutions/</code></td><td colspan="2">løste gåder, du kan løse forfra, med filer og scripts</td></tr>
+<tr><td align="center"><code>js/</code><br>
+<code>css/</code><br>
+<code>fonts/</code><br>
+<code>start/</code></td><td colspan="2">scripts, stylesheets, skrifttyper og baggrundsbilleder</td></tr>
+<tr><td align="center"><code>live/</code></td><td colspan="2">spillernes liste over klistermærker fra GitHub, som tjekkes én gang om dagen</td></tr>
+</table>
 
 <img src="../.github/readme/links/divider-your-own-copy-1.svg" width="100%" alt="">
 
 <a id="files"></a>
 
-## Kun fundene
+<h2 align="center">Kun fundene</h2>
 
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/code.svg" width="44" alt=""></td><td width="940" colspan="2"><b>JSON</b><br>
 Du behøver ikke hele hjemmesiden for at arbejde med fundene.<br>
-På siden **Om kortet** kan du hente dem som JSON, printerens tegnrækker som ren tekst og alle fund som en bog.<br>
-Vil du bygge noget med dem, så brug dem bare.
+På siden <b>Om kortet</b> kan du hente dem som JSON, printerens tegnrækker som ren tekst og alle fund som en bog.<br>
+Vil du bygge noget med dem, så brug dem bare.</td></tr>
+</table>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=about"><img src="../.github/readme/links/jump-about-da.avif" width="449" alt="Om kortet"></a>
@@ -61,34 +69,32 @@ Vil du bygge noget med dem, så brug dem bare.
 
 <a id="data"></a>
 
-## Data til videoer
+<h2 align="center">Data til videoer</h2>
 
-### `data/people.json`
+<h3 align="center"><code>data/people.json</code></h3>
 
-Hver person har ét `id`.<br>
-I `lists.stickers` står bidragene under hvert sted.<br>
-I `lists.arg.items` står deltagerens trin.<br>
-Hvert trin har en gåde, et bidrag og en kilde.<br>
-`arg_order` angiver rækkefølgen af navnene.
+<table>
+<tr><td width="132" align="center"><a href="../data/people.json"><img src="../.github/readme/links/link-inline-file-da.avif" height="28" alt="data/people.json"></a></td><td width="880" colspan="2">Hver person har ét <b><code>id</code></b>.<br>
+I <b><code>lists.stickers</code></b> står bidragene under hvert sted.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></td><td colspan="2">I <b><code>lists.arg.items</code></b> står deltagerens trin.<br>
+Hvert trin har en gåde, et bidrag og en kilde.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/people.svg" width="44" alt=""></td><td colspan="2"><b><code>arg_order</code></b> angiver rækkefølgen af navnene.<br>
+Navnene øverst på ARG-siden har værdien <b><code>true</code></b> i <b><code>lists.arg.core</code></b>.<br>
+Feltet <b><code>lists.arg.text</code></b> beskriver kort personens bidrag.</td></tr>
+</table>
 
-<a href="../data/people.json"><img src="../.github/readme/links/link-file-da.avif" height="28" alt="data/people.json"></a>
+<h3 align="center"><code>data/hunt.json</code></h3>
 
-Navnene øverst på ARG-siden har værdien `true` i `lists.arg.core`.<br>
-Feltet `lists.arg.text` beskriver kort personens bidrag.
-
-### `data/hunt.json`
-
-Listen `arrivals` viser nummer, tegn, plads, dato og kilde.<br>
-I `sum` står antallet af numre og pladser hver for sig.<br>
-`reported` samler meldinger uden fotos.<br>
-`cards` beskriver tab og uafklarede sager.<br>
-Brug `credits` til at nævne bidragyderne.
-
-<a href="../data/hunt.json"><img src="../.github/readme/links/link-file-da.avif" height="28" alt="data/hunt.json"></a>
-
-Begge JSON-filer bruger UTF-8.<br>
-Vælg `en`, `ru` eller `da` for oversatte felter.<br>
-En manglende værdi står som `null` eller en tom liste.
+<table>
+<tr><td width="132" align="center"><a href="../data/hunt.json"><img src="../.github/readme/links/link-inline-file-da.avif" height="28" alt="data/hunt.json"></a></td><td width="880" colspan="2">Listen <b><code>arrivals</code></b> viser nummer, tegn, plads, dato og kilde.<br>
+I <b><code>sum</code></b> står antallet af numre og pladser hver for sig.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></td><td colspan="2"><b><code>reported</code></b> samler meldinger uden fotos.<br>
+<b><code>cards</code></b> beskriver tab og uafklarede sager.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/book.svg" width="44" alt=""></td><td colspan="2">Brug <b><code>credits</code></b> til at nævne bidragyderne.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2">Begge JSON-filer bruger UTF-8.<br>
+Vælg <b><code>en</code></b>, <b><code>ru</code></b> eller <b><code>da</code></b> for oversatte felter.<br>
+En manglende værdi står som <b><code>null</code></b> eller en tom liste.</td></tr>
+</table>
 
 <p align="center">
 <a href="sticker-hunters.da.md"><img src="../.github/readme/links/jump-hunters-da.avif" width="449" alt="Bidrag til klistermærkejagten"></a>

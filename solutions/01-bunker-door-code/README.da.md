@@ -8,11 +8,15 @@
 
 </div>
 
-I INSIDE åbner du den runde dør under majsmarken med et håndtag.
-To spillere kan begynde med hver sin bevægelse og begge få døren op.
-De 14 bevægelser gentager sig i en ring. Du kan afprøve alle startsteder på papir.
+<p align="center"><b>I INSIDE åbner du den runde dør under majsmarken med et håndtag.</b></p>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=how-open-hidden-bunker-hatch"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/controller.svg" width="44" alt=""></td><td width="940" colspan="2"><b>To spillere kan begynde med hver sin bevægelse og begge få døren op.</b><br>
+De 14 bevægelser gentager sig i en ring.<br>
+Du kan afprøve alle startsteder på papir.</td></tr>
+</table>
+
+<p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=how-open-hidden-bunker-hatch"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-bunker-1.svg" width="100%" alt="">
 
@@ -22,20 +26,30 @@ De 14 bevægelser gentager sig i en ring. Du kan afprøve alle startsteder på p
 
 </div>
 
-**I hånden.** Brug et ark papir og de to tekstfiler i `materials`.
-Du behøver kun spillet, hvis du vil høre lydene eller åbne døren.
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></td><td width="940" colspan="2"><b>I hånden.</b><br>
+Brug et ark papir og de to tekstfiler i <code>materials</code>.<br>
+Du behøver kun spillet, hvis du vil høre lydene eller åbne døren.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>Med Python 3 og Pillow.</b><br>
+Åbn PowerShell i mappen <code>01-bunker-door-code</code>.<br>
+Kør disse kommandoer i PowerShell.</td></tr>
+</table>
 
-**Med Python 3 og Pillow.**<br><a href="../README.da.md#one-folder"><img src="../../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a>
+<p align="center"><a href="../README.da.md#one-folder"><img src="../../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a></p>
 
-Åbn PowerShell i mappen `01-bunker-door-code`.
+```powershell
+python -m pip install Pillow
+python scripts/tones_to_moves.py
+```
 
-Kør disse kommandoer i PowerShell.
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Godt råd</b><br>
+Sammenlign de fire billeder og <code>starts.txt</code> i <code>out</code> med facit.<br>
+Scriptet læser spillernes noter.<br>
+Det analyserer ikke lyden fra spillet.</td></tr>
+</table>
 
-    python -m pip install Pillow
-    python scripts/tones_to_moves.py
-
-Sammenlign de fire billeder og `starts.txt` i `out` med facit.<br><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a><br>
-Scriptet læser spillernes noter. Det analyserer ikke lyden fra spillet.
+<p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-bunker-2.svg" width="100%" alt="">
 
@@ -45,20 +59,28 @@ Scriptet læser spillernes noter. Det analyserer ikke lyden fra spillet.
 
 </div>
 
-Den 12. juli 2017 beskrev **Gila** vejen til håndtaget.<br>12. juli 2017, Gila <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=963706434"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · Steam, 12. juli 2017, Gila"></a><br>
-Sluk alle 14 kugler, også den store, og vend tilbage til majsmarken.
-Find lemmen til venstre i den første lysning.
-Hold knappen til at gribe fat nede, og løft lemmen.
-Kravl ned ad stigen, og gå til højre hen til håndtaget.
-
-Den 5. juni 2020 nævnte Pickle den gule ledning, der fører ind i marken.<br>5. juni 2020, Pickle <a href="https://discord.com/channels/460626942190813184/460626942190813186/718516501287796788"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 5. juni 2020, Pickle"></a><br>
-Samme dag beskrev <img src="../../media/faces/5dcaf663ebaca40a.avif" width="20" height="20" align="absmiddle" alt="Avatar for aperson1">&nbsp;**aperson1** metalklangen, når drengen træder på lemmen.<br>5. juni 2020, aperson1 <a href="https://discord.com/channels/460626942190813184/460626942190813186/718546563747545090"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 5. juni 2020, aperson1"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=963706434"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Steam, 12. juli 2017, Gila"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="Gila">&nbsp;<b>Gila</b> &nbsp;<sub>12. juli 2017</sub><br>
+Den 12. juli 2017 beskrev <b>Gila</b> vejen til håndtaget.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/game.svg" width="44" alt=""></td><td colspan="2"><b>Sluk alle 14 kugler, også den store, og vend tilbage til majsmarken.</b><br>
+Find lemmen til venstre i den første lysning.<br>
+Hold knappen til at gribe fat nede, og løft lemmen.<br>
+Kravl ned ad stigen, og gå til højre hen til håndtaget.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/718516501287796788"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 5. juni 2020, Pickle"></a></td><td colspan="2"><img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="Pickle">&nbsp;<b>Pickle</b> &nbsp;<sub>5. juni 2020</sub><br>
+Den 5. juni 2020 nævnte Pickle den gule ledning, der fører ind i marken.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/718546563747545090"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 5. juni 2020, aperson1"></a></td><td colspan="2"><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>5. juni 2020</sub><br>
+Samme dag beskrev aperson1 metalklangen, når drengen træder på lemmen.</td></tr>
+</table>
 
 <p align="center">
 <img src="materials/0_hatch.png" width="1240" alt="Drengen står ved den åbne lem i majsmarken. Det mørke låg ses til venstre for drengen.">
 </p>
 
-Drengen står ved den åbne lem i majsmarken. Det mørke låg ses til venstre for drengen. Billedet er gjort lysere.
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/location.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Drengen står ved den åbne lem i majsmarken.</b><br>
+Det mørke låg ses til venstre for drengen.<br>
+Billedet er gjort lysere.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-bunker-1.svg" width="100%" alt="">
 
@@ -68,63 +90,86 @@ Drengen står ved den åbne lem i majsmarken. Det mørke låg ses til venstre fo
 
 </div>
 
-### 1. Skriv de 14 bevægelser ned
-
-Den 29. juni 2016 åbnede **ZZZZZZach** døren og skrev de 14 bevægelser i en kommentar.<br>29. juni 2016, ZZZZZZach <a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../../.github/readme/links/link-youtube-da.avif" height="28" alt="Kommentar · YouTube, 29. juni 2016, ZZZZZZach"></a><br>
-Brett Makedonski takkede ZZZZZZach i beskrivelsen af sin video.<br>29. juni 2016, Brett Makedonski <a href="https://www.youtube.com/watch?v=v8jTtvgXbMQ"><img src="../../.github/readme/links/link-video-en.avif" height="28" alt="Video · YouTube, 29. juni 2016, Brett Makedonski"></a><br>
-Samme aften pegede **petereggboy** på båndoptageren i spillet.<br>29. juni 2016, petereggboy <a href="https://www.youtube.com/watch?v=zRJ2-tEb89U&amp;lc=Ugg0za2QMR8uoXgCoAEC"><img src="../../.github/readme/links/link-youtube-da.avif" height="28" alt="Kommentar · YouTube, 29. juni 2016, petereggboy"></a>
-
-Læs første linje i <code>starts.txt</code> fra venstre mod højre.<br><code>starts.txt</code> <a href="materials/starts.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · starts.txt · materials/starts.txt"></a><br>
-`U` betyder op, `R` til højre og `L` til venstre.
-Scriptet tegner en pil for hver bevægelse.
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Skriv de 14 bevægelser ned</b></td></tr>
+<tr><td align="center"><a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="Kommentar · YouTube, 29. juni 2016, ZZZZZZach"></a></td><td colspan="2"><img src="../../.github/readme/people-youtube-zzzzzzach.avif" width="24" align="absmiddle" alt="ZZZZZZach">&nbsp;<b>ZZZZZZach</b> &nbsp;<sub>29. juni 2016</sub><br>
+Den 29. juni 2016 åbnede <b>ZZZZZZach</b> døren og skrev de 14 bevægelser i en kommentar.</td></tr>
+<tr><td align="center"><a href="https://www.youtube.com/watch?v=v8jTtvgXbMQ"><img src="../../.github/readme/links/link-inline-video-en.avif" height="28" alt="Video · YouTube, 29. juni 2016, Brett Makedonski"></a></td><td colspan="2"><img src="../../.github/readme/people-youtube-brett_makedonski.avif" width="24" align="absmiddle" alt="Brett Makedonski">&nbsp;<b>Brett Makedonski</b> &nbsp;<sub>29. juni 2016</sub><br>
+Brett Makedonski takkede ZZZZZZach i beskrivelsen af sin video.</td></tr>
+<tr><td align="center"><a href="https://www.youtube.com/watch?v=zRJ2-tEb89U&amp;lc=Ugg0za2QMR8uoXgCoAEC"><img src="../../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="Kommentar · YouTube, 29. juni 2016, petereggboy"></a></td><td colspan="2"><img src="../../.github/readme/people-youtube-petereggboy.avif" width="24" align="absmiddle" alt="petereggboy">&nbsp;<b>petereggboy</b> &nbsp;<sub>29. juni 2016</sub><br>
+Samme aften pegede <b>petereggboy</b> på båndoptageren i spillet.</td></tr>
+<tr><td align="center"><a href="materials/starts.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · starts.txt · materials/starts.txt"></a></td><td colspan="2"><b>Læs første linje i <code>starts.txt</code> fra venstre mod højre.</b></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/arrow.svg" width="44" alt=""></td><td colspan="2"><b><code>U</code> betyder op, <code>R</code> til højre og <code>L</code> til venstre.</b><br>
+Scriptet tegner en pil for hver bevægelse.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/1_moves.png" width="760" alt="De første tre af de 14 pile peger opad, og de sidste tre peger mod højre.">
 </p>
 
-Se efter, om lampen ved døren lyser i spillet. Bevæg håndtaget én gang for hver pil.
-Så skulle den runde dør åbne, som <img src="../../media/faces/041ef3782e78a499.avif" width="20" height="20" align="absmiddle" alt="Avatar for fqpl">&nbsp;**fqpl** beskrev den 7. juli 2016.<br>7. juli 2016, fqpl <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · Steam, 7. juli 2016, fqpl"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Steam, 7. juli 2016, fqpl"></a></td><td width="880" colspan="2"><img src="../../media/faces/041ef3782e78a499.avif" width="24" align="absmiddle" alt="fqpl">&nbsp;<b>fqpl</b> &nbsp;<sub>7. juli 2016</sub><br>
+Se efter, om lampen ved døren lyser i spillet.<br>
+Bevæg håndtaget én gang for hver pil.<br>
+Så skulle den runde dør åbne, som fqpl beskrev den 7. juli 2016.</td></tr>
+</table>
 
 <p align="center">
 <a href="materials/1_lever.png"><img src="../../.github/readme/solutions/step-01.avif" width="610" alt="Åbn hele billedet. Håndtaget til venstre og lampen, der lyser over den runde dør."></a>
 </p>
 
-Til billedet tændte vi manuelt lyset fra tiden efter den store kugle og tredoblede begge lampers lysstyrke.
-
-### 2. Sammenlign to startsteder
-
-Den 1. juli 2016 opdagede balbright78, at den ene kode begyndte midt i den anden.<br>1. juli 2016, balbright78 <a href="https://www.youtube.com/watch?v=8JrxAhIRM3k&amp;lc=Ugik2DlJB2LzHXgCoAEC.8FlrnzXLDzU8Fo0fkomWu5"><img src="../../.github/readme/links/link-youtube-da.avif" height="28" alt="Kommentar · YouTube, 1. juli 2016, balbright78"></a><br>
-Den 7. juli viste <img src="../../media/faces/041ef3782e78a499.avif" width="20" height="20" align="absmiddle" alt="Avatar for fqpl">&nbsp;**fqpl** den anden linje i filen i en vejledning på Steam.<br>7. juli 2016, fqpl <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · Steam, 7. juli 2016, fqpl"></a><br>
-Dagen efter foreslog fqpl, at man kunne begynde hvor som helst.<br>8. juli 2016, fqpl <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162#comment_358417008722124046"><img src="../../.github/readme/links/link-youtube-da.avif" height="28" alt="Kommentar · Steam, 8. juli 2016, fqpl"></a>
-
-1. Skriv `UURLRRRUUURLLL` i en ring med uret. Sæt det første `U` øverst.
-2. Læs fra plads 8 til 14 og derefter fra plads 1 til 7.
-3. Sammenlign med første linje. Begge giver `UUURLLLUURLRRR`.
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/camera.svg" width="44" alt=""></td><td width="880" colspan="2"><b>Til billedet tændte vi manuelt lyset fra tiden efter den store kugle og tredoblede begge lampers lysstyrke.</b></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Sammenlign to startsteder</b></td></tr>
+<tr><td align="center"><a href="https://www.youtube.com/watch?v=8JrxAhIRM3k&amp;lc=Ugik2DlJB2LzHXgCoAEC.8FlrnzXLDzU8Fo0fkomWu5"><img src="../../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="Kommentar · YouTube, 1. juli 2016, balbright78"></a></td><td colspan="2"><img src="../../.github/readme/people-youtube-balbright78.avif" width="24" align="absmiddle" alt="balbright78">&nbsp;<b>balbright78</b> &nbsp;<sub>1. juli 2016</sub><br>
+Den 1. juli 2016 opdagede balbright78, at den ene kode begyndte midt i den anden.</td></tr>
+<tr><td align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Steam, 7. juli 2016, fqpl"></a></td><td colspan="2"><img src="../../media/faces/041ef3782e78a499.avif" width="24" align="absmiddle" alt="fqpl">&nbsp;<b>fqpl</b> &nbsp;<sub>7. juli 2016</sub><br>
+Den 7. juli viste fqpl den anden linje i filen i en vejledning på Steam.</td></tr>
+<tr><td align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162#comment_358417008722124046"><img src="../../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="Kommentar · Steam, 8. juli 2016, fqpl"></a></td><td colspan="2"><img src="../../media/faces/041ef3782e78a499.avif" width="24" align="absmiddle" alt="fqpl">&nbsp;<b>fqpl</b> &nbsp;<sub>8. juli 2016</sub><br>
+Dagen efter foreslog fqpl, at man kunne begynde hvor som helst.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td colspan="2"><b>Skriv <code>UURLRRRUUURLLL</code> i en ring med uret.</b><br>
+Sæt det første <code>U</code> øverst.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Læs fra plads 8 til 14 og derefter fra plads 1 til 7.</b></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td colspan="2"><b>Sammenlign med første linje.</b><br>
+Begge giver <code>UUURLLLUURLRRR</code>.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/2_starts.png" width="480" alt="De orange pile på cirklen viser de to startsteder. fqpl begynder på plads 1 og ZZZZZZach på plads 8.">
 </p>
 
-### 3. Find den bevægelse, der passer til hver lyd
-
-Den 11. juli 2016 forklarede Ribbit Rocket, at hver lyd svarer til en retning på håndtaget.<br>11. juli 2016, Ribbit Rocket <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162#comment_358417461601864058"><img src="../../.github/readme/links/link-youtube-da.avif" height="28" alt="Kommentar · Steam, 11. juli 2016, Ribbit Rocket"></a><br>
-Den 23. juli nævnte MASTAN stederne ved kugle 5, 12 og 13.<br>23. juli 2016, MASTAN <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/#c359543951720873907"><img src="../../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 23. juli 2016, MASTAN"></a><br>
-Den 23. juli 2016 delte **i_hate_drm** albummet på Steam.<br>23. juli 2016, i&#95;hate&#95;drm <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/"><img src="../../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 23. juli 2016, i_hate_drm"></a><br>
-I billedteksten viste i_hate_drm både bogstaver og pile.<br>23. juli 2016, i&#95;hate&#95;drm · Imgur <a href="https://web.archive.org/web/20180604213403/https://imgur.com/a/TnMsM#O4R1weP"><img src="../../.github/readme/links/link-archive-da.avif" height="28" alt="Arkiv · Steam, 23. juli 2016, i_hate_drm · Imgur"></a>
-
-1. Åbn <code>tones.txt</code>. Sammenlign hvert bogstav med pilen nedenunder.<br><code>tones.txt</code> <a href="materials/tones.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · tones.txt · materials/tones.txt"></a>
-2. Erstat `A` med `R`, `C` med `U` og `F` med `L`.
-3. Læs cirklen med uret fra plads 5. Du får `RRRUUURLLLUURL`.
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Find den bevægelse, der passer til hver lyd</b></td></tr>
+<tr><td align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162#comment_358417461601864058"><img src="../../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="Kommentar · Steam, 11. juli 2016, Ribbit Rocket"></a></td><td colspan="2"><img src="../../.github/readme/initials/52.svg" width="24" align="absmiddle" alt="Ribbit Rocket">&nbsp;<b>Ribbit Rocket</b> &nbsp;<sub>11. juli 2016</sub><br>
+Den 11. juli 2016 forklarede Ribbit Rocket, at hver lyd svarer til en retning på håndtaget.</td></tr>
+<tr><td align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/#c359543951720873907"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 23. juli 2016, MASTAN"></a></td><td colspan="2"><img src="../../.github/readme/people-steam-mastan.avif" width="24" align="absmiddle" alt="MASTAN">&nbsp;<b>MASTAN</b> &nbsp;<sub>23. juli 2016</sub><br>
+Den 23. juli nævnte MASTAN stederne ved kugle 5, 12 og 13.</td></tr>
+<tr><td align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 23. juli 2016, i_hate_drm"></a></td><td colspan="2"><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm">&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>23. juli 2016</sub><br>
+Den 23. juli 2016 delte <b>i_hate_drm</b> albummet på Steam.</td></tr>
+<tr><td align="center"><a href="https://web.archive.org/web/20180604213403/https://imgur.com/a/TnMsM#O4R1weP"><img src="../../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Steam, 23. juli 2016, i_hate_drm · Imgur"></a></td><td colspan="2"><img src="../../.github/readme/initials/49.svg" width="24" align="absmiddle" alt="i_hate_drm · Imgur">&nbsp;<b>i&#95;hate&#95;drm · Imgur</b> &nbsp;<sub>23. juli 2016</sub><br>
+I billedteksten viste i_hate_drm både bogstaver og pile.</td></tr>
+<tr><td align="center"><a href="materials/tones.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · tones.txt · materials/tones.txt"></a></td><td colspan="2"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"><br>
+<b>Åbn <code>tones.txt</code>.</b><br>
+Sammenlign hvert bogstav med pilen nedenunder.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Erstat <code>A</code> med <code>R</code>, <code>C</code> med <code>U</code> og <code>F</code> med <code>L</code>.</b></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td colspan="2"><b>Læs cirklen med uret fra plads 5.</b><br>
+Du får <code>RRRUUURLLLUURL</code>.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/3_tones.png" width="760" alt="Pilene viser bevægelsen for hvert bogstav. A er til højre, C er op og F er til venstre.">
 </p>
 
-Scriptet sammenligner bogstaverne med pilene og viser alle 14 startsteder.<br><code>starts.txt</code> <a href="result/starts.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · alle 14 startsteder · result/starts.txt"></a><br>
-Den 11. april 2017 beskrev Barking Sands en hel omgang.<br>11. april 2017, Barking Sands <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=722870367#comment_133261907143049631"><img src="../../.github/readme/links/link-youtube-da.avif" height="28" alt="Kommentar · Steam, 11. april 2017, Barking Sands"></a><br>
-Den 23. oktober 2022 forklarede Ghost Walker, hvordan man finder koden efter gehør.<br>23. oktober 2022, Ghost Walker <a href="https://steamcommunity.com/app/304430/discussions/0/3494256256413451650/"><img src="../../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 23. oktober 2022, Ghost Walker"></a><br>
-Lær de tre lyde ved håndtaget, og skriv en hel omgang ned ved båndoptageren.
-Ifølge <img src="../../media/faces/041ef3782e78a499.avif" width="20" height="20" align="absmiddle" alt="Avatar for fqpl">&nbsp;**fqpl** står den for foden af stigen i kapitel 16.
+<table>
+<tr><td width="132" align="center"><a href="result/starts.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · alle 14 startsteder · result/starts.txt"></a></td><td width="880" colspan="2"><b>Scriptet sammenligner bogstaverne med pilene og viser alle 14 startsteder.</b><br>
+<code>starts.txt</code></td></tr>
+<tr><td align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=722870367#comment_133261907143049631"><img src="../../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="Kommentar · Steam, 11. april 2017, Barking Sands"></a></td><td colspan="2"><img src="../../.github/readme/initials/42.svg" width="24" align="absmiddle" alt="Barking Sands">&nbsp;<b>Barking Sands</b> &nbsp;<sub>11. april 2017</sub><br>
+Den 11. april 2017 beskrev Barking Sands en hel omgang.</td></tr>
+<tr><td align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/3494256256413451650/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 23. oktober 2022, Ghost Walker"></a></td><td colspan="2"><img src="../../.github/readme/people-steam-ghost_walker.avif" width="24" align="absmiddle" alt="Ghost Walker">&nbsp;<b>Ghost Walker</b> &nbsp;<sub>23. oktober 2022</sub><br>
+Den 23. oktober 2022 forklarede Ghost Walker, hvordan man finder koden efter gehør.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/audio.svg" width="44" alt=""></td><td colspan="2"><b>Lær de tre lyde ved håndtaget, og skriv en hel omgang ned ved båndoptageren.</b><br>
+Ifølge <img src="../../media/faces/041ef3782e78a499.avif" width="24" align="absmiddle" alt="fqpl">&nbsp;<b>fqpl</b> står den for foden af stigen i kapitel 16.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-bunker-2.svg" width="100%" alt="">
 
@@ -134,26 +179,42 @@ Ifølge <img src="../../media/faces/041ef3782e78a499.avif" width="20" height="20
 
 </div>
 
-Dette forsøg fra 2023 forklarer et senere resultat. Du kan åbne døren med de 14 bevægelser ovenfor.
-
-Den 15. oktober 2023 delte <img src="../../media/faces/05269d99dfd0cd8c.avif" width="20" height="20" align="absmiddle" alt="Avatar for BHKR">&nbsp;**BHKR** 81 forsøg med ændringer på plads 2, 4, 11 og 12.<br>15. oktober 2023, BHKR · <code>2023-10-15_<wbr>BHKR_<wbr>combos.txt</code> <a href="materials/members/2023-10-15_BHKR_combos.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · 81 forsøg · materials/members/2023-10-15_BHKR_combos.txt"></a><br>15. oktober 2023, BHKR <a href="https://discord.com/channels/460626942190813184/463106924708233216/1163142735973335091"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, BHKR"></a><br>
-Hos <img src="../../media/faces/873834502e184dbb.avif" width="20" height="20" align="absmiddle" alt="Avatar for Raezores">&nbsp;**Raezores** åbnede døren midt i forsøg 22.<br>15. oktober 2023, Raezores <a href="https://discord.com/channels/460626942190813184/463106924708233216/1163151729198628915"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, Raezores"></a><br>
-<img src="../../media/faces/4cf40f63067d3eea.avif" width="20" height="20" align="absmiddle" alt="Avatar for grky">&nbsp;**grky** gentog forsøg 21 og 22 lige efter hinanden.<br>15. oktober 2023, grky <a href="https://discord.com/channels/460626942190813184/463106924708233216/1163167475148541992"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, grky"></a>
-
-1. Tag de sidste tre bevægelser fra forsøg 21, `LLL`.
-2. Tilføj de første elleve fra forsøg 22, `UURLRRRUUUR`.
-3. Find `LLLUURLRRRUUUR` som nummer 12 på listen fra grky.<br>15. oktober 2023, grky · <code>2023-10-15_<wbr>grky_<wbr>orig_<wbr>combos.txt</code> <a href="materials/members/2023-10-15_grky_orig_combos.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · listen fra grky · materials/members/2023-10-15_grky_orig_combos.txt"></a><br>15. oktober 2023, grky <a href="https://discord.com/channels/460626942190813184/463106924708233216/1163172168914440202"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, grky"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/review.svg" width="44" alt=""></td><td width="880" colspan="2"><b>Dette forsøg fra 2023 forklarer et senere resultat.</b><br>
+Du kan åbne døren med de 14 bevægelser ovenfor.</td></tr>
+<tr><td align="center"><a href="materials/members/2023-10-15_BHKR_combos.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · 81 forsøg · materials/members/2023-10-15_BHKR_combos.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1163142735973335091"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, BHKR"></a></td><td colspan="2"><img src="../../media/faces/05269d99dfd0cd8c.avif" width="24" align="absmiddle" alt="BHKR">&nbsp;<b>BHKR</b> &nbsp;<sub>15. oktober 2023</sub><br>
+Den 15. oktober 2023 delte BHKR 81 forsøg med ændringer på plads 2, 4, 11 og 12.<br>
+<code>2023-10-15_BHKR_​combos.txt</code></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1163151729198628915"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, Raezores"></a></td><td colspan="2"><img src="../../media/faces/873834502e184dbb.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> &nbsp;<sub>15. oktober 2023</sub><br>
+Hos Raezores åbnede døren midt i forsøg 22.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1163167475148541992"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, grky"></a></td><td colspan="2"><img src="../../media/faces/4cf40f63067d3eea.avif" width="24" align="absmiddle" alt="grky">&nbsp;<b>grky</b> &nbsp;<sub>15. oktober 2023</sub><br>
+grky gentog forsøg 21 og 22 lige efter hinanden.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td colspan="2"><b>Tag de sidste tre bevægelser fra forsøg 21, <code>LLL</code>.</b></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Tilføj de første elleve fra forsøg 22, <code>UURLRRRUUUR</code>.</b></td></tr>
+<tr><td align="center"><a href="materials/members/2023-10-15_grky_orig_combos.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · listen fra grky · materials/members/2023-10-15_grky_orig_combos.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1163172168914440202"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, grky"></a></td><td colspan="2"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"><br>
+<img src="../../media/faces/4cf40f63067d3eea.avif" width="24" align="absmiddle" alt="grky">&nbsp;<b>grky</b> &nbsp;<sub>15. oktober 2023</sub><br>
+Find <code>LLLUURLRRRUUUR</code> som nummer 12 på listen fra grky.<br>
+<code>2023-10-15_grky_​orig_combos.txt</code></td></tr>
+</table>
 
 <p align="center">
 <img src="result/4_overlap.png" width="760" alt="De sidste tre bevægelser i forsøg 21 og de første elleve i forsøg 22 giver hele koden.">
 </p>
 
-De to forsøg giver 15 muligheder for at vælge 14 bevægelser i træk.
-Scriptet finder kun koden fra bevægelse 12.
-Den 22. oktober 2023 åbnede Raezores døren med otte andre varianter.<br>22. oktober 2023, Raezores <a href="https://discord.com/channels/460626942190813184/463106924708233216/1165628808859234386"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 22. oktober 2023, Raezores"></a><br>
-grky genkendte alle otte fra listen.<br>22. oktober 2023, grky <a href="https://discord.com/channels/460626942190813184/463106924708233216/1165631107434303608"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 22. oktober 2023, grky"></a><br>
-Den 12. november 2023 viste Penta, hvordan spillet tjekker bevægelserne.<br>12. november 2023, Penta <a href="https://discord.com/channels/460626942190813184/460626942190813186/1173355904180158545"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 12. november 2023, Penta"></a><br>
-Den 12. april 2026 fandt <img src="../../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="Avatar for EropKol">&nbsp;**EropKol** fire lydspor med koden i spillets filer.<br>12. april 2026, EropKol <a href="https://discord.com/channels/460626942190813184/460626942190813186/1492984749491359745"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 12. april 2026, EropKol"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1165628808859234386"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 22. oktober 2023, Raezores"></a></td><td width="880" colspan="2"><img src="../../media/faces/873834502e184dbb.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> &nbsp;<sub>22. oktober 2023</sub><br>
+De to forsøg giver 15 muligheder for at vælge 14 bevægelser i træk.<br>
+Scriptet finder kun koden fra bevægelse 12.<br>
+Den 22. oktober 2023 åbnede Raezores døren med otte andre varianter.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1165631107434303608"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 22. oktober 2023, grky"></a></td><td colspan="2"><img src="../../media/faces/4cf40f63067d3eea.avif" width="24" align="absmiddle" alt="grky">&nbsp;<b>grky</b> &nbsp;<sub>22. oktober 2023</sub><br>
+grky genkendte alle otte fra listen.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1173355904180158545"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 12. november 2023, Penta"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-penta.avif" width="24" align="absmiddle" alt="Penta">&nbsp;<b>Penta</b> &nbsp;<sub>12. november 2023</sub><br>
+Den 12. november 2023 viste Penta, hvordan spillet tjekker bevægelserne.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1492984749491359745"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 12. april 2026, EropKol"></a></td><td colspan="2"><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>12. april 2026</sub><br>
+Den 12. april 2026 fandt EropKol fire lydspor med koden i spillets filer.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-bunker-1.svg" width="100%" alt="">
 
@@ -163,13 +224,28 @@ Den 12. april 2026 fandt <img src="../../media/faces/4d9bb52582b5b43a.avif" widt
 
 </div>
 
-- Den 29. juni 2016 prøvede **ZZZZZZach** prikkerne i baggrunden, men døren forblev lukket.<br>29. juni 2016, ZZZZZZach <a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC"><img src="../../.github/readme/links/link-youtube-da.avif" height="28" alt="Kommentar · YouTube, 29. juni 2016, ZZZZZZach"></a>
-- Forsøg 22 alene passer ikke med nogen af de 14 varianter. Slutningen af forsøg 21 skal med.<br>15. oktober 2023, grky <a href="https://discord.com/channels/460626942190813184/463106924708233216/1163167475148541992"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, grky"></a>
-- Den 22. oktober 2023 delte **BigDusty** et script til at lede efter andre koder. Den 29. oktober forklarede <img src="../../media/faces/ed6235fbab268f3c.avif" width="20" height="20" align="absmiddle" alt="Avatar for DarkMatter">&nbsp;**DarkMatter**, hvorfor listen manglede koder på tværs af slutning og begyndelse.<br>22. oktober 2023, BigDusty <a href="https://discord.com/channels/460626942190813184/463106924708233216/1165467355292373112"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 22. oktober 2023, BigDusty"></a><br>29. oktober 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1168242306160267324"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 29. oktober 2023, DarkMatter"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC"><img src="../../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="Kommentar · YouTube, 29. juni 2016, ZZZZZZach"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-youtube-zzzzzzach.avif" width="24" align="absmiddle" alt="ZZZZZZach">&nbsp;<b>ZZZZZZach</b> &nbsp;<sub>29. juni 2016</sub><br>
+Den 29. juni 2016 prøvede <b>ZZZZZZach</b> prikkerne i baggrunden, men døren forblev lukket.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1163167475148541992"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, grky"></a></td><td colspan="2"><img src="../../media/faces/4cf40f63067d3eea.avif" width="24" align="absmiddle" alt="grky">&nbsp;<b>grky</b> &nbsp;<sub>15. oktober 2023</sub><br>
+Forsøg 22 alene passer ikke med nogen af de 14 varianter.<br>
+Slutningen af forsøg 21 skal med.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1165467355292373112"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 22. oktober 2023, BigDusty"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1168242306160267324"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 29. oktober 2023, DarkMatter"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>22. oktober 2023</sub><br>
+<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>29. oktober 2023</sub><br>
+Den 22. oktober 2023 delte <b>BigDusty</b> et script til at lede efter andre koder.<br>
+Den 29. oktober forklarede DarkMatter, hvorfor listen manglede koder på tværs af slutning og begyndelse.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1165468006642614332"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 22. oktober 2023, BigDusty"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>22. oktober 2023</sub><br>
+Filerne i tools/members stammer fra den senere søgning.<br>
+Læs dem kun som tekst.<br>
+AutoHotkey kan sende tastetryk til andre vinduer.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1167221182525866107"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 26. oktober 2023, BigDusty"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1171274770193588284"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 7. november 2023, BigDusty"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>26. oktober 2023</sub><br>
+<img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>7. november 2023</sub><br>
+Den lange liste 5B og delene findes i beskederne.</td></tr>
+</table>
 
-Filerne i tools/members stammer fra den senere søgning.<br><a href="tools/members"><img src="../../.github/readme/links/jump-tools-da.avif" width="449" alt="Spillernes værktøjer"></a><br>
-Læs dem kun som tekst. AutoHotkey kan sende tastetryk til andre vinduer.<br>22. oktober 2023, BigDusty <a href="https://discord.com/channels/460626942190813184/463106924708233216/1165468006642614332"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 22. oktober 2023, BigDusty"></a><br>
-Den lange liste 5B og delene findes i beskederne.<br>26. oktober 2023, BigDusty <a href="https://discord.com/channels/460626942190813184/463106924708233216/1167221182525866107"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 26. oktober 2023, BigDusty"></a><br>7. november 2023, BigDusty <a href="https://discord.com/channels/460626942190813184/463106924708233216/1171274770193588284"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 7. november 2023, BigDusty"></a>
+<p align="center"><a href="tools/members"><img src="../../.github/readme/links/jump-tools-da.avif" width="449" alt="Spillernes værktøjer"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-bunker-2.svg" width="100%" alt="">
 
@@ -179,14 +255,24 @@ Den lange liste 5B og delene findes i beskederne.<br>26. oktober 2023, BigDusty 
 
 </div>
 
-Hvordan fandt den første spiller koden? Det spurgte s o u p om den 28. oktober 2018.<br>28. oktober 2018, s o u p <a href="https://discord.com/channels/460626942190813184/461275582970462209/506002888284176384"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 28. oktober 2018, s o u p"></a><br>
-Et svar samme dag knyttede hver af håndtagets tre stillinger til en lyd.<br>28. oktober 2018, Discord-indlæg uden navn <a href="https://discord.com/channels/460626942190813184/461275582970462209/506022185983279120"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 28. oktober 2018, Discord-indlæg uden navn"></a><br>
-Den 5. januar 2024 beskrev NervXT de samme lyde ved håndtaget og på båndoptageren i kapitel 16.<br>5. januar 2024, NervXT <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162#comment_4035854109131657215"><img src="../../.github/readme/links/link-youtube-da.avif" height="28" alt="Kommentar · Steam, 5. januar 2024, NervXT"></a><br>
-Den 29. juni 2016 skrev **ZZZZZZach** bevægelserne. Kommentaren siger ikke, hvordan ZZZZZZach fandt dem.<br>29. juni 2016, ZZZZZZach <a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../../.github/readme/links/link-youtube-da.avif" height="28" alt="Kommentar · YouTube, 29. juni 2016, ZZZZZZach"></a>
-
-Fandt nogen slutningen uden en guide? Det spurgte Atom om den 5. juni 2020.<br>5. juni 2020, Atom <a href="https://discord.com/channels/460626942190813184/460626942190813186/718567002389872711"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 5. juni 2020, Atom"></a><br>
-Den 11. juni 2020 svarede <img src="../../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="Avatar for Pitch Bright">&nbsp;**Pitch Bright** ja.<br>11. juni 2020, Pitch Bright <a href="https://discord.com/channels/460626942190813184/460626942190813186/720633752543297547"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 11. juni 2020, Pitch Bright"></a><br>
-Det fremgår ikke af de gemte indlæg, hvem der først åbnede lemmen.
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/506002888284176384"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 28. oktober 2018, s o u p"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/53.svg" width="24" align="absmiddle" alt="s o u p">&nbsp;<b>s o u p</b> &nbsp;<sub>28. oktober 2018</sub><br>
+Hvordan fandt den første spiller koden?<br>
+Det spurgte s o u p om den 28. oktober 2018.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/506022185983279120"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 28. oktober 2018, Discord-indlæg uden navn"></a></td><td colspan="2"><img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn">&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>28. oktober 2018</sub><br>
+Et svar samme dag knyttede hver af håndtagets tre stillinger til en lyd.</td></tr>
+<tr><td align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162#comment_4035854109131657215"><img src="../../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="Kommentar · Steam, 5. januar 2024, NervXT"></a></td><td colspan="2"><img src="../../.github/readme/initials/4e.svg" width="24" align="absmiddle" alt="NervXT">&nbsp;<b>NervXT</b> &nbsp;<sub>5. januar 2024</sub><br>
+Den 5. januar 2024 beskrev NervXT de samme lyde ved håndtaget og på båndoptageren i kapitel 16.</td></tr>
+<tr><td align="center"><a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="Kommentar · YouTube, 29. juni 2016, ZZZZZZach"></a></td><td colspan="2"><img src="../../.github/readme/people-youtube-zzzzzzach.avif" width="24" align="absmiddle" alt="ZZZZZZach">&nbsp;<b>ZZZZZZach</b> &nbsp;<sub>29. juni 2016</sub><br>
+Den 29. juni 2016 skrev <b>ZZZZZZach</b> bevægelserne.<br>
+Kommentaren siger ikke, hvordan ZZZZZZach fandt dem.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/718567002389872711"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 5. juni 2020, Atom"></a></td><td colspan="2"><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atom">&nbsp;<b>Atom</b> &nbsp;<sub>5. juni 2020</sub><br>
+Fandt nogen slutningen uden en guide?<br>
+Det spurgte Atom om den 5. juni 2020.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/720633752543297547"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 11. juni 2020, Pitch Bright"></a></td><td colspan="2"><img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>11. juni 2020</sub><br>
+Den 11. juni 2020 svarede Pitch Bright ja.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/question.svg" width="44" alt=""></td><td colspan="2"><b>Det fremgår ikke af de gemte indlæg, hvem der først åbnede lemmen.</b></td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-bunker-1.svg" width="100%" alt="">
 
@@ -201,32 +287,90 @@ Det fremgår ikke af de gemte indlæg, hvem der først åbnede lemmen.
 <details>
 <summary><b>Vis alle 34 filer</b></summary>
 
-<div align="center">
-
-| Fil · Hvad det er · Hvor den kommer fra |
-| :--- |
-| <code>materials/<wbr>0_<wbr>hatch.png</code> <a href="materials/0_hatch.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · materials/0_hatch.png"></a><br>Den åbne lem i majsmarken<br>Original · 12. juli 2017, Gila <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=963706434"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · Steam, 12. juli 2017, Gila"></a> |
-| <code>materials/<wbr>1_<wbr>lever.png</code> <a href="materials/1_lever.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · materials/1_lever.png"></a><br>Håndtaget og lampen ved den runde dør<br>Lavet til kortet, den 26. december 2026 |
-| <code>materials/<wbr>starts.txt</code> <a href="materials/starts.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/starts.txt"></a><br>De to rækkefølger skrevet med U, R og L<br>Genskabt til kortet efter ZZZZZZach og fqpl<br>7. juli 2016, fqpl <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · Steam, 7. juli 2016, fqpl"></a> |
-| <code>materials/<wbr>tones.txt</code> <a href="materials/tones.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/tones.txt"></a><br>Bogstaver og pile fra billedteksten til kugle 5, 12 og 13<br>Genskabt til kortet efter i_hate_drm<br>23. juli 2016, i&#95;hate&#95;drm · Imgur <a href="https://web.archive.org/web/20180604213403/https://imgur.com/a/TnMsM#O4R1weP"><img src="../../.github/readme/links/link-archive-da.avif" height="28" alt="Arkiv · Steam, 23. juli 2016, i_hate_drm · Imgur"></a> |
-| <code>materials/<wbr>members/<wbr>2023-10-15_<wbr>BHKR_<wbr>combos.txt</code> <a href="materials/members/2023-10-15_BHKR_combos.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/members/2023-10-15_BHKR_combos.txt"></a><br>81 forsøg med ændringer på fire pladser<br>Original · 15. oktober 2023, BHKR <a href="https://discord.com/channels/460626942190813184/463106924708233216/1163142735973335091"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, BHKR"></a> |
-| <code>materials/<wbr>members/<wbr>2023-10-15_<wbr>grky_<wbr>orig_<wbr>combos.txt</code> <a href="materials/members/2023-10-15_grky_orig_combos.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/members/2023-10-15_grky_orig_combos.txt"></a><br>Alle 14 startsteder<br>Original · 15. oktober 2023, grky <a href="https://discord.com/channels/460626942190813184/463106924708233216/1163172168914440202"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, grky"></a> |
-| <code>scripts/<wbr>tones_<wbr>to_<wbr>moves.py</code> <a href="scripts/tones_to_moves.py"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · scripts/tones_to_moves.py"></a><br>Omsæt bogstaverne til bevægelser, og tjek de to forsøg<br>Genskabt til kortet efter i_hate_drm, BHKR og grky<br>15. oktober 2023, grky <a href="https://discord.com/channels/460626942190813184/463106924708233216/1163167475148541992"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, grky"></a> |
-| <code>result/<wbr>1_<wbr>moves.png</code> <a href="result/1_moves.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/1_moves.png"></a><br>De 14 bevægelser i kommentaren med løsningen<br>Resultat af `scripts/tones_to_moves.py` |
-| <code>result/<wbr>2_<wbr>starts.png</code> <a href="result/2_starts.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/2_starts.png"></a><br>To startsteder på samme cirkel<br>Resultat af `scripts/tones_to_moves.py` |
-| <code>result/<wbr>3_<wbr>tones.png</code> <a href="result/3_tones.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/3_tones.png"></a><br>En bevægelse for hvert bogstav<br>Resultat af `scripts/tones_to_moves.py` |
-| <code>result/<wbr>4_<wbr>overlap.png</code> <a href="result/4_overlap.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/4_overlap.png"></a><br>Koden på tværs af forsøg 21 og 22<br>Resultat af `scripts/tones_to_moves.py` |
-| <code>result/<wbr>starts.txt</code> <a href="result/starts.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · result/starts.txt"></a><br>De 14 rækker i den rækkefølge, grky brugte<br>Resultat af `scripts/tones_to_moves.py` |
-| <code>tools/<wbr>members/<wbr>2023-10-22_<wbr>BigDusty_<wbr>sequence.py.txt</code> <a href="tools/members/2023-10-22_BigDusty_sequence.py.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · tools/members/2023-10-22_BigDusty_sequence.py.txt"></a><br>Python-tekst fra den senere søgning efter andre koder<br>Original · 22. oktober 2023, BigDusty <a href="https://discord.com/channels/460626942190813184/463106924708233216/1165467355292373112"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 22. oktober 2023, BigDusty"></a> |
-| <code>tools/<wbr>members/<wbr>2023-10-22_<wbr>BigDusty_<wbr>first.ahk.txt</code> <a href="tools/members/2023-10-22_BigDusty_first.ahk.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · tools/members/2023-10-22_BigDusty_first.ahk.txt"></a><br>Det første AutoHotkey-script som tekst<br>Original · 22. oktober 2023, BigDusty <a href="https://discord.com/channels/460626942190813184/463106924708233216/1165468098820853811"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 22. oktober 2023, BigDusty"></a> |
-| <code>tools/<wbr>members/<wbr>2023-10-26_<wbr>BigDusty_<wbr>5B.ahk.txt</code> <a href="tools/members/2023-10-26_BigDusty_5B.ahk.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · tools/members/2023-10-26_BigDusty_5B.ahk.txt"></a><br>AutoHotkey-tekst til 5B.txt<br>Original · 26. oktober 2023, BigDusty <a href="https://discord.com/channels/460626942190813184/463106924708233216/1167221182525866107"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 26. oktober 2023, BigDusty"></a> |
-| <code>tools/<wbr>members/<wbr>2023-10-26_<wbr>BigDusty_<wbr>test.ahk.txt</code> <a href="tools/members/2023-10-26_BigDusty_test.ahk.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · tools/members/2023-10-26_BigDusty_test.ahk.txt"></a><br>AutoHotkey-tekst til test.txt<br>Original · 26. oktober 2023, BigDusty <a href="https://discord.com/channels/460626942190813184/463106924708233216/1167229249007124510"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 26. oktober 2023, BigDusty"></a> |
-| <code>materials/<wbr>members/<wbr>2023-10-26_<wbr>BigDusty_<wbr>test.txt</code> <a href="materials/members/2023-10-26_BigDusty_test.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/members/2023-10-26_BigDusty_test.txt"></a><br>Prøvedata fra den senere søgning<br>Original · 26. oktober 2023, BigDusty <a href="https://discord.com/channels/460626942190813184/463106924708233216/1167229249007124510"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 26. oktober 2023, BigDusty"></a> |
-| <code>materials/<wbr>members/<wbr>2023-10-28_<wbr>BigDusty_<wbr>test.txt</code> <a href="materials/members/2023-10-28_BigDusty_test.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/members/2023-10-28_BigDusty_test.txt"></a><br>Prøvedata fra den senere søgning<br>Original · 28. oktober 2023, BigDusty <a href="https://discord.com/channels/460626942190813184/463106924708233216/1167893173415194756"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 28. oktober 2023, BigDusty"></a> |
-| `BigDusty_Inside_N` (1-13, 17-18) <a href="tools/members"><img src="../../.github/readme/links/link-files-15-da.avif" height="28" alt="Åbn mappe · BigDusty_Inside_N · 15 filer"></a><br>AutoHotkey som tekst til de enkelte dele<br>BigDusty<br>28. oktober 2023, BigDusty <a href="https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 28. oktober 2023, BigDusty"></a><br>7. november 2023, BigDusty <a href="https://discord.com/channels/460626942190813184/463106924708233216/1171274278063329393"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 7. november 2023, BigDusty"></a> |
-| <code>tools/<wbr>members/<wbr>2023-10-29_<wbr>DarkMatter_<wbr>missing.txt</code> <a href="tools/members/2023-10-29_DarkMatter_missing.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · tools/members/2023-10-29_DarkMatter_missing.txt"></a><br>Wolfram-kode fra et skærmbillede uden den lokale mappesti<br>Genskabt til kortet efter DarkMatter<br>29. oktober 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1168241468075421767"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 29. oktober 2023, DarkMatter"></a> |
-
-</div>
+<table>
+<thead><tr><th>Fil</th><th colspan="2">Hvad det er · Hvor den kommer fra</th></tr></thead>
+<tr><td width="132" align="center"><a href="materials/0_hatch.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · materials/0_hatch.png"></a><br>
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=963706434"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Steam, 12. juli 2017, Gila"></a></td><td width="880" colspan="2"><b><code>materials/0_hatch.​png</code></b><br>
+Den åbne lem i majsmarken<br>
+Original · <img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="Gila">&nbsp;<b>Gila</b> &nbsp;<sub>12. juli 2017</sub></td></tr>
+<tr><td align="center"><a href="materials/1_lever.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · materials/1_lever.png"></a></td><td colspan="2"><b><code>materials/1_lever.​png</code></b><br>
+Håndtaget og lampen ved den runde dør<br>
+Lavet til kortet, den 26. december 2026</td></tr>
+<tr><td align="center"><a href="materials/starts.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/starts.txt"></a><br>
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Steam, 7. juli 2016, fqpl"></a></td><td colspan="2"><b><code>materials/starts.​txt</code></b><br>
+De to rækkefølger skrevet med U, R og L<br>
+Genskabt til kortet efter ZZZZZZach og fqpl<br>
+<img src="../../media/faces/041ef3782e78a499.avif" width="24" align="absmiddle" alt="fqpl">&nbsp;<b>fqpl</b> &nbsp;<sub>7. juli 2016</sub></td></tr>
+<tr><td align="center"><a href="materials/tones.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/tones.txt"></a><br>
+<a href="https://web.archive.org/web/20180604213403/https://imgur.com/a/TnMsM#O4R1weP"><img src="../../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Steam, 23. juli 2016, i_hate_drm · Imgur"></a></td><td colspan="2"><b><code>materials/tones.txt</code></b><br>
+Bogstaver og pile fra billedteksten til kugle 5, 12 og 13<br>
+Genskabt til kortet efter i_hate_drm<br>
+<img src="../../.github/readme/initials/49.svg" width="24" align="absmiddle" alt="i_hate_drm · Imgur">&nbsp;<b>i&#95;hate&#95;drm · Imgur</b> &nbsp;<sub>23. juli 2016</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2023-10-15_BHKR_combos.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/members/2023-10-15_BHKR_combos.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1163142735973335091"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, BHKR"></a></td><td colspan="2"><b><code>materials/members/​2023-10-15_BHKR_​combos.txt</code></b><br>
+81 forsøg med ændringer på fire pladser<br>
+Original · <img src="../../media/faces/05269d99dfd0cd8c.avif" width="24" align="absmiddle" alt="BHKR">&nbsp;<b>BHKR</b> &nbsp;<sub>15. oktober 2023</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2023-10-15_grky_orig_combos.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/members/2023-10-15_grky_orig_combos.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1163172168914440202"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, grky"></a></td><td colspan="2"><b><code>materials/members/​2023-10-15_grky_​orig_combos.txt</code></b><br>
+Alle 14 startsteder<br>
+Original · <img src="../../media/faces/4cf40f63067d3eea.avif" width="24" align="absmiddle" alt="grky">&nbsp;<b>grky</b> &nbsp;<sub>15. oktober 2023</sub></td></tr>
+<tr><td align="center"><a href="scripts/tones_to_moves.py"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · scripts/tones_to_moves.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1163167475148541992"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. oktober 2023, grky"></a></td><td colspan="2"><b><code>scripts/tones_to_​moves.py</code></b><br>
+Omsæt bogstaverne til bevægelser, og tjek de to forsøg<br>
+Genskabt til kortet efter i_hate_drm, BHKR og grky<br>
+<img src="../../media/faces/4cf40f63067d3eea.avif" width="24" align="absmiddle" alt="grky">&nbsp;<b>grky</b> &nbsp;<sub>15. oktober 2023</sub></td></tr>
+<tr><td align="center"><a href="result/1_moves.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/1_moves.png"></a></td><td colspan="2"><b><code>result/1_moves.png</code></b><br>
+De 14 bevægelser i kommentaren med løsningen<br>
+Resultat af <code>scripts/tones_to_​moves.py</code></td></tr>
+<tr><td align="center"><a href="result/2_starts.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/2_starts.png"></a></td><td colspan="2"><b><code>result/2_starts.png</code></b><br>
+To startsteder på samme cirkel<br>
+Resultat af <code>scripts/tones_to_​moves.py</code></td></tr>
+<tr><td align="center"><a href="result/3_tones.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/3_tones.png"></a></td><td colspan="2"><b><code>result/3_tones.png</code></b><br>
+En bevægelse for hvert bogstav<br>
+Resultat af <code>scripts/tones_to_​moves.py</code></td></tr>
+<tr><td align="center"><a href="result/4_overlap.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/4_overlap.png"></a></td><td colspan="2"><b><code>result/4_overlap.​png</code></b><br>
+Koden på tværs af forsøg 21 og 22<br>
+Resultat af <code>scripts/tones_to_​moves.py</code></td></tr>
+<tr><td align="center"><a href="result/starts.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · result/starts.txt"></a></td><td colspan="2"><b><code>result/starts.txt</code></b><br>
+De 14 rækker i den rækkefølge, grky brugte<br>
+Resultat af <code>scripts/tones_to_​moves.py</code></td></tr>
+<tr><td align="center"><a href="tools/members/2023-10-22_BigDusty_sequence.py.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · tools/members/2023-10-22_BigDusty_sequence.py.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1165467355292373112"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 22. oktober 2023, BigDusty"></a></td><td colspan="2"><b><code>tools/members/​2023-10-22_​BigDusty_sequence.​py.txt</code></b><br>
+Python-tekst fra den senere søgning efter andre koder<br>
+Original · <img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>22. oktober 2023</sub></td></tr>
+<tr><td align="center"><a href="tools/members/2023-10-22_BigDusty_first.ahk.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · tools/members/2023-10-22_BigDusty_first.ahk.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1165468098820853811"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 22. oktober 2023, BigDusty"></a></td><td colspan="2"><b><code>tools/members/​2023-10-22_​BigDusty_first.​ahk.txt</code></b><br>
+Det første AutoHotkey-script som tekst<br>
+Original · <img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>22. oktober 2023</sub></td></tr>
+<tr><td align="center"><a href="tools/members/2023-10-26_BigDusty_5B.ahk.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · tools/members/2023-10-26_BigDusty_5B.ahk.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1167221182525866107"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 26. oktober 2023, BigDusty"></a></td><td colspan="2"><b><code>tools/members/​2023-10-26_​BigDusty_5B.ahk.txt</code></b><br>
+AutoHotkey-tekst til 5B.txt<br>
+Original · <img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>26. oktober 2023</sub></td></tr>
+<tr><td align="center"><a href="tools/members/2023-10-26_BigDusty_test.ahk.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · tools/members/2023-10-26_BigDusty_test.ahk.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1167229249007124510"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 26. oktober 2023, BigDusty"></a></td><td colspan="2"><b><code>tools/members/​2023-10-26_​BigDusty_test.ahk.​txt</code></b><br>
+AutoHotkey-tekst til test.txt<br>
+Original · <img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>26. oktober 2023</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2023-10-26_BigDusty_test.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/members/2023-10-26_BigDusty_test.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1167229249007124510"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 26. oktober 2023, BigDusty"></a></td><td colspan="2"><b><code>materials/members/​2023-10-26_​BigDusty_test.txt</code></b><br>
+Prøvedata fra den senere søgning<br>
+Original · <img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>26. oktober 2023</sub></td></tr>
+<tr><td align="center"><a href="materials/members/2023-10-28_BigDusty_test.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/members/2023-10-28_BigDusty_test.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1167893173415194756"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 28. oktober 2023, BigDusty"></a></td><td colspan="2"><b><code>materials/members/​2023-10-28_​BigDusty_test.txt</code></b><br>
+Prøvedata fra den senere søgning<br>
+Original · <img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>28. oktober 2023</sub></td></tr>
+<tr><td align="center"><a href="tools/members"><img src="../../.github/readme/links/link-inline-files-15-da.avif" height="28" alt="Åbn mappe · BigDusty_Inside_N · 15 filer"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1167896300193333399"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 28. oktober 2023, BigDusty"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1171274278063329393"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 7. november 2023, BigDusty"></a></td><td colspan="2"><code>BigDusty_Inside_N</code> (1-13, 17-18)<br>
+AutoHotkey som tekst til de enkelte dele<br>
+BigDusty<br>
+<img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>28. oktober 2023</sub><br>
+<img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>7. november 2023</sub></td></tr>
+<tr><td align="center"><a href="tools/members/2023-10-29_DarkMatter_missing.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · tools/members/2023-10-29_DarkMatter_missing.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1168241468075421767"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 29. oktober 2023, DarkMatter"></a></td><td colspan="2"><b><code>tools/members/​2023-10-29_​DarkMatter_​missing.txt</code></b><br>
+Wolfram-kode fra et skærmbillede uden den lokale mappesti<br>
+Genskabt til kortet efter DarkMatter<br>
+<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>29. oktober 2023</sub></td></tr>
+</table>
 
 </details>
 
@@ -242,14 +386,13 @@ Det fremgår ikke af de gemte indlæg, hvem der først åbnede lemmen.
 
 <!-- links -->
 
-<div align="center">
-
-| Link · Af · Hvad det er |
-| :--- |
-| **AutoHotkey** <a href="https://www.autohotkey.com/"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · AutoHotkey"></a><br>BigDusty brugte det til at lede efter andre koder |
-| **Mathematica** <a href="https://www.wolfram.com/mathematica/"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · Mathematica"></a><br>DarkMatter sammenlignede listerne i Wolfram Language |
-
-</div>
+<table>
+<thead><tr><th>Link</th><th colspan="2">Af · Hvad det er</th></tr></thead>
+<tr><td width="132" align="center"><a href="https://www.autohotkey.com/"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · AutoHotkey"></a></td><td width="880" colspan="2"><b>AutoHotkey</b><br>
+BigDusty brugte det til at lede efter andre koder</td></tr>
+<tr><td align="center"><a href="https://www.wolfram.com/mathematica/"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Mathematica"></a></td><td colspan="2"><b>Mathematica</b><br>
+DarkMatter sammenlignede listerne i Wolfram Language</td></tr>
+</table>
 
 <!-- /links -->
 

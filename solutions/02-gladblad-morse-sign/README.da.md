@@ -8,9 +8,13 @@
 
 </div>
 
-I INSIDE kommer et svagt skilt til syne ved ubåden. Spillerne læste de otte bogstaver flere år før de fandt væggen.
+<p align="center"><b>I INSIDE kommer et svagt skilt til syne ved ubåden.</b></p>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=gladblad-hidden-morse-sign-wall"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/search.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Spillerne læste de otte bogstaver flere år før de fandt væggen.</b></td></tr>
+</table>
+
+<p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=gladblad-hidden-morse-sign-wall"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt="">
 
@@ -20,14 +24,29 @@ I INSIDE kommer et svagt skilt til syne ved ubåden. Spillerne læste de otte bo
 
 </div>
 
-**I hånden.** Brug afskriften og de fem bogstaver nedenfor.<br><code>sign.txt</code> <a href="materials/sign.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · afskriften · materials/sign.txt"></a>
+<table>
+<tr><td width="132" align="center"><a href="materials/sign.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · afskriften · materials/sign.txt"></a></td><td width="880" colspan="2"><b>I hånden.</b><br>
+Brug afskriften og de fem bogstaver nedenfor.<br>
+<code>sign.txt</code></td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>Med Python 3.</b><br>
+Åbn PowerShell i <code>02-gladblad-morse-​sign</code>, og kør disse kommandoer.</td></tr>
+</table>
 
-**Med Python 3.**<br><a href="../README.da.md#one-folder"><img src="../../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a><br>Åbn PowerShell i `02-gladblad-morse-sign`, og kør disse kommandoer.
+<p align="center"><a href="../README.da.md#one-folder"><img src="../../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a></p>
 
-    python -m pip install "Pillow>=10.1.0"
-    python scripts/morse_sign.py
+```powershell
+python -m pip install "Pillow>=10.1.0"
+python scripts/morse_sign.py
+```
 
-Sammenlign `out` med facit. Scriptet bruger mellemrummene i filen. Det finder ikke væggen.<br><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Godt råd</b><br>
+Sammenlign <code>out</code> med facit.<br>
+Scriptet bruger mellemrummene i filen.<br>
+Det finder ikke væggen.</td></tr>
+</table>
+
+<p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-game_world-2.svg" width="100%" alt="">
 
@@ -37,7 +56,11 @@ Sammenlign `out` med facit. Scriptet bruger mellemrummene i filen. Det finder ik
 
 </div>
 
-Den 8. juli 2016 fandt **xzs** billedet `Sign_SecretMorse` i spillets filer og læste ordet. Indlægget viser svaret uden en bogstavtabel.<br>8. juli 2016, xzs <a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 8. juli 2016, xzs"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 8. juli 2016, xzs"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-steam-xzs.avif" width="24" align="absmiddle" alt="xzs">&nbsp;<b>xzs</b> &nbsp;<sub>8. juli 2016</sub><br>
+Den 8. juli 2016 fandt <b>xzs</b> billedet <code>Sign_SecretMorse</code> i spillets filer og læste ordet.<br>
+Indlægget viser svaret uden en bogstavtabel.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt="">
 
@@ -47,17 +70,27 @@ Den 8. juli 2016 fandt **xzs** billedet `Sign_SecretMorse` i spillets filer og l
 
 </div>
 
-### 1. Del tegnene i grupper
-
-Den 28. september 2026 skrev <img src="../../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Avatar for Kappa">&nbsp;**Kappa** grupperne med mellemrum. Skriv en gruppe i hvert felt. Et kort tegn er en prik, et langt en streg. Scriptet tæller 25 tegn i otte grupper.<br>28. september 2026, Kappa <a href="https://discord.com/channels/460626942190813184/460626942190813186/1554086058730459176"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 28. september 2026, Kappa"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Del tegnene i grupper</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1554086058730459176"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 28. september 2026, Kappa"></a></td><td colspan="2"><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> &nbsp;<sub>28. september 2026</sub><br>
+Den 28. september 2026 skrev Kappa grupperne med mellemrum.<br>
+Skriv en gruppe i hvert felt.<br>
+Et kort tegn er en prik, et langt en streg.<br>
+Scriptet tæller 25 tegn i otte grupper.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/1_groups.png" width="760" alt="Otte grupper med 25 tegn i alt">
 </p>
 
-### 2. Læs et bogstav for hver gruppe
-
-Brug `--. G`, `.-.. L`, `.- A`, `-.. D`, `-... B`. Læs fra venstre mod højre. De sidste tre grupper gentager gruppe 2, 3 og 4. Scriptet sammenligner ordet med svaret fra **xzs**.<br>8. juli 2016, xzs <a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 8. juli 2016, xzs"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Læs et bogstav for hver gruppe</b></td></tr>
+<tr><td align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 8. juli 2016, xzs"></a></td><td colspan="2"><img src="../../.github/readme/people-steam-xzs.avif" width="24" align="absmiddle" alt="xzs">&nbsp;<b>xzs</b> &nbsp;<sub>8. juli 2016</sub><br>
+Brug <code>--. G</code>, <code>.-.. L</code>, <code>.- A</code>, <code>-.. D</code>, <code>-... B</code>.<br>
+Læs fra venstre mod højre.<br>
+De sidste tre grupper gentager gruppe 2, 3 og 4.<br>
+Scriptet sammenligner ordet med svaret fra <b>xzs</b>.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/2_letters.png" width="760" alt="De otte grupper danner GLADBLAD">
@@ -71,9 +104,21 @@ Brug `--. G`, `.-.. L`, `.- A`, `-.. D`, `-... B`. Læs fra venstre mod højre. 
 
 </div>
 
-Den 25. april 2020 spurgte Pickle, hvor skiltet dukker op. Den 8. maj 2026 fandt <img src="../../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="Avatar for EropKol">&nbsp;**EropKol** det ved at hoppe ved væggen nær kuglen ved ubåden.<br>25. april 2020, Pickle <a href="https://discord.com/channels/460626942190813184/461275582970462209/703402044249342012"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. april 2020, Pickle"></a><br>8. maj 2026, Ероп <a href="https://discord.com/channels/460626942190813184/460626942190813186/1502324005242409052"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 8. maj 2026, Ероп"></a>
-
-Den 24. september 2026 skrev Fortisq Studio, at du skal ind på stedet fire gange. Gå ud på kanten ved venstre væg. Gå væk og tilbage tre gange. Vent to minutter. <img src="../../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Avatar for Kappa">&nbsp;**Kappa** beskrev den langsomme overgang den 28. september.<br>24. september 2026, Fortisq Studio <a href="https://steamcommunity.com/app/304430/discussions/0/572675720491528157/#c594068102506991599"><img src="../../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 24. september 2026, Fortisq Studio"></a><br>28. september 2026, Kappa <a href="https://discord.com/channels/460626942190813184/460626942190813186/1554086058730459176"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 28. september 2026, Kappa"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/703402044249342012"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. april 2020, Pickle"></a><br>
+<a href="https://discord.com/channels/460626942190813184/460626942190813186/1502324005242409052"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 8. maj 2026, Ероп"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="Pickle">&nbsp;<b>Pickle</b> &nbsp;<sub>25. april 2020</sub><br>
+<img src="../../.github/readme/initials/415.svg" width="24" align="absmiddle" alt="Ероп">&nbsp;<b>Ероп</b> &nbsp;<sub>8. maj 2026</sub><br>
+Den 25. april 2020 spurgte Pickle, hvor skiltet dukker op.<br>
+Den 8. maj 2026 fandt <img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> det ved at hoppe ved væggen nær kuglen ved ubåden.</td></tr>
+<tr><td align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/572675720491528157/#c594068102506991599"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 24. september 2026, Fortisq Studio"></a><br>
+<a href="https://discord.com/channels/460626942190813184/460626942190813186/1554086058730459176"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 28. september 2026, Kappa"></a></td><td colspan="2"><img src="../../.github/readme/people-steam-fortisq_studio.avif" width="24" align="absmiddle" alt="Fortisq Studio">&nbsp;<b>Fortisq Studio</b> &nbsp;<sub>24. september 2026</sub><br>
+<img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> &nbsp;<sub>28. september 2026</sub><br>
+Den 24. september 2026 skrev Fortisq Studio, at du skal ind på stedet fire gange.<br>
+Gå ud på kanten ved venstre væg.<br>
+Gå væk og tilbage tre gange.<br>
+Vent to minutter.<br>
+Kappa beskrev den langsomme overgang den 28. september.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt="">
 
@@ -83,7 +128,13 @@ Den 24. september 2026 skrev Fortisq Studio, at du skal ind på stedet fire gang
 
 </div>
 
-Den 18. oktober 2020 foreslog abho ordet til printeren. Forsøget fra <img src="../../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="Avatar for ghaith">&nbsp;**ghaith** mislykkedes.<br>18. oktober 2020, abho <a href="https://discord.com/channels/460626942190813184/461275582970462209/767185947783069707"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 18. oktober 2020, abho"></a><br>18. oktober 2020, ghaith <a href="https://discord.com/channels/460626942190813184/461275582970462209/767186776456036353"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 18. oktober 2020, ghaith"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/767185947783069707"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 18. oktober 2020, abho"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/767186776456036353"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 18. oktober 2020, ghaith"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-abho.avif" width="24" align="absmiddle" alt="abho">&nbsp;<b>abho</b> &nbsp;<sub>18. oktober 2020</sub><br>
+<img src="../../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith">&nbsp;<b>ghaith</b> &nbsp;<sub>18. oktober 2020</sub><br>
+Den 18. oktober 2020 foreslog abho ordet til printeren.<br>
+Forsøget fra ghaith mislykkedes.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-game_world-2.svg" width="100%" alt="">
 
@@ -93,7 +144,18 @@ Den 18. oktober 2020 foreslog abho ordet til printeren. Forsøget fra <img src="
 
 </div>
 
-Hvad betyder ordet? Det spurgte **xzs** om den 8. juli 2016. Den 16. juli knyttede Talhante ordet til en grafikers hjemmeside. Den 22. september 2026 nævnte pex navnet Tobias Biehl. Indlæggene forklarer ikke, hvorfor ordet står på væggen.<br>8. juli 2016, xzs <a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 8. juli 2016, xzs"></a><br>16. juli 2016, Talhante <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942108152943"><img src="../../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 16. juli 2016, Talhante"></a><br>22. september 2026, pex <a href="https://discord.com/channels/460626942190813184/461275582970462209/1552070816743825479"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 22. september 2026, pex"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 8. juli 2016, xzs"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942108152943"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 16. juli 2016, Talhante"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1552070816743825479"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 22. september 2026, pex"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-steam-xzs.avif" width="24" align="absmiddle" alt="xzs">&nbsp;<b>xzs</b> &nbsp;<sub>8. juli 2016</sub><br>
+<img src="../../.github/readme/initials/54.svg" width="24" align="absmiddle" alt="Talhante">&nbsp;<b>Talhante</b> &nbsp;<sub>16. juli 2016</sub><br>
+<img src="../../.github/readme/people-discord-pex.avif" width="24" align="absmiddle" alt="pex">&nbsp;<b>pex</b> &nbsp;<sub>22. september 2026</sub><br>
+Hvad betyder ordet?<br>
+Det spurgte <b>xzs</b> om den 8. juli 2016.<br>
+Den 16. juli knyttede Talhante ordet til en grafikers hjemmeside.<br>
+Den 22. september 2026 nævnte pex navnet Tobias Biehl.<br>
+Indlæggene forklarer ikke, hvorfor ordet står på væggen.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt="">
 
@@ -105,17 +167,28 @@ Hvad betyder ordet? Det spurgte **xzs** om den 8. juli 2016. Den 16. juli knytte
 
 <!-- files -->
 
-<div align="center">
-
-| Fil · Hvad det er · Hvor den kommer fra |
-| :--- |
-| <code>materials/<wbr>sign.txt</code> <a href="materials/sign.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/sign.txt"></a><br>De otte grupper fra Kappas indlæg<br>Genskabt til kortet efter Kappa<br>28. september 2026, Kappa <a href="https://discord.com/channels/460626942190813184/460626942190813186/1554086058730459176"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 28. september 2026, Kappa"></a> |
-| <code>scripts/<wbr>morse_<wbr>sign.py</code> <a href="scripts/morse_sign.py"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · scripts/morse_sign.py"></a><br>Læs morsetegnene<br>Genskabt til kortet efter xzs<br>8. juli 2016, xzs <a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 8. juli 2016, xzs"></a> |
-| <code>result/<wbr>1_<wbr>groups.png</code> <a href="result/1_groups.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/1_groups.png"></a><br>Otte grupper med 25 tegn i alt<br>Resultat af `scripts/morse_sign.py` |
-| <code>result/<wbr>2_<wbr>letters.png</code> <a href="result/2_letters.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/2_letters.png"></a><br>De otte grupper danner GLADBLAD<br>Resultat af `scripts/morse_sign.py` |
-| <code>result/<wbr>word.txt</code> <a href="result/word.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · result/word.txt"></a><br>Grupperne og deres bogstaver<br>Resultat af `scripts/morse_sign.py` |
-
-</div>
+<table>
+<thead><tr><th>Fil</th><th colspan="2">Hvad det er · Hvor den kommer fra</th></tr></thead>
+<tr><td width="132" align="center"><a href="materials/sign.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/sign.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/460626942190813186/1554086058730459176"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 28. september 2026, Kappa"></a></td><td width="880" colspan="2"><b><code>materials/sign.txt</code></b><br>
+De otte grupper fra Kappas indlæg<br>
+Genskabt til kortet efter Kappa<br>
+<img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> &nbsp;<sub>28. september 2026</sub></td></tr>
+<tr><td align="center"><a href="scripts/morse_sign.py"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · scripts/morse_sign.py"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 8. juli 2016, xzs"></a></td><td colspan="2"><b><code>scripts/morse_​sign.py</code></b><br>
+Læs morsetegnene<br>
+Genskabt til kortet efter xzs<br>
+<img src="../../.github/readme/people-steam-xzs.avif" width="24" align="absmiddle" alt="xzs">&nbsp;<b>xzs</b> &nbsp;<sub>8. juli 2016</sub></td></tr>
+<tr><td align="center"><a href="result/1_groups.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/1_groups.png"></a></td><td colspan="2"><b><code>result/1_groups.png</code></b><br>
+Otte grupper med 25 tegn i alt<br>
+Resultat af <code>scripts/morse_​sign.py</code></td></tr>
+<tr><td align="center"><a href="result/2_letters.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/2_letters.png"></a></td><td colspan="2"><b><code>result/2_letters.​png</code></b><br>
+De otte grupper danner GLADBLAD<br>
+Resultat af <code>scripts/morse_​sign.py</code></td></tr>
+<tr><td align="center"><a href="result/word.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · result/word.txt"></a></td><td colspan="2"><b><code>result/word.txt</code></b><br>
+Grupperne og deres bogstaver<br>
+Resultat af <code>scripts/morse_​sign.py</code></td></tr>
+</table>
 
 <!-- /files -->
 
@@ -129,13 +202,11 @@ Hvad betyder ordet? Det spurgte **xzs** om den 8. juli 2016. Den 16. juli knytte
 
 <!-- links -->
 
-<div align="center">
-
-| Link · Af · Hvad det er |
-| :--- |
-| **Morse Code World** <a href="https://morsecode.world/international/translator.html"><img src="../../.github/readme/links/link-web-da.avif" height="28" alt="Webside · Morse Code World"></a><br>Tjek mellemrummene og de otte bogstaver |
-
-</div>
+<table>
+<thead><tr><th>Link</th><th colspan="2">Af · Hvad det er</th></tr></thead>
+<tr><td width="132" align="center"><a href="https://morsecode.world/international/translator.html"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Morse Code World"></a></td><td width="880" colspan="2"><b>Morse Code World</b><br>
+Tjek mellemrummene og de otte bogstaver</td></tr>
+</table>
 
 <!-- /links -->
 

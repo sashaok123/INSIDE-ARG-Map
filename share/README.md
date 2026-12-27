@@ -7,16 +7,20 @@
 <a href="README.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
-# Send us a photo of your INSIDE sticker!
+<h1 align="center">Send us a photo of your INSIDE sticker!</h1>
 
-Open the Collector’s Edition box.<br>
+<p align="center"><b>Open the Collector’s Edition box.</b></p>
+
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Important</b><br>
 Leave the black paper sealed.<br>
 Take one photo showing the sign and the number.<br>
-If you prefer to keep the box sealed, just tell us.
+If you prefer to keep the box sealed, just tell us.</td></tr>
+</table>
 
-## Choose where to send it
+<h2 align="center">Choose where to send it</h2>
 
-You can send the photo through the website without an account.
+<p align="center"><b>You can send the photo through the website without an account.</b></p>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src="../.github/readme/links/card-website-en.avif" width="32%" alt="Website. No account needed."></a>
@@ -24,173 +28,199 @@ You can send the photo through the website without an account.
 <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src="../.github/readme/links/card-github-en.avif" width="32%" alt="GitHub. Attachments are public."></a>
 </p>
 
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/archive.svg" width="44" alt=""></td><td width="940" colspan="2"><b>GitHub</b><br>
 twinysam (Santi) and Raezores maintain the archive.<br>
 Anyone can see your GitHub post and attachments.<br>
-Keep addresses and other personal details out of the photo.
+Keep addresses and other personal details out of the photo.</td></tr>
+</table>
 
-## Choose a post
+<h2 align="center">Choose a post</h2>
 
-Read the community rules first.<br>
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/people.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Read the community rules first.</b><br>
 Share the request once where people collect games.<br>
-Do not send the same post repeatedly.
-
-For Discord or Telegram, use the square image and the medium post.<br>
-For Instagram, use the square image or the vertical story.
-
-For X, use the wide image and the short post.<br>
-For Reddit, use the suggested title, the wide image and the detailed post.
-
-For Steam or a forum, use the detailed post with the wide image.<br>
-For print, use the A4 PDF.
-
+Do not send the same post repeatedly.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/message.svg" width="44" alt=""></td><td colspan="2"><b>Discord · Telegram</b><br>
+For Discord or Telegram, use the square image and the medium post.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/phone.svg" width="44" alt=""></td><td colspan="2"><b>Instagram</b><br>
+For Instagram, use the square image or the vertical story.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/thread.svg" width="44" alt=""></td><td colspan="2"><b>X</b><br>
+For X, use the wide image and the short post.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/list.svg" width="44" alt=""></td><td colspan="2"><b>Reddit</b><br>
+For Reddit, use the suggested title, the wide image and the detailed post.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/game.svg" width="44" alt=""></td><td colspan="2"><b>Steam</b><br>
+For Steam or a forum, use the detailed post with the wide image.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/printer.svg" width="44" alt=""></td><td colspan="2"><b>A4</b><br>
+For print, use the A4 PDF.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2"><b><code>text.md</code></b><br>
 Each text file includes three posts, an image description and a Reddit title.<br>
-Copy the description into the alt text field.
+Copy the description into the alt text field.</td></tr>
+</table>
 
 <p align="center">
 <img src="../.github/readme/links/divider-share-1.svg" width="100%" alt="Choose a language">
 </p>
 
-## Choose a language
+<h2 align="center">Choose a language</h2>
 
-Select the leaflet to open the full-size PNG.
+<p align="center"><b>Select the leaflet to open the full-size PNG.</b></p>
 
-### EN · English
+<h3 align="center">English</h3>
 
-<p>
-<a href="en/leaflet.png"><img align="left" hspace="10" width="120" src="../.github/readme/share/en.avif" alt="English · Send us a photo of your INSIDE sticker!"></a>
-<strong>Text and print</strong><br>
-<a href="en/text.md"><img src="../.github/readme/links/link-share-text-en.avif" height="28" alt="EN · English · Posts"></a> <a href="en/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="EN · English · PDF"></a><br>
-<strong>For social media</strong><br>
-<a href="en/post-square.jpg"><img src="../.github/readme/links/link-share-square-en.avif" height="28" alt="EN · English · Square"></a> <a href="en/post-wide.jpg"><img src="../.github/readme/links/link-share-wide-en.avif" height="28" alt="EN · English · Wide"></a> <a href="en/story.jpg"><img src="../.github/readme/links/link-share-story-en.avif" height="28" alt="EN · English · Story"></a>
+<table>
+<tr><td width="132" align="center"><sub><b>Text and print</b></sub><br>
+<a href="en/text.md"><img src="../.github/readme/links/link-inline-share-text-en.avif" height="28" alt="English · Posts"></a><br>
+<a href="en/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="English · PDF"></a><br>
+<sub><b>For social media</b></sub><br>
+<a href="en/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="English · Square"></a><br>
+<a href="en/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="English · Wide"></a><br>
+<a href="en/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="English · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="en/leaflet.png"><img width="150" src="../.github/readme/share/en.avif" alt="English · Send us a photo of your INSIDE sticker!"></a></p></td></tr>
+</table>
+
+<h3 align="center">Русский</h3>
+
+<table>
+<tr><td width="132" align="center"><sub><b>Text and print</b></sub><br>
+<a href="ru/text.md"><img src="../.github/readme/links/link-inline-share-text-en.avif" height="28" alt="Русский · Posts"></a><br>
+<a href="ru/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Русский · PDF"></a><br>
+<sub><b>For social media</b></sub><br>
+<a href="ru/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="Русский · Square"></a><br>
+<a href="ru/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="Русский · Wide"></a><br>
+<a href="ru/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Русский · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="ru/leaflet.png"><img width="150" src="../.github/readme/share/ru.avif" alt="Русский · Пришлите фото своего стикера из INSIDE!"></a></p></td></tr>
+</table>
+
+<h3 align="center">Dansk</h3>
+
+<table>
+<tr><td width="132" align="center"><sub><b>Text and print</b></sub><br>
+<a href="da/text.md"><img src="../.github/readme/links/link-inline-share-text-en.avif" height="28" alt="Dansk · Posts"></a><br>
+<a href="da/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Dansk · PDF"></a><br>
+<sub><b>For social media</b></sub><br>
+<a href="da/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="Dansk · Square"></a><br>
+<a href="da/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="Dansk · Wide"></a><br>
+<a href="da/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Dansk · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="da/leaflet.png"><img width="150" src="../.github/readme/share/da.avif" alt="Dansk · Send et foto af dit INSIDE-klistermærke!"></a></p></td></tr>
+</table>
+
+<h3 align="center">Español</h3>
+
+<table>
+<tr><td width="132" align="center"><sub><b>Text and print</b></sub><br>
+<a href="es/text.md"><img src="../.github/readme/links/link-inline-share-text-en.avif" height="28" alt="Español · Posts"></a><br>
+<a href="es/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Español · PDF"></a><br>
+<sub><b>For social media</b></sub><br>
+<a href="es/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="Español · Square"></a><br>
+<a href="es/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="Español · Wide"></a><br>
+<a href="es/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Español · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="es/leaflet.png"><img width="150" src="../.github/readme/share/es.avif" alt="Español · ¡Envía una foto de tu pegatina INSIDE!"></a></p></td></tr>
+</table>
+
+<h3 align="center">Português (Brasil)</h3>
+
+<table>
+<tr><td width="132" align="center"><sub><b>Text and print</b></sub><br>
+<a href="pt-br/text.md"><img src="../.github/readme/links/link-inline-share-text-en.avif" height="28" alt="Português (Brasil) · Posts"></a><br>
+<a href="pt-br/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Português (Brasil) · PDF"></a><br>
+<sub><b>For social media</b></sub><br>
+<a href="pt-br/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="Português (Brasil) · Square"></a><br>
+<a href="pt-br/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="Português (Brasil) · Wide"></a><br>
+<a href="pt-br/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Português (Brasil) · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="pt-br/leaflet.png"><img width="150" src="../.github/readme/share/pt-br.avif" alt="Português (Brasil) · Mande uma foto do seu adesivo de INSIDE!"></a></p></td></tr>
+</table>
+
+<h3 align="center">Deutsch</h3>
+
+<table>
+<tr><td width="132" align="center"><sub><b>Text and print</b></sub><br>
+<a href="de/text.md"><img src="../.github/readme/links/link-inline-share-text-en.avif" height="28" alt="Deutsch · Posts"></a><br>
+<a href="de/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Deutsch · PDF"></a><br>
+<sub><b>For social media</b></sub><br>
+<a href="de/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="Deutsch · Square"></a><br>
+<a href="de/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="Deutsch · Wide"></a><br>
+<a href="de/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Deutsch · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="de/leaflet.png"><img width="150" src="../.github/readme/share/de.avif" alt="Deutsch · Schick uns ein Foto vom INSIDE-Sticker!"></a></p></td></tr>
+</table>
+
+<h3 align="center">Français</h3>
+
+<table>
+<tr><td width="132" align="center"><sub><b>Text and print</b></sub><br>
+<a href="fr/text.md"><img src="../.github/readme/links/link-inline-share-text-en.avif" height="28" alt="Français · Posts"></a><br>
+<a href="fr/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Français · PDF"></a><br>
+<sub><b>For social media</b></sub><br>
+<a href="fr/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="Français · Square"></a><br>
+<a href="fr/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="Français · Wide"></a><br>
+<a href="fr/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Français · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="fr/leaflet.png"><img width="150" src="../.github/readme/share/fr.avif" alt="Français · Envoyez la photo de l’autocollant INSIDE"></a></p></td></tr>
+</table>
+
+<h3 align="center">Italiano</h3>
+
+<table>
+<tr><td width="132" align="center"><sub><b>Text and print</b></sub><br>
+<a href="it/text.md"><img src="../.github/readme/links/link-inline-share-text-en.avif" height="28" alt="Italiano · Posts"></a><br>
+<a href="it/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Italiano · PDF"></a><br>
+<sub><b>For social media</b></sub><br>
+<a href="it/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="Italiano · Square"></a><br>
+<a href="it/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="Italiano · Wide"></a><br>
+<a href="it/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Italiano · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="it/leaflet.png"><img width="150" src="../.github/readme/share/it.avif" alt="Italiano · Invia una foto dell’adesivo di INSIDE!"></a></p></td></tr>
+</table>
+
+<h3 align="center">Polski</h3>
+
+<table>
+<tr><td width="132" align="center"><sub><b>Text and print</b></sub><br>
+<a href="pl/text.md"><img src="../.github/readme/links/link-inline-share-text-en.avif" height="28" alt="Polski · Posts"></a><br>
+<a href="pl/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Polski · PDF"></a><br>
+<sub><b>For social media</b></sub><br>
+<a href="pl/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="Polski · Square"></a><br>
+<a href="pl/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="Polski · Wide"></a><br>
+<a href="pl/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Polski · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="pl/leaflet.png"><img width="150" src="../.github/readme/share/pl.avif" alt="Polski · Wyślij zdjęcie swojej naklejki z INSIDE!"></a></p></td></tr>
+</table>
+
+<h3 align="center">日本語</h3>
+
+<table>
+<tr><td width="132" align="center"><sub><b>Text and print</b></sub><br>
+<a href="ja/text.md"><img src="../.github/readme/links/link-inline-share-text-en.avif" height="28" alt="日本語 · Posts"></a><br>
+<a href="ja/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="日本語 · PDF"></a><br>
+<sub><b>For social media</b></sub><br>
+<a href="ja/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="日本語 · Square"></a><br>
+<a href="ja/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="日本語 · Wide"></a><br>
+<a href="ja/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="日本語 · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="ja/leaflet.png"><img width="150" src="../.github/readme/share/ja.avif" alt="日本語 · INSIDEのシールの写真を送ってください！"></a></p></td></tr>
+</table>
+
+<h3 align="center">한국어</h3>
+
+<table>
+<tr><td width="132" align="center"><sub><b>Text and print</b></sub><br>
+<a href="ko/text.md"><img src="../.github/readme/links/link-inline-share-text-en.avif" height="28" alt="한국어 · Posts"></a><br>
+<a href="ko/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="한국어 · PDF"></a><br>
+<sub><b>For social media</b></sub><br>
+<a href="ko/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="한국어 · Square"></a><br>
+<a href="ko/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="한국어 · Wide"></a><br>
+<a href="ko/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="한국어 · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="ko/leaflet.png"><img width="150" src="../.github/readme/share/ko.avif" alt="한국어 · INSIDE 스티커 사진을 보내 주세요!"></a></p></td></tr>
+</table>
+
+<h3 align="center">简体中文</h3>
+
+<table>
+<tr><td width="132" align="center"><sub><b>Text and print</b></sub><br>
+<a href="zh/text.md"><img src="../.github/readme/links/link-inline-share-text-en.avif" height="28" alt="简体中文 · Posts"></a><br>
+<a href="zh/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="简体中文 · PDF"></a><br>
+<sub><b>For social media</b></sub><br>
+<a href="zh/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="简体中文 · Square"></a><br>
+<a href="zh/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="简体中文 · Wide"></a><br>
+<a href="zh/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="简体中文 · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="zh/leaflet.png"><img width="150" src="../.github/readme/share/zh.avif" alt="简体中文 · 请把你的《INSIDE》贴纸照片发给我们！"></a></p></td></tr>
+</table>
+
+<p align="center">
+<img src="../.github/readme/links/divider-share-2.svg" width="100%" alt="">
 </p>
-<br clear="all">
 
-### RU · Русский
-
-<p>
-<a href="ru/leaflet.png"><img align="left" hspace="10" width="120" src="../.github/readme/share/ru.avif" alt="Русский · Пришлите фото своего стикера из INSIDE!"></a>
-<strong>Text and print</strong><br>
-<a href="ru/text.md"><img src="../.github/readme/links/link-share-text-en.avif" height="28" alt="RU · Русский · Posts"></a> <a href="ru/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="RU · Русский · PDF"></a><br>
-<strong>For social media</strong><br>
-<a href="ru/post-square.jpg"><img src="../.github/readme/links/link-share-square-en.avif" height="28" alt="RU · Русский · Square"></a> <a href="ru/post-wide.jpg"><img src="../.github/readme/links/link-share-wide-en.avif" height="28" alt="RU · Русский · Wide"></a> <a href="ru/story.jpg"><img src="../.github/readme/links/link-share-story-en.avif" height="28" alt="RU · Русский · Story"></a>
-</p>
-<br clear="all">
-
-### DA · Dansk
-
-<p>
-<a href="da/leaflet.png"><img align="left" hspace="10" width="120" src="../.github/readme/share/da.avif" alt="Dansk · Send et foto af dit INSIDE-klistermærke!"></a>
-<strong>Text and print</strong><br>
-<a href="da/text.md"><img src="../.github/readme/links/link-share-text-en.avif" height="28" alt="DA · Dansk · Posts"></a> <a href="da/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="DA · Dansk · PDF"></a><br>
-<strong>For social media</strong><br>
-<a href="da/post-square.jpg"><img src="../.github/readme/links/link-share-square-en.avif" height="28" alt="DA · Dansk · Square"></a> <a href="da/post-wide.jpg"><img src="../.github/readme/links/link-share-wide-en.avif" height="28" alt="DA · Dansk · Wide"></a> <a href="da/story.jpg"><img src="../.github/readme/links/link-share-story-en.avif" height="28" alt="DA · Dansk · Story"></a>
-</p>
-<br clear="all">
-
-### ES · Español
-
-<p>
-<a href="es/leaflet.png"><img align="left" hspace="10" width="120" src="../.github/readme/share/es.avif" alt="Español · ¡Envía una foto de tu pegatina INSIDE!"></a>
-<strong>Text and print</strong><br>
-<a href="es/text.md"><img src="../.github/readme/links/link-share-text-en.avif" height="28" alt="ES · Español · Posts"></a> <a href="es/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="ES · Español · PDF"></a><br>
-<strong>For social media</strong><br>
-<a href="es/post-square.jpg"><img src="../.github/readme/links/link-share-square-en.avif" height="28" alt="ES · Español · Square"></a> <a href="es/post-wide.jpg"><img src="../.github/readme/links/link-share-wide-en.avif" height="28" alt="ES · Español · Wide"></a> <a href="es/story.jpg"><img src="../.github/readme/links/link-share-story-en.avif" height="28" alt="ES · Español · Story"></a>
-</p>
-<br clear="all">
-
-### PT-BR · Português (Brasil)
-
-<p>
-<a href="pt-br/leaflet.png"><img align="left" hspace="10" width="120" src="../.github/readme/share/pt-br.avif" alt="Português (Brasil) · Mande uma foto do seu adesivo de INSIDE!"></a>
-<strong>Text and print</strong><br>
-<a href="pt-br/text.md"><img src="../.github/readme/links/link-share-text-en.avif" height="28" alt="PT-BR · Português (Brasil) · Posts"></a> <a href="pt-br/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="PT-BR · Português (Brasil) · PDF"></a><br>
-<strong>For social media</strong><br>
-<a href="pt-br/post-square.jpg"><img src="../.github/readme/links/link-share-square-en.avif" height="28" alt="PT-BR · Português (Brasil) · Square"></a> <a href="pt-br/post-wide.jpg"><img src="../.github/readme/links/link-share-wide-en.avif" height="28" alt="PT-BR · Português (Brasil) · Wide"></a> <a href="pt-br/story.jpg"><img src="../.github/readme/links/link-share-story-en.avif" height="28" alt="PT-BR · Português (Brasil) · Story"></a>
-</p>
-<br clear="all">
-
-### DE · Deutsch
-
-<p>
-<a href="de/leaflet.png"><img align="left" hspace="10" width="120" src="../.github/readme/share/de.avif" alt="Deutsch · Schick uns ein Foto vom INSIDE-Sticker!"></a>
-<strong>Text and print</strong><br>
-<a href="de/text.md"><img src="../.github/readme/links/link-share-text-en.avif" height="28" alt="DE · Deutsch · Posts"></a> <a href="de/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="DE · Deutsch · PDF"></a><br>
-<strong>For social media</strong><br>
-<a href="de/post-square.jpg"><img src="../.github/readme/links/link-share-square-en.avif" height="28" alt="DE · Deutsch · Square"></a> <a href="de/post-wide.jpg"><img src="../.github/readme/links/link-share-wide-en.avif" height="28" alt="DE · Deutsch · Wide"></a> <a href="de/story.jpg"><img src="../.github/readme/links/link-share-story-en.avif" height="28" alt="DE · Deutsch · Story"></a>
-</p>
-<br clear="all">
-
-### FR · Français
-
-<p>
-<a href="fr/leaflet.png"><img align="left" hspace="10" width="120" src="../.github/readme/share/fr.avif" alt="Français · Envoyez la photo de l’autocollant INSIDE"></a>
-<strong>Text and print</strong><br>
-<a href="fr/text.md"><img src="../.github/readme/links/link-share-text-en.avif" height="28" alt="FR · Français · Posts"></a> <a href="fr/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="FR · Français · PDF"></a><br>
-<strong>For social media</strong><br>
-<a href="fr/post-square.jpg"><img src="../.github/readme/links/link-share-square-en.avif" height="28" alt="FR · Français · Square"></a> <a href="fr/post-wide.jpg"><img src="../.github/readme/links/link-share-wide-en.avif" height="28" alt="FR · Français · Wide"></a> <a href="fr/story.jpg"><img src="../.github/readme/links/link-share-story-en.avif" height="28" alt="FR · Français · Story"></a>
-</p>
-<br clear="all">
-
-### IT · Italiano
-
-<p>
-<a href="it/leaflet.png"><img align="left" hspace="10" width="120" src="../.github/readme/share/it.avif" alt="Italiano · Invia una foto dell’adesivo di INSIDE!"></a>
-<strong>Text and print</strong><br>
-<a href="it/text.md"><img src="../.github/readme/links/link-share-text-en.avif" height="28" alt="IT · Italiano · Posts"></a> <a href="it/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="IT · Italiano · PDF"></a><br>
-<strong>For social media</strong><br>
-<a href="it/post-square.jpg"><img src="../.github/readme/links/link-share-square-en.avif" height="28" alt="IT · Italiano · Square"></a> <a href="it/post-wide.jpg"><img src="../.github/readme/links/link-share-wide-en.avif" height="28" alt="IT · Italiano · Wide"></a> <a href="it/story.jpg"><img src="../.github/readme/links/link-share-story-en.avif" height="28" alt="IT · Italiano · Story"></a>
-</p>
-<br clear="all">
-
-### PL · Polski
-
-<p>
-<a href="pl/leaflet.png"><img align="left" hspace="10" width="120" src="../.github/readme/share/pl.avif" alt="Polski · Wyślij zdjęcie swojej naklejki z INSIDE!"></a>
-<strong>Text and print</strong><br>
-<a href="pl/text.md"><img src="../.github/readme/links/link-share-text-en.avif" height="28" alt="PL · Polski · Posts"></a> <a href="pl/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="PL · Polski · PDF"></a><br>
-<strong>For social media</strong><br>
-<a href="pl/post-square.jpg"><img src="../.github/readme/links/link-share-square-en.avif" height="28" alt="PL · Polski · Square"></a> <a href="pl/post-wide.jpg"><img src="../.github/readme/links/link-share-wide-en.avif" height="28" alt="PL · Polski · Wide"></a> <a href="pl/story.jpg"><img src="../.github/readme/links/link-share-story-en.avif" height="28" alt="PL · Polski · Story"></a>
-</p>
-<br clear="all">
-
-### JA · 日本語
-
-<p>
-<a href="ja/leaflet.png"><img align="left" hspace="10" width="120" src="../.github/readme/share/ja.avif" alt="日本語 · INSIDEのシールの写真を送ってください！"></a>
-<strong>Text and print</strong><br>
-<a href="ja/text.md"><img src="../.github/readme/links/link-share-text-en.avif" height="28" alt="JA · 日本語 · Posts"></a> <a href="ja/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="JA · 日本語 · PDF"></a><br>
-<strong>For social media</strong><br>
-<a href="ja/post-square.jpg"><img src="../.github/readme/links/link-share-square-en.avif" height="28" alt="JA · 日本語 · Square"></a> <a href="ja/post-wide.jpg"><img src="../.github/readme/links/link-share-wide-en.avif" height="28" alt="JA · 日本語 · Wide"></a> <a href="ja/story.jpg"><img src="../.github/readme/links/link-share-story-en.avif" height="28" alt="JA · 日本語 · Story"></a>
-</p>
-<br clear="all">
-
-### KO · 한국어
-
-<p>
-<a href="ko/leaflet.png"><img align="left" hspace="10" width="120" src="../.github/readme/share/ko.avif" alt="한국어 · INSIDE 스티커 사진을 보내 주세요!"></a>
-<strong>Text and print</strong><br>
-<a href="ko/text.md"><img src="../.github/readme/links/link-share-text-en.avif" height="28" alt="KO · 한국어 · Posts"></a> <a href="ko/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="KO · 한국어 · PDF"></a><br>
-<strong>For social media</strong><br>
-<a href="ko/post-square.jpg"><img src="../.github/readme/links/link-share-square-en.avif" height="28" alt="KO · 한국어 · Square"></a> <a href="ko/post-wide.jpg"><img src="../.github/readme/links/link-share-wide-en.avif" height="28" alt="KO · 한국어 · Wide"></a> <a href="ko/story.jpg"><img src="../.github/readme/links/link-share-story-en.avif" height="28" alt="KO · 한국어 · Story"></a>
-</p>
-<br clear="all">
-
-### ZH · 简体中文
-
-<p>
-<a href="zh/leaflet.png"><img align="left" hspace="10" width="120" src="../.github/readme/share/zh.avif" alt="简体中文 · 请把你的《INSIDE》贴纸照片发给我们！"></a>
-<strong>Text and print</strong><br>
-<a href="zh/text.md"><img src="../.github/readme/links/link-share-text-en.avif" height="28" alt="ZH · 简体中文 · Posts"></a> <a href="zh/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="ZH · 简体中文 · PDF"></a><br>
-<strong>For social media</strong><br>
-<a href="zh/post-square.jpg"><img src="../.github/readme/links/link-share-square-en.avif" height="28" alt="ZH · 简体中文 · Square"></a> <a href="zh/post-wide.jpg"><img src="../.github/readme/links/link-share-wide-en.avif" height="28" alt="ZH · 简体中文 · Wide"></a> <a href="zh/story.jpg"><img src="../.github/readme/links/link-share-story-en.avif" height="28" alt="ZH · 简体中文 · Story"></a>
-</p>
-<br clear="all">
-
-If you speak one of these languages at home, please tell us which words sound unnatural.<br>
-Send the line and your suggestion through any of the three links above.
-
-Rebuild the posts and the gallery from the saved sticker data with `python build/build.py`.<br>
-Check the files with `python build/build.py --check`.
+<table>
+<tr><td width="72" align="center"><img src="../.github/readme/icons/pen.svg" width="44" alt=""></td><td width="940" colspan="2"><b>If you speak one of these languages at home, please tell us which words sound unnatural.</b><br>
+Send the line and your suggestion through any of the three links above.</td></tr>
+<tr><td align="center"><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b><code>build/build.py</code></b><br>
+Rebuild the posts and the gallery from the saved sticker data with <code>python build/build.py</code>.<br>
+Check the files with <code>python build/build.py --check</code>.</td></tr>
+</table>
 
 <p align="center">
 <a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a>

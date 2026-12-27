@@ -8,9 +8,15 @@
 
 </div>
 
-An INSIDE sound called `image.wav` gives a picture of a person with a rope at the edge of a cliff. You can check the first five pixels here. For the whole picture, use the sound from your copy of the game. You do not need to play it.
+<p align="center"><b>An INSIDE sound called <code>image.wav</code> gives a picture of a person with a rope at the edge of a cliff.</b></p>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=hidden-sound-image-wav"><img src="../../.github/readme/links/jump-puzzle-map-en.avif" width="449" alt="This puzzle on the map"></a> <a href="../README.md"><img src="../../.github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/audio.svg" width="44" alt=""></td><td width="940" colspan="2"><b>You can check the first five pixels here.</b><br>
+For the whole picture, use the sound from your copy of the game.<br>
+You do not need to play it.</td></tr>
+</table>
+
+<p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=hidden-sound-image-wav"><img src="../../.github/readme/links/jump-puzzle-map-en.avif" width="449" alt="This puzzle on the map"></a> <a href="../README.md"><img src="../../.github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt="">
 
@@ -20,15 +26,31 @@ An INSIDE sound called `image.wav` gives a picture of a person with a rope at th
 
 </div>
 
-**By hand.** Use `materials/sample.txt`, a calculator and the three rows in step 1. For the full check, save your WAV beside this README as `image.wav`.
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></td><td width="940" colspan="2"><b>By hand.</b><br>
+Use <code>materials/sample.​txt</code>, a calculator and the three rows in step 1.<br>
+For the full check, save your WAV beside this README as <code>image.wav</code>.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>With Python 3.</b><br>
+Open PowerShell in <code>17-image-wav</code> and run these commands.</td></tr>
+</table>
 
-**With Python 3.**<br><a href="../README.md#one-folder"><img src="../../.github/readme/links/jump-folder-en.avif" width="449" alt="Download one folder"></a><br>Open PowerShell in `17-image-wav` and run these commands.
+<p align="center"><a href="../README.md#one-folder"><img src="../../.github/readme/links/jump-folder-en.avif" width="449" alt="Download one folder"></a></p>
 
-    python -m pip install "Pillow>=10.1.0" numpy
-    python scripts/sound_to_picture.py
-    python scripts/sound_to_picture.py image.wav
+```powershell
+python -m pip install "Pillow>=10.1.0" numpy
+python scripts/sound_to_picture.py
+python scripts/sound_to_picture.py image.wav
+```
 
-Compare `out` with the results. The first run checks the five sample pixels. Omit the last command without the WAV. With the WAV, the script also writes `out/image_wav.png` and compares all 229,360 pixels.<br><a href="result"><img src="../../.github/readme/links/jump-results-en.avif" width="449" alt="Results"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Tip</b><br>
+Compare <code>out</code> with the results.<br>
+The first run checks the five sample pixels.<br>
+Omit the last command without the WAV.<br>
+With the WAV, the script also writes <code>out/image_wav.png</code> and compares all 229,360 pixels.</td></tr>
+</table>
+
+<p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-en.avif" width="449" alt="Results"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-game_world-2.svg" width="100%" alt="">
 
@@ -38,7 +60,22 @@ Compare `out` with the results. The first run checks the five sample pixels. Omi
 
 </div>
 
-On 25 June 2020, garden6 posted the name `andreas\superSecret\image.wav`. On 12 October, <img src="../../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="Avatar of ghaith">&nbsp;**ghaith** warned that the noise was loud. On 27 March 2026, probablynotbEaRd described export with foobar2000 and vgmstream. In the Game2 bank select stream 6585, ID `681347534`. Use Convert → WAV, mono, 16-bit PCM, 48,000 Hz. Keep the original volume. The file has 688,080 samples.<br>25 June 2020, garden6 <a href="https://discord.com/channels/460626942190813184/460626942190813186/725546152883126293"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, garden6"></a><br>12 October 2020, ghaith <a href="https://discord.com/channels/460626942190813184/461275526716194818/765234762922065950"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 12 October 2020, ghaith"></a><br>27 March 2026, probablynotbEaRd <a href="https://discord.com/channels/460626942190813184/461275526716194818/1486953538214035546"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, probablynotbEaRd"></a><br>12 April 2026, EropKol <a href="https://discord.com/channels/460626942190813184/460626942190813186/1493009394370351195"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 12 April 2026, EropKol"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/725546152883126293"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, garden6"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275526716194818/765234762922065950"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 12 October 2020, ghaith"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275526716194818/1486953538214035546"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, probablynotbEaRd"></a><br>
+<a href="https://discord.com/channels/460626942190813184/460626942190813186/1493009394370351195"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 12 April 2026, EropKol"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-garden6.avif" width="24" align="absmiddle" alt="garden6">&nbsp;<b>garden6</b> &nbsp;<sub>25 June 2020</sub><br>
+<img src="../../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith">&nbsp;<b>ghaith</b> &nbsp;<sub>12 October 2020</sub><br>
+<img src="../../.github/readme/people-discord-probablynotbeard.avif" width="24" align="absmiddle" alt="probablynotbEaRd">&nbsp;<b>probablynotbEaRd</b> &nbsp;<sub>27 March 2026</sub><br>
+<img src="../../.github/readme/people-discord-eropkol.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>12 April 2026</sub><br>
+On 25 June 2020, garden6 posted the name <code>andreas\​superSecret\image.​wav</code>.<br>
+On 12 October, ghaith warned that the noise was loud.<br>
+On 27 March 2026, probablynotbEaRd described export with foobar2000 and vgmstream.<br>
+In the Game2 bank select stream 6585, ID <code>681347534</code>.<br>
+Use Convert → WAV, mono, 16-bit PCM, 48,000 Hz.<br>
+Keep the original volume.<br>
+The file has 688,080 samples.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/members/2026-03-27_DarkMatter_wave.png" width="760" alt="Repeating groups of three">
@@ -52,25 +89,47 @@ On 25 June 2020, garden6 posted the name `andreas\superSecret\image.wav`. On 12 
 
 </div>
 
-### 1. Make rows of 610 samples
-
-On 27 March 2026, <img src="../../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="Avatar of ghaith">&nbsp;**ghaith** asked about a possible image. <img src="../../media/faces/ed6235fbab268f3c.avif" width="20" height="20" align="absmiddle" alt="Avatar of DarkMatter">&nbsp;**DarkMatter** noticed groups of three and corrected the width to 610. Split the values into rows of 610. The script gets 1,128 rows. The diagram shows the start of the first three.<br>27 March 2026, ghaith <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487064026541330622"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, ghaith"></a><br>27 March 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487124807127404586"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a><br>27 March 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487129790233186415"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Make rows of 610 samples</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1487064026541330622"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, ghaith"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1487124807127404586"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1487129790233186415"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a></td><td colspan="2"><img src="../../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith">&nbsp;<b>ghaith</b> &nbsp;<sub>27 March 2026</sub><br>
+<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 March 2026</sub><br>
+On 27 March 2026, ghaith asked about a possible image.<br>
+DarkMatter noticed groups of three and corrected the width to 610.<br>
+Split the values into rows of 610.<br>
+The script gets 1,128 rows.<br>
+The diagram shows the start of the first three.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/1_rows.png" width="760" alt="Rows of 610">
 </p>
 
-### 2. Read each column as a color
-
-<img src="../../media/faces/ed6235fbab268f3c.avif" width="20" height="20" align="absmiddle" alt="Avatar of DarkMatter">&nbsp;**DarkMatter** showed the calculation in Mathematica on 27 March 2026. Samples 1, 611 and 1221 give red, green and blue. For each number `s`, calculate `(s + 32768) × 65535 / 65536`. Round to the nearest integer, with ties to even. Divide by 256 and keep the integer part. This reproduces the published export. The first pixel is `210 191 168`.<br>27 March 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487133040890085407"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Read each column as a color</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1487133040890085407"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a></td><td colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 March 2026</sub><br>
+DarkMatter showed the calculation in Mathematica on 27 March 2026.<br>
+Samples 1, 611 and 1221 give red, green and blue.<br>
+For each number <code>s</code>, calculate <code>(s + 32768) × 65535 / 65536</code>.<br>
+Round to the nearest integer, with ties to even.<br>
+Divide by 256 and keep the integer part.<br>
+This reproduces the published export.<br>
+The first pixel is <code>210 191 168</code>.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/2_pixels.png" width="760" alt="First five pixels">
 </p>
 
-### 3. Join 376 rows
-
-<img src="../../media/faces/ed6235fbab268f3c.avif" width="20" height="20" align="absmiddle" alt="Avatar of DarkMatter">&nbsp;**DarkMatter** posted the picture on 27 March 2026. Take the next three rows for each new line. Compare the rope, rock and cliff edge. The script checks the original PNG one pixel at a time.<br>27 March 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487129873074880613"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Join 376 rows</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1487129873074880613"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a></td><td colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 March 2026</sub><br>
+DarkMatter posted the picture on 27 March 2026.<br>
+Take the next three rows for each new line.<br>
+Compare the rope, rock and cliff edge.<br>
+The script checks the original PNG one pixel at a time.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/members/2026-03-27_DarkMatter_image_wav.png" width="760" alt="A person with a rope at the edge of a cliff">
@@ -84,7 +143,14 @@ On 27 March 2026, <img src="../../media/faces/7cfdef2424adc3f2.avif" width="20" 
 
 </div>
 
-The first width of 710 was a miscount. On 27 March 2026, Twinysam showed the output of `audio-detective.py`. The saved messages have no source code for it.<br>27 March 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487124807127404586"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a><br>27 March 2026, twinysam <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487177410792263780"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, twinysam"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1487124807127404586"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1487177410792263780"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, twinysam"></a></td><td width="880" colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 March 2026</sub><br>
+<img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam">&nbsp;<b>twinysam</b> &nbsp;<sub>27 March 2026</sub><br>
+The first width of 710 was a miscount.<br>
+On 27 March 2026, Twinysam showed the output of <code>audio-detective.py</code>.<br>
+The saved messages have no source code for it.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt="">
 
@@ -94,7 +160,17 @@ The first width of 710 was a miscount. On 27 March 2026, Twinysam showed the out
 
 </div>
 
-Does the sound play in the game? On 30 July 2026, <img src="../../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="Avatar of ghaith">&nbsp;**ghaith** suggested that it might be unused. On 1 October, <img src="../../media/faces/b32f118c90b5696e.avif" width="20" height="20" align="absmiddle" alt="Avatar of Meower">&nbsp;**Meower** identified the quiet sound near the large sphere. <img src="../../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Avatar of Kappa">&nbsp;**Kappa** confirmed the location that day.<br>30 July 2026, ghaith <a href="https://discord.com/channels/460626942190813184/460626942190813186/1532483677538226378"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 30 July 2026, ghaith"></a><br>1 October 2026, Meower <a href="https://discord.com/channels/460626942190813184/460626942190813186/1555241414785237003"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 October 2026, Meower"></a><br>1 October 2026, Kappa <a href="https://discord.com/channels/460626942190813184/460626942190813186/1555253498181058563"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 October 2026, Kappa"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1532483677538226378"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 30 July 2026, ghaith"></a><br>
+<a href="https://discord.com/channels/460626942190813184/460626942190813186/1555241414785237003"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 1 October 2026, Meower"></a><br>
+<a href="https://discord.com/channels/460626942190813184/460626942190813186/1555253498181058563"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 1 October 2026, Kappa"></a></td><td width="880" colspan="2"><img src="../../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith">&nbsp;<b>ghaith</b> &nbsp;<sub>30 July 2026</sub><br>
+<img src="../../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower">&nbsp;<b>Meower</b> &nbsp;<sub>1 October 2026</sub><br>
+<img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> &nbsp;<sub>1 October 2026</sub><br>
+Does the sound play in the game?<br>
+On 30 July 2026, ghaith suggested that it might be unused.<br>
+On 1 October, Meower identified the quiet sound near the large sphere.<br>
+Kappa confirmed the location that day.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-game_world-2.svg" width="100%" alt="">
 
@@ -106,20 +182,41 @@ Does the sound play in the game? On 30 July 2026, <img src="../../media/faces/7c
 
 <!-- files -->
 
-<div align="center">
-
-| File · What it is · Where it comes from |
-| :--- |
-| <code>materials/<wbr>sample.txt</code> <a href="materials/sample.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · materials/sample.txt"></a><br>Five columns of sample values<br>Rebuilt for this map after ghaith<br>27 March 2026, ghaith <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487063710500393062"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, ghaith"></a> |
-| <code>tools/<wbr>members/<wbr>2026-03-27_<wbr>DarkMatter_<wbr>steps.txt</code> <a href="tools/members/2026-03-27_DarkMatter_steps.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · tools/members/2026-03-27_DarkMatter_steps.txt"></a><br>Mathematica steps with filenames only<br>Rebuilt for this map after DarkMatter<br>27 March 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487133040890085407"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a> |
-| <code>scripts/<wbr>sound_<wbr>to_<wbr>picture.py</code> <a href="scripts/sound_to_picture.py"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · scripts/sound_to_picture.py"></a><br>Read the sound as colors<br>Rebuilt for this map after DarkMatter<br>27 March 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487133040890085407"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a> |
-| <code>result/<wbr>members/<wbr>2026-03-27_<wbr>DarkMatter_<wbr>wave.png</code> <a href="result/members/2026-03-27_DarkMatter_wave.png"><img src="../../.github/readme/links/link-image-en.avif" height="28" alt="Image · result/members/2026-03-27_DarkMatter_wave.png"></a><br>Repeating groups of three<br>Original · 27 March 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487124807127404586"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a> |
-| <code>result/<wbr>members/<wbr>2026-03-27_<wbr>DarkMatter_<wbr>image_<wbr>wav.png</code> <a href="result/members/2026-03-27_DarkMatter_image_wav.png"><img src="../../.github/readme/links/link-image-en.avif" height="28" alt="Image · result/members/2026-03-27_DarkMatter_image_wav.png"></a><br>A person with a rope at the edge of a cliff<br>Original · 27 March 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487129873074880613"><img src="../../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a> |
-| <code>result/<wbr>1_<wbr>rows.png</code> <a href="result/1_rows.png"><img src="../../.github/readme/links/link-image-en.avif" height="28" alt="Image · result/1_rows.png"></a><br>Rows of 610<br>Comes out of `scripts/sound_to_picture.py` |
-| <code>result/<wbr>2_<wbr>pixels.png</code> <a href="result/2_pixels.png"><img src="../../.github/readme/links/link-image-en.avif" height="28" alt="Image · result/2_pixels.png"></a><br>First five pixels<br>Comes out of `scripts/sound_to_picture.py` |
-| <code>result/<wbr>pixels.txt</code> <a href="result/pixels.txt"><img src="../../.github/readme/links/link-file-en.avif" height="28" alt="File · result/pixels.txt"></a><br>Control values<br>Comes out of `scripts/sound_to_picture.py` |
-
-</div>
+<table>
+<thead><tr><th>File</th><th colspan="2">What it is · Where it comes from</th></tr></thead>
+<tr><td width="132" align="center"><a href="materials/sample.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/sample.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1487063710500393062"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, ghaith"></a></td><td width="880" colspan="2"><b><code>materials/sample.​txt</code></b><br>
+Five columns of sample values<br>
+Rebuilt for this map after ghaith<br>
+<img src="../../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith">&nbsp;<b>ghaith</b> &nbsp;<sub>27 March 2026</sub></td></tr>
+<tr><td align="center"><a href="tools/members/2026-03-27_DarkMatter_steps.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · tools/members/2026-03-27_DarkMatter_steps.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1487133040890085407"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a></td><td colspan="2"><b><code>tools/members/​2026-03-27_​DarkMatter_steps.​txt</code></b><br>
+Mathematica steps with filenames only<br>
+Rebuilt for this map after DarkMatter<br>
+<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 March 2026</sub></td></tr>
+<tr><td align="center"><a href="scripts/sound_to_picture.py"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · scripts/sound_to_picture.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1487133040890085407"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a></td><td colspan="2"><b><code>scripts/sound_to_​picture.py</code></b><br>
+Read the sound as colors<br>
+Rebuilt for this map after DarkMatter<br>
+<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 March 2026</sub></td></tr>
+<tr><td align="center"><a href="result/members/2026-03-27_DarkMatter_wave.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-03-27_DarkMatter_wave.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1487124807127404586"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a></td><td colspan="2"><b><code>result/members/​2026-03-27_​DarkMatter_wave.png</code></b><br>
+Repeating groups of three<br>
+Original · <img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 March 2026</sub></td></tr>
+<tr><td align="center"><a href="result/members/2026-03-27_DarkMatter_image_wav.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-03-27_DarkMatter_image_wav.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1487129873074880613"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a></td><td colspan="2"><b><code>result/members/​2026-03-27_​DarkMatter_image_​wav.png</code></b><br>
+A person with a rope at the edge of a cliff<br>
+Original · <img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 March 2026</sub></td></tr>
+<tr><td align="center"><a href="result/1_rows.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/1_rows.png"></a></td><td colspan="2"><b><code>result/1_rows.png</code></b><br>
+Rows of 610<br>
+Comes out of <code>scripts/sound_to_​picture.py</code></td></tr>
+<tr><td align="center"><a href="result/2_pixels.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/2_pixels.png"></a></td><td colspan="2"><b><code>result/2_pixels.png</code></b><br>
+First five pixels<br>
+Comes out of <code>scripts/sound_to_​picture.py</code></td></tr>
+<tr><td align="center"><a href="result/pixels.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · result/pixels.txt"></a></td><td colspan="2"><b><code>result/pixels.txt</code></b><br>
+Control values<br>
+Comes out of <code>scripts/sound_to_​picture.py</code></td></tr>
+</table>
 
 <!-- /files -->
 
@@ -133,16 +230,19 @@ Does the sound play in the game? On 30 July 2026, <img src="../../media/faces/7c
 
 <!-- links -->
 
-<div align="center">
-
-| Link · By · What it is |
-| :--- |
-| **Mathematica** · Wolfram <a href="https://www.wolfram.com/mathematica/"><img src="../../.github/readme/links/link-web-en.avif" height="28" alt="Web page · Mathematica"></a><br>DarkMatter used this program for the calculation. |
-| **Wwise-Unpacker 1.0.3** · Vextil <a href="https://github.com/Vextil/Wwise-Unpacker/releases/tag/1.0.3"><img src="../../.github/readme/links/link-github-en.avif" height="28" alt="GitHub · Wwise-Unpacker 1.0.3"></a><br>ghaith suggested another export tool. |
-| **foobar2000** <a href="https://www.foobar2000.org/"><img src="../../.github/readme/links/link-web-en.avif" height="28" alt="Web page · foobar2000"></a><br>probablynotbEaRd exported WAV files. |
-| **vgmstream** <a href="https://www.foobar2000.org/components/view/foo_input_vgmstream"><img src="../../.github/readme/links/link-web-en.avif" height="28" alt="Web page · vgmstream"></a><br>The input component for foobar2000. |
-
-</div>
+<table>
+<thead><tr><th>Link</th><th colspan="2">By · What it is</th></tr></thead>
+<tr><td width="132" align="center"><a href="https://www.wolfram.com/mathematica/"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · Mathematica"></a></td><td width="880" colspan="2"><b>Mathematica</b><br>
+<img src="../../.github/readme/initials/57.svg" width="24" align="absmiddle" alt="Wolfram">&nbsp;<b>Wolfram</b><br>
+DarkMatter used this program for the calculation.</td></tr>
+<tr><td align="center"><a href="https://github.com/Vextil/Wwise-Unpacker/releases/tag/1.0.3"><img src="../../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Wwise-Unpacker 1.0.3"></a></td><td colspan="2"><b>Wwise-Unpacker 1.0.3</b><br>
+<img src="../../.github/readme/initials/56.svg" width="24" align="absmiddle" alt="Vextil">&nbsp;<b>Vextil</b><br>
+ghaith suggested another export tool.</td></tr>
+<tr><td align="center"><a href="https://www.foobar2000.org/"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · foobar2000"></a></td><td colspan="2"><b>foobar2000</b><br>
+probablynotbEaRd exported WAV files.</td></tr>
+<tr><td align="center"><a href="https://www.foobar2000.org/components/view/foo_input_vgmstream"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · vgmstream"></a></td><td colspan="2"><b>vgmstream</b><br>
+The input component for foobar2000.</td></tr>
+</table>
 
 <!-- /links -->
 

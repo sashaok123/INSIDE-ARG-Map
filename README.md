@@ -8,7 +8,7 @@
 <picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/hero-en-still.avif"><img src=".github/readme/hero-en.avif" width="100%" alt="INSIDE ARG Map. Printer strings form an acorn and the number 41."></picture>
 </p>
 
-This map shows how players have investigated the puzzles in Playdead’s INSIDE since 2016.
+<p align="center"><b>This map shows how players have investigated the puzzles in Playdead’s INSIDE since 2016.</b></p>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow"><img src=".github/readme/links/card-map-en.avif" width="32%" alt="Open the map"></a> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=add"><img src=".github/readme/links/card-send-en.avif" width="32%" alt="Send a find"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-en.avif" width="32%" alt="Join Playdead Unofficial on Discord"></a>
@@ -18,10 +18,15 @@ This map shows how players have investigated the puzzles in Playdead’s INSIDE 
 
 <h3><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/head-hunt-en-light.avif"><img src=".github/readme/head-hunt-en-dark.avif" width="100%" alt="Sticker hunt"></picture></h3>
 
-Each INSIDE Collector’s Edition box held a numbered sticker with a slash, a dash or a dot.<br>
-We still need photos for 42 of the 108 places in the row of signs.<br>
+<p align="center"><b>Each INSIDE Collector’s Edition box held a numbered sticker with a slash, a dash or a dot.</b></p>
+
+<p align="center">We still need photos for 42 of the 108 places in the row of signs.</p>
+
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Important</b><br>
 Leave the black paper closed and take one photo showing both the sign and the number.<br>
-If the box is sealed, just tell us.
+If the box is sealed, just tell us.</td></tr>
+</table>
 
 <p align="center">
 <a href="pages/sticker-hunt.md#send"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/hunt-box-en-light.avif"><img src=".github/readme/hunt-box-en-dark.avif" width="49%" alt="Where to find the sticker beside the disc"></picture></a>
@@ -43,11 +48,17 @@ If the box is sealed, just tell us.
 
 <img src=".github/readme/links/divider-readme-1.svg" width="100%" alt="">
 
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/game.svg" width="44" alt="The game"></td><td width="940" colspan="2"><b>The game</b><br>
 Playdead, a Danish studio, released INSIDE in 2016.<br>
-A boy runs through a forest, a farm and a city to a laboratory.<br>
-A printer there starts a puzzle that continues on a secret website, in a YouTube stream and on stickers from the Collector’s Edition.<br>
-This is an alternate reality game, or ARG.<br>
-The map shows what players found, how the finds connect and which questions remain.
+A boy runs through a forest, a farm and a city to a laboratory.</td></tr>
+<tr><td align="center"><img src=".github/readme/icons/printer.svg" width="44" alt="The puzzle"></td><td colspan="2"><b>The puzzle</b><br>
+A printer there starts a puzzle that continues on a secret website, in a YouTube stream and on stickers from the Collector’s Edition.</td></tr>
+<tr><td align="center"><img src=".github/readme/icons/arg.svg" width="44" alt="What does ARG mean?"></td><td colspan="2"><b>What does ARG mean?</b><br>
+This is an alternate reality game, or ARG.</td></tr>
+<tr><td align="center"><img src=".github/readme/icons/map.svg" width="44" alt="The map"></td><td colspan="2"><b>The map</b><br>
+The map shows what players found, how the finds connect and which questions remain.</td></tr>
+</table>
 
 <p align="center">
 <a href="https://vimeo.com/1258030671"><img src=".github/readme/video.avif" width="100%" alt="Watch the one-minute film about the map on Vimeo"></a>
@@ -63,28 +74,29 @@ The map shows what players found, how the finds connect and which questions rema
 The count below is for the current version.</sub>
 </p>
 
-The map shows 319 finds in 12 groups.<br>
+<p align="center"><b>The map shows 319 finds in 12 groups.</b></p>
+
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/thread.svg" width="44" alt="Threads"></td><td width="940" colspan="2"><b>Threads</b><br>
 A thick red thread connects the groups.<br>
-Thin threads link finds within each group.<br>
-A yellow question mark indicates an unsolved puzzle.
+Thin threads link finds within each group.</td></tr>
+<tr><td align="center"><img src=".github/readme/icons/question.svg" width="44" alt="Yellow question mark"></td><td colspan="2"><b>Yellow question mark</b><br>
+A yellow question mark indicates an unsolved puzzle.</td></tr>
+</table>
 
 <details>
 <summary><b>What the labels on the 319 cards mean</b></summary>
 
-- **Solved · 113**<br>
-  Another player repeated the result, a site accepted the answer or the game shows it.
-- **Has an answer · 35**<br>
-  There is evidence for an answer, but part of it still needs proof.
-- **Not solved · 30**<br>
-  The puzzle is still open.
-- **Not decided · 72**<br>
-  The evidence neither confirms nor rules out an idea or detail.
-- **Refuted · 30**<br>
-  The evidence shows why the idea was wrong.
-- **Closed · 7**<br>
-  A check is no longer possible.
+<table>
+<tr><td><b>Solved · 113</b></td><td>Another player repeated the result, a site accepted the answer or the game shows it.</td></tr>
+<tr><td><b>Has an answer · 35</b></td><td>There is evidence for an answer, but part of it still needs proof.</td></tr>
+<tr><td><b>Not solved · 30</b></td><td>The puzzle is still open.</td></tr>
+<tr><td><b>Not decided · 72</b></td><td>The evidence neither confirms nor rules out an idea or detail.</td></tr>
+<tr><td><b>Refuted · 30</b></td><td>The evidence shows why the idea was wrong.</td></tr>
+<tr><td><b>Closed · 7</b></td><td>A check is no longer possible.</td></tr>
+</table>
 
-The other 32 cards describe 28 pages, two sources and two objects.
+<p><sub>The other 32 cards describe 28 pages, two sources and two objects.</sub></p>
 
 </details>
 
@@ -92,8 +104,11 @@ The other 32 cards describe 28 pages, two sources and two objects.
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=acorn-number-41"><img src=".github/readme/wide-find-en.avif" width="100%" alt="Open the find with the acorn and 41"></a>
 </p>
 
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/card.svg" width="44" alt="The find card"></td><td width="940" colspan="2"><b>The find card</b><br>
 Select a find to see what led to it.<br>
-The card shows what players found, who reported it and which sources support it.
+The card shows what players found, who reported it and which sources support it.</td></tr>
+</table>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=acorn-number-41"><img src=".github/readme/wide-steps-en.avif" width="100%" alt="See how players assembled the acorn from printer lines"></a>
@@ -119,48 +134,48 @@ The card shows what players found, who reported it and which sources support it.
 
 <table>
 <tr>
-<td width="37%" valign="top"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="300" alt="2016 · The poem on the windows"></a></td>
-<td>On release day ZZZZZZach left a YouTube comment listing the 14 lever moves that open the bunker door.<br>
+<td width="132" valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="300" alt="2016 · The poem on the windows"></a><br>
+<a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src=".github/readme/links/link-inline-youtube-en.avif" height="28" alt="ZZZZZZach’s YouTube comment about the lever"></a></td>
+<td width="880" colspan="2">On release day ZZZZZZach left a YouTube comment listing the 14 lever moves that open the bunker door.<br>
 In July players read the numbers on the laboratory windows: they stand for letters and give the first line of a poem by E. E. Cummings.<br>
-Then attention turned to the printer, which prints strings of dots, dashes and slashes.<br>
-<a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src=".github/readme/links/link-youtube-en.avif" height="28" alt="ZZZZZZach’s YouTube comment about the lever"></a></td>
+Then attention turned to the printer, which prints strings of dots, dashes and slashes.</td>
 </tr>
 <tr>
-<td width="37%" valign="top"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="300" alt="2018 · The terminal page"></a></td>
-<td>The title of a YouTube stream led to terminal41.link, a website that looked like an old terminal.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="300" alt="2018 · The terminal page"></a></td>
+<td colspan="2">The title of a YouTube stream led to terminal41.link, a website that looked like an old terminal.<br>
 In July the long strings that the printer gives on PC turned out to be a picture: an acorn with the number 41.</td>
 </tr>
 <tr>
-<td width="37%" valign="top"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="300" alt="2019 · The picture at gate/98"></a></td>
-<td>The studio's website, playdead.com, had a field for code words.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="300" alt="2019 · The picture at gate/98"></a></td>
+<td colspan="2">The studio's website, playdead.com, had a field for code words.<br>
 In April it accepted a guess, LIFEDETECTED.<br>
 Together with two words from the printers it brought up a picture with a hidden voice.<br>
 The voice named the page gate/98 on terminal41.link.<br>
 The big picture there looks like noise, but it hid a planet and one more address.</td>
 </tr>
 <tr>
-<td width="37%" valign="top"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="300" alt="2020 · The shutdown"></a></td>
-<td>The stickers from the Collector's Edition have faint pieces of a picture in the background.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="300" alt="2020 · The shutdown"></a></td>
+<td colspan="2">The stickers from the Collector's Edition have faint pieces of a picture in the background.<br>
 There are nine different ones, and together they show an address on terminal41.link.<br>
 It led to a question: shut the terminal down, yes or no?<br>
 On 21 April the answer was yes, and the site went offline.</td>
 </tr>
 <tr>
-<td width="37%" valign="top"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="300" alt="2021 · Step 41 in the Game of Life"></a></td>
-<td>In June it became clear how LIFEDETECTED comes from the acorn.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="300" alt="2021 · Step 41 in the Game of Life"></a></td>
+<td colspan="2">In June it became clear how LIFEDETECTED comes from the acorn.<br>
 Acorn is also the name of a start pattern in Conway's Game of Life, where cells live and die by simple rules.<br>
 Its 41st step, laid over the picture from the printer, spells LIFE DETECTED.</td>
 </tr>
 <tr>
-<td width="37%" valign="top"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026 · The printer on Android"></a></td>
-<td>In April Kappa found a frame of a Rick Astley music video in the noise of gate/98.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026 · The printer on Android"></a><br>
+<a href="https://www.youtube.com/watch?v=ZqYhhptmhmo"><img src=".github/readme/links/link-inline-video-en.avif" height="28" alt="Oddheader’s 2026 video about INSIDE"></a></td>
+<td colspan="2">In April Kappa found a frame of a Rick Astley music video in the noise of gate/98.<br>
 In September Oddheader published a film about the open mysteries, and in one week 329 people joined the Discord server.<br>
 INSIDE came to Android on 20 November.<br>
 The printer is taped shut and prints nothing.<br>
 On 24 November Kappa showed two acorns, one on the printer and one under it.<br>
 Both use the same model in the game files.<br>
-Why does its name, Acorn43, end in 43?<br>
-<a href="https://www.youtube.com/watch?v=ZqYhhptmhmo"><img src=".github/readme/links/link-video-en.avif" height="28" alt="Oddheader’s 2026 video about INSIDE"></a></td>
+Why does its name, Acorn43, end in 43?</td>
 </tr>
 </table>
 
@@ -168,11 +183,14 @@ Why does its name, Acorn43, end in 43?<br>
 
 <h3><img src=".github/readme/head-open-en.avif" width="100%" alt="Not solved yet"></h3>
 
-What does the row of signs on the stickers mean?<br>
-Players have yet to read it.
+<p align="center"><b>What does the row of signs on the stickers mean?</b><br>
+Players have yet to read it.</p>
 
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/photo.svg" width="44" alt="Photos"></td><td width="940" colspan="2"><b>Photos</b><br>
 Photos of 84 stickers cover 66 of 108 places.<br>
-We still need photos for 42.
+We still need photos for 42.</td></tr>
+</table>
 
 <p align="center">
 <a href="pages/stickers.md#missing"><img src=".github/readme/links/jump-numbers-en.avif" width="449" alt="Which numbers we need"></a>
@@ -183,9 +201,12 @@ We still need photos for 42.
 
 <h3><img src=".github/readme/head-send-en.avif" width="100%" alt="Send a find"></h3>
 
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/review.svg" width="44" alt="Review"></td><td width="940" colspan="2"><b>Review</b><br>
 You can send a file, an idea or a correction through the map without an account.<br>
 Only the map owner sees the submission before review.<br>
-If the owner accepts it, you can choose to show your name.
+If the owner accepts it, you can choose to show your name.</td></tr>
+</table>
 
 <p align="center">
 <a href="CONTRIBUTING.md"><img src=".github/readme/links/jump-contribute-en.avif" width="449" alt="How to send a find"></a>
@@ -195,7 +216,7 @@ If the owner accepts it, you can choose to show your name.
 
 <h3><img src=".github/readme/head-code-en.avif" width="100%" alt="For developers"></h3>
 
-The local copy includes the map, the source files and instructions for checking the solutions.
+<p align="center"><b>The local copy includes the map, the source files and instructions for checking the solutions.</b></p>
 
 <p align="center">
 <a href="pages/your-own-copy.md"><img src=".github/readme/links/jump-copy-en.avif" width="449" alt="Run your own copy"></a>
@@ -223,5 +244,8 @@ The local copy includes the map, the source files and instructions for checking 
 
 <a id="playdead"></a>
 
+<table>
+<tr><td width="72" align="center"><img src=".github/readme/icons/project.svg" width="44" alt=""></td><td width="940" colspan="2"><b>About the project</b><br>
 Playdead created INSIDE and owns the game and its artwork.<br>
-This is a fan project with no connection to Playdead or iam8bit.
+This is a fan project with no connection to Playdead or iam8bit.</td></tr>
+</table>

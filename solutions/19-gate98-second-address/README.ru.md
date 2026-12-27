@@ -8,9 +8,14 @@
 
 </div>
 
-В 2019 году участники прочитали путь по шести цветам из папки 12. В 2026 году они нашли первую строку ещё раз среди тёмных точек внизу. Вторую строку почти целиком закрывает полоса.
+<p align="center"><b>В 2019 году участники прочитали путь по шести цветам из папки 12.</b></p>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=text-repo-sys-activate-shutdown-prot"><img src="../../.github/readme/links/jump-puzzle-map-ru.avif" width="449" alt="Эта загадка на карте"></a> <a href="../README.ru.md"><img src="../../.github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/eye.svg" width="44" alt=""></td><td width="940" colspan="2"><b>В 2026 году они нашли первую строку ещё раз среди тёмных точек внизу.</b><br>
+Вторую строку почти целиком закрывает полоса.</td></tr>
+</table>
+
+<p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=text-repo-sys-activate-shutdown-prot"><img src="../../.github/readme/links/jump-puzzle-map-ru.avif" width="449" alt="Эта загадка на карте"></a> <a href="../README.ru.md"><img src="../../.github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
 
@@ -20,14 +25,32 @@
 
 </div>
 
-**Вручную.** Положите папку 12 рядом с этой папкой. У них общий исходник <code>gate98.png</code>. Начните отсчёт с нуля слева вверху.<br>13 апреля 2019, SSSZmeY · <code>gate98.png</code> <a href="../12-gate98-six-layers/materials/gate98.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · gate98.png · ../12-gate98-six-layers/materials/gate98.png"></a><br><a href="../12-gate98-six-layers"><img src="../../.github/readme/links/jump-folder-12-ru.avif" width="449" alt="Папка 12"></a>
+<table>
+<tr><td width="132" align="center"><a href="../12-gate98-six-layers/materials/gate98.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · gate98.png · ../12-gate98-six-layers/materials/gate98.png"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-ssszmey.avif" width="24" align="absmiddle" alt="SSSZmeY">&nbsp;<b>SSSZmeY</b> &nbsp;<sub>13 апреля 2019</sub><br>
+<b>Вручную.</b><br>
+Положите папку 12 рядом с этой папкой.<br>
+У них общий исходник <code>gate98.png</code>.<br>
+Начните отсчёт с нуля слева вверху.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>С помощью Python 3.</b><br>
+Откройте PowerShell в <code>19-gate98-second-​address</code> и выполните команды.</td></tr>
+</table>
 
-**С помощью Python 3.**<br><a href="../README.ru.md#one-folder"><img src="../../.github/readme/links/jump-folder-ru.avif" width="449" alt="Скачать одну папку"></a><br>Откройте PowerShell в `19-gate98-second-address` и выполните команды.
+<p align="center"><a href="../12-gate98-six-layers"><img src="../../.github/readme/links/jump-folder-12-ru.avif" width="449" alt="Папка 12"></a> <a href="../README.ru.md#one-folder"><img src="../../.github/readme/links/jump-folder-ru.avif" width="449" alt="Скачать одну папку"></a></p>
 
-    python -m pip install "Pillow>=10.1.0" numpy
-    python scripts/second_address.py
+```powershell
+python -m pip install "Pillow>=10.1.0" numpy
+python scripts/second_address.py
+```
 
-Сравните файлы в `out` с образцами. Путь к PNG можно добавить к команде в кавычках. Сверьте фрагмент 1409 × 537. Прочитайте буквы сами.<br><a href="result"><img src="../../.github/readme/links/jump-results-ru.avif" width="449" alt="Результаты"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Совет</b><br>
+Сравните файлы в <code>out</code> с образцами.<br>
+Путь к PNG можно добавить к команде в кавычках.<br>
+Сверьте фрагмент 1409 × 537.<br>
+Прочитайте буквы сами.</td></tr>
+</table>
+
+<p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-ru.avif" width="449" alt="Результаты"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
 
@@ -37,7 +60,15 @@
 
 </div>
 
-20 декабря 2025 года <img src="../../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="Аватар EropKol">&nbsp;**EropKol** инвертировал картинку и оставил самые яркие точки. 25 апреля 2026 года EropKol указал на возможные буквы в нижней половине. Откройте исходный PNG. Используйте JPG только для сравнения.<br>20 декабря 2025, EropKol <a href="https://discord.com/channels/460626942190813184/463106924708233216/1452027356330856643"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 20 декабря 2025, EropKol"></a><br>25 апреля 2026, EropKol <a href="https://discord.com/channels/460626942190813184/461275582970462209/1497695757216645151"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 25 апреля 2026, EropKol"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1452027356330856643"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 20 декабря 2025, EropKol"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1497695757216645151"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 апреля 2026, EropKol"></a></td><td width="880" colspan="2"><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>20 декабря 2025</sub><br>
+<img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>25 апреля 2026</sub><br>
+20 декабря 2025 года EropKol инвертировал картинку и оставил самые яркие точки.<br>
+25 апреля 2026 года EropKol указал на возможные буквы в нижней половине.<br>
+Откройте исходный PNG.<br>
+Используйте JPG только для сравнения.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
 
@@ -47,25 +78,52 @@
 
 </div>
 
-### 1. Оставьте значение 1
-
-27 апреля 2026 года **ripecentipede** оставил только значения 1. В GIMP выберите «Цвет → Составляющие → Разобрать → RGB». Для каждого слоя откройте «Порог» и задайте обе границы 1. Единица станет числом 255, остальные значения станут нулями. Соберите слои в порядке синий, зелёный, красный. Этот порядок мы установили по всем 756 633 пикселям фрагмента. Пример начинается в точке `(3,2972)`. Сценарий сверит фрагмент с `value1.png`.<br>27 апреля 2026, ripecentipede <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, ripecentipede"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Оставьте значение 1</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, ripecentipede"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede">&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 апреля 2026</sub><br>
+27 апреля 2026 года <b>ripecentipede</b> оставил только значения 1.<br>
+В GIMP выберите «Цвет → Составляющие → Разобрать → RGB».<br>
+Для каждого слоя откройте «Порог» и задайте обе границы 1.<br>
+Единица станет числом 255, остальные значения станут нулями.<br>
+Соберите слои в порядке синий, зелёный, красный.<br>
+Этот порядок мы установили по всем 756 633 пикселям фрагмента.<br>
+Пример начинается в точке <code>(3,2972)</code>.<br>
+Сценарий сверит фрагмент с <code>value1.png</code>.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/1_filter.png" width="760" alt="Фрагмент до и после отбора">
 </p>
 
-### 2. Уменьшите высоту
-
-27 апреля 2026 года **ripecentipede** прочитал начало. <img src="../../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="Аватар EropKol">&nbsp;**EropKol** подтвердил `REPO/SYS/ACTIVATE_SHU`. Для удобства чтения вырежьте нижние 2048 × 2048 пикселей. В GIMP выберите «Изображение → Размер изображения». Отключите связь размеров и задайте высоту 512. Сохраните ширину 2048. Наш сценарий выбирает максимум из четырёх пикселей по вертикали. В GIMP из-за интерполяции точки могут быть бледнее. Найдите в `lower.png` строки с 212 по 369.<br>27 апреля 2026, ripecentipede <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371498392551487"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, ripecentipede"></a><br>27 апреля 2026, EropKol <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498372050409226280"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, EropKol"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Уменьшите высоту</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371498392551487"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, ripecentipede"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498372050409226280"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, EropKol"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede">&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 апреля 2026</sub><br>
+<img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>27 апреля 2026</sub><br>
+27 апреля 2026 года <b>ripecentipede</b> прочитал начало.<br>
+EropKol подтвердил <code>REPO/SYS/ACTIVATE_​SHU</code>.<br>
+Для удобства чтения вырежьте нижние 2048 × 2048 пикселей.<br>
+В GIMP выберите «Изображение → Размер изображения».<br>
+Отключите связь размеров и задайте высоту 512.<br>
+Сохраните ширину 2048.<br>
+Наш сценарий выбирает максимум из четырёх пикселей по вертикали.<br>
+В GIMP из-за интерполяции точки могут быть бледнее.<br>
+Найдите в <code>lower.png</code> строки с 212 по 369.</td></tr>
+</table>
 
 <p align="center">
 <a href="result/2_quarter.png"><img src="../../.github/readme/solutions/step-19-2_quarter.avif" width="760" alt="Открыть полный рисунок. Полоса букв"></a>
 </p>
 
-### 3. Сверьте чтение
-
-27 апреля 2026 года <img src="../../media/faces/ed6235fbab268f3c.avif" width="20" height="20" align="absmiddle" alt="Аватар DarkMatter">&nbsp;**DarkMatter** привёл всю первую строку и отметил пунктир над ней. Сравните с `2_address.png` в папке 12. Для контраста мы посчитали единицы в каналах каждого квадрата 4 × 4 со строки 3060 по 3319. Под рисунком приведено чтение DarkMatter. Сценарий не распознаёт буквы.<br>27 апреля 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, DarkMatter"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Сверьте чтение</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, DarkMatter"></a></td><td colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 апреля 2026</sub><br>
+27 апреля 2026 года DarkMatter привёл всю первую строку и отметил пунктир над ней.<br>
+Сравните с <code>2_address.png</code> в папке 12.<br>
+Для контраста мы посчитали единицы в каналах каждого квадрата 4 × 4 со строки 3060 по 3319.<br>
+Под рисунком приведено чтение DarkMatter.<br>
+Сценарий не распознаёт буквы.</td></tr>
+</table>
 
 <p align="center">
 <a href="result/3_reading.png"><img src="../../.github/readme/solutions/step-19-3_reading.avif" width="760" alt="Открыть полный рисунок. Точки и чтение"></a>
@@ -79,7 +137,14 @@
 
 </div>
 
-27 апреля 2026 года <img src="../../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="Аватар EropKol">&nbsp;**EropKol** искал продолжение под первой строкой. При отдельной проверке для карты 24 декабря обнаружили три хвостика на местах `y`, `g` и `y`. Сравните их со строкой `OCOL/PROT6y723g90ty9r80234` из папки 12. Остальные знаки известны по чтению 2019 года. На схеме показана отдельная проверка.<br>27 апреля 2026, EropKol <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498374644703432856"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, EropKol"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498374644703432856"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, EropKol"></a></td><td width="880" colspan="2"><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>27 апреля 2026</sub><br>
+27 апреля 2026 года EropKol искал продолжение под первой строкой.<br>
+При отдельной проверке для карты 24 декабря обнаружили три хвостика на местах <code>y</code>, <code>g</code> и <code>y</code>.<br>
+Сравните их со строкой <code>OCOL/PROT6y723g90​ty9r80234</code> из папки 12.<br>
+Остальные знаки известны по чтению 2019 года.<br>
+На схеме показана отдельная проверка.</td></tr>
+</table>
 
 <p align="center">
 <a href="result/december.png"><img src="../../.github/readme/solutions/step-19-december.avif" width="760" alt="Открыть полный рисунок. Три хвостика букв в декабре"></a>
@@ -93,7 +158,11 @@
 
 </div>
 
-По апрельскому фрагменту не удалось прочитать вторую строку целиком. <img src="../../media/faces/ed6235fbab268f3c.avif" width="20" height="20" align="absmiddle" alt="Аватар DarkMatter">&nbsp;**DarkMatter** предположил, что полоса закрывает часть пути.<br>27 апреля 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, DarkMatter"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, DarkMatter"></a></td><td width="880" colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 апреля 2026</sub><br>
+По апрельскому фрагменту не удалось прочитать вторую строку целиком.<br>
+DarkMatter предположил, что полоса закрывает часть пути.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
 
@@ -103,7 +172,18 @@
 
 </div>
 
-Новый ли это путь? 27 апреля 2026 года об этом спросил Man. В тот же день <img src="../../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="Аватар EropKol">&nbsp;**EropKol** сослался на запись 2019 года. 17 апреля 2019 года **AsinoEsel** уже опубликовал путь в Steam. Участники обнаружили второй экземпляр текста.<br>27 апреля 2026, Man <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498379182898544763"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, Man"></a><br>27 апреля 2026, EropKol <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498379214011760942"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, EropKol"></a><br>17 апреля 2019, AsinoEsel <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=69#c1679189548052448061"><img src="../../.github/readme/links/link-discussion-ru.avif" height="28" alt="Обсуждение · Steam, 17 апреля 2019, AsinoEsel"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498379182898544763"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, Man"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498379214011760942"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, EropKol"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=69#c1679189548052448061"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 17 апреля 2019, AsinoEsel"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-man.avif" width="24" align="absmiddle" alt="Man">&nbsp;<b>Man</b> &nbsp;<sub>27 апреля 2026</sub><br>
+<img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>27 апреля 2026</sub><br>
+<img src="../../.github/readme/people-steam-asinoesel.avif" width="24" align="absmiddle" alt="AsinoEsel">&nbsp;<b>AsinoEsel</b> &nbsp;<sub>17 апреля 2019</sub><br>
+Новый ли это путь?<br>
+27 апреля 2026 года об этом спросил Man.<br>
+В тот же день EropKol сослался на запись 2019 года.<br>
+17 апреля 2019 года <b>AsinoEsel</b> уже опубликовал путь в Steam.<br>
+Участники обнаружили второй экземпляр текста.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
 
@@ -118,26 +198,60 @@
 <details>
 <summary><b>Показать все файлы (14)</b></summary>
 
-<div align="center">
-
-| Файл · Что это · Откуда |
-| :--- |
-| <code>materials/<wbr>window.txt</code> <a href="materials/window.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · materials/window.txt"></a><br>Столбец, строка, ширина и высота<br>Восстановлено для этой карты, основа: ripecentipede<br>27 апреля 2026, ripecentipede <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, ripecentipede"></a> |
-| <code>scripts/<wbr>second_<wbr>address.py</code> <a href="scripts/second_address.py"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · scripts/second_address.py"></a><br>Отобрать и сверить точки<br>Восстановлено для этой карты, основа: ripecentipede, EropKol и DarkMatter<br>27 апреля 2026, ripecentipede <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, ripecentipede"></a> |
-| <code>result/<wbr>1_<wbr>filter.png</code> <a href="result/1_filter.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/1_filter.png"></a><br>Фрагмент до и после отбора<br>Результат `scripts/second_address.py` |
-| <code>result/<wbr>window.png</code> <a href="result/window.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/window.png"></a><br>Повтор фрагмента из сообщения<br>Результат `scripts/second_address.py` |
-| <code>result/<wbr>lower.png</code> <a href="result/lower.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/lower.png"></a><br>Нижняя половина с высотой в четверть исходной<br>Результат `scripts/second_address.py` |
-| <code>result/<wbr>2_<wbr>quarter.png</code> <a href="result/2_quarter.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/2_quarter.png"></a><br>Полоса букв<br>Результат `scripts/second_address.py` |
-| <code>result/<wbr>3_<wbr>reading.png</code> <a href="result/3_reading.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/3_reading.png"></a><br>Точки и чтение<br>Результат `scripts/second_address.py` |
-| <code>result/<wbr>reading.txt</code> <a href="result/reading.txt"><img src="../../.github/readme/links/link-file-ru.avif" height="28" alt="Файл · result/reading.txt"></a><br>Числа точек и текст<br>Результат `scripts/second_address.py` |
-| <code>result/<wbr>december.png</code> <a href="result/december.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/december.png"></a><br>Три хвостика букв в декабре<br>Сделано для этой карты |
-| <code>result/<wbr>members/<wbr>2025-12-20_<wbr>EropKol_<wbr>thing.jpg</code> <a href="result/members/2025-12-20_EropKol_thing.jpg"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/members/2025-12-20_EropKol_thing.jpg"></a><br>Первый след<br>Оригинал · 20 декабря 2025, EropKol <a href="https://discord.com/channels/460626942190813184/463106924708233216/1452027356330856643"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 20 декабря 2025, EropKol"></a> |
-| <code>result/<wbr>members/<wbr>2026-04-25_<wbr>EropKol_<wbr>letters.png</code> <a href="result/members/2026-04-25_EropKol_letters.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/members/2026-04-25_EropKol_letters.png"></a><br>Возможные буквы<br>Оригинал · 25 апреля 2026, EropKol <a href="https://discord.com/channels/460626942190813184/461275582970462209/1497695757216645151"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 25 апреля 2026, EropKol"></a> |
-| <code>result/<wbr>members/<wbr>2026-04-27_<wbr>ripecentipede_<wbr>value1.png</code> <a href="result/members/2026-04-27_ripecentipede_value1.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/members/2026-04-27_ripecentipede_value1.png"></a><br>Только единицы<br>Оригинал · 27 апреля 2026, ripecentipede <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, ripecentipede"></a> |
-| <code>result/<wbr>members/<wbr>2026-04-27_<wbr>EropKol_<wbr>part.png</code> <a href="result/members/2026-04-27_EropKol_part.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/members/2026-04-27_EropKol_part.png"></a><br>Начало строки<br>Оригинал · 27 апреля 2026, EropKol <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498372050409226280"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, EropKol"></a> |
-| <code>result/<wbr>members/<wbr>2026-04-27_<wbr>DarkMatter_<wbr>line.png</code> <a href="result/members/2026-04-27_DarkMatter_line.png"><img src="../../.github/readme/links/link-image-ru.avif" height="28" alt="Изображение · result/members/2026-04-27_DarkMatter_line.png"></a><br>Пунктир<br>Оригинал · 27 апреля 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, DarkMatter"></a> |
-
-</div>
+<table>
+<thead><tr><th>Файл</th><th colspan="2">Что это · Откуда</th></tr></thead>
+<tr><td width="132" align="center"><a href="materials/window.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/window.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, ripecentipede"></a></td><td width="880" colspan="2"><b><code>materials/window.​txt</code></b><br>
+Столбец, строка, ширина и высота<br>
+Восстановлено для этой карты, основа: ripecentipede<br>
+<img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede">&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 апреля 2026</sub></td></tr>
+<tr><td align="center"><a href="scripts/second_address.py"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · scripts/second_address.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, ripecentipede"></a></td><td colspan="2"><b><code>scripts/second_​address.py</code></b><br>
+Отобрать и сверить точки<br>
+Восстановлено для этой карты, основа: ripecentipede, EropKol и DarkMatter<br>
+<img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede">&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 апреля 2026</sub></td></tr>
+<tr><td align="center"><a href="result/1_filter.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/1_filter.png"></a></td><td colspan="2"><b><code>result/1_filter.png</code></b><br>
+Фрагмент до и после отбора<br>
+Результат <code>scripts/second_​address.py</code></td></tr>
+<tr><td align="center"><a href="result/window.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/window.png"></a></td><td colspan="2"><b><code>result/window.png</code></b><br>
+Повтор фрагмента из сообщения<br>
+Результат <code>scripts/second_​address.py</code></td></tr>
+<tr><td align="center"><a href="result/lower.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/lower.png"></a></td><td colspan="2"><b><code>result/lower.png</code></b><br>
+Нижняя половина с высотой в четверть исходной<br>
+Результат <code>scripts/second_​address.py</code></td></tr>
+<tr><td align="center"><a href="result/2_quarter.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/2_quarter.png"></a></td><td colspan="2"><b><code>result/2_quarter.​png</code></b><br>
+Полоса букв<br>
+Результат <code>scripts/second_​address.py</code></td></tr>
+<tr><td align="center"><a href="result/3_reading.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/3_reading.png"></a></td><td colspan="2"><b><code>result/3_reading.​png</code></b><br>
+Точки и чтение<br>
+Результат <code>scripts/second_​address.py</code></td></tr>
+<tr><td align="center"><a href="result/reading.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · result/reading.txt"></a></td><td colspan="2"><b><code>result/reading.txt</code></b><br>
+Числа точек и текст<br>
+Результат <code>scripts/second_​address.py</code></td></tr>
+<tr><td align="center"><a href="result/december.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/december.png"></a></td><td colspan="2"><b><code>result/december.png</code></b><br>
+Три хвостика букв в декабре<br>
+Сделано для этой карты</td></tr>
+<tr><td align="center"><a href="result/members/2025-12-20_EropKol_thing.jpg"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/members/2025-12-20_EropKol_thing.jpg"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1452027356330856643"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 20 декабря 2025, EropKol"></a></td><td colspan="2"><b><code>result/members/​2025-12-20_​EropKol_thing.jpg</code></b><br>
+Первый след<br>
+Оригинал · <img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>20 декабря 2025</sub></td></tr>
+<tr><td align="center"><a href="result/members/2026-04-25_EropKol_letters.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/members/2026-04-25_EropKol_letters.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1497695757216645151"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 апреля 2026, EropKol"></a></td><td colspan="2"><b><code>result/members/​2026-04-25_​EropKol_letters.png</code></b><br>
+Возможные буквы<br>
+Оригинал · <img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>25 апреля 2026</sub></td></tr>
+<tr><td align="center"><a href="result/members/2026-04-27_ripecentipede_value1.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/members/2026-04-27_ripecentipede_value1.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, ripecentipede"></a></td><td colspan="2"><b><code>result/members/​2026-04-27_​ripecentipede_​value1.png</code></b><br>
+Только единицы<br>
+Оригинал · <img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede">&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 апреля 2026</sub></td></tr>
+<tr><td align="center"><a href="result/members/2026-04-27_EropKol_part.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/members/2026-04-27_EropKol_part.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498372050409226280"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, EropKol"></a></td><td colspan="2"><b><code>result/members/​2026-04-27_​EropKol_part.png</code></b><br>
+Начало строки<br>
+Оригинал · <img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>27 апреля 2026</sub></td></tr>
+<tr><td align="center"><a href="result/members/2026-04-27_DarkMatter_line.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/members/2026-04-27_DarkMatter_line.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 27 апреля 2026, DarkMatter"></a></td><td colspan="2"><b><code>result/members/​2026-04-27_​DarkMatter_line.png</code></b><br>
+Пунктир<br>
+Оригинал · <img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 апреля 2026</sub></td></tr>
+</table>
 
 </details>
 
@@ -153,13 +267,11 @@
 
 <!-- links -->
 
-<div align="center">
-
-| Ссылка · Автор · Что это |
-| :--- |
-| **GIMP** <a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-web-ru.avif" height="28" alt="Страница · GIMP"></a><br>Для ручного повтора по инструкции. |
-
-</div>
+<table>
+<thead><tr><th>Ссылка</th><th colspan="2">Автор · Что это</th></tr></thead>
+<tr><td width="132" align="center"><a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · GIMP"></a></td><td width="880" colspan="2"><b>GIMP</b><br>
+Для ручного повтора по инструкции.</td></tr>
+</table>
 
 <!-- /links -->
 

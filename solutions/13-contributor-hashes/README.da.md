@@ -8,9 +8,15 @@
 
 </div>
 
-Listen over bidragydere ændrede sig i april 2019. Se, hvilke linjer der går igen, og hvornår procenttallene ændrede sig. Kortet angiver offentlige navne til 115 af 118 forskellige linjer. Linje 87, 89 og 102 har endnu ingen offentliggjorte navne.
+<p align="center"><b>Listen over bidragydere ændrede sig i april 2019.</b></p>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=address-inside-saf-dat-col"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/people.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Se, hvilke linjer der går igen, og hvornår procenttallene ændrede sig.</b><br>
+Kortet angiver offentlige navne til 115 af 118 forskellige linjer.<br>
+Linje 87, 89 og 102 har endnu ingen offentliggjorte navne.</td></tr>
+</table>
+
+<p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=address-inside-saf-dat-col"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-saf_dat-1.svg" width="100%" alt="">
 
@@ -20,14 +26,29 @@ Listen over bidragydere ændrede sig i april 2019. Se, hvilke linjer der går ig
 
 </div>
 
-**I hånden.** Hent hver tekstfil som én kolonne med tekst i et regneark. Vælg tabulator som skilletegn i `published_pairs.txt`.
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></td><td width="940" colspan="2"><b>I hånden.</b><br>
+Hent hver tekstfil som én kolonne med tekst i et regneark.<br>
+Vælg tabulator som skilletegn i <code>published_pairs.txt</code>.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>Med Python 3.</b><br>
+Åbn PowerShell i <code>13-contributor-​hashes</code>, og kør disse kommandoer.</td></tr>
+</table>
 
-**Med Python 3.**<br><a href="../README.da.md#one-folder"><img src="../../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a><br>Åbn PowerShell i `13-contributor-hashes`, og kør disse kommandoer.
+<p align="center"><a href="../README.da.md#one-folder"><img src="../../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a></p>
 
-    python -m pip install "Pillow>=10.1.0"
-    python scripts/verify_register.py
+```powershell
+python -m pip install "Pillow>=10.1.0"
+python scripts/verify_register.py
+```
 
-Sammenlign `out` med facit. Kontrollér tallene i `counts.txt`. Programmet tjekker kun de par, der allerede står på kortet.<br><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a>
+<table>
+<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Godt råd</b><br>
+Sammenlign <code>out</code> med facit.<br>
+Kontrollér tallene i <code>counts.txt</code>.<br>
+Programmet tjekker kun de par, der allerede står på kortet.</td></tr>
+</table>
+
+<p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a></p>
 
 <img src="../../.github/readme/links/divider-solutions-saf_dat-2.svg" width="100%" alt="">
 
@@ -37,7 +58,14 @@ Sammenlign `out` med facit. Kontrollér tallene i `counts.txt`. Programmet tjekk
 
 </div>
 
-Den 14. april 2019 fandt <img src="../../media/faces/99b969ec486f0bf3.avif" width="20" height="20" align="absmiddle" alt="Avatar for LukeFZ">&nbsp;**LukeFZ** listen. En henvisning i `saf_dat_col` viste vej. De tre uddrag bevarer rækkefølgen af linjerne med 64 tegn. Linjerne med `loss` angiver procenttallene for sig.<br>14. april 2019, LukeFZ <a href="https://discord.com/channels/460626942190813184/461275582970462209/567024560701177877"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, LukeFZ"></a><br>14. april 2019, LukeFZ <a href="https://discord.com/channels/460626942190813184/461275582970462209/567046840416075776"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, LukeFZ"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567024560701177877"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, LukeFZ"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567046840416075776"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, LukeFZ"></a></td><td width="880" colspan="2"><img src="../../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ">&nbsp;<b>LukeFZ</b> &nbsp;<sub>14. april 2019</sub><br>
+Den 14. april 2019 fandt LukeFZ listen.<br>
+En henvisning i <code>saf_dat_col</code> viste vej.<br>
+De tre uddrag bevarer rækkefølgen af linjerne med 64 tegn.<br>
+Linjerne med <code>loss</code> angiver procenttallene for sig.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-saf_dat-1.svg" width="100%" alt="">
 
@@ -47,27 +75,60 @@ Den 14. april 2019 fandt <img src="../../media/faces/99b969ec486f0bf3.avif" widt
 
 </div>
 
-### 1. Tæl linjerne
-
-Den 14. april 2019 talte **thingy** 117 linjer. Spring `loss` over, og tæl linjerne i hvert ark. Kopiér kolonnen, og vælg Data → Fjern dubletter i kopien. Programmet viser gentagelser med gråt. Den første kopi har 102 forskellige linjer. De to andre har hver 118.<br>14. april 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/567069435139981322"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, thingy"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Tæl linjerne</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567069435139981322"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, thingy"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>14. april 2019</sub><br>
+Den 14. april 2019 talte <b>thingy</b> 117 linjer.<br>
+Spring <code>loss</code> over, og tæl linjerne i hvert ark.<br>
+Kopiér kolonnen, og vælg Data → Fjern dubletter i kopien.<br>
+Programmet viser gentagelser med gråt.<br>
+Den første kopi har 102 forskellige linjer.<br>
+De to andre har hver 118.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/1_counts.png" width="760" alt="Linjer med og uden gentagelser">
 </p>
 
-### 2. Sammenlign de offentliggjorte par
-
-Den 14. april 2019 genkendte **Sean** linjerne som SHA-256-kontrolsummer af navne. Samme dag meldte **thingy** om 74 fund. Den 15. april genkendte thescentofpaper sit eget navn.<br>14. april 2019, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/567045437656268840"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Sean"></a><br>14. april 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/567069435139981322"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, thingy"></a><br>15. april 2019, thescentofpaper <a href="https://discord.com/channels/460626942190813184/461275526716194818/567355712741834764"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, thescentofpaper"></a>
-
-Brug Søg til at finde første felt i hvert offentliggjort par i arket fra den 16. april. Programmet tjekker kontrolsummen for hvert navn i parrene. Grøn viser de 115 bekræftede par. Tre linjer har intet par i denne tabel.
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Sammenlign de offentliggjorte par</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567045437656268840"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Sean"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567069435139981322"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, thingy"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275526716194818/567355712741834764"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, thescentofpaper"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>14. april 2019</sub><br>
+<img src="../../.github/readme/people-discord-thescentofpaper.avif" width="24" align="absmiddle" alt="thescentofpaper">&nbsp;<b>thescentofpaper</b> &nbsp;<sub>15. april 2019</sub><br>
+Den 14. april 2019 genkendte <b>Sean</b> linjerne som SHA-256-kontrolsummer af navne.<br>
+Samme dag meldte <b>thingy</b> om 74 fund.<br>
+Den 15. april genkendte thescentofpaper sit eget navn.</td></tr>
+<tr><td align="center"><img src="../../.github/readme/icons/search.svg" width="44" alt=""></td><td colspan="2"><b>Brug Søg til at finde første felt i hvert offentliggjort par i arket fra den 16. april.</b><br>
+Programmet tjekker kontrolsummen for hvert navn i parrene.<br>
+Grøn viser de 115 bekræftede par.<br>
+Tre linjer har intet par i denne tabel.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/2_records.png" width="760" alt="Offentliggjorte par med grønt">
 </p>
 
-### 3. Sammenlign procenttallene
-
-Den 17. april 2019 meldte <img src="../../media/faces/99b969ec486f0bf3.avif" width="20" height="20" align="absmiddle" alt="Avatar for LukeFZ">&nbsp;**LukeFZ** om en ændring. HellyOne så 100 %. Den 22. april 2020 viste <img src="../../media/faces/14403a659c7cab34.avif" width="20" height="20" align="absmiddle" alt="Avatar for Bob_blib">&nbsp;**Bob_blib** de to versioner side om side. Sammenlign den 16. april med den 19. april. Programmet tjekker alle 133 linjer i rækkefølge. Kun de 12 tal for tab er forskellige i uddragene. Orange viser de ældre tal.<br>17. april 2019, LukeFZ <a href="https://discord.com/channels/460626942190813184/461275582970462209/568074633106948106"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 17. april 2019, LukeFZ"></a><br>17. april 2019, HellyOne <a href="https://discord.com/channels/460626942190813184/461275582970462209/568077988982161471"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 17. april 2019, HellyOne"></a><br>22. april 2020, Bob&#95;blib <a href="https://discord.com/channels/460626942190813184/461275582970462209/702385266337513573"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 22. april 2020, Bob_blib"></a><br>16. april 2019, Internet Archive <a href="https://web.archive.org/web/20190416155952id_/http://terminal41.link/dat/breach_contribution_reg.html"><img src="../../.github/readme/links/link-archive-da.avif" height="28" alt="Arkiv · Wayback Machine, 16. april 2019, Internet Archive"></a><br>19. april 2019, Internet Archive <a href="https://web.archive.org/web/20190419123835id_/http://terminal41.link:80/dat/breach_contribution_reg.html"><img src="../../.github/readme/links/link-archive-da.avif" height="28" alt="Arkiv · Wayback Machine, 19. april 2019, Internet Archive"></a>
+<table>
+<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Sammenlign procenttallene</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/568074633106948106"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 17. april 2019, LukeFZ"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/568077988982161471"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 17. april 2019, HellyOne"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702385266337513573"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 22. april 2020, Bob_blib"></a><br>
+<a href="https://web.archive.org/web/20190416155952id_/http://terminal41.link/dat/breach_contribution_reg.html"><img src="../../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Wayback Machine, 16. april 2019, Internet Archive"></a><br>
+<a href="https://web.archive.org/web/20190419123835id_/http://terminal41.link:80/dat/breach_contribution_reg.html"><img src="../../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Wayback Machine, 19. april 2019, Internet Archive"></a></td><td colspan="2"><img src="../../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ">&nbsp;<b>LukeFZ</b> &nbsp;<sub>17. april 2019</sub><br>
+<img src="../../.github/readme/people-discord-hellyone.avif" width="24" align="absmiddle" alt="HellyOne">&nbsp;<b>HellyOne</b> &nbsp;<sub>17. april 2019</sub><br>
+<img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib">&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>22. april 2020</sub><br>
+<img src="../../.github/readme/initials/49.svg" width="24" align="absmiddle" alt="Internet Archive">&nbsp;<b>Internet Archive</b> &nbsp;<sub>16. april 2019</sub><br>
+<img src="../../.github/readme/initials/49.svg" width="24" align="absmiddle" alt="Internet Archive">&nbsp;<b>Internet Archive</b> &nbsp;<sub>19. april 2019</sub><br>
+Den 17. april 2019 meldte LukeFZ om en ændring.<br>
+HellyOne så 100 %.<br>
+Den 22. april 2020 viste Bob_blib de to versioner side om side.<br>
+Sammenlign den 16. april med den 19. april.<br>
+Programmet tjekker alle 133 linjer i rækkefølge.<br>
+Kun de 12 tal for tab er forskellige i uddragene.<br>
+Orange viser de ældre tal.</td></tr>
+</table>
 
 <p align="center">
 <img src="result/3_loss.png" width="760" alt="Den 16. og 19. april">
@@ -81,7 +142,14 @@ Den 17. april 2019 meldte <img src="../../media/faces/99b969ec486f0bf3.avif" wid
 
 </div>
 
-Den 21. april 2020 foreslog Twinysam, at den anden kopi havde fået et ekstra navn. Ingen linjer med kontrolsummer ændrede sig fra den 16. til den 19. april. Den 29. maj 2022 talte **4987372** stadig fem linjer uden navne.<br>21. april 2020, twinysam <a href="https://discord.com/channels/460626942190813184/461275582970462209/702226774704259144"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, twinysam"></a><br>29. maj 2022, 4987372 <a href="https://discord.com/channels/460626942190813184/463106924708233216/980493729146232892"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 29. maj 2022, 4987372"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702226774704259144"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, twinysam"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/980493729146232892"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 29. maj 2022, 4987372"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam">&nbsp;<b>twinysam</b> &nbsp;<sub>21. april 2020</sub><br>
+<img src="../../.github/readme/people-discord-4987372.avif" width="24" align="absmiddle" alt="4987372">&nbsp;<b>4987372</b> &nbsp;<sub>29. maj 2022</sub><br>
+Den 21. april 2020 foreslog Twinysam, at den anden kopi havde fået et ekstra navn.<br>
+Ingen linjer med kontrolsummer ændrede sig fra den 16. til den 19. april.<br>
+Den 29. maj 2022 talte <b>4987372</b> stadig fem linjer uden navne.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-saf_dat-1.svg" width="100%" alt="">
 
@@ -91,7 +159,19 @@ Den 21. april 2020 foreslog Twinysam, at den anden kopi havde fået et ekstra na
 
 </div>
 
-Hvorfor er der to versioner? Det spurgte <img src="../../media/faces/75653099ed7ae167.avif" width="20" height="20" align="absmiddle" alt="Avatar for Panda">&nbsp;**Panda** om den 21. april 2020. Datoerne i trin 3 viser, at kopien med 100 % kom sidst. Indlæggene forklarer ikke ændringen. Den 22. april spurgte <img src="../../media/faces/14403a659c7cab34.avif" width="20" height="20" align="absmiddle" alt="Avatar for Bob_blib">&nbsp;**Bob_blib**, hvor stien kom fra. <img src="../../media/faces/99b969ec486f0bf3.avif" width="20" height="20" align="absmiddle" alt="Avatar for LukeFZ">&nbsp;**LukeFZ** havde vist henvisningen den 14. april 2019.<br>21. april 2020, Panda/Conor <a href="https://discord.com/channels/460626942190813184/461275582970462209/702226635151114262"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, Panda/Conor"></a><br>22. april 2020, Bob&#95;blib <a href="https://discord.com/channels/460626942190813184/461275582970462209/702459679451906141"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 22. april 2020, Bob_blib"></a><br>14. april 2019, LukeFZ <a href="https://discord.com/channels/460626942190813184/461275582970462209/567046840416075776"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, LukeFZ"></a>
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702226635151114262"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, Panda/Conor"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702459679451906141"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 22. april 2020, Bob_blib"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/567046840416075776"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, LukeFZ"></a></td><td width="880" colspan="2"><img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="Panda/Conor">&nbsp;<b>Panda/Conor</b> &nbsp;<sub>21. april 2020</sub><br>
+<img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib">&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>22. april 2020</sub><br>
+<img src="../../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ">&nbsp;<b>LukeFZ</b> &nbsp;<sub>14. april 2019</sub><br>
+Hvorfor er der to versioner?<br>
+Det spurgte <img src="../../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda">&nbsp;<b>Panda</b> om den 21. april 2020.<br>
+Datoerne i trin 3 viser, at kopien med 100 % kom sidst.<br>
+Indlæggene forklarer ikke ændringen.<br>
+Den 22. april spurgte Bob_blib, hvor stien kom fra.<br>
+LukeFZ havde vist henvisningen den 14. april 2019.</td></tr>
+</table>
 
 <img src="../../.github/readme/links/divider-solutions-saf_dat-2.svg" width="100%" alt="">
 
@@ -106,23 +186,51 @@ Hvorfor er der to versioner? Det spurgte <img src="../../media/faces/75653099ed7
 <details>
 <summary><b>Vis alle 11 filer</b></summary>
 
-<div align="center">
-
-| Fil · Hvad det er · Hvor den kommer fra |
-| :--- |
-| <code>materials/<wbr>register_<wbr>20190414.txt</code> <a href="materials/register_20190414.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/register_20190414.txt"></a><br>Uddrag fra den 14. april<br>Genskabt til kortet efter Internet Archive<br>14. april 2019, Internet Archive <a href="https://web.archive.org/web/20190414164226id_/http://terminal41.link/dat/breach_contribution_reg.html"><img src="../../.github/readme/links/link-archive-da.avif" height="28" alt="Arkiv · Wayback Machine, 14. april 2019, Internet Archive"></a> |
-| <code>materials/<wbr>register_<wbr>20190416.txt</code> <a href="materials/register_20190416.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/register_20190416.txt"></a><br>Uddrag fra den 16. april<br>Genskabt til kortet efter Internet Archive<br>16. april 2019, Internet Archive <a href="https://web.archive.org/web/20190416155952id_/http://terminal41.link/dat/breach_contribution_reg.html"><img src="../../.github/readme/links/link-archive-da.avif" height="28" alt="Arkiv · Wayback Machine, 16. april 2019, Internet Archive"></a> |
-| <code>materials/<wbr>register_<wbr>20190419.txt</code> <a href="materials/register_20190419.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/register_20190419.txt"></a><br>Uddrag fra den 19. april<br>Genskabt til kortet efter Internet Archive<br>19. april 2019, Internet Archive <a href="https://web.archive.org/web/20190419123835id_/http://terminal41.link:80/dat/breach_contribution_reg.html"><img src="../../.github/readme/links/link-archive-da.avif" height="28" alt="Arkiv · Wayback Machine, 19. april 2019, Internet Archive"></a> |
-| <code>materials/<wbr>published_<wbr>pairs.txt</code> <a href="materials/published_pairs.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · materials/published_pairs.txt"></a><br>Offentlige par fra kortet<br>Lavet til kortet |
-| <code>scripts/<wbr>verify_<wbr>register.py</code> <a href="scripts/verify_register.py"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · scripts/verify_register.py"></a><br>Kontrollér listen<br>Lavet til kortet |
-| <code>result/<wbr>1_<wbr>counts.png</code> <a href="result/1_counts.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/1_counts.png"></a><br>Linjer med og uden gentagelser<br>Resultat af `scripts/verify_register.py` |
-| <code>result/<wbr>2_<wbr>records.png</code> <a href="result/2_records.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/2_records.png"></a><br>Offentliggjorte par med grønt<br>Resultat af `scripts/verify_register.py` |
-| <code>result/<wbr>3_<wbr>loss.png</code> <a href="result/3_loss.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/3_loss.png"></a><br>Den 16. og 19. april<br>Resultat af `scripts/verify_register.py` |
-| <code>result/<wbr>counts.txt</code> <a href="result/counts.txt"><img src="../../.github/readme/links/link-file-da.avif" height="28" alt="Fil · result/counts.txt"></a><br>Antal og procenttal<br>Resultat af `scripts/verify_register.py` |
-| <code>result/<wbr>members/<wbr>2020-04-21_<wbr>Panda_<wbr>register.png</code> <a href="result/members/2020-04-21_Panda_register.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2020-04-21_Panda_register.png"></a><br>Billedet BACKUP<br>Original af Panda<br>21. april 2020, Panda/Conor <a href="https://discord.com/channels/460626942190813184/461275582970462209/702226669120782407"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, Panda/Conor"></a> |
-| <code>result/<wbr>members/<wbr>2020-04-22_<wbr>Bob_<wbr>blib_<wbr>comparison.png</code> <a href="result/members/2020-04-22_Bob_blib_comparison.png"><img src="../../.github/readme/links/link-image-da.avif" height="28" alt="Billede · result/members/2020-04-22_Bob_blib_comparison.png"></a><br>To versioner sammen<br>Original · 22. april 2020, Bob&#95;blib <a href="https://discord.com/channels/460626942190813184/461275582970462209/702385266337513573"><img src="../../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 22. april 2020, Bob_blib"></a> |
-
-</div>
+<table>
+<thead><tr><th>Fil</th><th colspan="2">Hvad det er · Hvor den kommer fra</th></tr></thead>
+<tr><td width="132" align="center"><a href="materials/register_20190414.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/register_20190414.txt"></a><br>
+<a href="https://web.archive.org/web/20190414164226id_/http://terminal41.link/dat/breach_contribution_reg.html"><img src="../../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Wayback Machine, 14. april 2019, Internet Archive"></a></td><td width="880" colspan="2"><b><code>materials/​register_20190414.​txt</code></b><br>
+Uddrag fra den 14. april<br>
+Genskabt til kortet efter Internet Archive<br>
+<img src="../../.github/readme/initials/49.svg" width="24" align="absmiddle" alt="Internet Archive">&nbsp;<b>Internet Archive</b> &nbsp;<sub>14. april 2019</sub></td></tr>
+<tr><td align="center"><a href="materials/register_20190416.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/register_20190416.txt"></a><br>
+<a href="https://web.archive.org/web/20190416155952id_/http://terminal41.link/dat/breach_contribution_reg.html"><img src="../../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Wayback Machine, 16. april 2019, Internet Archive"></a></td><td colspan="2"><b><code>materials/​register_20190416.​txt</code></b><br>
+Uddrag fra den 16. april<br>
+Genskabt til kortet efter Internet Archive<br>
+<img src="../../.github/readme/initials/49.svg" width="24" align="absmiddle" alt="Internet Archive">&nbsp;<b>Internet Archive</b> &nbsp;<sub>16. april 2019</sub></td></tr>
+<tr><td align="center"><a href="materials/register_20190419.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/register_20190419.txt"></a><br>
+<a href="https://web.archive.org/web/20190419123835id_/http://terminal41.link:80/dat/breach_contribution_reg.html"><img src="../../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Wayback Machine, 19. april 2019, Internet Archive"></a></td><td colspan="2"><b><code>materials/​register_20190419.​txt</code></b><br>
+Uddrag fra den 19. april<br>
+Genskabt til kortet efter Internet Archive<br>
+<img src="../../.github/readme/initials/49.svg" width="24" align="absmiddle" alt="Internet Archive">&nbsp;<b>Internet Archive</b> &nbsp;<sub>19. april 2019</sub></td></tr>
+<tr><td align="center"><a href="materials/published_pairs.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/published_pairs.txt"></a></td><td colspan="2"><b><code>materials/​published_pairs.txt</code></b><br>
+Offentlige par fra kortet<br>
+Lavet til kortet</td></tr>
+<tr><td align="center"><a href="scripts/verify_register.py"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · scripts/verify_register.py"></a></td><td colspan="2"><b><code>scripts/verify_​register.py</code></b><br>
+Kontrollér listen<br>
+Lavet til kortet</td></tr>
+<tr><td align="center"><a href="result/1_counts.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/1_counts.png"></a></td><td colspan="2"><b><code>result/1_counts.png</code></b><br>
+Linjer med og uden gentagelser<br>
+Resultat af <code>scripts/verify_​register.py</code></td></tr>
+<tr><td align="center"><a href="result/2_records.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/2_records.png"></a></td><td colspan="2"><b><code>result/2_records.​png</code></b><br>
+Offentliggjorte par med grønt<br>
+Resultat af <code>scripts/verify_​register.py</code></td></tr>
+<tr><td align="center"><a href="result/3_loss.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/3_loss.png"></a></td><td colspan="2"><b><code>result/3_loss.png</code></b><br>
+Den 16. og 19. april<br>
+Resultat af <code>scripts/verify_​register.py</code></td></tr>
+<tr><td align="center"><a href="result/counts.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · result/counts.txt"></a></td><td colspan="2"><b><code>result/counts.txt</code></b><br>
+Antal og procenttal<br>
+Resultat af <code>scripts/verify_​register.py</code></td></tr>
+<tr><td align="center"><a href="result/members/2020-04-21_Panda_register.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2020-04-21_Panda_register.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702226669120782407"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, Panda/Conor"></a></td><td colspan="2"><b><code>result/members/​2020-04-21_Panda_​register.png</code></b><br>
+Billedet BACKUP<br>
+Original af Panda<br>
+<img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="Panda/Conor">&nbsp;<b>Panda/Conor</b> &nbsp;<sub>21. april 2020</sub></td></tr>
+<tr><td align="center"><a href="result/members/2020-04-22_Bob_blib_comparison.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · result/members/2020-04-22_Bob_blib_comparison.png"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702385266337513573"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 22. april 2020, Bob_blib"></a></td><td colspan="2"><b><code>result/members/​2020-04-22_Bob_​blib_comparison.png</code></b><br>
+To versioner sammen<br>
+Original · <img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib">&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>22. april 2020</sub></td></tr>
+</table>
 
 </details>
 
@@ -137,8 +245,6 @@ Hvorfor er der to versioner? Det spurgte <img src="../../media/faces/75653099ed7
 </div>
 
 <!-- links -->
-
-
 
 <!-- /links -->
 
