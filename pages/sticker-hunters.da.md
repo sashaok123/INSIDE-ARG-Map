@@ -22,11 +22,11 @@ Nogle delte et foto, andre fandt en ejer eller tjekkede et nummer.
 
 <a id="places"></a>
 
-[GitHub · Fører listen](#github) · [YouTube · Fortæller verden](#youtube) · [Discord · Finder mærker](#discord) · [Sådan begyndte jagten](#history) · [Til videoskabere](#credits)
+[GitHub](#github) · [YouTube](#youtube) · [Discord](#discord) · [Sådan begyndte jagten](#history) · [Til videoskabere](#credits)
 
 <a id="github"></a>
 
-## GitHub · Fører listen
+## GitHub
 
 [twinysam/INSIDE-ARG](https://github.com/twinysam/INSIDE-ARG) · Raezores og twinysam (Santi) fører arkivet over jagten.<br>
 Det rummer fotos af mærker, meldinger om tab, åbne spor og vejledninger til gåderne.
@@ -70,7 +70,7 @@ Den viser de kendte tegn og de tomme pladser.<br>
 
 <a id="youtube"></a>
 
-## YouTube · Fortæller verden
+## YouTube
 
 ### Fortalte historien
 
@@ -203,7 +203,7 @@ Senere viste det sig, at indpakningen var gået tabt.</td>
 
 <a id="discord"></a>
 
-## Discord · Finder mærker
+## Discord
 
 <table>
 <tr>

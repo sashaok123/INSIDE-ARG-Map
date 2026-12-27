@@ -22,11 +22,11 @@
 
 <a id="places"></a>
 
-[GitHub · Хранит список](#github) · [YouTube · Рассказывает миру](#youtube) · [Discord · Находит стикеры](#discord) · [Как начались поиски](#history) · [Для авторов роликов](#credits)
+[GitHub](#github) · [YouTube](#youtube) · [Discord](#discord) · [Как начались поиски](#history) · [Для авторов роликов](#credits)
 
 <a id="github"></a>
 
-## GitHub · Хранит список
+## GitHub
 
 [twinysam/INSIDE-ARG](https://github.com/twinysam/INSIDE-ARG) · Raezores и twinysam (Santi) ведут архив поисков.<br>
 В нём хранятся фото стикеров, сведения о потерях, открытые вопросы и разборы загадок.
@@ -70,7 +70,7 @@
 
 <a id="youtube"></a>
 
-## YouTube · Рассказывает миру
+## YouTube
 
 ### Рассказали о поисках
 
@@ -203,7 +203,7 @@ twinysam узнал его по рисунку на стикерах.<br>
 
 <a id="discord"></a>
 
-## Discord · Находит стикеры
+## Discord
 
 <table>
 <tr>

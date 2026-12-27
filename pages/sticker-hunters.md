@@ -23,11 +23,11 @@ Others contacted an owner or checked a number.
 
 <a id="places"></a>
 
-[GitHub · Keeps the list](#github) · [YouTube · Tells the world](#youtube) · [Discord · Finds stickers](#discord) · [How the search began](#history) · [Video credits](#credits)
+[GitHub](#github) · [YouTube](#youtube) · [Discord](#discord) · [How the search began](#history) · [Video credits](#credits)
 
 <a id="github"></a>
 
-## GitHub · Keeps the list
+## GitHub
 
 [twinysam/INSIDE-ARG](https://github.com/twinysam/INSIDE-ARG) · Raezores and twinysam (Santi) keep the archive of the hunt.<br>
 It contains sticker photos, reports of losses, open leads and puzzle guides.
@@ -71,7 +71,7 @@ It shows the known signs and the empty places.<br>
 
 <a id="youtube"></a>
 
-## YouTube · Tells the world
+## YouTube
 
 ### Told the story
 
@@ -204,7 +204,7 @@ The wrapping turned out to be lost.</td>
 
 <a id="discord"></a>
 
-## Discord · Finds stickers
+## Discord
 
 <table>
 <tr>
