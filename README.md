@@ -8,19 +8,49 @@
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow"><picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/hero-en-still.avif"><img src=".github/readme/hero-en.avif" width="100%" alt="INSIDE ARG Map. Printer strings form an acorn and the number 41."></picture></a>
 </p>
 
+This map shows how players have investigated the puzzles in Playdead’s INSIDE since 2016.
+
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-open-en-light.avif"><img src=".github/readme/button-open-en-dark.avif" height="58" alt="Open the map"></picture></a>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=add"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-send-en-light.avif"><img src=".github/readme/button-send-en-dark.avif" height="58" alt="Send a find"></picture></a>
 <a href="https://discord.gg/dS7uYDNzrw"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-chat-en-light.avif"><img src=".github/readme/button-chat-en-dark.avif" height="58" alt="Discord"></picture></a>
 </p>
 
-Playdead, a Danish studio, released INSIDE in 2016. A boy runs through a forest, a farm and a city to a laboratory. A printer there starts a puzzle that continues on a secret website, in a YouTube stream and on stickers from the Collector’s Edition. This is an alternate reality game, or ARG. The map shows what players found, how the finds connect and which questions remain.
+<a id="hunt"></a>
 
-New here? [What is this?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=start) explains the puzzle in two minutes.
+<h3><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/head-hunt-en-light.avif"><img src=".github/readme/head-hunt-en-dark.avif" width="100%" alt="Sticker hunt"></picture></h3>
+
+Each INSIDE Collector’s Edition box held a numbered sticker with a slash, a dash or a dot.<br>
+We still need photos for 42 of the 108 places in the row of signs.<br>
+Leave the black paper closed and take one photo showing both the sign and the number.<br>
+If the box is sealed, just tell us.
+
+<p align="center">
+<a href="pages/stickers.md#help"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/hunt-box-en-light.avif"><img src=".github/readme/hunt-box-en-dark.avif" width="49%" alt="The sticker holds the black paper closed beside the disc"></picture></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=stickers&amp;at=hunt"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/hunt-wall-en-light.avif"><img src=".github/readme/hunt-wall-en-dark.avif" width="49%" alt="Photos of 84 stickers cover 66 of 108 places. We still need photos for 42."></picture></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/hunt-button-website-en-light.avif"><img src=".github/readme/hunt-button-website-en-dark.avif" width="49%" alt="Website. No account needed."></picture></a>
+<a href="https://discord.gg/dS7uYDNzrw"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/hunt-button-discord-en-light.avif"><img src=".github/readme/hunt-button-discord-en-dark.avif" width="49%" alt="Playdead Unofficial on Discord"></picture></a>
+<a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/hunt-button-github-en-light.avif"><img src=".github/readme/hunt-button-github-en-dark.avif" width="49%" alt="GitHub. Attachments are public."></picture></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/main/share"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/hunt-button-posters-en-light.avif"><img src=".github/readme/hunt-button-posters-en-dark.avif" width="49%" alt="Posters in 12 languages"></picture></a>
+</p>
+
+<a id="credits"></a>
+
+[Which numbers we need](pages/stickers.md#missing) · [How the search began](pages/sticker-hunters.md#history) · [Who helped the hunt](#hunters) · **[Who to credit in a video](pages/sticker-hunters.md#credits)**
+
+Playdead, a Danish studio, released INSIDE in 2016.<br>
+A boy runs through a forest, a farm and a city to a laboratory.<br>
+A printer there starts a puzzle that continues on a secret website, in a YouTube stream and on stickers from the Collector’s Edition.<br>
+This is an alternate reality game, or ARG.<br>
+The map shows what players found, how the finds connect and which questions remain.
+
+New here?<br>
+[What is this?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=start) explains the puzzle in two minutes.
 
 <p align="center">
 <a href="https://vimeo.com/1258030671"><img src=".github/readme/video.avif" width="100%" alt="The film: ten years of the puzzle in one minute"></a>
-<br><sub>The site in one minute. The film opens on Vimeo.</sub>
+<br><sub>The site in one minute.<br>
+The film opens on Vimeo.</sub>
 </p>
 
 <a id="inside"></a>
@@ -29,18 +59,22 @@ New here? [What is this?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#v
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow"><img src=".github/readme/wide-map-en.avif" width="100%" alt="The map: 12 groups of finds as photos on a dark table, joined by red ropes"></a>
-<br><sub>Map on 25 December 2026. The count below is for the current version.</sub>
+<br><sub>Map on 25 December 2026.<br>
+The count below is for the current version.</sub>
 </p>
 
-The map shows 319 finds in 12 groups. A thick red thread connects the groups. Thin threads link finds within each group. A yellow question mark indicates an unsolved puzzle.
+The map shows 319 finds in 12 groups.<br>
+A thick red thread connects the groups.<br>
+Thin threads link finds within each group.<br>
+A yellow question mark indicates an unsolved puzzle.
 
 <details>
 <summary><b>What the labels on the 319 cards mean</b></summary>
 
 | Label | Cards | What it means |
 | --- | ---: | --- |
-| Solved | 112 | Another player repeated the result, a site accepted the answer or the game shows it. |
-| Has an answer | 36 | There is evidence for an answer, but part of it still needs proof. |
+| Solved | 113 | Another player repeated the result, a site accepted the answer or the game shows it. |
+| Has an answer | 35 | There is evidence for an answer, but part of it still needs proof. |
 | Not solved | 30 | The puzzle is still open. |
 | Not decided | 72 | The evidence neither confirms nor rules out an idea or detail. |
 | Refuted | 30 | The evidence shows why the idea was wrong. |
@@ -54,13 +88,16 @@ The other 32 cards describe 28 pages, two sources and two objects.
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=acorn-number-41"><img src=".github/readme/wide-find-en.avif" width="100%" alt="The map highlights the path from INSIDE to the acorn marked 41. The answer appears on the right."></a>
 </p>
 
-Select a find to see what led to it. The card shows what players found, who reported it and which sources support it.
+Select a find to see what led to it.<br>
+The card shows what players found, who reported it and which sources support it.
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&at=acorn-number-41"><img src=".github/readme/wide-steps-en.avif" width="100%" alt="How 32 long printer lines formed an acorn and the number 41. Branches show other attempts."></a>
 </p>
 
-The map shows each step of the search for 213 finds. Open [All steps](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&at=game-life-acorn-step-41) to see how players read LIFE DETECTED. What do the [sticker symbols](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&at=sticker-symbols-9-12-grid) mean? On that page, “All steps and attempts” shows which ideas players tested and what they found.
+Open [All steps](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&at=game-life-acorn-step-41) to see how players read LIFE DETECTED.<br>
+What do the [sticker signs](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&at=sticker-symbols-9-12-grid) mean?<br>
+On that page, “All steps and attempts” shows which ideas players tested and what they found.
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&look=lines"><img src=".github/readme/tile-lines-en.avif" width="49%" alt="Storylines. How one find led to the next"></a>
@@ -69,7 +106,8 @@ The map shows each step of the search for 213 finds. Open [All steps](https://sa
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=messages"><img src=".github/readme/tile-messages-en.avif" width="49%" alt="Messages. Conversations on Discord since 2018"></a>
 </p>
 
-The map comes in two styles, Evidence table and Place. You can read it in English, Danish and Russian.
+The map comes in two styles, Evidence table and Place.<br>
+You can read it in English, Danish and Russian.
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&look=map"><img src=".github/readme/wide-looks-en.avif" width="100%" alt="The same part of the map in both styles, Evidence table and Place"></a>
@@ -88,11 +126,16 @@ In [Tools](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=tools), you
 <details>
 <summary><b>Finding your way on the map</b></summary>
 
-- Drag the map to look around and zoom in to see more. Small finds lie in piles. Press a pile, and its list opens.
-- The yellow “Not solved” button highlights 30 puzzles. [Not solved yet](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=open) also lists 72 other open questions.
+- Drag the map to look around and zoom in to see more.<br>
+  Small finds lie in piles.<br>
+  Press a pile, and its list opens.
+- The yellow “Not solved” button highlights 30 puzzles.<br>
+  [Not solved yet](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=open) also lists 72 other open questions.
 - "Play the years" shows how the finds appeared from 2016 to today.
-- The search takes names, codes, people and sticker numbers. It also looks through the messages.
-- Every find has its own link. In a chat it shows a title and a picture.
+- The search takes names, codes, people and sticker numbers.<br>
+  It also looks through the messages.
+- Every find has its own link.<br>
+  In a chat it shows a title and a picture.
 
 </details>
 
@@ -168,7 +211,7 @@ In June it became clear how LIFEDETECTED comes from the acorn. Acorn is also the
 <td width="37%"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026"></a></td>
 <td>
 
-In April <img src="media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** found a frame of a Rick Astley music video in the noise of gate/98. In September **Oddheader** published [a film about the open mysteries](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=news), and in one week 329 people joined the Discord server. INSIDE came to Android on 20 November. The printer is taped shut and prints nothing. On 24 November **Kappa** showed two acorns, one on the printer and one under it. Both use the same model in the game files. Why does its name, Acorn43, end in 43?
+In April **Kappa** found a frame of a Rick Astley music video in the noise of gate/98. In September **Oddheader** published [a film about the open mysteries](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=news), and in one week 329 people joined the Discord server. INSIDE came to Android on 20 November. The printer is taped shut and prints nothing. On 24 November **Kappa** showed two acorns, one on the printer and one under it. Both use the same model in the game files. Why does its name, Acorn43, end in 43?
 
 **Read more:** [Rick Astley](pages/solved-puzzles.md#rick) · [Two acorns on Android](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=acorn43-third-acorn-android-printer)
 
@@ -180,47 +223,70 @@ In April <img src="media/faces/5fc54e409c5e9f18.avif" width="20" height="20" ali
 
 <h3><img src=".github/readme/head-open-en.avif" width="100%" alt="Not solved yet"></h3>
 
-Do the symbols on the Collector’s Edition stickers form a message? Each sticker has a number and a symbol, either a slash, a dash or a dot. The known symbols appear to repeat every 108 numbers. On 25 December 2026 players had photos for 66 of the 108 positions. Photos for 42 positions were still missing.
+What does the row of signs on the stickers mean?<br>
+Players have yet to read it.
+
+Photos of 84 stickers cover 66 of 108 places.<br>
+We still need photos for 42.
 
 <p align="center">
 <a href="pages/stickers.md"><img src=".github/readme/tile-page-stickers-en.avif" width="49%" alt="The stickers. 42 places still need a photo"></a>
 </p>
 
-Do you own a Collector's Edition? [This table](pages/stickers.md#missing) shows which numbers are missing. Only the shipping box has to be opened to see the sticker.
+[Which numbers we need](pages/stickers.md#missing)
 
-[What is missing?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=tools&at=needs) lists 102 questions. They include [30 unsolved puzzles and 72 other open questions](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=open). Choose a question to see where a photograph, a saved page or a test in the game could help.
+[What is missing?](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=tools&at=needs) lists 102 questions.<br>
+They include [30 unsolved puzzles and 72 other open questions](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=open).<br>
+Choose a question to see where a photograph, a saved page or a test in the game could help.
 
 <a id="send"></a>
 
 <h3><img src=".github/readme/head-send-en.avif" width="100%" alt="Send a find"></h3>
 
-You can send a sticker photo, a file, an idea or a correction without an account. Only the map owner sees the submission before review. If the owner accepts it, you can choose to show your name. [How to send a find](CONTRIBUTING.md) explains what to include.
+You can send a file, an idea or a correction through the map without an account.<br>
+Only the map owner sees the submission before review.<br>
+If the owner accepts it, you can choose to show your name.<br>
+[How to send a find](CONTRIBUTING.md) explains what to include.
 
-Do you want your message or picture removed? Use the [About this map](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=about) page or open an issue with a link to the item. You do not need to give a reason.
+Do you want your message or picture removed?<br>
+Use the [About this map](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=about) page or open an issue with a link to the item.<br>
+You do not need to give a reason.
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=add"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-send-en-light.avif"><img src=".github/readme/button-send-en-dark.avif" height="58" alt="Send a find"></picture></a>
 </p>
 
-<a id="thanks"></a>
-
-<h3><img src=".github/readme/head-thanks-en.avif" width="100%" alt="Thanks"></h3>
-
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=people"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/crew-light.avif"><img src=".github/readme/crew-dark.avif" width="100%" alt="Thirty-six of the players who worked on the puzzle, with their names"></picture></a>
-
-Hundreds of players have joined the search since 2016. In April 2019 terminal41.link thanked players with a list of coded names. The map shows names for 115 of the 118 distinct entries. [Thanks and sources](pages/thanks.md) lists their contributions. Sources include Steam and Reddit discussions since 2016 and the INSIDE Discord archive since June 2018. Players also shared YouTube videos and comments, the Game Detectives wiki, DarkMatter’s flowchart and GitHub collections by twinysam and gamesbyian. The map uses the game files and archived pages from terminal41.link and playdead.com.
-
-INSIDE and its artwork belong to Playdead. This is a fan project with no connection to Playdead or iam8bit.
-
 <a id="code"></a>
 
 <h3><img src=".github/readme/head-code-en.avif" width="100%" alt="For developers"></h3>
 
-The [solutions folder](solutions/) has one folder for each of the 20 puzzles. Choose a picture in the [list of solutions](solutions/README.md) to see the files and instructions.
+The [solutions folder](solutions/) has one folder for each of the 20 puzzles.<br>
+Choose a picture in the [list of solutions](solutions/README.md) to see the files and instructions.
 
-You can also [run the whole site on your own computer](pages/your-own-copy.md). The page [About this map](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=about) has the finds as files, so if you want to build something with them, go ahead. If you see a mistake, please open an issue.
+You can also [run the whole site on your own computer](pages/your-own-copy.md).<br>
+The page [About this map](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=about) has the finds as files, so if you want to build something with them, go ahead.<br>
+If you see a mistake, please open an issue.
 
-Thank you to the developers who share their INSIDE tools on GitHub. They include abarichello ([inside-noclip](https://github.com/abarichello/inside-noclip)), PietHelzel ([inside_hacks](https://github.com/PietHelzel/inside_hacks)) and RedMatterGG ([InsideDevTool](https://github.com/RedMatterGG/InsideDevTool)). These tools let you explore behind the scenery and see how the game works.
+<a id="thanks"></a>
+
+<h3><img src=".github/readme/head-thanks-en.avif" width="100%" alt="Thanks"></h3>
+
+Thank you to the developers at Playdead for creating INSIDE.
+
+<a id="hunters"></a>
+
+#### [Who helped the sticker hunt](pages/sticker-hunters.md)
+
+<!-- hunters -->
+
+[Thanks and sources](pages/thanks.md)
+
+Thank you to the developers who share their INSIDE tools on GitHub.<br>
+They include abarichello ([inside-noclip](https://github.com/abarichello/inside-noclip)), PietHelzel ([inside_hacks](https://github.com/PietHelzel/inside_hacks)) and RedMatterGG ([InsideDevTool](https://github.com/RedMatterGG/InsideDevTool)).<br>
+These tools let you explore behind the scenery and see how the game works.
+
+INSIDE and its artwork belong to Playdead.<br>
+This is a fan project with no connection to Playdead or iam8bit.
 
 <p align="center">
 <a href="README.md"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-back-en-light.avif"><img src=".github/readme/button-back-en-dark.avif" height="44" alt="Back to the top"></picture></a>
