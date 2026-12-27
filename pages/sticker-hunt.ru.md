@@ -73,11 +73,14 @@
 <h2 align="center">Как начались поиски</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 14 декабря 2019 по 15 декабря 2019 · Два пакета, два номера"></a></td><td width="880" colspan="2"><sub>С 14 декабря 2019 по 15 декабря 2019</sub> · <b>Два пакета, два номера</b><br>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L42"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Дата первого сообщения о /171 по списку команды"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Сообщение от kobutsu о стикере /171"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Первое фото стикера в Discord от Phoenix, /059"></a></td><td width="880" colspan="2"><sub>С 14 декабря 2019 по 15 декабря 2019</sub> · <b>Два пакета, два номера</b><br>
 На Twitch прошла распаковка коллекционного издания (Dareitus).<br>
-По сообщению с Reddit, у Dareitus на стикере были косая черта и номер 171 (kobutsu).<br>
-В Discord появилось первое фото стикера (Phoenix).<br>
-На чёрном бумажном пакете тоже была косая черта, но номер был 059.</td></tr>
+По данным команды, первое сообщение о стикере /171 появилось 14 декабря 2019 года.<br>
+15 декабря в Discord появилось сообщение от kobutsu со сведениями о /171 с Reddit.<br>
+В тот же день в Discord появилось первое фото стикера.<br>
+На снимке от Phoenix виден чёрный бумажный пакет со стикером /059.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663347109587582997"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 4 января 2020 по 5 января 2020 · Точка на стикере 095"></a></td><td colspan="2"><sub>С 4 января 2020 по 5 января 2020</sub> · <b>Точка на стикере 095</b><br>
 На видео с распаковкой издания Zet удалось разглядеть точку (DAD3ANK).<br>
 Номер читался с трудом.<br>
@@ -106,6 +109,15 @@
 <tr><td align="center">2024</td><td align="center">3</td><td align="center">1</td></tr>
 <tr><td align="center">2025</td><td align="center">6</td><td align="center">4</td></tr>
 <tr><td align="center">2026</td><td align="center">4</td><td align="center">2</td></tr>
+</table>
+
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/787431236343431179"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · В сообщении Twinysam от 12 декабря 2020 года речь шла о 62 стикерах."></a></td><td width="880" colspan="2">В сообщении Twinysam от 12 декабря 2020 года речь шла о 62 стикерах.<br>
+Если считать по датам снимков в таблице, к концу 2020 года игроки собрали 61 номер.</td></tr>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L33"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · В списке команды у стикера •097 стоит январь 2020 года."></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · HTML_Earth · •097 · 2020"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/823581676960612442"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Снимок стикера •097 для таблицы"></a></td><td width="880" colspan="2">В списке команды у стикера •097 стоит январь 2020 года.<br>
+Для таблицы взяли снимок от 22 марта 2021 года, поэтому •097 попал в 2021 год.</td></tr>
 </table>
 
 </details>
@@ -149,20 +161,28 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 
 <a id="sources"></a>
 
-<h2 align="center">Где находили следы</h2>
+<h2 align="center">Где начались поиски стикеров</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · 22 декабря 2026 · Где искали стикеры"></a></td><td width="880" colspan="2"><sub>22 декабря 2026</sub> · <b>Где искали стикеры</b><br>
-Столбики показывают, где команда впервые узнала о каждой коробке.</td></tr>
-<tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L97"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Имя Raezores есть у 47 из 83 находок с фото, с дополнениями у 50."></a></td><td colspan="2"><b>Имя Raezores есть у 47 из 83 находок с фото, с дополнениями у 50.</b><br>
-Оно встречается в 38 из 49 записей о потерях и в 49 из 52 записей без ответа.</td></tr>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · 22 декабря 2026 · Список команды до находки •300"></a></td><td width="880" colspan="2"><sub>22 декабря 2026</sub> · <b>Список команды до находки •300</b><br>
+Для диаграммы взяли только записи с фото, в которых есть вклад Raezores.<br>
+В 14 случаях из 51 поиск начался на eBay.<br>
+Среди них и стикер •300, который нашёлся 25 декабря 2026 года.</td></tr>
+<tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L97"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Стикеры с номерами в списке команды"></a><br>
+<a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L114-L169"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Утраченные стикеры"></a><br>
+<a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L171-L241"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Стикеры без известного номера"></a></td><td colspan="2"><b>Имя Raezores есть в 51 из 84 записей с фото.</b><br>
+В 48 случаях имя Raezores стоит среди тех, кто нашёл стикер.<br>
+В это число входят и совместные находки.<br>
+В трёх других записях есть более поздние дополнения от Raezores.<br>
+Это записи о стикерах 242, 312 и 475.<br>
+Имя Raezores также есть в 38 из 49 записей об утраченных стикерах и в 49 из 52 записей без номера.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · По уведомлению eBay нашлось фото бумажного пакета со стикером 300 (Raezores)."></a></td><td colspan="2"><b>По уведомлению eBay нашлось фото бумажного пакета со стикером 300 (Raezores).</b><br>
 Точка заняла место 84.<br>
 Теперь заполнены 66 мест из 108.<br>
 Осталось 42 пустых места.</td></tr>
 </table>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-platforms-ru-light.avif"><img src="../.github/readme/hunt-platforms-ru-dark.avif" width="100%" alt="Twitter 21 · eBay 13 · Facebook 4 · Reddit 4 · Instagram 3 · Discord 2 · Google Images 2 · YouTube 1"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-platforms-ru-light.avif"><img src="../.github/readme/hunt-platforms-ru-dark.avif" width="100%" alt="Где начались поиски стикеров. Имя Raezores есть в 51 из 84 записей с фото. Учли и общие находки, и поздние дополнения Raezores. Twitter 21 · eBay 14 · Facebook 4 · Reddit 4 · Instagram 3 · Discord 2 · Google Images 2 · YouTube 1"></picture>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 27 сентября 2026 · Ещё два ролика Oddheader"></a></td><td width="880" colspan="2"><sub>27 сентября 2026</sub> · <b>Ещё два ролика Oddheader</b><br>
@@ -301,10 +321,13 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores · 2 декабря 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>2 декабря 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Снимок от Андреаса в сообщении Raezores"></a><br>
+<a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L39"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Raezores · /154"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>2 декабря 2026</sub><br>
 Стикер 154 был в коллекционном издании Raezores.<br>
 В Playdead он пришёл от Raezores.<br>
 В ответ Андреас прислал фото, где квадраты закрывали почти всё, кроме стикера.</td></tr>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1582046978940870697"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Монета взамен стикера /154"></a></td><td width="880" colspan="2"><b>Монета взамен стикера /154</b><br>
+У Raezores теперь вольфрамовая монета, купленная взамен стикера, отправленного в Playdead.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/675407645871439922"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Фото · Raezores · 7 февраля 2020"></a></td><td colspan="2">Фото · <picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>7 февраля 2020</sub></td></tr>
 </table>
 

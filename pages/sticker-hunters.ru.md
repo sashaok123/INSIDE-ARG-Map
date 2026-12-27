@@ -154,11 +154,12 @@
 <table>
 <tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="twinysam/INSIDE-ARG"></a></td><td width="52" align="center"><picture><img src="../.github/readme/icons/archive.svg" width="24" alt=""></picture></td><td width="828" colspan="2">Raezores и twinysam (Santi) ведут архив поисков.<br>
 В нём хранятся фото стикеров, сведения о потерях, открытые вопросы и разборы загадок.</td></tr>
-<tr><td rowspan="2" valign="top" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="Архив · Raezores"></a></td><td align="center"><a id="raezores"></a><a id="github-raezores"></a><picture><img src="../.github/readme/people-github-raezores.avif" width="24" alt="Raezores"></picture></td><td colspan="2"><b>Raezores</b></td></tr>
+<tr><td rowspan="2" valign="top" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="Архив · Raezores"></a><br>
+<a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Фото стикера •300 с eBay"></a></td><td align="center"><a id="raezores"></a><a id="github-raezores"></a><picture><img src="../.github/readme/people-github-raezores.avif" width="24" alt="Raezores"></picture></td><td colspan="2"><b>Raezores</b></td></tr>
 <tr><td colspan="3">Raezores разыскивает владельцев коллекционного издания и пишет им.<br>
 Raezores заносит их ответы в список.<br>
-В списке имя Raezores стоит у 47 находок с фото.<br>
-Позже Raezores удалось найти на eBay стикер 300.<br>
+Вклад Raezores есть в 51 из 84 записей с фото, в 38 из 49 об утраченных стикерах и в 49 из 52 без номера.<br>
+Здесь учтены первые сообщения, совместные находки, поздние дополнения и •300 с eBay.<br>
 В архив вошли 54 правки от Raezores.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/commits/master"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="Архив · twinysam"></a></td><td align="center"><a id="twinysam"></a><a id="github-twinysam"></a><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" alt="twinysam"></picture></td><td colspan="2"><b>twinysam</b></td></tr>
 <tr><td colspan="3">twinysam создал архив и открыл его для всех.<br>
@@ -201,7 +202,8 @@ twinysam узнал его по рисунку на стикерах.<br>
 В ролике факты отделены от догадок.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://youtu.be/zhCdGdqCIRU"><img src="../.github/readme/links/link-inline-video-ru.avif" height="28" alt="Ролик · iam8bit"></a><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L97"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="Архив · iam8bit"></a></td><td align="center"><a id="channel_iam8bit"></a><a id="youtube-channel_iam8bit"></a><picture><img src="../.github/readme/people-youtube-channel_iam8bit.avif" width="24" alt="iam8bit"></picture></td><td colspan="2"><b>iam8bit</b></td></tr>
-<tr><td colspan="3">В ролике iam8bit о распаковке коллекционного издания виден стикер 597 с тире.</td></tr>
+<tr><td colspan="3">В ролике iam8bit о распаковке коллекционного издания виден стикер -597.<br>
+По видео нельзя определить, остался ли стикер у iam8bit.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://youtu.be/bNx16AWyjD8"><img src="../.github/readme/links/link-inline-video-ru.avif" height="28" alt="Ролик · Outside Xbox"></a></td><td align="center"><a id="channel_outsidexbox"></a><a id="youtube-channel_outsidexbox"></a><picture><img src="../.github/readme/people-youtube-channel_outsidexbox.avif" width="24" alt="Outside Xbox"></picture></td><td colspan="2"><b>Outside Xbox</b> · Mike, Jane, Andy, Ellen</td></tr>
 <tr><td colspan="3">В рассказ о коллекционном издании на канале Outside Xbox вошли кадры iam8bit.<br>
 На них тот же стикер 597.</td></tr>
@@ -296,9 +298,10 @@ twinysam узнал этот адрес по рисунку на стикера�
 <tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Phoenix"></a><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L26"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="Архив · Phoenix"></a></td><td align="center"><a id="phoenix"></a><a id="discord-phoenix"></a><picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" alt="Phoenix"></picture></td><td colspan="2"><b>Phoenix</b></td></tr>
 <tr><td colspan="3">15 декабря 2019 года в чате появилось фото стикера 059 от Phoenix.<br>
-Это самый ранний снимок в подборке.<br>
+Это было первое фото стикера в Discord.<br>
 В архиве встречается и имя Transplantkid.</td></tr>
-<tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · kobutsu"></a></td><td align="center"><a id="kobutsu"></a><a id="discord-kobutsu"></a><picture><img src="../.github/readme/people-discord-kobutsu.avif" width="24" alt="kobutsu"></picture></td><td colspan="2"><b>kobutsu</b></td></tr>
+<tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · kobutsu"></a><br>
+<a href="https://www.reddit.com/r/PlaydeadsInside/comments/eaol69/live_unboxing_in_30min/"><img src="../.github/readme/links/link-inline-reddit-en.avif" height="28" alt="Reddit · Dareitus · /171"></a></td><td align="center"><a id="kobutsu"></a><a id="discord-kobutsu"></a><picture><img src="../.github/readme/people-discord-kobutsu.avif" width="24" alt="kobutsu"></picture></td><td colspan="2"><b>kobutsu</b></td></tr>
 <tr><td colspan="3">15 декабря 2019 года благодаря kobutsu в Discord появилось сообщение Dareitus с Reddit о стикере 171.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663347109587582997"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Zet"></a></td><td align="center"><a id="discord-zet"></a><picture><img src="../.github/readme/people-discord-zet.avif" width="24" alt="Zet"></picture></td><td colspan="2"><b>Zet</b></td></tr>
 <tr><td colspan="3">В Discord от Zet пришли номер стикера 095 и три снимка.</td></tr>

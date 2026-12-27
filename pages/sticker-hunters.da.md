@@ -154,11 +154,12 @@ Nogle delte et foto, andre fandt en ejer eller tjekkede et nummer.</p>
 <table>
 <tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="twinysam/INSIDE-ARG"></a></td><td width="52" align="center"><picture><img src="../.github/readme/icons/archive.svg" width="24" alt=""></picture></td><td width="828" colspan="2">Raezores og twinysam (Santi) fører arkivet over jagten.<br>
 Det rummer fotos af mærker, meldinger om tab, åbne spor og vejledninger til gåderne.</td></tr>
-<tr><td rowspan="2" valign="top" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Raezores"></a></td><td align="center"><a id="raezores"></a><a id="github-raezores"></a><picture><img src="../.github/readme/people-github-raezores.avif" width="24" alt="Raezores"></picture></td><td colspan="2"><b>Raezores</b></td></tr>
+<tr><td rowspan="2" valign="top" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Raezores"></a><br>
+<a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Fotoet af •300 på eBay"></a></td><td align="center"><a id="raezores"></a><a id="github-raezores"></a><picture><img src="../.github/readme/people-github-raezores.avif" width="24" alt="Raezores"></picture></td><td colspan="2"><b>Raezores</b></td></tr>
 <tr><td colspan="3">Raezores opsøger ejere af samlerudgaven og skriver til dem.<br>
 Raezores føjer deres svar til listen.<br>
-På listen står Raezores ved 47 fund med foto.<br>
-Senere fandt Raezores mærke 300 på eBay.<br>
+Raezores bidrog til 51 af 84 poster med foto, 38 af 49 om mistede klistermærker og 49 af 52 uden nummer.<br>
+Det omfatter de første meldinger, fælles fund, senere oplysninger og •300 fra eBay.<br>
 Arkivet indeholder 54 ændringer fra Raezores.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/commits/master"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · twinysam"></a></td><td align="center"><a id="twinysam"></a><a id="github-twinysam"></a><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" alt="twinysam"></picture></td><td colspan="2"><b>twinysam</b></td></tr>
 <tr><td colspan="3">twinysam oprettede arkivet og åbnede det for alle.<br>
@@ -201,7 +202,8 @@ Videobeskrivelsen nævner twinysam og Raezores.</td></tr>
 Videoen skelner mellem fakta og teorier.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://youtu.be/zhCdGdqCIRU"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="Video · iam8bit"></a><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L97"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · iam8bit"></a></td><td align="center"><a id="channel_iam8bit"></a><a id="youtube-channel_iam8bit"></a><picture><img src="../.github/readme/people-youtube-channel_iam8bit.avif" width="24" alt="iam8bit"></picture></td><td colspan="2"><b>iam8bit</b></td></tr>
-<tr><td colspan="3">I videoen om udpakningen af samlerudgaven viste iam8bit mærke 597 med en streg.</td></tr>
+<tr><td colspan="3">I videoen fra udpakningen viste iam8bit klistermærke -597.<br>
+Det fremgår ikke af videoen, om iam8bit beholdt klistermærket.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://youtu.be/bNx16AWyjD8"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="Video · Outside Xbox"></a></td><td align="center"><a id="channel_outsidexbox"></a><a id="youtube-channel_outsidexbox"></a><picture><img src="../.github/readme/people-youtube-channel_outsidexbox.avif" width="24" alt="Outside Xbox"></picture></td><td colspan="2"><b>Outside Xbox</b> · Mike, Jane, Andy, Ellen</td></tr>
 <tr><td colspan="3">Outside Xbox brugte optagelser fra iam8bit i sin video om samlerudgaven.<br>
 De viser det samme mærke med nummer 597.</td></tr>
@@ -296,9 +298,10 @@ Uden mærke 252 har den korteste række, der passer, 108 pladser.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Phoenix"></a><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L26"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Phoenix"></a></td><td align="center"><a id="phoenix"></a><a id="discord-phoenix"></a><picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" alt="Phoenix"></picture></td><td colspan="2"><b>Phoenix</b></td></tr>
 <tr><td colspan="3">Phoenix delte et foto af mærke 059 den 15. december 2019.<br>
-Det er det tidligste foto i samlingen.<br>
+Det var det første foto af et klistermærke på Discord.<br>
 I arkivet står også navnet Transplantkid.</td></tr>
-<tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · kobutsu"></a></td><td align="center"><a id="kobutsu"></a><a id="discord-kobutsu"></a><picture><img src="../.github/readme/people-discord-kobutsu.avif" width="24" alt="kobutsu"></picture></td><td colspan="2"><b>kobutsu</b></td></tr>
+<tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · kobutsu"></a><br>
+<a href="https://www.reddit.com/r/PlaydeadsInside/comments/eaol69/live_unboxing_in_30min/"><img src="../.github/readme/links/link-inline-reddit-en.avif" height="28" alt="Reddit · Dareitus · /171"></a></td><td align="center"><a id="kobutsu"></a><a id="discord-kobutsu"></a><picture><img src="../.github/readme/people-discord-kobutsu.avif" width="24" alt="kobutsu"></picture></td><td colspan="2"><b>kobutsu</b></td></tr>
 <tr><td colspan="3">Den 15. december 2019 delte kobutsu et Reddit-opslag fra Dareitus om mærke 171 på Discord.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663347109587582997"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Zet"></a></td><td align="center"><a id="discord-zet"></a><picture><img src="../.github/readme/people-discord-zet.avif" width="24" alt="Zet"></picture></td><td colspan="2"><b>Zet</b></td></tr>
 <tr><td colspan="3">Zet oplyste nummeret 095 på Discord og delte tre fotos.</td></tr>

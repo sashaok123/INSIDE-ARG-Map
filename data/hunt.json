@@ -10,9 +10,9 @@
         "da": "To poser, to numre"
       },
       "text": {
-        "en": "Dareitus opened the Collector’s Edition on Twitch. kobutsu passed on a report from Reddit: a slash and the number 171. Phoenix posted the first sticker photo in the Discord chat. The black paper bag also had a slash, but the number was 059.",
-        "ru": "На Twitch прошла распаковка коллекционного издания (Dareitus). По сообщению с Reddit, у Dareitus на стикере были косая черта и номер 171 (kobutsu). В Discord появилось первое фото стикера (Phoenix). На чёрном бумажном пакете тоже была косая черта, но номер был 059.",
-        "da": "Dareitus pakkede samlerudgaven ud på Twitch. Ifølge et opslag på Reddit, som kobutsu fandt, havde Dareitus en skråstreg og nummeret 171. Phoenix delte det første foto af et klistermærke på Discord. På den sorte papirpose var der også en skråstreg, men nummeret var 059."
+        "en": "The list dates /171 from Dareitus’s Twitch stream to 14 December 2019.\nOn 15 December, kobutsu cited Reddit and Phoenix posted the first sticker photo in Discord, /059.",
+        "ru": "В списке у /171 из видео Dareitus на Twitch стоит 14 декабря 2019 года.\n15 декабря в Discord появились сообщение с Reddit (kobutsu) и первое фото стикера, /059 (Phoenix).",
+        "da": "Listen daterer /171 fra Dareitus’ video på Twitch til 14. december 2019.\nDen 15. december nævnte kobutsu Reddit, og Phoenix delte det første mærkefoto på Discord, /059."
       },
       "who": [
         "Dareitus",
@@ -23,6 +23,48 @@
       "stickers": [
         171,
         59
+      ],
+      "links": [
+        {
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L42",
+          "label": {
+            "en": "Sticker /171",
+            "ru": "Стикер /171",
+            "da": "Klistermærke /171"
+          }
+        },
+        {
+          "url": "https://www.reddit.com/r/PlaydeadsInside/comments/eaol69/live_unboxing_in_30min/",
+          "label": {
+            "en": "Unboxing",
+            "ru": "Распаковка",
+            "da": "Udpakning"
+          }
+        },
+        {
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077",
+          "label": {
+            "en": "kobutsu · /171",
+            "ru": "kobutsu · /171",
+            "da": "kobutsu · /171"
+          }
+        },
+        {
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/655544476131000339",
+          "label": {
+            "en": "Phoenix · 59",
+            "ru": "Phoenix · 59",
+            "da": "Phoenix · 59"
+          }
+        },
+        {
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L26",
+          "label": {
+            "en": "Sticker /059",
+            "ru": "Стикер /059",
+            "da": "Klistermærke /059"
+          }
+        }
       ]
     },
     {
@@ -307,16 +349,16 @@
     {
       "id": "raezores",
       "from": "2026-11-24",
-      "to": "2026-12-02",
+      "to": "2026-12-14",
       "title": {
         "en": "Sticker 154 went to Playdead",
         "ru": "Стикер 154 в Playdead",
         "da": "Klistermærke 154 hos Playdead"
       },
       "text": {
-        "en": "Sticker 154 came from Raezores’s Collector’s Edition. Raezores sent it to Playdead, and Andreas sent back a photo with almost everything else covered by squares. Raezores posted it in the Discord chat on 2 December 2026.",
-        "ru": "Стикер 154 был в коллекционном издании Raezores. В Playdead он пришёл от Raezores. В ответ Андреас прислал фото, где квадраты закрывали почти всё, кроме стикера. 2 декабря 2026 года в чате Discord появился снимок от Raezores.",
-        "da": "Klistermærke 154 fulgte med Raezores’ samlerudgave. Raezores sendte det til Playdead, og Andreas sendte et foto tilbage, hvor firkanter dækkede næsten alt andet. Den 2. december 2026 delte Raezores fotoet i chatten på Discord."
+        "en": "Raezores sent /154 to Playdead and bought a tungsten coin to replace it. On 2 December 2026, Raezores shared the redacted photo from Andreas at Playdead.",
+        "ru": "У Raezores теперь монета из вольфрама, купленная взамен стикера /154 из письма в Playdead. 2 декабря 2026 года в Discord появился снимок от Андреаса со скрытыми данными.",
+        "da": "Raezores sendte /154 til Playdead og købte en wolframmønt som erstatning. Den 2. december 2026 delte Raezores det slørede foto fra Andreas hos Playdead."
       },
       "who": [
         "Raezores",
@@ -325,6 +367,24 @@
       "link": "https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613",
       "stickers": [
         154
+      ],
+      "links": [
+        {
+          "url": "https://discord.com/channels/460626942190813184/461275526716194818/1582046978940870697",
+          "label": {
+            "en": "Tungsten coin",
+            "ru": "Вольфрамовая монета",
+            "da": "Wolframmønt"
+          }
+        },
+        {
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L39",
+          "label": {
+            "en": "Sticker /154",
+            "ru": "Стикер /154",
+            "da": "Klistermærke /154"
+          }
+        }
       ]
     },
     {
@@ -347,6 +407,16 @@
       "link": "https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984",
       "stickers": [
         300
+      ],
+      "links": [
+        {
+          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/sticker/300.html",
+          "label": {
+            "en": "Photo of •300",
+            "ru": "Снимок •300",
+            "da": "Foto af •300"
+          }
+        }
       ]
     }
   ],
@@ -3068,16 +3138,16 @@
     {
       "id": "platforms",
       "kind": "search",
-      "day": "2026-12-22",
+      "day": "2026-12-25",
       "title": {
-        "en": "Where players found leads",
-        "ru": "Где искали стикеры",
-        "da": "Hvor spillerne fandt spor"
+        "en": "Where did the search begin?",
+        "ru": "Где начались поиски?",
+        "da": "Hvor begyndte jagten?"
       },
       "text": {
-        "en": "The team mentions Raezores for 50 stickers with photos, sometimes in a later update. Each bar counts where the team first found a lead.",
-        "ru": "В списке команды у 50 стикеров с фото есть имя Raezores, иногда в поздних дополнениях. Столбики показывают, где команда впервые узнала о каждой коробке.",
-        "da": "Holdet nævner Raezores ved 50 mærker med foto, nogle gange i en senere tilføjelse. Søjlerne viser, hvor holdet fandt det første spor af hvert eksemplar."
+        "en": "Raezores contributed first reports, joint finds or later updates to 51 of 84 photo entries.\nThe search for 14 of these stickers, including •300, began on eBay.",
+        "ru": "В 51 из 84 записей с фото учтены первые сообщения, совместные находки и дополнения Raezores.\nПоиск 14 из этих стикеров, включая •300, начался на eBay.",
+        "da": "Raezores bidrog til 51 af 84 poster med foto gennem egne fund, fælles fund og senere tilføjelser.\nJagten på 14 af dem, herunder •300, begyndte på eBay."
       },
       "symbol": null,
       "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96",
@@ -3089,7 +3159,7 @@
         },
         {
           "label": "eBay",
-          "count": 13
+          "count": 14
         },
         {
           "label": "Facebook",
@@ -3114,6 +3184,24 @@
         {
           "label": "YouTube",
           "count": 1
+        }
+      ],
+      "links": [
+        {
+          "url": "https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984",
+          "label": {
+            "en": "•300 on eBay",
+            "ru": "•300 на eBay",
+            "da": "•300 på eBay"
+          }
+        },
+        {
+          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/sticker/300.html",
+          "label": {
+            "en": "Photo of •300",
+            "ru": "Снимок •300",
+            "da": "Foto af •300"
+          }
         }
       ]
     },
@@ -3280,9 +3368,9 @@
         "da": "Hvor mange eksemplarer blev der lavet?"
       },
       "text": {
-        "en": "Players estimated a run of 500 to 600 copies (Raezores). The highest number in a photo is 597. The actual size of the run remains unknown.",
-        "ru": "По оценке игроков, вышло от 500 до 600 коробок (Raezores). На фото нет номера выше 597. Точный тираж по этому номеру не определить.",
-        "da": "Spillerne gættede på et oplag mellem 500 og 600 (Raezores). Det højeste nummer på et foto er 597. Det afslører ikke det præcise oplag."
+        "en": "Raezores estimated 500 to 600 copies of the Collector’s Edition.\nThe video by iam8bit shows -597, the highest known number, but does not establish the print run.",
+        "ru": "По оценке Raezores, вышло от 500 до 600 коллекционных изданий.\nВ видео iam8bit виден -597, самый большой известный номер. По нему нельзя определить тираж.",
+        "da": "Raezores anslog oplaget til 500 til 600 eksemplarer.\nVideoen fra iam8bit viser -597, det højeste kendte nummer. Nummeret siger ikke, hvor stort oplaget var."
       },
       "symbol": null,
       "link": "https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971",
@@ -3313,6 +3401,22 @@
             "da": "Sådan blev nummeret læst"
           },
           "url": "https://discord.com/channels/460626942190813184/461275582970462209/667503754265886740"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zhCdGdqCIRU",
+          "label": {
+            "en": "Video by iam8bit",
+            "ru": "Ролик iam8bit",
+            "da": "Video fra iam8bit"
+          }
+        },
+        {
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/677872722553995334",
+          "label": {
+            "en": "The search for -597",
+            "ru": "Поиски -597",
+            "da": "Jagten på -597"
+          }
         }
       ]
     },
@@ -3590,9 +3694,9 @@
         "da": "Hvorfor er nye numre sværere at finde?"
       },
       "text": {
-        "en": "In 2020 photos revealed 58 new numbers. From 2021 to 2026 only one to six appeared each year. A new listing often shows a box the team already knows.",
-        "ru": "В 2020 году на фото нашли 58 новых номеров. С 2021 по 2026 год прибавлялось от одного до шести в год. В новых объявлениях часто попадаются знакомые коробки.",
-        "da": "I 2020 viste fotos 58 nye numre. Fra 2021 til 2026 kom der kun ét til seks nye om året. Nye annoncer viser ofte æsker, som holdet allerede kender."
+        "en": "The timeline shows 58 new numbers in 2020 and one to six per year from 2021 to 2026. New listings often show familiar boxes.",
+        "ru": "В хронологии снимков за 2020 год прибавилось 58 номеров, с 2021 по 2026 год от одного до шести в год. В новых объявлениях часто видны знакомые коробки.",
+        "da": "I tidslinjen kom der 58 numre til i 2020 og et til seks om året fra 2021 til 2026. Nye annoncer viser ofte en æske, som spillerne kender."
       },
       "symbol": null,
       "link": "https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971",
@@ -3615,6 +3719,38 @@
             "da": "Tid brugt på søgningen"
           },
           "url": "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md#time-spent-on-the-searches"
+        },
+        {
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/787431236343431179",
+          "label": {
+            "en": "Count in 2020",
+            "ru": "Подсчёт 2020 года",
+            "da": "Optælling i 2020"
+          }
+        },
+        {
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L33",
+          "label": {
+            "en": "Sticker •097",
+            "ru": "Стикер •097",
+            "da": "Klistermærke •097"
+          }
+        },
+        {
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543",
+          "label": {
+            "en": "•097 in 2020",
+            "ru": "•097 в 2020 году",
+            "da": "•097 i 2020"
+          }
+        },
+        {
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/823581676960612442",
+          "label": {
+            "en": "•097 in 2021",
+            "ru": "•097 в 2021 году",
+            "da": "•097 i 2021"
+          }
         }
       ]
     },
@@ -3829,9 +3965,9 @@
       "id": "raezores",
       "name": "Raezores",
       "text": {
-        "en": "The list names Raezores in 47 of 83 original finds, or 50 with updates. It also names Raezores in 38 of 49 losses and 49 of 52 open cases.",
-        "ru": "Имя Raezores есть у 47 из 83 находок с фото, с дополнениями у 50. Оно встречается в 38 из 49 записей о потерях и в 49 из 52 записей без ответа.",
-        "da": "Af 83 mærker med foto nævner 47 Raezores ved selve fundet og 50 med senere tilføjelser. Navnet står også ved 38 af 49 tab og 49 af 52 uafklarede sager."
+        "en": "The list credits Raezores in 48 original entries, some shared. Raezores later added details to three more entries (242, 312 and 475).",
+        "ru": "В 48 записях имя Raezores есть с самого начала, иногда рядом с другими именами. Ещё в трёх записях есть дополнения от Raezores (242, 312 и 475).",
+        "da": "Listen nævner Raezores ved 48 af de første fund, nogle sammen med andre spillere. Raezores tilføjede senere oplysninger om tre andre numre (242, 312 og 475)."
       },
       "stickers": [
         2,
@@ -3924,6 +4060,14 @@
             "da": "Mærke 300"
           },
           "url": "https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"
+        },
+        {
+          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/sticker/300.html",
+          "label": {
+            "en": "Photo of •300",
+            "ru": "Снимок •300",
+            "da": "Foto af •300"
+          }
         }
       ],
       "role": "search",
@@ -4127,7 +4271,24 @@
         171
       ],
       "link": "https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077",
-      "links": [],
+      "links": [
+        {
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L42",
+          "label": {
+            "en": "Sticker /171",
+            "ru": "Стикер /171",
+            "da": "Klistermærke /171"
+          }
+        },
+        {
+          "url": "https://www.reddit.com/r/PlaydeadsInside/comments/eaol69/live_unboxing_in_30min/",
+          "label": {
+            "en": "Unboxing",
+            "ru": "Распаковка",
+            "da": "Udpakning"
+          }
+        }
+      ],
       "role": "search",
       "updated": []
     },
@@ -4135,15 +4296,32 @@
       "id": "phoenix",
       "name": "Phoenix",
       "text": {
-        "en": "Phoenix shared a photo of sticker 059 on 15 December 2019. It was the first sticker photo on the wall.",
-        "ru": "Первый снимок стикера на стене появился 15 декабря 2019 года. На фото от Phoenix был номер 059.",
-        "da": "Phoenix delte et foto af mærke 059 den 15. december 2019. Det blev det første foto på væggen."
+        "en": "Phoenix reported a slash and 59 on 14 December 2019. The next day Phoenix posted the first sticker photo on Discord, /059.",
+        "ru": "14 декабря 2019 года в Discord появилось сообщение Phoenix о косой черте и числе 59. На следующий день пришло первое фото стикера в Discord, /059 (Phoenix).",
+        "da": "Den 14. december 2019 skrev Phoenix om en skråstreg og tallet 59. Dagen efter delte Phoenix det første foto af et klistermærke på Discord, /059."
       },
       "stickers": [
         59
       ],
       "link": "https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759",
-      "links": [],
+      "links": [
+        {
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/655544476131000339",
+          "label": {
+            "en": "Phoenix · 59",
+            "ru": "Phoenix · 59",
+            "da": "Phoenix · 59"
+          }
+        },
+        {
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L26",
+          "label": {
+            "en": "Sticker /059",
+            "ru": "Стикер /059",
+            "da": "Klistermærke /059"
+          }
+        }
+      ],
       "role": "search",
       "updated": []
     },
@@ -4926,9 +5104,9 @@
     "da": "Folkene bag jagten"
   },
   "people_note": {
-    "en": "The team lists 83 numbers with photos. Raezores helped with 50 of them and later found sticker 300 on eBay. The wall includes all 84 numbers.",
-    "ru": "В списке команды 83 номера с фото. Имя Raezores стоит у 50 из них. Позже к ним добавился стикер 300 с eBay (Raezores). На стене все 84 номера.",
-    "da": "Holdets liste har 83 numre med foto. Raezores bidrog til 50 af dem og fandt senere mærke 300 på eBay. Væggen viser alle 84 numre."
+    "en": "Raezores contributed to 51 of 84 entries with photos, 38 of 49 for lost stickers and 49 of 52 without a number.",
+    "ru": "Вклад Raezores есть в 51 из 84 записей с фото, в 38 из 49 об утраченных стикерах и в 49 из 52 без номера.",
+    "da": "Raezores bidrog til 51 af 84 poster med foto, 38 af 49 om mistede klistermærker og 49 af 52 uden nummer."
   },
   "research": {
     "title": {

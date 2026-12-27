@@ -1063,8 +1063,8 @@
     "Что изображено на стикерах коллекционного издания INSIDE?"
    ],
    "answer": [
-    "The edition was offered on 6 March 2018 and reached the buyers in December 2019. The game inside is wrapped in black and sealed with a white sticker. On it are a number, one of three symbols (slash, dash or dot) and a faint piece of a shared picture. The highest known number, 597, is the shop's own copy, the others go up to 478. iam8bit does not say how many copies exist. A card in the box names 2,000, but only of the PS4 game, which was also sold alone.",
-    "Издание предложили 6 марта 2018 года, а покупатели получили его в декабре 2019 года. Чёрную упаковку игры в нём запечатывает белый стикер: номер, один из трёх знаков (косая черта, тире или точка) и едва заметный фрагмент общей картинки. Самый большой известный номер, 597, у экземпляра самого магазина, остальные доходят до 478. Общего числа изданий iam8bit не называет. Карточка в коробке говорит о тираже 2000, но это игра для PS4, а она продавалась и отдельно."
+    "Orders opened on 6 March 2018. Buyers received the boxes in December 2019. A white sticker seals the black wrapping. It bears a number, a slash, dash or dot and part of a faint picture. The highest known number is -597 in the iam8bit video. The next highest is 478. Whether iam8bit kept -597 is unknown. The print run is unconfirmed. The 2,000 copies on the card refer to the PS4 game, also sold separately.",
+    "Заказы открылись 6 марта 2018 года. Покупатели получили коробки в декабре 2019 года. На белом стикере, скрепляющем чёрную обёртку, видны номер, косая черта, тире или точка и часть бледного рисунка. Самый большой номер виден в видео iam8bit (-597), следующий по величине 478. Остался ли -597 у iam8bit, неизвестно. Тираж не подтверждён. Число 2000 на карточке относится к игре для PS4, которую продавали и отдельно."
    ],
    "text": "Collector's Edition (2019)\n/\n059",
    "next": [],
@@ -1109,6 +1109,22 @@
      "link": "https://discord.com/channels/460626942190813184/461275582970462209/655544476131000339"
     },
     {
+     "date": "2019-12-14",
+     "role": "clue",
+     "who": "",
+     "en": "The team list dates /171 from the box that Dareitus opened to 14 December.",
+     "ru": "В списке команды у стикера /171 из коробки Dareitus стоит 14 декабря.",
+     "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L42"
+    },
+    {
+     "date": "2019-12-15",
+     "role": "clue",
+     "who": "Phoenix",
+     "en": "Phoenix posted the first sticker photo on Discord. It shows /059.",
+     "ru": "В Discord появилось первое фото стикера (Phoenix). На нём виден /059.",
+     "link": "https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"
+    },
+    {
      "date": "2019-12-17",
      "role": "clue",
      "who": "Elliott",
@@ -1149,6 +1165,14 @@
      "link": "https://discord.com/channels/460626942190813184/461275582970462209/663509227746099220"
     },
     {
+     "date": "2020-01-15",
+     "role": "clue",
+     "who": "",
+     "en": "The unboxing video by iam8bit shows a dash and the number 597.",
+     "ru": "В ролике iam8bit о распаковке видны тире и номер 597.",
+     "link": "https://www.youtube.com/watch?v=zhCdGdqCIRU"
+    },
+    {
      "date": "2020-01-26",
      "role": "clue",
      "who": "Pitch Bright",
@@ -1157,11 +1181,19 @@
      "link": "https://discord.com/channels/460626942190813184/461275582970462209/671101293586022408"
     },
     {
+     "date": "2020-02-14",
+     "role": "clue",
+     "who": "Pitch Bright",
+     "en": "Pitch Bright reported that iam8bit could not locate the box used in the video.",
+     "ru": "По сообщению Pitch Bright, в iam8bit не смогли найти коробку из ролика.",
+     "link": "https://discord.com/channels/460626942190813184/461275582970462209/677872722553995334"
+    },
+    {
      "date": "2020-02-19",
      "role": "clue",
      "who": "Pitch Bright",
-     "en": "Pitch Bright named 597 as the highest known number and added that this copy belongs to iam8bit itself.",
-     "ru": "Самый большой известный номер 597, и принадлежит этот экземпляр самому магазину iam8bit (Pitch Bright).",
+     "en": "Pitch Bright cited 597 as the highest number seen and saw little reason to expect more than 600 copies.",
+     "ru": "По оценке Pitch Bright, при самом большом известном номере 597 тираж вряд ли превышал 600 экземпляров.",
      "link": "https://discord.com/channels/460626942190813184/461275582970462209/679669721599049766"
     },
     {

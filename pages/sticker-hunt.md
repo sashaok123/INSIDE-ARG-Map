@@ -71,11 +71,14 @@ That place will count once a photo confirms the dot.</td></tr>
 <h2 align="center">How the search began</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · December 14, 2019 to December 15, 2019 · Two bags, two numbers"></a></td><td width="880" colspan="2"><sub>December 14, 2019 to December 15, 2019</sub> · <b>Two bags, two numbers</b><br>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L42"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · The team’s date for /171"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The message from kobutsu about /171"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The first sticker photo in Discord, /059 from Phoenix"></a></td><td width="880" colspan="2"><sub>December 14, 2019 to December 15, 2019</sub> · <b>Two bags, two numbers</b><br>
 Dareitus opened the Collector’s Edition on Twitch.<br>
-kobutsu passed on a report from Reddit: a slash and the number 171.<br>
-Phoenix posted the first sticker photo in the Discord chat.<br>
-The black paper bag also had a slash, but the number was 059.</td></tr>
+The team dates the first report of /171 to 14 December 2019.<br>
+On 15 December kobutsu shared the number from Reddit in Discord.<br>
+That day Phoenix posted the first sticker photo in Discord.<br>
+It showed /059 on the black paper bag.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663347109587582997"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · January 4, 2020 to January 5, 2020 · A dot on sticker 095"></a></td><td colspan="2"><sub>January 4, 2020 to January 5, 2020</sub> · <b>A dot on sticker 095</b><br>
 DAD3ANK spotted a dot in a video of Zet opening the box.<br>
 The number was hard to read.<br>
@@ -104,6 +107,15 @@ Sticker 193 had a dot.</td></tr>
 <tr><td align="center">2024</td><td align="center">3</td><td align="center">1</td></tr>
 <tr><td align="center">2025</td><td align="center">6</td><td align="center">4</td></tr>
 <tr><td align="center">2026</td><td align="center">4</td><td align="center">2</td></tr>
+</table>
+
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/787431236343431179"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · On 12 December 2020 Twinysam reported 62 stickers."></a></td><td width="880" colspan="2">On 12 December 2020 Twinysam reported 62 stickers.<br>
+By the dates of the photos in this table, players had documented 61 numbers by the end of 2020.</td></tr>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L33"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · The team’s list dates •097 to January 2020."></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · HTML_Earth · •097 · 2020"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/823581676960612442"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The photo of •097 used in the table"></a></td><td width="880" colspan="2">The team’s list dates •097 to January 2020.<br>
+The table counts •097 in 2021 because it uses the photo dated 22 March 2021.</td></tr>
 </table>
 
 </details>
@@ -147,19 +159,24 @@ No picture stood out when Ian compared the results with random grids.</td></tr>
 
 <a id="sources"></a>
 
-<h2 align="center">Where the leads came from</h2>
+<h2 align="center">Where the search for stickers began</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · December 22, 2026 · Where players found leads"></a></td><td width="880" colspan="2"><sub>December 22, 2026</sub> · <b>Where players found leads</b><br>
-Each bar counts where the team first found a lead.</td></tr>
-<tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L97"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · The list names Raezores in 47 of 83 original finds, or 50 with updates."></a></td><td colspan="2"><b>The list names Raezores in 47 of 83 original finds, or 50 with updates.</b><br>
-It also names Raezores in 38 of 49 losses and 49 of 52 open cases.</td></tr>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · December 22, 2026 · The team’s list before •300"></a></td><td width="880" colspan="2"><sub>December 22, 2026</sub> · <b>The team’s list before •300</b><br>
+The bars show where the search began for the 51 entries with photos that Raezores helped document.<br>
+The eBay count rose to 14 when Raezores found •300 on 25 December 2026.</td></tr>
+<tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L97"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Numbered stickers in the team’s list"></a><br>
+<a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L114-L169"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Lost stickers"></a><br>
+<a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L171-L241"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Stickers with no known number"></a></td><td colspan="2"><b>Raezores contributed to 51 of 84 entries with photos.</b><br>
+Raezores helped find 48 of the stickers, some together with other players.<br>
+For 242, 312 and 475, Raezores added information later.<br>
+The list also credits Raezores in 38 of 49 entries for lost stickers and 49 of 52 entries with no known number.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · An eBay alert led Raezores to a photo of sticker 300 on the paper bag."></a></td><td colspan="2"><b>An eBay alert led Raezores to a photo of sticker 300 on the paper bag.</b><br>
 The dot filled place 84.<br>
 That brought the total to 66 of 108 places, with 42 still empty.</td></tr>
 </table>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-platforms-en-light.avif"><img src="../.github/readme/hunt-platforms-en-dark.avif" width="100%" alt="Twitter 21 · eBay 13 · Facebook 4 · Reddit 4 · Instagram 3 · Discord 2 · Google Images 2 · YouTube 1"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-platforms-en-light.avif"><img src="../.github/readme/hunt-platforms-en-dark.avif" width="100%" alt="Where the search for stickers began. Raezores contributed to 51 of 84 entries with photos. The 51 include joint finds and later updates by Raezores. Twitter 21 · eBay 14 · Facebook 4 · Reddit 4 · Instagram 3 · Discord 2 · Google Images 2 · YouTube 1"></picture>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · September 27, 2026 · Two more videos by Oddheader"></a></td><td width="880" colspan="2"><sub>September 27, 2026</sub> · <b>Two more videos by Oddheader</b><br>
@@ -299,10 +316,13 @@ Players could finally see all nine pieces together.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores · December 2, 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>December 2, 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores shared the photo from Andreas"></a><br>
+<a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L39"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Raezores · /154"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>December 2, 2026</sub><br>
 Sticker 154 came from Raezores’s Collector’s Edition.<br>
 Raezores sent it to Playdead, and Andreas sent back a photo with almost everything else covered by squares.<br>
 Raezores posted it in the Discord chat on 2 December 2026.</td></tr>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1582046978940870697"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The coin that replaced /154"></a></td><td width="880" colspan="2"><b>The coin that replaced /154</b><br>
+Raezores bought a tungsten coin to replace the sticker sent to Playdead.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/675407645871439922"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Photo · Raezores · February 7, 2020"></a></td><td colspan="2">Photo · <picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>February 7, 2020</sub></td></tr>
 </table>
 

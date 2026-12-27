@@ -72,11 +72,14 @@ Først når et foto bekræfter prikken, tæller pladsen med.</td></tr>
 <h2 align="center">Sådan begyndte jagten</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 14. december 2019 til 15. december 2019 · To poser, to numre"></a></td><td width="880" colspan="2"><sub>14. december 2019 til 15. december 2019</sub> · <b>To poser, to numre</b><br>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L42"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Datoen for /171 på holdets liste"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Beskeden fra kobutsu om /171"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Det første foto af et klistermærke på Discord, /059 fra Phoenix"></a></td><td width="880" colspan="2"><sub>14. december 2019 til 15. december 2019</sub> · <b>To poser, to numre</b><br>
 Dareitus pakkede samlerudgaven ud på Twitch.<br>
-Ifølge et opslag på Reddit, som kobutsu fandt, havde Dareitus en skråstreg og nummeret 171.<br>
-Phoenix delte det første foto af et klistermærke på Discord.<br>
-På den sorte papirpose var der også en skråstreg, men nummeret var 059.</td></tr>
+Ifølge holdets liste kom den første melding om /171 den 14. december 2019.<br>
+Den 15. december delte kobutsu oplysningen fra Reddit på Discord.<br>
+Samme dag delte Phoenix det første foto af et klistermærke på Discord.<br>
+På den sorte papirpose sad /059.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663347109587582997"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 4. januar 2020 til 5. januar 2020 · En prik på klistermærke 095"></a></td><td colspan="2"><sub>4. januar 2020 til 5. januar 2020</sub> · <b>En prik på klistermærke 095</b><br>
 DAD3ANK så en prik i videoen, hvor Zet pakkede æsken ud.<br>
 Nummeret var svært at læse.<br>
@@ -105,6 +108,15 @@ På 193 var der en prik.</td></tr>
 <tr><td align="center">2024</td><td align="center">3</td><td align="center">1</td></tr>
 <tr><td align="center">2025</td><td align="center">6</td><td align="center">4</td></tr>
 <tr><td align="center">2026</td><td align="center">4</td><td align="center">2</td></tr>
+</table>
+
+<table>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/787431236343431179"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Den 12. december 2020 skrev Twinysam, at spillerne havde fundet 62 klistermærker."></a></td><td width="880" colspan="2">Den 12. december 2020 skrev Twinysam, at spillerne havde fundet 62 klistermærker.<br>
+Tæller man efter datoerne på billederne i tabellen, havde spillerne dokumenteret 61 numre ved udgangen af 2020.</td></tr>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L33"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · På holdets liste står •097 under januar 2020."></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · HTML_Earth · •097 · 2020"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/823581676960612442"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Fotoet af •097, som tabellen bruger"></a></td><td width="880" colspan="2">På holdets liste står •097 under januar 2020.<br>
+Tabellen tæller •097 med i 2021, fordi den bruger fotoet fra den 22. marts 2021.</td></tr>
 </table>
 
 </details>
@@ -148,19 +160,24 @@ Sammenligningen med tilfældige gitre viste ikke noget tydeligt billede.</td></t
 
 <a id="sources"></a>
 
-<h2 align="center">Hvor kom sporene fra?</h2>
+<h2 align="center">Hvor jagten på klistermærker begyndte</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · 22. december 2026 · Hvor spillerne fandt spor"></a></td><td width="880" colspan="2"><sub>22. december 2026</sub> · <b>Hvor spillerne fandt spor</b><br>
-Søjlerne viser, hvor holdet fandt det første spor af hvert eksemplar.</td></tr>
-<tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L97"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Af 83 mærker med foto nævner 47 Raezores ved selve fundet og 50 med senere tilføjelser."></a></td><td colspan="2"><b>Af 83 mærker med foto nævner 47 Raezores ved selve fundet og 50 med senere tilføjelser.</b><br>
-Navnet står også ved 38 af 49 tab og 49 af 52 uafklarede sager.</td></tr>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · 22. december 2026 · Holdets liste før fundet af •300"></a></td><td width="880" colspan="2"><sub>22. december 2026</sub> · <b>Holdets liste før fundet af •300</b><br>
+Søjlerne viser, hvor jagten begyndte for de 51 poster med foto, som Raezores bidrog til.<br>
+Da Raezores fandt •300 den 25. december 2026, steg antallet af fund fra eBay til 14.</td></tr>
+<tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L97"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Klistermærker med nummer på holdets liste"></a><br>
+<a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L114-L169"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Mistede klistermærker"></a><br>
+<a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L171-L241"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Klistermærker uden kendt nummer"></a></td><td colspan="2"><b>Raezores bidrog til 51 af 84 poster med foto.</b><br>
+Raezores var med til at finde 48 af klistermærkerne, nogle af dem sammen med andre spillere.<br>
+For 242, 312 og 475 tilføjede Raezores oplysninger senere.<br>
+Raezores står også ved 38 af 49 poster om mistede klistermærker og 49 af 52 poster uden kendt nummer.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · En besked fra eBay førte Raezores til et foto af papirposen med klistermærke 300."></a></td><td colspan="2"><b>En besked fra eBay førte Raezores til et foto af papirposen med klistermærke 300.</b><br>
 Prikken udfyldte plads 84.<br>
 Nu er 66 af 108 pladser fyldt, og 42 er tomme.</td></tr>
 </table>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-platforms-da-light.avif"><img src="../.github/readme/hunt-platforms-da-dark.avif" width="100%" alt="Twitter 21 · eBay 13 · Facebook 4 · Reddit 4 · Instagram 3 · Discord 2 · Google Images 2 · YouTube 1"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-platforms-da-light.avif"><img src="../.github/readme/hunt-platforms-da-dark.avif" width="100%" alt="Hvor jagten på klistermærker begyndte. Raezores bidrog til 51 af 84 poster med foto. De 51 omfatter fælles fund og senere tilføjelser fra Raezores. Twitter 21 · eBay 14 · Facebook 4 · Reddit 4 · Instagram 3 · Discord 2 · Google Images 2 · YouTube 1"></picture>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 27. september 2026 · To nye videoer fra Oddheader"></a></td><td width="880" colspan="2"><sub>27. september 2026</sub> · <b>To nye videoer fra Oddheader</b><br>
@@ -300,10 +317,13 @@ Nu kunne spillerne se alle ni brikker sammen.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores · 2. december 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>2. december 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores delte fotoet fra Andreas"></a><br>
+<a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L39"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Raezores · /154"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>2. december 2026</sub><br>
 Klistermærke 154 fulgte med Raezores’ samlerudgave.<br>
 Raezores sendte det til Playdead, og Andreas sendte et foto tilbage, hvor firkanter dækkede næsten alt andet.<br>
 Den 2. december 2026 delte Raezores fotoet i chatten på Discord.</td></tr>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1582046978940870697"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Mønten, der erstattede /154"></a></td><td width="880" colspan="2"><b>Mønten, der erstattede /154</b><br>
+Raezores købte en mønt af wolfram som erstatning for klistermærket, som Raezores sendte til Playdead.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/675407645871439922"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Foto · Raezores · 7. februar 2020"></a></td><td colspan="2">Foto · <picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>7. februar 2020</sub></td></tr>
 </table>
 

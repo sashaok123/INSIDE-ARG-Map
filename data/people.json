@@ -1850,22 +1850,22 @@
               "en": [
                 "Raezores searches for owners of the Collector’s Edition and writes to them.",
                 "Raezores records their replies in the list.",
-                "The list credits Raezores with 47 sticker finds documented in photos.",
-                "Raezores later found sticker 300 on eBay.",
+                "Raezores contributed to 51 of 84 entries with photos, 38 of 49 for lost stickers and 49 of 52 without a number.",
+                "This includes first reports, joint finds, later updates and •300 on eBay.",
                 "The archive includes 54 changes by Raezores."
               ],
               "ru": [
                 "Raezores разыскивает владельцев коллекционного издания и пишет им.",
                 "Raezores заносит их ответы в список.",
-                "В списке имя Raezores стоит у 47 находок с фото.",
-                "Позже Raezores удалось найти на eBay стикер 300.",
+                "Вклад Raezores есть в 51 из 84 записей с фото, в 38 из 49 об утраченных стикерах и в 49 из 52 без номера.",
+                "Здесь учтены первые сообщения, совместные находки, поздние дополнения и •300 с eBay.",
                 "В архив вошли 54 правки от Raezores."
               ],
               "da": [
                 "Raezores opsøger ejere af samlerudgaven og skriver til dem.",
                 "Raezores føjer deres svar til listen.",
-                "På listen står Raezores ved 47 fund med foto.",
-                "Senere fandt Raezores mærke 300 på eBay.",
+                "Raezores bidrog til 51 af 84 poster med foto, 38 af 49 om mistede klistermærker og 49 af 52 uden nummer.",
+                "Det omfatter de første meldinger, fælles fund, senere oplysninger og •300 fra eBay.",
                 "Arkivet indeholder 54 ændringer fra Raezores."
               ]
             },
@@ -1878,7 +1878,8 @@
               "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md",
               "https://github.com/twinysam/INSIDE-ARG/pulls?q=is%3Apr+is%3Amerged+author%3ARaezores",
               "https://discord.com/channels/460626942190813184/461275582970462209/725238815127502921",
-              "https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"
+              "https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984",
+              "https://sashaok123.github.io/INSIDE-ARG-Map/sticker/300.html"
             ]
           }
         },
@@ -9315,13 +9316,16 @@
             "note": null,
             "text": {
               "en": [
-                "iam8bit showed sticker 597 with a dash in its unboxing video."
+                "The iam8bit unboxing video shows -597.",
+                "The video does not tell us whether iam8bit kept the sticker."
               ],
               "ru": [
-                "В ролике iam8bit о распаковке коллекционного издания виден стикер 597 с тире."
+                "В ролике iam8bit о распаковке коллекционного издания виден стикер -597.",
+                "По видео нельзя определить, остался ли стикер у iam8bit."
               ],
               "da": [
-                "I videoen om udpakningen af samlerudgaven viste iam8bit mærke 597 med en streg."
+                "I videoen fra udpakningen viste iam8bit klistermærke -597.",
+                "Det fremgår ikke af videoen, om iam8bit beholdt klistermærket."
               ]
             },
             "role": "tellers",
@@ -17294,17 +17298,17 @@
             "text": {
               "en": [
                 "Phoenix shared a photo of sticker 059 on 15 December 2019.",
-                "It is the earliest photo in the collection.",
+                "It was the first sticker photo on Discord.",
                 "The archive also uses the name Transplantkid."
               ],
               "ru": [
                 "15 декабря 2019 года в чате появилось фото стикера 059 от Phoenix.",
-                "Это самый ранний снимок в подборке.",
+                "Это было первое фото стикера в Discord.",
                 "В архиве встречается и имя Transplantkid."
               ],
               "da": [
                 "Phoenix delte et foto af mærke 059 den 15. december 2019.",
-                "Det er det tidligste foto i samlingen.",
+                "Det var det første foto af et klistermærke på Discord.",
                 "I arkivet står også navnet Transplantkid."
               ]
             },
@@ -17681,7 +17685,9 @@
             "order": 9,
             "link": "https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077",
             "links": [
-              "https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077"
+              "https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077",
+              "https://www.reddit.com/r/PlaydeadsInside/comments/eaol69/live_unboxing_in_30min/",
+              "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L42"
             ]
           }
         },
