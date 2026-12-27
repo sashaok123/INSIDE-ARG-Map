@@ -287,4 +287,5 @@ These tools let you explore behind the scenery and see how the game works.
 
 <a id="playdead"></a>
 
-Playdead created INSIDE and owns the game and its artwork.
+Playdead created INSIDE and owns the game and its artwork.<br>
+This is a fan project with no connection to Playdead or iam8bit.

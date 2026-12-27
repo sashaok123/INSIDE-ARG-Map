@@ -289,4 +289,5 @@ Med disse værktøjer kan du gå bag kulisserne og se, hvordan spillet er bygget
 
 <a id="playdead"></a>
 
-Playdead skabte INSIDE og ejer spillet og dets grafik.
+Playdead skabte INSIDE og ejer spillet og dets grafik.<br>
+Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.
