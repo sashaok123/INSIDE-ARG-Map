@@ -267,27 +267,24 @@ You can also [run the whole site on your own computer](pages/your-own-copy.md).<
 The page [About this map](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=about) has the finds as files, so if you want to build something with them, go ahead.<br>
 If you see a mistake, please open an issue.
 
-<a id="thanks"></a>
-
-<h3><img src=".github/readme/head-thanks-en.avif" width="100%" alt="Thanks"></h3>
-
-Thank you to the developers at Playdead for creating INSIDE.
-
-<a id="hunters"></a>
-
-#### [Who helped the sticker hunt](pages/sticker-hunters.md)
-
-<!-- hunters -->
-
-[Thanks and sources](pages/thanks.md)
-
-Thank you to the developers who share their INSIDE tools on GitHub.<br>
-They include abarichello ([inside-noclip](https://github.com/abarichello/inside-noclip)), PietHelzel ([inside_hacks](https://github.com/PietHelzel/inside_hacks)) and RedMatterGG ([InsideDevTool](https://github.com/RedMatterGG/InsideDevTool)).<br>
 These tools let you explore behind the scenery and see how the game works.
 
-INSIDE and its artwork belong to Playdead.<br>
-This is a fan project with no connection to Playdead or iam8bit.
+[abarichello/inside-noclip](https://github.com/abarichello/inside-noclip) · [PietHelzel/inside_hacks](https://github.com/PietHelzel/inside_hacks) · [RedMatterGG/InsideDevTool](https://github.com/RedMatterGG/InsideDevTool)
 
 <p align="center">
 <a href="README.md"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-back-en-light.avif"><img src=".github/readme/button-back-en-dark.avif" height="44" alt="Back to the top"></picture></a>
 </p>
+
+<a id="thanks"></a>
+
+<h3><img src=".github/readme/head-thanks-en.avif" width="100%" alt="Thanks"></h3>
+
+<a id="hunters"></a>
+
+<a href="pages/sticker-hunters.md"><img src=".github/readme/thanks-hunt-en.avif" width="100%" alt="Sticker hunt contributors"></a>
+
+[Sources](pages/thanks.md)
+
+<a id="playdead"></a>
+
+Playdead created INSIDE and owns the game and its artwork.

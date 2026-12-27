@@ -269,26 +269,24 @@ På siden [Om kortet](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=
 Vil du bygge noget med dem, så brug dem bare.<br>
 Ser du en fejl, så opret gerne et issue.
 
-<a id="thanks"></a>
+Med disse værktøjer kan du gå bag kulisserne og se, hvordan spillet er bygget.
 
-<h3><img src=".github/readme/head-thanks-da.avif" width="100%" alt="Tak"></h3>
-
-Tak til udviklerne hos Playdead, som skabte INSIDE.
-
-<a id="hunters"></a>
-
-#### [Hvem hjalp med at finde mærkerne](pages/sticker-hunters.da.md)
-
-<!-- hunters -->
-
-[Tak og kilder](pages/thanks.da.md)
-
-Tak til dem, der laver værktøjer til INSIDE og lægger koden på GitHub: abarichello for [inside-noclip](https://github.com/abarichello/inside-noclip), PietHelzel for [inside_hacks](https://github.com/PietHelzel/inside_hacks) og RedMatterGG for [InsideDevTool](https://github.com/RedMatterGG/InsideDevTool).<br>
-Med dem kan du gå om bag kulisserne og se, hvordan spillet er bygget.
-
-INSIDE og spillets grafik tilhører Playdead.<br>
-Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.
+[abarichello/inside-noclip](https://github.com/abarichello/inside-noclip) · [PietHelzel/inside_hacks](https://github.com/PietHelzel/inside_hacks) · [RedMatterGG/InsideDevTool](https://github.com/RedMatterGG/InsideDevTool)
 
 <p align="center">
 <a href="README.da.md"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-back-da-light.avif"><img src=".github/readme/button-back-da-dark.avif" height="44" alt="Til toppen"></picture></a>
 </p>
+
+<a id="thanks"></a>
+
+<h3><img src=".github/readme/head-thanks-da.avif" width="100%" alt="Tak"></h3>
+
+<a id="hunters"></a>
+
+<a href="pages/sticker-hunters.da.md"><img src=".github/readme/thanks-hunt-da.avif" width="100%" alt="Bidrag til klistermærkejagten"></a>
+
+[Kilder](pages/thanks.da.md)
+
+<a id="playdead"></a>
+
+Playdead skabte INSIDE og ejer spillet og dets grafik.

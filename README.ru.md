@@ -270,26 +270,24 @@
 Если захотите сделать из них что-то своё, берите.<br>
 А если заметите ошибку, откройте issue.
 
-<a id="thanks"></a>
+С помощью этих программ можно зайти за декорации и посмотреть, как устроена игра.
 
-<h3><img src=".github/readme/head-thanks-ru.avif" width="100%" alt="Спасибо"></h3>
-
-Спасибо разработчикам студии Playdead за то, что создали INSIDE.
-
-<a id="hunters"></a>
-
-#### [Охота на стикеры: кто помог](pages/sticker-hunters.ru.md)
-
-<!-- hunters -->
-
-[Благодарности и источники](pages/thanks.ru.md)
-
-Спасибо всем, кто делает программы для этой игры и оставляет код открытым: abarichello за [inside-noclip](https://github.com/abarichello/inside-noclip), PietHelzel за [inside_hacks](https://github.com/PietHelzel/inside_hacks), RedMatterGG за [InsideDevTool](https://github.com/RedMatterGG/InsideDevTool).<br>
-С ними можно зайти за декорации и посмотреть, как устроена игра.
-
-INSIDE и её графика принадлежат Playdead.<br>
-Это проект поклонников игры, Playdead и iam8bit к нему отношения не имеют.
+[abarichello/inside-noclip](https://github.com/abarichello/inside-noclip) · [PietHelzel/inside_hacks](https://github.com/PietHelzel/inside_hacks) · [RedMatterGG/InsideDevTool](https://github.com/RedMatterGG/InsideDevTool)
 
 <p align="center">
 <a href="README.ru.md"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/button-back-ru-light.avif"><img src=".github/readme/button-back-ru-dark.avif" height="44" alt="Наверх"></picture></a>
 </p>
+
+<a id="thanks"></a>
+
+<h3><img src=".github/readme/head-thanks-ru.avif" width="100%" alt="Спасибо"></h3>
+
+<a id="hunters"></a>
+
+<a href="pages/sticker-hunters.ru.md"><img src=".github/readme/thanks-hunt-ru.avif" width="100%" alt="Вклад в охоту на стикеры"></a>
+
+[Источники](pages/thanks.ru.md)
+
+<a id="playdead"></a>
+
+Студия Playdead создала INSIDE и владеет правами на игру и её графику.
