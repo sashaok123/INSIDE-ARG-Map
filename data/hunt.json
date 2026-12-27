@@ -1,933 +1,4 @@
 {
-  "sum": {
-    "lost": 49,
-    "unknown": 52,
-    "photos": 84,
-    "places": 66,
-    "total": 108,
-    "by_year": {
-      "2019": 3,
-      "2020": 49,
-      "2021": 5,
-      "2022": 2,
-      "2023": 0,
-      "2024": 1,
-      "2025": 4,
-      "2026": 2
-    },
-    "text": {
-      "en": "Each entry in the team list counts once. A sticker needs a photo to count towards the 108 places. Several numbers can share a place.",
-      "ru": "Каждую запись списка команды учли один раз. Место засчитывают по фото стикера. У нескольких номеров может быть одно место.",
-      "da": "Hver post på holdets liste tæller én gang. En plads tæller først med, når der er et foto. Flere numre kan have samme plads."
-    },
-    "numbers_by_year": {
-      "2019": 3,
-      "2020": 58,
-      "2021": 6,
-      "2022": 3,
-      "2023": 1,
-      "2024": 3,
-      "2025": 6,
-      "2026": 4
-    },
-    "places_label": {
-      "en": "New places by year",
-      "ru": "Новые места по годам",
-      "da": "Nye pladser pr. år"
-    },
-    "numbers_label": {
-      "en": "New sticker numbers in photos by year",
-      "ru": "Новые номера стикеров на фото по годам",
-      "da": "Nye numre på fotos pr. år"
-    },
-    "reported": 2,
-    "missing": 42,
-    "years": 7,
-    "not_confirmed": 31,
-    "owner_confirmed": 21
-  },
-  "arrivals": [
-    {
-      "number": 59,
-      "place": 59,
-      "symbol": "/",
-      "day": "2019-12-15",
-      "by": "Phoenix",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759",
-      "where": "Discord"
-    },
-    {
-      "number": 171,
-      "place": 63,
-      "symbol": "/",
-      "day": "2019-12-15",
-      "by": "kobutsu",
-      "dated": false,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077",
-      "where": "Reddit"
-    },
-    {
-      "number": 245,
-      "place": 29,
-      "symbol": "/",
-      "day": "2019-12-17",
-      "by": "Elliott",
-      "dated": false,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/656317009440538658",
-      "where": "Discord"
-    },
-    {
-      "number": 95,
-      "place": 95,
-      "symbol": ".",
-      "day": "2020-01-04",
-      "by": "DAD3ANK",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/663124561780539395",
-      "where": "YouTube"
-    },
-    {
-      "number": 221,
-      "place": 5,
-      "symbol": "/",
-      "day": "2020-01-04",
-      "by": "DAD3ANK",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/663138999417962537",
-      "where": "YouTube"
-    },
-    {
-      "number": 38,
-      "place": 38,
-      "symbol": "/",
-      "day": "2020-01-09",
-      "by": "dragonslayer875",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655935628640277",
-      "where": "eBay"
-    },
-    {
-      "number": 193,
-      "place": 85,
-      "symbol": ".",
-      "day": "2020-01-09",
-      "by": "dragonslayer875",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655935628640277",
-      "where": "eBay"
-    },
-    {
-      "number": 194,
-      "place": 86,
-      "symbol": "/",
-      "day": "2020-01-09",
-      "by": "dragonslayer875",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655935628640277",
-      "where": "eBay"
-    },
-    {
-      "number": 252,
-      "place": 36,
-      "symbol": "/",
-      "day": "2020-01-09",
-      "by": "dragonslayer875",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655935628640277",
-      "where": "eBay"
-    },
-    {
-      "number": 242,
-      "place": 26,
-      "symbol": "-",
-      "day": "2020-01-14",
-      "by": "Depunked",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/666449330324111412",
-      "where": "Discord"
-    },
-    {
-      "number": 247,
-      "place": 31,
-      "symbol": "-",
-      "day": "2020-01-16",
-      "by": "BN64",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/667161342611816473",
-      "where": "Discord"
-    },
-    {
-      "number": 248,
-      "place": 32,
-      "symbol": "/",
-      "day": "2020-01-16",
-      "by": "BN64",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/667161342611816473",
-      "where": "Discord"
-    },
-    {
-      "number": 597,
-      "place": 57,
-      "symbol": "-",
-      "day": "2020-01-16",
-      "by": "Pitch Bright",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/667502729169469440",
-      "where": "YouTube"
-    },
-    {
-      "number": 154,
-      "place": 46,
-      "symbol": "/",
-      "day": "2020-01-24",
-      "by": "Pitch Bright",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/670402106167001088",
-      "where": "Discord"
-    },
-    {
-      "number": 312,
-      "place": 96,
-      "symbol": "/",
-      "day": "2020-01-25",
-      "by": "Pitch Bright",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/670700035146776576",
-      "where": "eBay"
-    },
-    {
-      "number": 328,
-      "place": 4,
-      "symbol": "-",
-      "day": "2020-01-26",
-      "by": "dragonslayer875",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915",
-      "where": "Reddit"
-    },
-    {
-      "number": 132,
-      "place": 24,
-      "symbol": "-",
-      "day": "2020-01-28",
-      "by": "Pitch Bright",
-      "dated": false,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/671520901862391849",
-      "where": "Discord"
-    },
-    {
-      "number": 347,
-      "place": 23,
-      "symbol": "-",
-      "day": "2020-01-30",
-      "by": "Darthwahl",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/672336828514172928",
-      "where": "Discord"
-    },
-    {
-      "number": 126,
-      "place": 18,
-      "symbol": "-",
-      "day": "2020-02-14",
-      "by": "Pitch Bright",
-      "dated": false,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/677871488447152128",
-      "where": "Discord"
-    },
-    {
-      "number": 182,
-      "place": 74,
-      "symbol": "-",
-      "day": "2020-02-19",
-      "by": "midmelon",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/679602539343118341",
-      "where": "Discord"
-    },
-    {
-      "number": 184,
-      "place": 76,
-      "symbol": "/",
-      "day": "2020-02-19",
-      "by": "midmelon",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/679602539343118341",
-      "where": "Discord"
-    },
-    {
-      "number": 306,
-      "place": 90,
-      "symbol": ".",
-      "day": "2020-02-26",
-      "by": "dragonslayer875",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/682116563809468451",
-      "where": "Reddit"
-    },
-    {
-      "number": 32,
-      "place": 32,
-      "symbol": "/",
-      "day": "2020-03-18",
-      "by": "ken9k",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/689905572346069075",
-      "where": "Discord"
-    },
-    {
-      "number": 231,
-      "place": 15,
-      "symbol": "/",
-      "day": "2020-03-18",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/689931647105368066",
-      "where": "Twitter"
-    },
-    {
-      "number": 343,
-      "place": 19,
-      "symbol": "-",
-      "day": "2020-03-18",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/689900059759869963",
-      "where": "Twitter"
-    },
-    {
-      "number": 20,
-      "place": 20,
-      "symbol": "/",
-      "day": "2020-03-19",
-      "by": "CallMeKayd",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690249699785048182",
-      "where": "Discord"
-    },
-    {
-      "number": 47,
-      "place": 47,
-      "symbol": "/",
-      "day": "2020-03-19",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690280877703692379",
-      "where": "Twitter"
-    },
-    {
-      "number": 53,
-      "place": 53,
-      "symbol": "-",
-      "day": "2020-03-19",
-      "by": "TylerCushing",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690307286605889567",
-      "where": "Discord"
-    },
-    {
-      "number": 66,
-      "place": 66,
-      "symbol": "/",
-      "day": "2020-03-20",
-      "by": "Boognish",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739",
-      "where": "Discord"
-    },
-    {
-      "number": 156,
-      "place": 48,
-      "symbol": "/",
-      "day": "2020-03-22",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/691414464997752888",
-      "where": "Discord"
-    },
-    {
-      "number": 206,
-      "place": 98,
-      "symbol": ".",
-      "day": "2020-03-24",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/692146778447020052",
-      "where": "Twitter"
-    },
-    {
-      "number": 258,
-      "place": 42,
-      "symbol": "/",
-      "day": "2020-04-04",
-      "by": "Silverfish",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696128613774262272",
-      "where": "Discord"
-    },
-    {
-      "number": 65,
-      "place": 65,
-      "symbol": "/",
-      "day": "2020-04-05",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696439628881985546",
-      "where": "Facebook"
-    },
-    {
-      "number": 263,
-      "place": 47,
-      "symbol": "/",
-      "day": "2020-04-05",
-      "by": "Skadoosh",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696213698406252604",
-      "where": "Discord"
-    },
-    {
-      "number": 21,
-      "place": 21,
-      "symbol": "-",
-      "day": "2020-04-06",
-      "by": "DeadHero",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696749987991650315",
-      "where": "Discord"
-    },
-    {
-      "number": 39,
-      "place": 39,
-      "symbol": "/",
-      "day": "2020-04-09",
-      "by": "vhbalmana",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/697921626934607892",
-      "where": "Discord"
-    },
-    {
-      "number": 92,
-      "place": 92,
-      "symbol": ".",
-      "day": "2020-04-10",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/698209458593071165",
-      "where": "collectedit.com"
-    },
-    {
-      "number": 187,
-      "place": 79,
-      "symbol": "/",
-      "day": "2020-04-11",
-      "by": "mistergladstone",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/698666250095820800",
-      "where": "Discord"
-    },
-    {
-      "number": 267,
-      "place": 51,
-      "symbol": "-",
-      "day": "2020-04-13",
-      "by": "Faded Echo",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/699270380287819796",
-      "where": "Discord"
-    },
-    {
-      "number": 334,
-      "place": 10,
-      "symbol": "-",
-      "day": "2020-04-13",
-      "by": "midway23",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/699065915123433522",
-      "where": "Discord"
-    },
-    {
-      "number": 125,
-      "place": 17,
-      "symbol": "/",
-      "day": "2020-04-14",
-      "by": "MattTøp94",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/699595600844423178",
-      "where": "Discord"
-    },
-    {
-      "number": 37,
-      "place": 37,
-      "symbol": "-",
-      "day": "2020-04-16",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/700485759144034435",
-      "where": "Twitter"
-    },
-    {
-      "number": 3,
-      "place": 3,
-      "symbol": "-",
-      "day": "2020-04-28",
-      "by": "Game Trade Gregg",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/704696632951832647",
-      "where": "Discord"
-    },
-    {
-      "number": 354,
-      "place": 30,
-      "symbol": "/",
-      "day": "2020-05-09",
-      "by": "ScenicStump",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/708692898882781184",
-      "where": "Discord"
-    },
-    {
-      "number": 384,
-      "place": 60,
-      "symbol": "/",
-      "day": "2020-05-09",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/708792112635969636",
-      "where": "Instagram"
-    },
-    {
-      "number": 405,
-      "place": 81,
-      "symbol": "/",
-      "day": "2020-05-09",
-      "by": "nailhead79",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/708822301121970288",
-      "where": "Discord"
-    },
-    {
-      "number": 324,
-      "place": 108,
-      "symbol": "/",
-      "day": "2020-05-29",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/715772744062730281",
-      "where": "Twitter"
-    },
-    {
-      "number": 336,
-      "place": 12,
-      "symbol": "-",
-      "day": "2020-06-03",
-      "by": "Deleted User",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/717864261858230314",
-      "where": "Discord"
-    },
-    {
-      "number": 123,
-      "place": 15,
-      "symbol": "/",
-      "day": "2020-06-04",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/718196534407069717",
-      "where": "Twitter"
-    },
-    {
-      "number": 338,
-      "place": 14,
-      "symbol": "-",
-      "day": "2020-06-05",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/718527232816971906",
-      "where": "Twitter"
-    },
-    {
-      "number": 364,
-      "place": 40,
-      "symbol": "/",
-      "day": "2020-06-06",
-      "by": "The-Demon-Crab",
-      "dated": true,
-      "link": "https://www.reddit.com/r/PlaydeadsInside/comments/gxx2zo/the_sticker_from_the_collectors_edition_of_inside/",
-      "where": "Reddit"
-    },
-    {
-      "number": 366,
-      "place": 42,
-      "symbol": "/",
-      "day": "2020-06-18",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/723263393037025310",
-      "where": "Twitter"
-    },
-    {
-      "number": 362,
-      "place": 38,
-      "symbol": "/",
-      "day": "2020-06-19",
-      "by": "slimjim",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/723566578209259611",
-      "where": "Discord"
-    },
-    {
-      "number": 282,
-      "place": 66,
-      "symbol": "/",
-      "day": "2020-07-04",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/729020759023943773",
-      "where": "eBay"
-    },
-    {
-      "number": 2,
-      "place": 2,
-      "symbol": "/",
-      "day": "2020-07-11",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566",
-      "where": "Facebook"
-    },
-    {
-      "number": 164,
-      "place": 56,
-      "symbol": "/",
-      "day": "2020-07-14",
-      "by": "MrGood Bytes",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/732613620210335908",
-      "where": "Discord"
-    },
-    {
-      "number": 339,
-      "place": 15,
-      "symbol": "/",
-      "day": "2020-08-12",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/743172013798981642",
-      "where": "eBay"
-    },
-    {
-      "number": 296,
-      "place": 80,
-      "symbol": "/",
-      "day": "2020-08-16",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/744629490113708203",
-      "where": "ResetEra"
-    },
-    {
-      "number": 183,
-      "place": 75,
-      "symbol": "-",
-      "day": "2020-08-19",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/745688839376338996",
-      "where": "eBay"
-    },
-    {
-      "number": 118,
-      "place": 10,
-      "symbol": "-",
-      "day": "2020-11-10",
-      "by": "ghaith",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/775705151512117248",
-      "where": "eBay"
-    },
-    {
-      "number": 375,
-      "place": 51,
-      "symbol": "-",
-      "day": "2020-11-26",
-      "by": "bleh",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/781381975201939488",
-      "where": "Discord"
-    },
-    {
-      "number": 469,
-      "place": 37,
-      "symbol": "-",
-      "day": "2021-01-11",
-      "by": "thescentofpaper",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/798310995226656829",
-      "where": "Discord"
-    },
-    {
-      "number": 475,
-      "place": 43,
-      "symbol": "/",
-      "day": "2021-01-30",
-      "by": "GreatWhiteHeist",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/804970613650751509",
-      "where": "Discord"
-    },
-    {
-      "number": 97,
-      "place": 97,
-      "symbol": ".",
-      "day": "2021-03-22",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/823581676960612442",
-      "where": "Discord"
-    },
-    {
-      "number": 402,
-      "place": 78,
-      "symbol": "/",
-      "day": "2021-07-23",
-      "by": "otanim",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/868163548537323530",
-      "where": "Discord"
-    },
-    {
-      "number": 333,
-      "place": 9,
-      "symbol": "/",
-      "day": "2021-09-01",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/882677684994453546",
-      "where": "eBay"
-    },
-    {
-      "number": 413,
-      "place": 89,
-      "symbol": ".",
-      "day": "2021-12-10",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/919000830261227631",
-      "where": "Discord"
-    },
-    {
-      "number": 178,
-      "place": 70,
-      "symbol": "-",
-      "day": "2022-01-25",
-      "by": "Deleted User",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/935650914109382676",
-      "where": "eBay"
-    },
-    {
-      "number": 179,
-      "place": 71,
-      "symbol": "-",
-      "day": "2022-01-29",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/937015406382710784",
-      "where": "eBay"
-    },
-    {
-      "number": 450,
-      "place": 18,
-      "symbol": "-",
-      "day": "2022-04-21",
-      "by": "Kshpoople",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/966742302229930034",
-      "where": "Discord"
-    },
-    {
-      "number": 478,
-      "place": 46,
-      "symbol": "/",
-      "day": "2023-06-12",
-      "by": "Nintendo James",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1117836169456136373",
-      "where": "Discord"
-    },
-    {
-      "number": 393,
-      "place": 69,
-      "symbol": "/",
-      "day": "2024-01-05",
-      "by": "Heresyourfries",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1192946282612920371",
-      "where": "Discord"
-    },
-    {
-      "number": 436,
-      "place": 4,
-      "symbol": "-",
-      "day": "2024-06-23",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1254231720748777563",
-      "where": "Discord"
-    },
-    {
-      "number": 449,
-      "place": 17,
-      "symbol": "/",
-      "day": "2024-08-02",
-      "by": "Telemon",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1268980720316055562",
-      "where": "Discord"
-    },
-    {
-      "number": 444,
-      "place": 12,
-      "symbol": "-",
-      "day": "2025-03-23",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1353359354346209311",
-      "where": "eBay"
-    },
-    {
-      "number": 470,
-      "place": 38,
-      "symbol": "/",
-      "day": "2025-06-13",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1383088180504432803",
-      "where": "eBay"
-    },
-    {
-      "number": 223,
-      "place": 7,
-      "symbol": "/",
-      "day": "2025-10-14",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1427667223874371695",
-      "where": "eBay"
-    },
-    {
-      "number": 72,
-      "place": 72,
-      "symbol": "-",
-      "day": "2025-12-23",
-      "by": "ColinFrick",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1452937605753606295",
-      "where": "Discord"
-    },
-    {
-      "number": 476,
-      "place": 44,
-      "symbol": "-",
-      "day": "2025-12-23",
-      "by": "TheNinjaDefuse",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1452914360019189912",
-      "where": "Discord"
-    },
-    {
-      "number": 317,
-      "place": 101,
-      "symbol": "/",
-      "day": "2025-12-24",
-      "by": "ColinFrick",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1453340240344387636",
-      "where": "Willhaben"
-    },
-    {
-      "number": 445,
-      "place": 13,
-      "symbol": "/",
-      "day": "2026-03-09",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1480543043462365254",
-      "where": "eBay"
-    },
-    {
-      "number": 63,
-      "place": 63,
-      "symbol": "/",
-      "day": "2026-08-21",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1540407665853726840",
-      "where": "Reddit"
-    },
-    {
-      "number": 43,
-      "place": 43,
-      "symbol": "/",
-      "day": "2026-10-04",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1556284006679580814",
-      "where": "eBay"
-    },
-    {
-      "number": 300,
-      "place": 84,
-      "symbol": ".",
-      "day": "2026-12-25",
-      "by": "Raezores",
-      "dated": true,
-      "link": "https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984",
-      "where": "eBay"
-    }
-  ],
-  "reported": [
-    {
-      "id": "369",
-      "number": 369,
-      "kind": "reported",
-      "day": "2026-09-27",
-      "title": {
-        "en": "A report of a dot on 369",
-        "ru": "Сообщение о точке на стикере 369",
-        "da": "En melding om en prik på mærke 369"
-      },
-      "text": {
-        "en": "All eight dots in the photos fall between places 84 and 98. The dot reported on sticker 369 would go at 45, so that place stays empty until a photo arrives.",
-        "ru": "Все восемь точек на фото попали на места с 84 по 98. Точка со стикера 369 попала бы на место 45. Поэтому до появления снимка это место на стене пустует.",
-        "da": "Alle otte prikker på billederne ligger på plads 84 til 98. Prikken på mærke 369 ville få plads 45. Derfor står pladsen tom, indtil der kommer et foto."
-      },
-      "symbol": ".",
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388",
-      "status": "not_confirmed"
-    },
-    {
-      "id": "427",
-      "number": 427,
-      "kind": "reported",
-      "day": "2026-09-27",
-      "title": {
-        "en": "A report of a dot on 427",
-        "ru": "Сообщение о точке на стикере 427",
-        "da": "En melding om en prik på mærke 427"
-      },
-      "text": {
-        "en": "A viewer reported a dot on sticker 427. Stripes mark place 103 on the wall. That place will count once a photo confirms the dot.",
-        "ru": "Зритель сообщил о точке на стикере 427. На стене место 103 отмечено полосками. Место засчитают, когда точку подтвердят по фото.",
-        "da": "En seer nævnte en prik på mærke 427. Striber markerer plads 103 på væggen. Først når et foto bekræfter prikken, tæller pladsen med."
-      },
-      "symbol": ".",
-      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797",
-      "status": "not_confirmed"
-    }
-  ],
   "chapters": [
     {
       "id": "first",
@@ -1013,7 +84,7 @@
         "da": "Ni baggrunde dannede ét billede"
       },
       "text": {
-        "en": "On 26 January dragonslayer875 shared photos of 328 and Athelas matched 059 to 248. From eight pieces gsBASE recognised the printer. On the night of 19 to 20 March 2020, aperson1 confirmed the ninth piece on Boognish’s 066. On 21 April twinysam recognised the address Panda found.",
+        "en": "On 26 January dragonslayer875 shared photos of 328 and Athelas matched 059 to 248. In eight pieces gsBASE recognised the printer. On the night of 19 to 20 March 2020, aperson1 confirmed the ninth piece on Boognish’s 066. On 21 April twinysam recognised the address Panda found.",
         "ru": "26 января пришли фото 328 (dragonslayer875) и совпали фоны 059 и 248 (Athelas). По восьми частям узнали принтер (gsBASE). В ночь на 20 марта 2020 года все девять частей сошлись по фото 066 от Boognish (aperson1). 21 апреля в адресе из сообщения Panda удалось узнать надпись на рисунке (twinysam).",
         "da": "Den 26. januar delte dragonslayer875 fotos af 328, og Athelas så samme mønster på 059 og 248. Med otte brikker genkendte gsBASE printeren. Natten til 20. marts 2020 bekræftede aperson1 den niende brik på Boognishs foto af 066. Den 21. april genkendte twinysam adressen, som Panda fandt."
       },
@@ -2730,13 +1801,13 @@
         "da": "Et spørgsmål under Oddheaders video"
       },
       "text": {
-        "en": "Raezores and Ceelker replied to a YouTube comment. The team still needs to confirm whether the viewer had a copy.",
-        "ru": "Под комментарием к ролику Oddheader появились ответы Raezores и Ceelker. Было ли у зрителя коллекционное издание?",
-        "da": "Raezores og Ceelker svarede på en kommentar på YouTube. Havde seeren selv et eksemplar?"
+        "en": "A viewer wrote under Oddheader’s video that they had bought the edition. Raezores and Ceelker asked for a photo of the sticker.",
+        "ru": "Под роликом Oddheader один зритель написал о покупке коллекционного издания. Raezores и Ceelker попросили прислать фото стикера.",
+        "da": "En seer skrev under Oddheaders video, at samlerudgaven var købt. Raezores og Ceelker bad om et foto af mærket."
       },
       "symbol": null,
       "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L225",
-      "status": "not_confirmed"
+      "status": "owner_confirmed"
     },
     {
       "id": "U50",
@@ -2910,13 +1981,13 @@
         "da": "En rettet kommentar"
       },
       "text": {
-        "en": "A viewer mentioned the edition under one Oddheader video. An edit under an older video confirmed the sticker was gone.",
-        "ru": "Зритель упомянул издание под роликом Oddheader. В исправленном комментарии под более старым видео он подтвердил потерю стикера.",
-        "da": "En seer omtalte udgaven under en video fra Oddheader. En rettet kommentar under en ældre video bekræftede, at mærket var væk."
+        "en": "A viewer wondered under an Oddheader video whether the packaging had been thrown away. In an older comment, the same viewer was pretty sure the black envelope was gone.",
+        "ru": "Под роликом Oddheader один зритель пишет, что мог выбросить упаковку издания. В более раннем комментарии того же зрителя сказано, что чёрный пакет, скорее всего, выброшен.",
+        "da": "En seer skrev under en video fra Oddheader, at emballagen måske var smidt ud. I en ældre kommentar skrev samme seer, at den sorte pose nok var væk."
       },
       "symbol": null,
       "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L164",
-      "status": "confirmed_lost"
+      "status": "probably_lost"
     },
     {
       "id": "U17",
@@ -3099,27 +2170,899 @@
       "status": "confirmed_lost"
     }
   ],
-  "status_labels": {
-    "confirmed_lost": {
-      "en": "Confirmed lost",
-      "ru": "Потеря подтверждена",
-      "da": "Bekræftet tabt"
+  "sum": {
+    "lost": 49,
+    "unknown": 52,
+    "photos": 84,
+    "places": 66,
+    "total": 108,
+    "by_year": {
+      "2019": 3,
+      "2020": 49,
+      "2021": 5,
+      "2022": 2,
+      "2023": 0,
+      "2024": 1,
+      "2025": 4,
+      "2026": 2
     },
-    "probably_lost": {
-      "en": "Probably lost",
-      "ru": "Вероятно, потерян",
-      "da": "Sandsynligvis tabt"
+    "text": {
+      "en": "Each entry in the team list counts once. A sticker needs a photo to count towards the 108 places. Several numbers can share a place.",
+      "ru": "Каждую запись списка команды учли один раз. Место засчитывают по фото стикера. У нескольких номеров может быть одно место.",
+      "da": "Hver post på holdets liste tæller én gang. En plads tæller først med, når der er et foto. Flere numre kan have samme plads."
     },
-    "owner_confirmed": {
-      "en": "Owner confirmed",
-      "ru": "Владелец подтверждён",
-      "da": "Ejer bekræftet"
+    "numbers_by_year": {
+      "2019": 3,
+      "2020": 58,
+      "2021": 6,
+      "2022": 3,
+      "2023": 1,
+      "2024": 3,
+      "2025": 6,
+      "2026": 4
     },
-    "not_confirmed": {
-      "en": "Not confirmed",
-      "ru": "Нет подтверждения",
-      "da": "Ikke bekræftet"
+    "places_label": {
+      "en": "New places by year",
+      "ru": "Новые места по годам",
+      "da": "Nye pladser pr. år"
+    },
+    "numbers_label": {
+      "en": "New sticker numbers in photos by year",
+      "ru": "Новые номера стикеров на фото по годам",
+      "da": "Nye numre på fotos pr. år"
+    },
+    "reported": 2,
+    "missing": 42,
+    "years": 7,
+    "not_confirmed": 31,
+    "owner_confirmed": 21
+  },
+  "arrivals": [
+    {
+      "number": 59,
+      "place": 59,
+      "symbol": "/",
+      "day": "2019-12-15",
+      "by": "Phoenix",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759",
+      "where": "Discord"
+    },
+    {
+      "number": 171,
+      "place": 63,
+      "symbol": "/",
+      "day": "2019-12-15",
+      "by": "kobutsu",
+      "dated": false,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077",
+      "where": "Reddit"
+    },
+    {
+      "number": 245,
+      "place": 29,
+      "symbol": "/",
+      "day": "2019-12-17",
+      "by": "Elliott",
+      "dated": false,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/656317009440538658",
+      "where": "Discord"
+    },
+    {
+      "number": 95,
+      "place": 95,
+      "symbol": ".",
+      "day": "2020-01-04",
+      "by": "DAD3ANK",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/663124561780539395",
+      "where": "YouTube"
+    },
+    {
+      "number": 221,
+      "place": 5,
+      "symbol": "/",
+      "day": "2020-01-04",
+      "by": "DAD3ANK",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/663138999417962537",
+      "where": "YouTube"
+    },
+    {
+      "number": 38,
+      "place": 38,
+      "symbol": "/",
+      "day": "2020-01-09",
+      "by": "dragonslayer875",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655935628640277",
+      "where": "eBay"
+    },
+    {
+      "number": 193,
+      "place": 85,
+      "symbol": ".",
+      "day": "2020-01-09",
+      "by": "dragonslayer875",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655935628640277",
+      "where": "eBay"
+    },
+    {
+      "number": 194,
+      "place": 86,
+      "symbol": "/",
+      "day": "2020-01-09",
+      "by": "dragonslayer875",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655935628640277",
+      "where": "eBay"
+    },
+    {
+      "number": 252,
+      "place": 36,
+      "symbol": "/",
+      "day": "2020-01-09",
+      "by": "dragonslayer875",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655935628640277",
+      "where": "eBay"
+    },
+    {
+      "number": 242,
+      "place": 26,
+      "symbol": "-",
+      "day": "2020-01-14",
+      "by": "Depunked",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/666449330324111412",
+      "where": "Discord"
+    },
+    {
+      "number": 247,
+      "place": 31,
+      "symbol": "-",
+      "day": "2020-01-16",
+      "by": "BN64",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/667161342611816473",
+      "where": "Discord"
+    },
+    {
+      "number": 248,
+      "place": 32,
+      "symbol": "/",
+      "day": "2020-01-16",
+      "by": "BN64",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/667161342611816473",
+      "where": "Discord"
+    },
+    {
+      "number": 597,
+      "place": 57,
+      "symbol": "-",
+      "day": "2020-01-16",
+      "by": "Pitch Bright",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/667502729169469440",
+      "where": "YouTube"
+    },
+    {
+      "number": 154,
+      "place": 46,
+      "symbol": "/",
+      "day": "2020-01-24",
+      "by": "Pitch Bright",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/670402106167001088",
+      "where": "Discord"
+    },
+    {
+      "number": 312,
+      "place": 96,
+      "symbol": "/",
+      "day": "2020-01-25",
+      "by": "Pitch Bright",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/670700035146776576",
+      "where": "eBay"
+    },
+    {
+      "number": 328,
+      "place": 4,
+      "symbol": "-",
+      "day": "2020-01-26",
+      "by": "dragonslayer875",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915",
+      "where": "Reddit"
+    },
+    {
+      "number": 132,
+      "place": 24,
+      "symbol": "-",
+      "day": "2020-01-28",
+      "by": "Pitch Bright",
+      "dated": false,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/671520901862391849",
+      "where": "Discord"
+    },
+    {
+      "number": 347,
+      "place": 23,
+      "symbol": "-",
+      "day": "2020-01-30",
+      "by": "Darthwahl",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/672336828514172928",
+      "where": "Discord"
+    },
+    {
+      "number": 126,
+      "place": 18,
+      "symbol": "-",
+      "day": "2020-02-14",
+      "by": "Pitch Bright",
+      "dated": false,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/677871488447152128",
+      "where": "Discord"
+    },
+    {
+      "number": 182,
+      "place": 74,
+      "symbol": "-",
+      "day": "2020-02-19",
+      "by": "midmelon",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/679602539343118341",
+      "where": "Discord"
+    },
+    {
+      "number": 184,
+      "place": 76,
+      "symbol": "/",
+      "day": "2020-02-19",
+      "by": "midmelon",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/679602539343118341",
+      "where": "Discord"
+    },
+    {
+      "number": 306,
+      "place": 90,
+      "symbol": ".",
+      "day": "2020-02-26",
+      "by": "dragonslayer875",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/682116563809468451",
+      "where": "Reddit"
+    },
+    {
+      "number": 32,
+      "place": 32,
+      "symbol": "/",
+      "day": "2020-03-18",
+      "by": "ken9k",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/689905572346069075",
+      "where": "Discord"
+    },
+    {
+      "number": 231,
+      "place": 15,
+      "symbol": "/",
+      "day": "2020-03-18",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/689931647105368066",
+      "where": "Twitter"
+    },
+    {
+      "number": 343,
+      "place": 19,
+      "symbol": "-",
+      "day": "2020-03-18",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/689900059759869963",
+      "where": "Twitter"
+    },
+    {
+      "number": 20,
+      "place": 20,
+      "symbol": "/",
+      "day": "2020-03-19",
+      "by": "CallMeKayd",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690249699785048182",
+      "where": "Discord"
+    },
+    {
+      "number": 47,
+      "place": 47,
+      "symbol": "/",
+      "day": "2020-03-19",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690280877703692379",
+      "where": "Twitter"
+    },
+    {
+      "number": 53,
+      "place": 53,
+      "symbol": "-",
+      "day": "2020-03-19",
+      "by": "TylerCushing",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690307286605889567",
+      "where": "Discord"
+    },
+    {
+      "number": 66,
+      "place": 66,
+      "symbol": "/",
+      "day": "2020-03-20",
+      "by": "Boognish",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739",
+      "where": "Discord"
+    },
+    {
+      "number": 156,
+      "place": 48,
+      "symbol": "/",
+      "day": "2020-03-22",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/691414464997752888",
+      "where": "Discord"
+    },
+    {
+      "number": 206,
+      "place": 98,
+      "symbol": ".",
+      "day": "2020-03-24",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/692146778447020052",
+      "where": "Twitter"
+    },
+    {
+      "number": 258,
+      "place": 42,
+      "symbol": "/",
+      "day": "2020-04-04",
+      "by": "Silverfish",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696128613774262272",
+      "where": "Discord"
+    },
+    {
+      "number": 65,
+      "place": 65,
+      "symbol": "/",
+      "day": "2020-04-05",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696439628881985546",
+      "where": "Facebook"
+    },
+    {
+      "number": 263,
+      "place": 47,
+      "symbol": "/",
+      "day": "2020-04-05",
+      "by": "Skadoosh",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696213698406252604",
+      "where": "Discord"
+    },
+    {
+      "number": 21,
+      "place": 21,
+      "symbol": "-",
+      "day": "2020-04-06",
+      "by": "DeadHero",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696749987991650315",
+      "where": "Discord"
+    },
+    {
+      "number": 39,
+      "place": 39,
+      "symbol": "/",
+      "day": "2020-04-09",
+      "by": "vhbalmana",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/697921626934607892",
+      "where": "Discord"
+    },
+    {
+      "number": 92,
+      "place": 92,
+      "symbol": ".",
+      "day": "2020-04-10",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/698209458593071165",
+      "where": "collectedit.com"
+    },
+    {
+      "number": 187,
+      "place": 79,
+      "symbol": "/",
+      "day": "2020-04-11",
+      "by": "mistergladstone",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/698666250095820800",
+      "where": "Discord"
+    },
+    {
+      "number": 267,
+      "place": 51,
+      "symbol": "-",
+      "day": "2020-04-13",
+      "by": "Faded Echo",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/699270380287819796",
+      "where": "Discord"
+    },
+    {
+      "number": 334,
+      "place": 10,
+      "symbol": "-",
+      "day": "2020-04-13",
+      "by": "midway23",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/699065915123433522",
+      "where": "Discord"
+    },
+    {
+      "number": 125,
+      "place": 17,
+      "symbol": "/",
+      "day": "2020-04-14",
+      "by": "MattTøp94",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/699595600844423178",
+      "where": "Discord"
+    },
+    {
+      "number": 37,
+      "place": 37,
+      "symbol": "-",
+      "day": "2020-04-16",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/700485759144034435",
+      "where": "Twitter"
+    },
+    {
+      "number": 3,
+      "place": 3,
+      "symbol": "-",
+      "day": "2020-04-28",
+      "by": "Game Trade Gregg",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/704696632951832647",
+      "where": "Discord"
+    },
+    {
+      "number": 354,
+      "place": 30,
+      "symbol": "/",
+      "day": "2020-05-09",
+      "by": "ScenicStump",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/708692898882781184",
+      "where": "Discord"
+    },
+    {
+      "number": 384,
+      "place": 60,
+      "symbol": "/",
+      "day": "2020-05-09",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/708792112635969636",
+      "where": "Instagram"
+    },
+    {
+      "number": 405,
+      "place": 81,
+      "symbol": "/",
+      "day": "2020-05-09",
+      "by": "nailhead79",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/708822301121970288",
+      "where": "Discord"
+    },
+    {
+      "number": 324,
+      "place": 108,
+      "symbol": "/",
+      "day": "2020-05-29",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/715772744062730281",
+      "where": "Twitter"
+    },
+    {
+      "number": 336,
+      "place": 12,
+      "symbol": "-",
+      "day": "2020-06-03",
+      "by": "Deleted User",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/717864261858230314",
+      "where": "Discord"
+    },
+    {
+      "number": 123,
+      "place": 15,
+      "symbol": "/",
+      "day": "2020-06-04",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/718196534407069717",
+      "where": "Twitter"
+    },
+    {
+      "number": 338,
+      "place": 14,
+      "symbol": "-",
+      "day": "2020-06-05",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/718527232816971906",
+      "where": "Twitter"
+    },
+    {
+      "number": 364,
+      "place": 40,
+      "symbol": "/",
+      "day": "2020-06-06",
+      "by": "The-Demon-Crab",
+      "dated": true,
+      "link": "https://www.reddit.com/r/PlaydeadsInside/comments/gxx2zo/the_sticker_from_the_collectors_edition_of_inside/",
+      "where": "Reddit"
+    },
+    {
+      "number": 366,
+      "place": 42,
+      "symbol": "/",
+      "day": "2020-06-18",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/723263393037025310",
+      "where": "Twitter"
+    },
+    {
+      "number": 362,
+      "place": 38,
+      "symbol": "/",
+      "day": "2020-06-19",
+      "by": "slimjim",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/723566578209259611",
+      "where": "Discord"
+    },
+    {
+      "number": 282,
+      "place": 66,
+      "symbol": "/",
+      "day": "2020-07-04",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/729020759023943773",
+      "where": "eBay"
+    },
+    {
+      "number": 2,
+      "place": 2,
+      "symbol": "/",
+      "day": "2020-07-11",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566",
+      "where": "Facebook"
+    },
+    {
+      "number": 164,
+      "place": 56,
+      "symbol": "/",
+      "day": "2020-07-14",
+      "by": "MrGood Bytes",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/732613620210335908",
+      "where": "Discord"
+    },
+    {
+      "number": 339,
+      "place": 15,
+      "symbol": "/",
+      "day": "2020-08-12",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/743172013798981642",
+      "where": "eBay"
+    },
+    {
+      "number": 296,
+      "place": 80,
+      "symbol": "/",
+      "day": "2020-08-16",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/744629490113708203",
+      "where": "ResetEra"
+    },
+    {
+      "number": 183,
+      "place": 75,
+      "symbol": "-",
+      "day": "2020-08-19",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/745688839376338996",
+      "where": "eBay"
+    },
+    {
+      "number": 118,
+      "place": 10,
+      "symbol": "-",
+      "day": "2020-11-10",
+      "by": "ghaith",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/775705151512117248",
+      "where": "eBay"
+    },
+    {
+      "number": 375,
+      "place": 51,
+      "symbol": "-",
+      "day": "2020-11-26",
+      "by": "bleh",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/781381975201939488",
+      "where": "Discord"
+    },
+    {
+      "number": 469,
+      "place": 37,
+      "symbol": "-",
+      "day": "2021-01-11",
+      "by": "thescentofpaper",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/798310995226656829",
+      "where": "Discord"
+    },
+    {
+      "number": 475,
+      "place": 43,
+      "symbol": "/",
+      "day": "2021-01-30",
+      "by": "GreatWhiteHeist",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/804970613650751509",
+      "where": "Discord"
+    },
+    {
+      "number": 97,
+      "place": 97,
+      "symbol": ".",
+      "day": "2021-03-22",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/823581676960612442",
+      "where": "Discord"
+    },
+    {
+      "number": 402,
+      "place": 78,
+      "symbol": "/",
+      "day": "2021-07-23",
+      "by": "otanim",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/868163548537323530",
+      "where": "Discord"
+    },
+    {
+      "number": 333,
+      "place": 9,
+      "symbol": "/",
+      "day": "2021-09-01",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/882677684994453546",
+      "where": "eBay"
+    },
+    {
+      "number": 413,
+      "place": 89,
+      "symbol": ".",
+      "day": "2021-12-10",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/919000830261227631",
+      "where": "Discord"
+    },
+    {
+      "number": 178,
+      "place": 70,
+      "symbol": "-",
+      "day": "2022-01-25",
+      "by": "Deleted User",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/935650914109382676",
+      "where": "eBay"
+    },
+    {
+      "number": 179,
+      "place": 71,
+      "symbol": "-",
+      "day": "2022-01-29",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/937015406382710784",
+      "where": "eBay"
+    },
+    {
+      "number": 450,
+      "place": 18,
+      "symbol": "-",
+      "day": "2022-04-21",
+      "by": "Kshpoople",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/966742302229930034",
+      "where": "Discord"
+    },
+    {
+      "number": 478,
+      "place": 46,
+      "symbol": "/",
+      "day": "2023-06-12",
+      "by": "Nintendo James",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1117836169456136373",
+      "where": "Discord"
+    },
+    {
+      "number": 393,
+      "place": 69,
+      "symbol": "/",
+      "day": "2024-01-05",
+      "by": "Heresyourfries",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1192946282612920371",
+      "where": "Discord"
+    },
+    {
+      "number": 436,
+      "place": 4,
+      "symbol": "-",
+      "day": "2024-06-23",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1254231720748777563",
+      "where": "Discord"
+    },
+    {
+      "number": 449,
+      "place": 17,
+      "symbol": "/",
+      "day": "2024-08-02",
+      "by": "Telemon",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1268980720316055562",
+      "where": "Discord"
+    },
+    {
+      "number": 444,
+      "place": 12,
+      "symbol": "-",
+      "day": "2025-03-23",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1353359354346209311",
+      "where": "eBay"
+    },
+    {
+      "number": 470,
+      "place": 38,
+      "symbol": "/",
+      "day": "2025-06-13",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1383088180504432803",
+      "where": "eBay"
+    },
+    {
+      "number": 223,
+      "place": 7,
+      "symbol": "/",
+      "day": "2025-10-14",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1427667223874371695",
+      "where": "eBay"
+    },
+    {
+      "number": 72,
+      "place": 72,
+      "symbol": "-",
+      "day": "2025-12-23",
+      "by": "ColinFrick",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1452937605753606295",
+      "where": "Discord"
+    },
+    {
+      "number": 476,
+      "place": 44,
+      "symbol": "-",
+      "day": "2025-12-23",
+      "by": "TheNinjaDefuse",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1452914360019189912",
+      "where": "Discord"
+    },
+    {
+      "number": 317,
+      "place": 101,
+      "symbol": "/",
+      "day": "2025-12-24",
+      "by": "ColinFrick",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1453340240344387636",
+      "where": "Willhaben"
+    },
+    {
+      "number": 445,
+      "place": 13,
+      "symbol": "/",
+      "day": "2026-03-09",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1480543043462365254",
+      "where": "eBay"
+    },
+    {
+      "number": 63,
+      "place": 63,
+      "symbol": "/",
+      "day": "2026-08-21",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1540407665853726840",
+      "where": "Reddit"
+    },
+    {
+      "number": 43,
+      "place": 43,
+      "symbol": "/",
+      "day": "2026-10-04",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1556284006679580814",
+      "where": "eBay"
+    },
+    {
+      "number": 300,
+      "place": 84,
+      "symbol": ".",
+      "day": "2026-12-25",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984",
+      "where": "eBay"
     }
+  ],
+  "search_title": {
+    "en": "The search",
+    "ru": "Как искали",
+    "da": "Sådan ledte man"
   },
   "search": [
     {
@@ -3715,6 +3658,2324 @@
       ]
     }
   ],
+  "status_labels": {
+    "confirmed_lost": {
+      "en": "Confirmed lost",
+      "ru": "Потеря подтверждена",
+      "da": "Bekræftet tabt"
+    },
+    "probably_lost": {
+      "en": "Probably lost",
+      "ru": "Вероятно, потерян",
+      "da": "Sandsynligvis tabt"
+    },
+    "owner_confirmed": {
+      "en": "Owner confirmed",
+      "ru": "Владелец подтверждён",
+      "da": "Ejer bekræftet"
+    },
+    "not_confirmed": {
+      "en": "Not confirmed",
+      "ru": "Нет подтверждения",
+      "da": "Ikke bekræftet"
+    }
+  },
+  "reported": [
+    {
+      "id": "369",
+      "number": 369,
+      "kind": "reported",
+      "day": "2026-09-27",
+      "title": {
+        "en": "A report of a dot on 369",
+        "ru": "Сообщение о точке на стикере 369",
+        "da": "En melding om en prik på mærke 369"
+      },
+      "text": {
+        "en": "All eight dots in the photos fall between places 84 and 98. The dot reported on sticker 369 would go at 45, so that place stays empty until a photo arrives.",
+        "ru": "Все восемь точек на фото попали на места с 84 по 98. Точка со стикера 369 попала бы на место 45. Поэтому до появления снимка это место на стене пустует.",
+        "da": "Alle otte prikker på billederne ligger på plads 84 til 98. Prikken på mærke 369 ville få plads 45. Derfor står pladsen tom, indtil der kommer et foto."
+      },
+      "symbol": ".",
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "427",
+      "number": 427,
+      "kind": "reported",
+      "day": "2026-09-27",
+      "title": {
+        "en": "A report of a dot on 427",
+        "ru": "Сообщение о точке на стикере 427",
+        "da": "En melding om en prik på mærke 427"
+      },
+      "text": {
+        "en": "A viewer reported a dot on sticker 427. Stripes mark place 103 on the wall. That place will count once a photo confirms the dot.",
+        "ru": "Зритель сообщил о точке на стикере 427. На стене место 103 отмечено полосками. Место засчитают, когда точку подтвердят по фото.",
+        "da": "En seer nævnte en prik på mærke 427. Striber markerer plads 103 på væggen. Først når et foto bekræfter prikken, tæller pladsen med."
+      },
+      "symbol": ".",
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797",
+      "status": "not_confirmed"
+    }
+  ],
+  "overview": {
+    "entry": {
+      "en": "Meet the players who traced the numbered stickers.",
+      "ru": "Как игроки искали стикеры с номерами.",
+      "da": "Sådan fandt spillerne mærkerne med numre."
+    },
+    "since": "2019-12",
+    "intro": {
+      "en": "Since December 2019, players have searched for photos of stickers from the INSIDE Collector’s Edition. Here is how they found the boxes and their owners. The signs still pose a puzzle.",
+      "ru": "С декабря 2019 года игроки ищут фото стикеров из коллекционного издания INSIDE. Здесь собраны истории о том, как они находили коробки и их владельцев. Загадка знаков пока не решена.",
+      "da": "Siden december 2019 har spillere ledt efter fotos af mærker fra samlerudgaven af INSIDE. Her kan du se, hvordan de fandt æskerne og deres ejere. Tegnene er stadig en gåde."
+    },
+    "items": {
+      "photos": {
+        "label": {
+          "en": "Stickers in photos",
+          "ru": "Стикеры с фото",
+          "da": "Mærker med foto"
+        },
+        "text": {
+          "en": "Each sticker number counts once, even if several people photographed it.",
+          "ru": "Каждый номер учли один раз, даже если стикер снимали несколько человек.",
+          "da": "Hvert nummer tæller én gang, selv om flere tog billeder af mærket."
+        }
+      },
+      "places": {
+        "label": {
+          "en": "Places with a sign",
+          "ru": "Места со знаком",
+          "da": "Pladser med tegn"
+        },
+        "text": {
+          "en": "Stickers whose numbers differ by 108 share a place on the wall.",
+          "ru": "Если номера отличаются на 108, оба стикера занимают одно место на стене.",
+          "da": "Mærker med en forskel på 108 i nummeret har samme plads på væggen."
+        }
+      },
+      "missing": {
+        "label": {
+          "en": "Places still empty",
+          "ru": "Пустые места",
+          "da": "Tomme pladser"
+        },
+        "text": {
+          "en": "Each empty place needs a photo that shows both the number and the sign.",
+          "ru": "Для каждого пустого места нужен снимок, на котором видны номер и знак.",
+          "da": "Hver tom plads kræver et foto, der viser både nummeret og tegnet."
+        }
+      },
+      "lost": {
+        "label": {
+          "en": "Lost stickers",
+          "ru": "Потерянные стикеры",
+          "da": "Mistede mærker"
+        },
+        "text": {
+          "en": "The team includes confirmed losses and cases where the sticker is probably gone.",
+          "ru": "Команда учла и подтверждённые потери, и случаи, когда стикер, скорее всего, пропал.",
+          "da": "Holdet tæller både sikre tab og tilfælde, hvor mærket sandsynligvis er væk."
+        }
+      },
+      "unknown": {
+        "label": {
+          "en": "Unknown stickers",
+          "ru": "Неизвестные стикеры",
+          "da": "Ukendte mærker"
+        },
+        "text": {
+          "en": "The team confirmed an owner in 22 cases and found a possible owner in 30 more.",
+          "ru": "В 22 случаях команда установила владельца, а в 30 нашла только возможного владельца.",
+          "da": "Holdet har bekræftet ejeren i 22 tilfælde og fundet en mulig ejer i 30 andre."
+        }
+      },
+      "reported": {
+        "label": {
+          "en": "Reported without photos",
+          "ru": "Сообщения без фото",
+          "da": "Meldinger uden foto"
+        },
+        "text": {
+          "en": "Owners gave a number and a sign, but the team still needs a photo to check each report.",
+          "ru": "Владельцы назвали номер и знак, но для проверки каждого сообщения нужен снимок.",
+          "da": "Ejerne oplyste nummer og tegn, men holdet mangler stadig et foto til at bekræfte hver melding."
+        }
+      },
+      "years": {
+        "label": {
+          "en": "Years of searching",
+          "ru": "Лет поисков",
+          "da": "År med søgning"
+        },
+        "text": {
+          "en": "The first photos appeared in December 2019 and the latest in December 2026.",
+          "ru": "Первые снимки появились в декабре 2019 года, последние пока относятся к декабрю 2026 года.",
+          "da": "De første fotos kom i december 2019 og de seneste i december 2026."
+        }
+      }
+    },
+    "title": {
+      "en": "Overview",
+      "ru": "Обзор",
+      "da": "Overblik"
+    }
+  },
+  "people": [
+    {
+      "id": "raezores",
+      "name": "Raezores",
+      "text": {
+        "en": "The list names Raezores in 47 of 83 original finds, or 50 with updates. It also names Raezores in 38 of 49 losses and 49 of 52 open cases.",
+        "ru": "Имя Raezores есть у 47 из 83 находок с фото, с дополнениями у 50. Оно встречается в 38 из 49 записей о потерях и в 49 из 52 записей без ответа.",
+        "da": "Af 83 mærker med foto nævner 47 Raezores ved selve fundet og 50 med senere tilføjelser. Navnet står også ved 38 af 49 tab og 49 af 52 uafklarede sager."
+      },
+      "stickers": [
+        2,
+        3,
+        20,
+        21,
+        32,
+        37,
+        39,
+        43,
+        47,
+        53,
+        63,
+        65,
+        66,
+        92,
+        118,
+        123,
+        125,
+        154,
+        156,
+        164,
+        178,
+        179,
+        183,
+        187,
+        206,
+        223,
+        231,
+        258,
+        267,
+        282,
+        296,
+        300,
+        324,
+        333,
+        334,
+        338,
+        339,
+        343,
+        362,
+        366,
+        384,
+        413,
+        436,
+        444,
+        445,
+        450,
+        470,
+        478
+      ],
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L97",
+      "links": [
+        {
+          "label": {
+            "en": "Losses",
+            "ru": "Потери",
+            "da": "Tab"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L114-L169"
+        },
+        {
+          "label": {
+            "en": "Unknown stickers",
+            "ru": "Неизвестные стикеры",
+            "da": "Ukendte mærker"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L171-L241"
+        },
+        {
+          "label": {
+            "en": "Reports without photos",
+            "ru": "Сообщения без фото",
+            "da": "Meldinger uden foto"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L107-L112"
+        },
+        {
+          "label": {
+            "en": "Search methods",
+            "ru": "Способы поиска",
+            "da": "Søgemetoder"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md"
+        },
+        {
+          "label": {
+            "en": "Sticker 300",
+            "ru": "Стикер 300",
+            "da": "Mærke 300"
+          },
+          "url": "https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"
+        }
+      ],
+      "role": "search",
+      "updated": [
+        242,
+        312,
+        475
+      ]
+    },
+    {
+      "id": "santi",
+      "name": "twinysam (Santi)",
+      "text": {
+        "en": "On 31 March 2020 twinysam (Santi) created an archive on GitHub. On 21 April Santi opened it to everyone and recognised the address on the stickers in a link from Panda.\n\nThe archive now holds puzzle guides, sources and the sticker list this site uses. It has over 300 edits, the latest on 22 December 2026.",
+        "ru": "31 марта 2020 года на GitHub появился архив twinysam (Santi). 21 апреля архив открылся для всех. В тот же день по ссылке от Panda удалось узнать адрес с рисунка на стикерах (Santi).\n\nСейчас в архиве есть разборы загадок, источники и список стикеров для этого сайта. В архиве больше 300 правок. Последняя появилась 22 декабря 2026 года.",
+        "da": "Den 31. marts 2020 oprettede twinysam (Santi) et arkiv på GitHub. Den 21. april åbnede Santi det for alle og genkendte adressen fra mærkerne i et link fra Panda.\n\nArkivet rummer nu vejledninger, kilder og den liste over mærker, som siden bruger. Arkivet har over 300 ændringer. Den seneste er fra 22. december 2026."
+      },
+      "stickers": [],
+      "link": "https://github.com/twinysam/INSIDE-ARG",
+      "links": [
+        {
+          "label": {
+            "en": "Sticker list",
+            "ru": "Список стикеров",
+            "da": "Listen over mærker"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"
+        },
+        {
+          "label": {
+            "en": "The public archive",
+            "ru": "Открытие архива",
+            "da": "Arkivet åbner"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"
+        },
+        {
+          "label": {
+            "en": "The address on the stickers",
+            "ru": "Адрес на стикерах",
+            "da": "Adressen på mærkerne"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"
+        },
+        {
+          "label": {
+            "en": "Panda’s find",
+            "ru": "Находка Panda",
+            "da": "Pandas fund"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"
+        },
+        {
+          "label": {
+            "en": "Entry U38",
+            "ru": "Запись U38",
+            "da": "Post U38"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L214"
+        },
+        {
+          "label": {
+            "en": "Changes on GitHub",
+            "ru": "Правки на GitHub",
+            "da": "Ændringer på GitHub"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/commits/master/"
+        }
+      ],
+      "role": "document",
+      "updated": []
+    },
+    {
+      "id": "pitch_bright",
+      "name": "Pitch Bright",
+      "text": {
+        "en": "Pitch Bright asked players to add each new number to a shared list. Four entries with photos name Pitch Bright.",
+        "ru": "По предложению Pitch Bright игроки заносили новые номера в общий список. Имя Pitch Bright есть в четырёх записях с фото.",
+        "da": "Pitch Bright bad spillerne skrive nye numre på en fælles liste. Fire poster med fotos nævner Pitch Bright."
+      },
+      "stickers": [
+        132,
+        245,
+        312,
+        597
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/663938715080458240",
+      "links": [
+        {
+          "label": {
+            "en": "Sticker 132",
+            "ru": "Стикер 132",
+            "da": "Klistermærke 132"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L38"
+        },
+        {
+          "label": {
+            "en": "Sticker 245",
+            "ru": "Стикер 245",
+            "da": "Klistermærke 245"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L56"
+        },
+        {
+          "label": {
+            "en": "Sticker 312",
+            "ru": "Стикер 312",
+            "da": "Klistermærke 312"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L66"
+        },
+        {
+          "label": {
+            "en": "Sticker 597",
+            "ru": "Стикер 597",
+            "da": "Klistermærke 597"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L97"
+        }
+      ],
+      "role": "document",
+      "updated": []
+    },
+    {
+      "id": "dragonslayer875",
+      "name": "dragonslayer875",
+      "text": {
+        "en": "The list credits dragonslayer875 on 11 numbers with photos. Four came from one eBay seller who answered a request for a picture.",
+        "ru": "Имя dragonslayer875 встречается у 11 номеров с фото. Четыре стикера удалось увидеть на одном снимке от продавца с eBay.",
+        "da": "Listen nævner dragonslayer875 ved 11 numre med foto. En sælger på eBay svarede på en forespørgsel med et foto af fire mærker."
+      },
+      "stickers": [
+        38,
+        125,
+        193,
+        194,
+        242,
+        247,
+        248,
+        252,
+        267,
+        306,
+        328
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655999860473929",
+      "links": [
+        {
+          "label": {
+            "en": "Sticker 038",
+            "ru": "Стикер 038",
+            "da": "Klistermærke 038"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L21"
+        },
+        {
+          "label": {
+            "en": "Sticker 193",
+            "ru": "Стикер 193",
+            "da": "Klistermærke 193"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L49"
+        },
+        {
+          "label": {
+            "en": "Sticker 194",
+            "ru": "Стикер 194",
+            "da": "Klistermærke 194"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L50"
+        },
+        {
+          "label": {
+            "en": "Sticker 252",
+            "ru": "Стикер 252",
+            "da": "Klistermærke 252"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L59"
+        },
+        {
+          "label": {
+            "en": "Sticker 267",
+            "ru": "Стикер 267",
+            "da": "Klistermærke 267"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L62"
+        }
+      ],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "kobutsu",
+      "name": "kobutsu",
+      "text": {
+        "en": "On 15 December 2019 kobutsu passed on a report from Reddit. The sticker on the copy that Dareitus opened had a slash and the number 171.",
+        "ru": "15 декабря 2019 года от kobutsu пришла весть с Reddit. На стикере из коробки Dareitus были косая черта и номер 171.",
+        "da": "Den 15. december 2019 delte kobutsu en oplysning fra Reddit. Mærket på eksemplaret fra Dareitus havde en skråstreg og nummeret 171."
+      },
+      "stickers": [
+        171
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077",
+      "links": [],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "text": {
+        "en": "Phoenix shared a photo of sticker 059 on 15 December 2019. It was the first sticker photo on the wall.",
+        "ru": "Первый снимок стикера на стене появился 15 декабря 2019 года. На фото от Phoenix был номер 059.",
+        "da": "Phoenix delte et foto af mærke 059 den 15. december 2019. Det blev det første foto på væggen."
+      },
+      "stickers": [
+        59
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759",
+      "links": [],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "dad3ank",
+      "name": "DAD3ANK",
+      "text": {
+        "en": "DAD3ANK spotted a dot in a video of Zet opening the box. Zet confirmed the number the next day.",
+        "ru": "В записи распаковки от Zet удалось разглядеть точку (DAD3ANK). На следующий день от Zet пришло подтверждение номера 095.",
+        "da": "DAD3ANK så en prik i en video, hvor Zet åbnede æsken. Dagen efter bekræftede Zet nummeret 095."
+      },
+      "stickers": [],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/663124561780539395",
+      "links": [],
+      "role": "search",
+      "updated": [
+        95
+      ]
+    },
+    {
+      "id": "zet",
+      "name": "Zet",
+      "text": {
+        "en": "Zet shared photos of sticker 095 and pointed to the dot at 4:14 in the unboxing video.",
+        "ru": "От Zet пришли снимки стикера 095 и точное время в записи распаковки. Точку можно проверить на отметке 4:14.",
+        "da": "Zet delte fotos af mærke 095 og viste, hvor prikken ses i videoen. Den er synlig 4 minutter og 14 sekunder inde i optagelsen."
+      },
+      "stickers": [
+        95
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/663347109587582997",
+      "links": [],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "athelas",
+      "name": "Athelas",
+      "text": {
+        "en": "Athelas noticed that the pale designs behind the signs on stickers 059 and 248 matched.",
+        "ru": "На стикерах 059 и 248 за косыми чертами проступил одинаковый рисунок (Athelas).",
+        "da": "Athelas så, at de svage mønstre bag tegnene på mærke 059 og 248 var ens."
+      },
+      "stickers": [],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/671031377411571771",
+      "links": [],
+      "role": "solve",
+      "updated": []
+    },
+    {
+      "id": "gsbase",
+      "name": "gsBASE",
+      "text": {
+        "en": "gsBASE recognised the printer from INSIDE in the pale design. Earlier, a closer look at iam8bit’s video changed the reading of 547 to 597.",
+        "ru": "В бледном рисунке удалось узнать принтер из INSIDE (gsBASE). По другим кадрам из ролика iam8bit удалось уточнить номер стикера. Вместо 547 получилось 597.",
+        "da": "gsBASE genkendte printeren fra INSIDE i det svage motiv. Tidligere havde gsBASE rettet tallet 547 til 597 efter et nyt kig på videoen fra iam8bit."
+      },
+      "stickers": [],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/680421234244059170",
+      "links": [
+        {
+          "label": {
+            "en": "Sticker 597",
+            "ru": "Стикер 597",
+            "da": "Klistermærke 597"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L97"
+        }
+      ],
+      "role": "solve",
+      "updated": [
+        597
+      ]
+    },
+    {
+      "id": "tranceformation",
+      "name": "TranceFormation",
+      "text": {
+        "en": "TranceFormation helped Raezores reach a collector on ResetEra. The owner could not get to the box in March. A photo of sticker 296 arrived in August.",
+        "ru": "При помощи TranceFormation удалось связаться с коллекционером на ResetEra. В марте у него не было доступа к коробке. В августе пришло фото стикера 296.",
+        "da": "TranceFormation hjalp Raezores med at nå en samler på ResetEra. I marts kunne ejeren ikke komme til æsken. I august kom et foto af mærke 296."
+      },
+      "stickers": [
+        206,
+        296
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/691433213112877136",
+      "links": [
+        {
+          "label": {
+            "en": "Sticker 206",
+            "ru": "Стикер 206",
+            "da": "Klistermærke 206"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L51"
+        },
+        {
+          "label": {
+            "en": "Sticker 296",
+            "ru": "Стикер 296",
+            "da": "Klistermærke 296"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L64"
+        }
+      ],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "aperson1",
+      "name": "aperson1",
+      "text": {
+        "en": "On the night of 19 to 20 March 2020, aperson1 confirmed the ninth piece on sticker 066. In 2024 aperson1 matched the slashes on 449 and 125.",
+        "ru": "В ночь на 20 марта 2020 года по фото стикера 066 удалось подтвердить девятый фрагмент (aperson1). В 2024 году совпали косые черты на 449 и 125.",
+        "da": "Natten til 20. marts 2020 bekræftede aperson1 den niende brik på mærke 066. I 2024 så aperson1, at skråstregerne på 449 og 125 havde samme plads."
+      },
+      "stickers": [],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690392670685626520",
+      "links": [
+        {
+          "label": {
+            "en": "Sticker 066",
+            "ru": "Стикер 066",
+            "da": "Klistermærke 066"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L29"
+        },
+        {
+          "label": {
+            "en": "Sticker 449",
+            "ru": "Стикер 449",
+            "da": "Klistermærke 449"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L90"
+        },
+        {
+          "label": {
+            "en": "Stickers 449 and 125",
+            "ru": "Стикеры 449 и 125",
+            "da": "Mærke 449 og 125"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/1269013261399883786"
+        }
+      ],
+      "role": "solve",
+      "updated": []
+    },
+    {
+      "id": "darkmatter",
+      "name": "DarkMatter",
+      "text": {
+        "en": "DarkMatter tested how often the signs might repeat. The shortest row that fit had 108 places. DarkMatter also helped check 14 open cases.",
+        "ru": "В расчёте DarkMatter самый короткий возможный повтор знаков занял 108 мест. Имя DarkMatter есть ещё в 14 записях о стикерах с неизвестным номером.",
+        "da": "DarkMatter afprøvede gentagelser af tegnene. Den korteste mulige række havde 108 pladser. DarkMatter hjalp også med 14 uafklarede sager."
+      },
+      "stickers": [],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056",
+      "links": [
+        {
+          "label": {
+            "en": "Unknown stickers",
+            "ru": "Неизвестные стикеры",
+            "da": "Ukendte mærker"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L171-L241"
+        }
+      ],
+      "role": "solve",
+      "updated": []
+    },
+    {
+      "id": "bhkr",
+      "name": "BHKR",
+      "text": {
+        "en": "BHKR checked sticker 444 against the wall. Its dash landed at place 12, where sticker 336 already had a dash.",
+        "ru": "Проверка BHKR показала, что тире со стикера 444 попало на место 12. Там уже было тире со стикера 336.",
+        "da": "BHKR sammenlignede mærke 444 med væggen. Stregen fik plads 12, hvor mærke 336 allerede havde en streg."
+      },
+      "stickers": [],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1353387421953425493",
+      "links": [],
+      "role": "solve",
+      "updated": []
+    },
+    {
+      "id": "man",
+      "name": "Man",
+      "text": {
+        "en": "The last digit in an eBay photo looked like a 4 or a 6. The player Man read 444. Man also helped confirm a loss via VK.",
+        "ru": "Последняя цифра на фото с eBay походила на 4 или 6. Получилось 444 (Man). Позже через VK удалось подтвердить потерю другого стикера (Man).",
+        "da": "Det sidste ciffer på et eBay-foto lignede et 4-tal eller et 6-tal. Spilleren Man læste 444. Senere hjalp Man med at bekræfte et tab via VK."
+      },
+      "stickers": [],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1353360093323984899",
+      "links": [
+        {
+          "label": {
+            "en": "Entry L40",
+            "ru": "Запись L40",
+            "da": "Post L40"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L159"
+        }
+      ],
+      "role": "search",
+      "updated": [
+        444
+      ]
+    },
+    {
+      "id": "neo",
+      "name": "Neo",
+      "text": {
+        "en": "Neo checked a video again. Raezores then matched two names to one owner. The team counted L11 and L16 as a single loss.",
+        "ru": "После повторной проверки ролика (Neo) удалось связать два имени одного владельца (Raezores). Команда учла L11 и L16 как одну потерю.",
+        "da": "Neo så en video igen. Raezores knyttede derefter to navne til samme ejer. Holdet talte L11 og L16 som ét tab."
+      },
+      "stickers": [],
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L130",
+      "links": [
+        {
+          "label": {
+            "en": "Entry U17",
+            "ru": "Запись U17",
+            "da": "Post U17"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L193"
+        },
+        {
+          "label": {
+            "en": "Entry U46",
+            "ru": "Запись U46",
+            "da": "Post U46"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L222"
+        },
+        {
+          "label": {
+            "en": "Entry U55",
+            "ru": "Запись U55",
+            "da": "Post U55"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L231"
+        },
+        {
+          "label": {
+            "en": "Entry U57",
+            "ru": "Запись U57",
+            "da": "Post U57"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L233"
+        }
+      ],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "pex",
+      "name": "pex",
+      "text": {
+        "en": "The player pex found more sources for four known stickers and spotted a figurine in a video. Neo asked about the sticker in that box.",
+        "ru": "К четырём известным стикерам нашлись новые ссылки (pex). В ролике нашлась ещё одна фигурка. От Neo пришёл вопрос о стикере.",
+        "da": "Spilleren pex fandt flere kilder til fire kendte mærker og så en figur i en video. Neo spurgte til mærket på det eksemplar."
+      },
+      "stickers": [],
+      "link": "https://discord.com/channels/460626942190813184/1552078195631726612/1553913996023693364",
+      "links": [
+        {
+          "label": {
+            "en": "Sticker 021",
+            "ru": "Стикер 021",
+            "da": "Klistermærke 021"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L18"
+        },
+        {
+          "label": {
+            "en": "Sticker 223",
+            "ru": "Стикер 223",
+            "da": "Klistermærke 223"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L53"
+        },
+        {
+          "label": {
+            "en": "Sticker 324",
+            "ru": "Стикер 324",
+            "da": "Klistermærke 324"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L68"
+        },
+        {
+          "label": {
+            "en": "Sticker 444",
+            "ru": "Стикер 444",
+            "da": "Klistermærke 444"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L88"
+        },
+        {
+          "label": {
+            "en": "Entry U55",
+            "ru": "Запись U55",
+            "da": "Post U55"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L231"
+        }
+      ],
+      "role": "search",
+      "updated": [
+        21,
+        223,
+        324,
+        444
+      ]
+    },
+    {
+      "id": "lilalottee",
+      "name": "lilalottee",
+      "text": {
+        "en": "lilalottee found an owner in a Facebook group for vinyl collectors. Raezores contacted the owner and confirmed the sticker was lost.",
+        "ru": "В группе коллекционеров винила на Facebook нашёлся владелец издания (lilalottee). На вопрос Raezores он подтвердил потерю стикера.",
+        "da": "lilalottee fandt en ejer i en Facebook-gruppe for pladesamlere. Raezores spurgte ejeren og fik bekræftet, at mærket var væk."
+      },
+      "stickers": [],
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L147",
+      "links": [
+        {
+          "label": {
+            "en": "The search on Facebook",
+            "ru": "Поиск в Facebook",
+            "da": "Søgningen på Facebook"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/731964685599113387"
+        }
+      ],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "theninjadefuse",
+      "name": "TheNinjaDefuse",
+      "text": {
+        "en": "After Oddheader’s December 2025 video, TheNinjaDefuse shared a photo of sticker 476. Its dash filled an empty place.",
+        "ru": "После ролика Oddheader в декабре 2025 года пришло фото стикера 476 от TheNinjaDefuse. Тире заняло пустое место.",
+        "da": "Efter Oddheaders video i december 2025 delte TheNinjaDefuse et foto af mærke 476. Stregen udfyldte en tom plads."
+      },
+      "stickers": [
+        476
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1452914360019189912",
+      "links": [],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "colinfrick",
+      "name": "ColinFrick",
+      "text": {
+        "en": "ColinFrick showed sticker 072 and then asked a seller on Willhaben for a photo. The second photo showed a slash on sticker 317.",
+        "ru": "От ColinFrick пришло фото стикера 072. На просьбу ColinFrick продавец с Willhaben ответил снимком стикера 317 с косой чертой.",
+        "da": "ColinFrick viste mærke 072 og bad derefter en sælger på Willhaben om et foto. Det næste foto viste en skråstreg på mærke 317."
+      },
+      "stickers": [
+        72,
+        317
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1453340240344387636",
+      "links": [
+        {
+          "label": {
+            "en": "Sticker 072",
+            "ru": "Стикер 072",
+            "da": "Klistermærke 072"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L30"
+        },
+        {
+          "label": {
+            "en": "Sticker 317",
+            "ru": "Стикер 317",
+            "da": "Klistermærke 317"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L67"
+        }
+      ],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "kappa",
+      "name": "Kappa",
+      "text": {
+        "en": "Kappa made the website, the map and the book about the search. Kappa also checked why the slash on sticker 324 goes in place 108.",
+        "ru": "Kappa создал сайт, карту и книгу о поисках и проверил, почему косая черта со стикера 324 занимает место 108.",
+        "da": "Kappa lavede hjemmesiden, kortet og bogen om jagten. Kappa tjekkede også, hvorfor skråstregen på mærke 324 hører til på plads 108."
+      },
+      "stickers": [],
+      "link": "https://discord.com/channels/460626942190813184/1552077397493424272/1553016082389012502",
+      "links": [
+        {
+          "label": {
+            "en": "Website",
+            "ru": "Сайт",
+            "da": "Hjemmeside"
+          },
+          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/"
+        },
+        {
+          "label": {
+            "en": "Map of finds",
+            "ru": "Карта находок",
+            "da": "Kort over fund"
+          },
+          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/#view=flow"
+        },
+        {
+          "label": {
+            "en": "Book in English",
+            "ru": "Книга на английском",
+            "da": "Bogen på engelsk"
+          },
+          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/data/files/inside-arg-book-en.pdf"
+        },
+        {
+          "label": {
+            "en": "Book in Russian",
+            "ru": "Книга на русском",
+            "da": "Bogen på russisk"
+          },
+          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/data/files/inside-arg-book-ru.pdf"
+        },
+        {
+          "label": {
+            "en": "Book in Danish",
+            "ru": "Книга на датском",
+            "da": "Bogen på dansk"
+          },
+          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/data/files/inside-arg-book-da.pdf"
+        }
+      ],
+      "role": "document",
+      "updated": []
+    },
+    {
+      "id": "panda",
+      "name": "Panda",
+      "text": {
+        "en": "On 21 April 2020 Panda found an address in a website index. Less than three minutes later twinysam recognised it from the picture on the stickers.",
+        "ru": "21 апреля 2020 года от Panda пришёл адрес из указателя сайта. Меньше чем через три минуты в нём узнали адрес с рисунка на стикерах (twinysam).",
+        "da": "Den 21. april 2020 fandt Panda en adresse i et indeks på nettet. Knap tre minutter senere genkendte twinysam den fra billedet på mærkerne."
+      },
+      "stickers": [],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932",
+      "links": [
+        {
+          "label": {
+            "en": "The video",
+            "ru": "Ролик",
+            "da": "Videoen"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275526716194818/702000204542640158"
+        },
+        {
+          "label": {
+            "en": "The website index",
+            "ru": "Указатель сайта",
+            "da": "Sidens indeks"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/702049829081055293"
+        },
+        {
+          "label": {
+            "en": "The reply from twinysam",
+            "ru": "Ответ twinysam",
+            "da": "Svaret fra twinysam"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"
+        }
+      ],
+      "role": "solve",
+      "updated": []
+    },
+    {
+      "id": "heritage",
+      "name": "heritage",
+      "text": {
+        "en": "A listing on Xianyu showed a boxed copy. The player heritage wrote to the seller in Chinese. The photos did not show a readable sticker number.",
+        "ru": "На Xianyu появилось объявление о продаже издания. Продавцу пришёл вопрос на китайском языке (heritage). На снимках номер стикера не виден.",
+        "da": "En annonce på Xianyu viste en æske. Spilleren heritage skrev til sælgeren på kinesisk. Nummeret på mærket kunne ikke læses på billederne."
+      },
+      "stickers": [],
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L241",
+      "links": [],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "oddheader",
+      "name": "Oddheader",
+      "text": {
+        "en": "After the first video Panda found the address. After the second came photos of 476, 072 and 317. After the third, viewers reported dots on 369 and 427 without photos.",
+        "ru": "После первого ролика от Panda пришёл адрес. После второго появились фото 476, 072 и 317. После третьего зрители сообщили о точках на 369 и 427 без фото.",
+        "da": "Efter den første video fandt Panda adressen. Efter den anden kom fotos af 476, 072 og 317. Efter den tredje meldte seere om prikker på 369 og 427 uden fotos."
+      },
+      "stickers": [],
+      "link": "https://www.youtube.com/watch?v=ZqYhhptmhmo",
+      "links": [
+        {
+          "label": {
+            "en": "20 April 2020",
+            "ru": "20 апреля 2020 года",
+            "da": "20. april 2020"
+          },
+          "url": "https://www.youtube.com/watch?v=ec_8HLCboDI"
+        },
+        {
+          "label": {
+            "en": "December 2025",
+            "ru": "Декабрь 2025 года",
+            "da": "December 2025"
+          },
+          "url": "https://www.youtube.com/watch?v=eXxklNxsVWw"
+        },
+        {
+          "label": {
+            "en": "September 2026",
+            "ru": "Сентябрь 2026 года",
+            "da": "September 2026"
+          },
+          "url": "https://www.youtube.com/watch?v=ZqYhhptmhmo"
+        },
+        {
+          "label": {
+            "en": "Photo of 476",
+            "ru": "Снимок 476",
+            "da": "Foto af 476"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/1452914360019189912"
+        },
+        {
+          "label": {
+            "en": "Photo of 072",
+            "ru": "Снимок 072",
+            "da": "Foto af 072"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/1452937605753606295"
+        },
+        {
+          "label": {
+            "en": "Panda joined the search",
+            "ru": "Сообщение Panda",
+            "da": "Panda kom med i jagten"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275526716194818/702000204542640158"
+        },
+        {
+          "label": {
+            "en": "The address",
+            "ru": "Адрес",
+            "da": "Adressen"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"
+        },
+        {
+          "label": {
+            "en": "Report of 427",
+            "ru": "Сообщение о 427",
+            "da": "Melding om 427"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"
+        },
+        {
+          "label": {
+            "en": "Photo of 317 from a seller",
+            "ru": "Фото 317 от продавца",
+            "da": "Sælgerens foto af 317"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/1453340240344387636"
+        },
+        {
+          "label": {
+            "en": "Sticker 021",
+            "ru": "Стикер 021",
+            "da": "Klistermærke 021"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L18"
+        },
+        {
+          "label": {
+            "en": "Sticker 223",
+            "ru": "Стикер 223",
+            "da": "Klistermærke 223"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L53"
+        },
+        {
+          "label": {
+            "en": "Sticker 324",
+            "ru": "Стикер 324",
+            "da": "Klistermærke 324"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L68"
+        },
+        {
+          "label": {
+            "en": "Two sealed copies (U47)",
+            "ru": "Два запечатанных издания (U47)",
+            "da": "To forseglede eksemplarer (U47)"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L223"
+        },
+        {
+          "label": {
+            "en": "Report of 369",
+            "ru": "Сообщение о 369",
+            "da": "Melding om 369"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"
+        }
+      ],
+      "role": "attention",
+      "updated": []
+    },
+    {
+      "id": "cheezzy",
+      "name": "Cheezzy",
+      "text": {
+        "en": "Cheezzy and his Purple Beard wrote and edited StopGame’s video about the printer in INSIDE. The video came out on 4 April 2026.",
+        "ru": "Чиззи и его фиолетовая Борода написали текст и смонтировали ролик StopGame о принтере в INSIDE. Ролик вышел 4 апреля 2026 года.",
+        "da": "Cheezzy og hans lilla Skæg skrev og klippede StopGames video om printeren i INSIDE. Videoen udkom 4. april 2026."
+      },
+      "stickers": [],
+      "link": "https://stopgame.ru/show/158970/tayna_inside_kotoruyu_razgadyvali_vsem_internetom_igrovye_istorii",
+      "links": [
+        {
+          "label": {
+            "en": "Video on YouTube",
+            "ru": "Ролик на YouTube",
+            "da": "Video på YouTube"
+          },
+          "url": "https://www.youtube.com/watch?v=jK6mestg8o8"
+        },
+        {
+          "label": {
+            "en": "Film credits",
+            "ru": "Титры ролика",
+            "da": "Rulletekster"
+          },
+          "url": "https://www.youtube.com/watch?v=jK6mestg8o8&t=2251s"
+        },
+        {
+          "label": {
+            "en": "The two authors",
+            "ru": "Два автора",
+            "da": "De to forfattere"
+          },
+          "url": "https://stopgame.ru/user/Cheezzy"
+        }
+      ],
+      "role": "attention",
+      "updated": []
+    },
+    {
+      "id": "mrs_odd",
+      "name": "Mrs Odd",
+      "text": {
+        "en": "Mrs Odd pointed Raezores to a Reddit post by Oddheader. A reader there had two sealed copies. The team recorded both under U47.",
+        "ru": "По подсказке Mrs Odd нашёлся комментарий под записью Oddheader на Reddit. У читателя было два запечатанных издания. Оба вошли в запись U47.",
+        "da": "Mrs Odd viste Raezores et opslag fra Oddheader på Reddit. En læser havde to forseglede eksemplarer. Begge står under U47."
+      },
+      "stickers": [],
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L223",
+      "links": [],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "coda",
+      "name": "Coda",
+      "text": {
+        "en": "Coda found a photo of the figurine on Twitter and asked where the sticker would be. Two years later the owner said it was probably gone.",
+        "ru": "По фото фигурки в Twitter возник вопрос, где искать стикер (Coda). Через два года владелец сообщил, что, вероятно, выбросил стикер.",
+        "da": "Coda fandt et foto af figuren på Twitter og spurgte, hvor mærket sad. To år senere svarede ejeren, at mærket nok var væk."
+      },
+      "stickers": [],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1271888365741936762",
+      "links": [
+        {
+          "label": {
+            "en": "Entry L50",
+            "ru": "Запись L50",
+            "da": "Post L50"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L169"
+        }
+      ],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "itsaviairy",
+      "name": "ItsAviairy",
+      "text": {
+        "en": "Raezores and Kappa found an owner on Reddit. On 22 September 2026 ItsAviairy asked about the sticker. The owner confirmed the loss that day.",
+        "ru": "На Reddit нашёлся владелец издания (Raezores и Kappa). 22 сентября 2026 года в ответ на вопрос ItsAviairy владелец подтвердил потерю стикера.",
+        "da": "Raezores og Kappa fandt en ejer på Reddit. Den 22. september 2026 spurgte ItsAviairy til mærket. Ejeren bekræftede tabet samme dag."
+      },
+      "stickers": [],
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L165",
+      "links": [],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "ceelker",
+      "name": "Ceelker",
+      "text": {
+        "en": "Raezores and Ceelker replied to a comment under Oddheader’s INSIDE video. The team still needs to confirm whether the viewer had a copy.",
+        "ru": "Под комментарием к ролику Oddheader об INSIDE появились ответы Raezores и Ceelker. Было ли у зрителя коллекционное издание?",
+        "da": "Raezores og Ceelker svarede på en kommentar under Oddheaders video om INSIDE. Havde seeren selv et eksemplar?"
+      },
+      "stickers": [],
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L225",
+      "links": [],
+      "role": "search",
+      "updated": []
+    },
+    {
+      "id": "bishopnull",
+      "name": "BishopNull",
+      "text": {
+        "en": "On 16 January 2020 BishopNull shared a photo of two stickers. Sticker 247 had a dash and 248 had a slash. BishopNull kept the copy with 248.",
+        "ru": "16 января 2020 года от BishopNull пришло фото двух стикеров. На 247 было тире, на 248 косая черта. У BishopNull осталась коробка с номером 248.",
+        "da": "Den 16. januar 2020 viste BishopNull to mærker på ét foto. På 247 var der en streg og på 248 en skråstreg. BishopNull beholdt æsken med 248."
+      },
+      "stickers": [
+        247,
+        248
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/667161342611816473",
+      "links": [
+        {
+          "label": {
+            "en": "Sticker 247",
+            "ru": "Стикер 247",
+            "da": "Klistermærke 247"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L57"
+        },
+        {
+          "label": {
+            "en": "Sticker 248",
+            "ru": "Стикер 248",
+            "da": "Klistermærke 248"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L58"
+        },
+        {
+          "label": {
+            "en": "Which box stayed",
+            "ru": "Какую коробку оставили",
+            "da": "Valget af æske"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/667163130060603392"
+        }
+      ],
+      "role": "search",
+      "updated": []
+    }
+  ],
+  "full_title": {
+    "en": "Read it all",
+    "ru": "Читать целиком",
+    "da": "Læs det hele"
+  },
+  "people_title": {
+    "en": "The people behind the hunt",
+    "ru": "Кто искал стикеры",
+    "da": "Folkene bag jagten"
+  },
+  "people_note": {
+    "en": "The team lists 83 numbers with photos. Raezores helped with 50 of them and later found sticker 300 on eBay. The wall includes all 84 numbers.",
+    "ru": "В списке команды 83 номера с фото. Имя Raezores стоит у 50 из них. Позже к ним добавился стикер 300 с eBay (Raezores). На стене все 84 номера.",
+    "da": "Holdets liste har 83 numre med foto. Raezores bidrog til 50 af dem og fandt senere mærke 300 på eBay. Væggen viser alle 84 numre."
+  },
+  "research": {
+    "title": {
+      "en": "How Raezores searched",
+      "ru": "Как шли поиски Raezores",
+      "da": "Sådan søgte Raezores"
+    },
+    "text": {
+      "en": "Raezores describes how players found owners, asked for photos and checked whether a box was already on the list.",
+      "ru": "В рассказе Raezores о поисках есть примеры того, как игроки находили владельцев и узнавали уже знакомую коробку по снимку.",
+      "da": "Raezores fortæller, hvordan spillerne fandt ejere, bad om fotos og tjekkede, om en æske allerede stod på listen."
+    },
+    "link": "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md",
+    "cards": [
+      {
+        "id": "terms",
+        "title": {
+          "en": "Different words for the same box",
+          "ru": "Как называли издание",
+          "da": "Flere ord for den samme æske"
+        },
+        "text": {
+          "en": "Raezores searched for INSIDE with Playdead, iam8bit or RealDoll. Some owners called the edition special or deluxe. Others mentioned only the figurine.",
+          "ru": "В запросах Raezores рядом с INSIDE стояли Playdead, iam8bit или RealDoll. Владельцы называли издание «special» или «deluxe». Иногда писали только о фигурке.",
+          "da": "Raezores søgte på INSIDE sammen med Playdead, iam8bit eller RealDoll. Nogle ejere kaldte udgaven special eller deluxe. Andre nævnte kun figuren."
+        },
+        "link": "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md#how-i-do-the-searches",
+        "stickers": [],
+        "links": []
+      },
+      {
+        "id": "images",
+        "title": {
+          "en": "A collection in a photo",
+          "ru": "Издание на фото коллекции",
+          "da": "Et foto af en samling"
+        },
+        "text": {
+          "en": "Google Images led Raezores to a collection on Collectedit. A photo from the owner showed a dot on sticker 092.",
+          "ru": "Через поиск по картинкам Google нашлась страница коллекции на Collectedit (Raezores). На фото от владельца видна точка на стикере 092.",
+          "da": "Via Google Billeder fandt Raezores en samling på Collectedit. Et foto fra ejeren viste en prik på mærke 092."
+        },
+        "link": "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md#google-images",
+        "stickers": [
+          92
+        ],
+        "links": [
+          {
+            "label": {
+              "en": "Sticker 092",
+              "ru": "Стикер 092",
+              "da": "Klistermærke 092"
+            },
+            "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L31"
+          }
+        ]
+      },
+      {
+        "id": "collectors",
+        "title": {
+          "en": "Collectors helped each other",
+          "ru": "Помощь коллекционеров",
+          "da": "Samlerne hjalp hinanden"
+        },
+        "text": {
+          "en": "Raezores asked in collectors’ groups and on Discord. Even someone without the edition could introduce a friend who owned it.",
+          "ru": "По рассказу Raezores, поиски шли в группах коллекционеров и в Discord. Даже участник без издания мог познакомить игроков с владельцем.",
+          "da": "Raezores spurgte i samlergrupper og på Discord. Selv en samler uden udgaven kunne sætte spillerne i kontakt med en ejer."
+        },
+        "link": "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md#discord",
+        "stickers": [],
+        "links": [
+          {
+            "label": {
+              "en": "Sticker 003",
+              "ru": "Стикер 003",
+              "da": "Klistermærke 003"
+            },
+            "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L16"
+          }
+        ]
+      },
+      {
+        "id": "languages",
+        "title": {
+          "en": "Beyond English",
+          "ru": "Поиски на других языках",
+          "da": "Søgning på flere sprog"
+        },
+        "text": {
+          "en": "After a Russian video by StopGame, Raezores tried searches in more languages. A post in Russian led to an owner. Man helped confirm the loss via VK.",
+          "ru": "После ролика StopGame у Raezores прибавилось запросов на других языках. Запись на русском привела к владельцу. Потерю подтвердили через VK (Man).",
+          "da": "Efter en russisk video fra StopGame søgte Raezores på flere sprog. Et opslag på russisk førte til en ejer. Man hjalp med at bekræfte tabet via VK."
+        },
+        "link": "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md#extra-help-with-the-searches",
+        "stickers": [],
+        "links": [
+          {
+            "label": {
+              "en": "Entry L40",
+              "ru": "Запись L40",
+              "da": "Post L40"
+            },
+            "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L159"
+          }
+        ]
+      },
+      {
+        "id": "translations",
+        "title": {
+          "en": "Translation and search terms",
+          "ru": "Перевод и поисковые запросы",
+          "da": "Oversættelse og søgeord"
+        },
+        "text": {
+          "en": "Since April 2026 Raezores has used ChatGPT to translate posts and try different spellings. Raezores checks the sources and contacts the owners.",
+          "ru": "С апреля 2026 года в поисках Raezores помогает ChatGPT. Он переводит записи и предлагает варианты написания. Источники и ответы владельцев проверяет Raezores.",
+          "da": "Siden april 2026 har Raezores brugt ChatGPT til at oversætte opslag og prøve forskellige stavemåder. Raezores tjekker kilderne og kontakter ejerne."
+        },
+        "link": "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md#extra-help-with-the-searches",
+        "stickers": [],
+        "links": []
+      },
+      {
+        "id": "reports",
+        "title": {
+          "en": "When a number has no photo",
+          "ru": "Если номер назвали без фото",
+          "da": "Når der mangler et foto"
+        },
+        "text": {
+          "en": "Raezores found two reports of dots in YouTube comments. Until photos confirm the signs on 369 and 427, neither counts towards the wall.",
+          "ru": "В комментариях на YouTube нашлись сообщения о точках на стикерах 369 и 427 (Raezores). На стену они попадут после проверки по фото.",
+          "da": "Raezores fandt to kommentarer på YouTube om prikker på mærke 369 og 427. Først når fotos bekræfter tegnene, tæller mærkerne med på væggen."
+        },
+        "link": "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md#identified-and-reported-stickers",
+        "stickers": [],
+        "links": [
+          {
+            "label": {
+              "en": "Sticker 369",
+              "ru": "Стикер 369",
+              "da": "Klistermærke 369"
+            },
+            "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L111"
+          },
+          {
+            "label": {
+              "en": "Sticker 427",
+              "ru": "Стикер 427",
+              "da": "Klistermærke 427"
+            },
+            "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L112"
+          }
+        ]
+      }
+    ]
+  },
+  "full": [
+    {
+      "kind": "chapter",
+      "id": "first",
+      "year": 2019
+    },
+    {
+      "kind": "lost",
+      "id": "L07",
+      "year": 2019
+    },
+    {
+      "kind": "chapter",
+      "id": "dot",
+      "year": 2020
+    },
+    {
+      "kind": "chapter",
+      "id": "list",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L01",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L06",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L12",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L13",
+      "year": 2020
+    },
+    {
+      "kind": "chapter",
+      "id": "print",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L08",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L14",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L09",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L15",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L04",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L17",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L02",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L18",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L19",
+      "year": 2020
+    },
+    {
+      "kind": "chapter",
+      "id": "spring",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L03",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L20",
+      "year": 2020
+    },
+    {
+      "kind": "unknown",
+      "id": "U59",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L21",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L22",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L23",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L24",
+      "year": 2020
+    },
+    {
+      "kind": "search",
+      "id": "odd2020",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L25",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L26",
+      "year": 2020
+    },
+    {
+      "kind": "chapter",
+      "id": "summer",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L27",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L28",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L10",
+      "year": 2020
+    },
+    {
+      "kind": "search",
+      "id": "wait296",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L29",
+      "year": 2020
+    },
+    {
+      "kind": "lost",
+      "id": "L30",
+      "year": 2021
+    },
+    {
+      "kind": "chapter",
+      "id": "repeat",
+      "year": 2021
+    },
+    {
+      "kind": "chapter",
+      "id": "count",
+      "year": 2022
+    },
+    {
+      "kind": "search",
+      "id": "pair178",
+      "year": 2022
+    },
+    {
+      "kind": "lost",
+      "id": "L31",
+      "year": 2022
+    },
+    {
+      "kind": "lost",
+      "id": "L32",
+      "year": 2022
+    },
+    {
+      "kind": "lost",
+      "id": "L33",
+      "year": 2022
+    },
+    {
+      "kind": "lost",
+      "id": "L34",
+      "year": 2022
+    },
+    {
+      "kind": "unknown",
+      "id": "U27",
+      "year": 2022
+    },
+    {
+      "kind": "unknown",
+      "id": "U16",
+      "year": 2022
+    },
+    {
+      "kind": "unknown",
+      "id": "U11",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U29",
+      "year": 2023
+    },
+    {
+      "kind": "lost",
+      "id": "L35",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U05",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U06",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U26",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U07",
+      "year": 2023
+    },
+    {
+      "kind": "lost",
+      "id": "L36",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U10",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U13",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U31",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U19",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U21",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U23",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U24",
+      "year": 2023
+    },
+    {
+      "kind": "chapter",
+      "id": "quiet",
+      "year": 2023
+    },
+    {
+      "kind": "unknown",
+      "id": "U04",
+      "year": 2023
+    },
+    {
+      "kind": "lost",
+      "id": "L37",
+      "year": 2023
+    },
+    {
+      "kind": "lost",
+      "id": "L38",
+      "year": 2023
+    },
+    {
+      "kind": "search",
+      "id": "frame436",
+      "year": 2024
+    },
+    {
+      "kind": "chapter",
+      "id": "return",
+      "year": 2025
+    },
+    {
+      "kind": "unknown",
+      "id": "U64",
+      "year": 2025
+    },
+    {
+      "kind": "lost",
+      "id": "L39",
+      "year": 2025
+    },
+    {
+      "kind": "chapter",
+      "id": "video",
+      "year": 2025
+    },
+    {
+      "kind": "search",
+      "id": "box223",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L40",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U36",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U58",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U32",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U35",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U56",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L41",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L50",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U03",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U09",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U12",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U14",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U37",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U38",
+      "year": 2026
+    },
+    {
+      "kind": "search",
+      "id": "copies",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L42",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U40",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U41",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U42",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U43",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U44",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L46",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L11",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L43",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U47",
+      "year": 2026
+    },
+    {
+      "kind": "search",
+      "id": "odd2026",
+      "year": 2026
+    },
+    {
+      "kind": "reported",
+      "id": "369",
+      "year": 2026
+    },
+    {
+      "kind": "reported",
+      "id": "427",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L44",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U48",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U49",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U50",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U51",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U52",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U53",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U54",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U01",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U55",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L05",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L47",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L45",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U17",
+      "year": 2026
+    },
+    {
+      "kind": "search",
+      "id": "identified",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L48",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U61",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U57",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U46",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U60",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U62",
+      "year": 2026
+    },
+    {
+      "kind": "search",
+      "id": "abroad",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U63",
+      "year": 2026
+    },
+    {
+      "kind": "unknown",
+      "id": "U65",
+      "year": 2026
+    },
+    {
+      "kind": "chapter",
+      "id": "raezores",
+      "year": 2026
+    },
+    {
+      "kind": "lost",
+      "id": "L49",
+      "year": 2026
+    },
+    {
+      "kind": "chapter",
+      "id": "place84",
+      "year": 2026
+    },
+    {
+      "kind": "search",
+      "id": "fewer",
+      "year": 2026
+    },
+    {
+      "kind": "search",
+      "id": "evidence",
+      "year": 2026
+    },
+    {
+      "kind": "search",
+      "id": "letters",
+      "year": null
+    },
+    {
+      "kind": "search",
+      "id": "platforms",
+      "year": null
+    },
+    {
+      "kind": "search",
+      "id": "again",
+      "year": null
+    },
+    {
+      "kind": "research",
+      "id": "terms",
+      "year": null
+    },
+    {
+      "kind": "research",
+      "id": "images",
+      "year": null
+    },
+    {
+      "kind": "research",
+      "id": "collectors",
+      "year": null
+    },
+    {
+      "kind": "research",
+      "id": "languages",
+      "year": null
+    },
+    {
+      "kind": "research",
+      "id": "translations",
+      "year": null
+    },
+    {
+      "kind": "research",
+      "id": "reports",
+      "year": null
+    },
+    {
+      "kind": "record",
+      "id": "docs2018",
+      "year": null
+    },
+    {
+      "kind": "record",
+      "id": "table2020",
+      "year": null
+    },
+    {
+      "kind": "record",
+      "id": "github2020",
+      "year": null
+    },
+    {
+      "kind": "record",
+      "id": "site2026",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "raezores",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "santi",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "pitch_bright",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "dragonslayer875",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "kobutsu",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "phoenix",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "dad3ank",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "zet",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "athelas",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "gsbase",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "tranceformation",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "aperson1",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "darkmatter",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "bhkr",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "man",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "neo",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "pex",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "lilalottee",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "theninjadefuse",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "colinfrick",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "kappa",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "panda",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "heritage",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "oddheader",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "cheezzy",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "mrs_odd",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "coda",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "itsaviairy",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "ceelker",
+      "year": null
+    },
+    {
+      "kind": "person",
+      "id": "bishopnull",
+      "year": null
+    },
+    {
+      "kind": "search",
+      "id": "missing",
+      "year": null
+    },
+    {
+      "kind": "search",
+      "id": "help",
+      "year": null
+    }
+  ],
+  "roles": {
+    "search": {
+      "en": "Finding stickers",
+      "ru": "Поиск стикеров",
+      "da": "Jagten på mærkerne"
+    },
+    "solve": {
+      "en": "Puzzles and theories",
+      "ru": "Загадки и версии",
+      "da": "Gåder og teorier"
+    },
+    "document": {
+      "en": "Keeping the records",
+      "ru": "Кто сохранил историю",
+      "da": "Dokumentation"
+    },
+    "attention": {
+      "en": "Bringing in new players",
+      "ru": "Как о поиске узнали другие",
+      "da": "Sådan kom flere med"
+    }
+  },
+  "records_title": {
+    "en": "How players kept the records",
+    "ru": "Как игроки сохраняли историю поисков",
+    "da": "Sådan gemte spillerne historien"
+  },
   "records": [
     {
       "id": "docs2018",
@@ -4064,60 +6325,5 @@
       }
     ],
     "line": "Thanks to the INSIDE ARG community, Raezores for the sticker hunt, twinysam (Santi) for the archive (https://github.com/twinysam/INSIDE-ARG) and Kappa for the map and book (https://sashaok123.github.io/INSIDE-ARG-Map/)."
-  },
-  "people_note": {
-    "en": "The team lists 83 numbers with photos. Raezores helped with 50 of them and later found sticker 300 on eBay. The wall includes all 84 numbers.",
-    "ru": "В списке команды 83 номера с фото. Имя Raezores стоит у 50 из них. Позже к ним добавился стикер 300 с eBay (Raezores). На стене все 84 номера.",
-    "da": "Holdets liste har 83 numre med foto. Raezores bidrog til 50 af dem og fandt senere mærke 300 på eBay. Væggen viser alle 84 numre."
-  },
-  "missing": [
-    1,
-    6,
-    8,
-    11,
-    16,
-    22,
-    25,
-    27,
-    28,
-    33,
-    34,
-    35,
-    41,
-    45,
-    49,
-    50,
-    52,
-    54,
-    55,
-    58,
-    61,
-    62,
-    64,
-    67,
-    68,
-    73,
-    77,
-    82,
-    83,
-    87,
-    88,
-    91,
-    93,
-    94,
-    99,
-    100,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107
-  ],
-  "status_counts": {
-    "confirmed_lost": 42,
-    "probably_lost": 7,
-    "not_confirmed": 31,
-    "owner_confirmed": 21
   }
 }
