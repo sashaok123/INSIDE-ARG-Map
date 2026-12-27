@@ -16,6 +16,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 16px}
 nav a{padding:8px 0}
 img{display:block;width:auto;max-width:100%;height:auto;max-height:480px;margin:16px auto;border:1px solid var(--line)}
 pre{white-space:pre-wrap;padding:12px;border:1px solid var(--line);font:15px/1.4 "Cascadia Mono",Consolas,Menlo,monospace}
+pre.hunt-line{max-width:100%;overflow-wrap:anywhere;user-select:all}
 li{margin:0 0 8px}
 .soft{color:var(--soft)}
 h1+p,img+p{text-align:center}
