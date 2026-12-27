@@ -1,1 +1,0 @@
-import{a as o}from"./chunk-2f9bfb3a.js";import"./app-67977baa.js";import"./app-67977baa.js";import"./app-67977baa.js";import"./app-67977baa.js";import"./app-67977baa.js";import"./app-67977baa.js";import"./app-67977baa.js";import"./app-67977baa.js";var p=e=>o(e,null);export{p as lanes};
