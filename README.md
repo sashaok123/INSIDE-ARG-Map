@@ -212,14 +212,19 @@ If the owner accepts it, you can choose to show your name.</td></tr>
 <a href="CONTRIBUTING.md"><img src=".github/readme/links/jump-contribute-en.avif" width="449" alt="How to send a find"></a>
 </p>
 
-<a id="code"></a>
+<a id="made"></a>
 
-<h3><picture><img src=".github/readme/head-code-en.avif" width="100%" alt="For developers"></picture></h3>
+<h3><picture><img src=".github/readme/made/en/readme-head.avif" width="100%" alt="How the project was made"></picture></h3>
 
-<p align="center"><b>The local copy includes the map, the source files and instructions for checking the solutions.</b></p>
+<p align="center"><b>Kappa created this project and leads it. Programs and AI models were tools in that work.</b></p>
 
 <p align="center">
-<a href="pages/your-own-copy.md"><img src=".github/readme/links/jump-copy-en.avif" width="449" alt="Run your own copy"></a>
+<a href="pages/how-it-was-made.md"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/readme-widen.avif"><img src=".github/readme/made/en/readme-wide.avif" width="100%" alt="Claude, ChatGPT (Codex), AssetRipper, UnityPy and UABEA, AssetStudio, ILSpy and dnSpyEx, Il2CppDumper and capstone, Process Monitor, vgmstream, Open3D, InsideDevTool, Cheat Engine, C# and Mono.Cecil, MCP, InsideMuter, FFmpeg, Python, Blender and Cycles, rust-blender-mcp, inside_extract, Pillow and OpenCV, NumPy and SciPy, Numba and CUDA, Tkinter, av1gpu and Jpegli, JavaScript and Node.js, cosmos.gl, Playwright, SQLite and LadybugDB, Whisper, Wayback Machine, PyMuPDF and fontTools, Git and GitHub."></picture></a>
+</p>
+
+<p align="center">
+<a href="pages/how-it-was-made.md"><img src=".github/readme/made/en/readme-all.avif" width="449" alt="What each program was used for"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=made"><img src=".github/readme/made/en/readme-site.avif" width="449" alt="Open on the website"></a>
 </p>
 
 <a id="thanks"></a>

@@ -216,14 +216,19 @@
 <a href="CONTRIBUTING.ru.md"><img src=".github/readme/links/jump-contribute-ru.avif" width="449" alt="Как прислать находку"></a>
 </p>
 
-<a id="code"></a>
+<a id="made"></a>
 
-<h3><picture><img src=".github/readme/head-code-ru.avif" width="100%" alt="Разработчикам"></picture></h3>
+<h3><picture><img src=".github/readme/made/ru/readme-head.avif" width="100%" alt="Как сделан проект"></picture></h3>
 
-<p align="center"><b>В своей копии можно изучить карту, исходные файлы и инструкции по проверке решений.</b></p>
+<p align="center"><b>Kappa создал этот проект и ведёт его. Программы и нейросети были инструментами в этой работе.</b></p>
 
 <p align="center">
-<a href="pages/your-own-copy.ru.md"><img src=".github/readme/links/jump-copy-ru.avif" width="449" alt="Запустите свою копию"></a>
+<a href="pages/how-it-was-made.ru.md"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/ru/readme-widen.avif"><img src=".github/readme/made/ru/readme-wide.avif" width="100%" alt="Claude, ChatGPT (Codex), AssetRipper, UnityPy и UABEA, AssetStudio, ILSpy и dnSpyEx, Il2CppDumper и capstone, Process Monitor, vgmstream, Open3D, InsideDevTool, Cheat Engine, C# и Mono.Cecil, MCP, InsideMuter, FFmpeg, Python, Blender и Cycles, rust-blender-mcp, inside_extract, Pillow и OpenCV, NumPy и SciPy, Numba и CUDA, Tkinter, av1gpu и Jpegli, JavaScript и Node.js, cosmos.gl, Playwright, SQLite и LadybugDB, Whisper, Wayback Machine, PyMuPDF и fontTools, Git и GitHub."></picture></a>
+</p>
+
+<p align="center">
+<a href="pages/how-it-was-made.ru.md"><img src=".github/readme/made/ru/readme-all.avif" width="449" alt="Что сделано каждой программой"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=made"><img src=".github/readme/made/ru/readme-site.avif" width="449" alt="Открыть на сайте"></a>
 </p>
 
 <a id="thanks"></a>

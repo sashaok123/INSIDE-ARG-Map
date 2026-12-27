@@ -212,14 +212,19 @@ Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
 <a href="CONTRIBUTING.da.md"><img src=".github/readme/links/jump-contribute-da.avif" width="449" alt="Sådan sender du et fund"></a>
 </p>
 
-<a id="code"></a>
+<a id="made"></a>
 
-<h3><picture><img src=".github/readme/head-code-da.avif" width="100%" alt="Til udviklere"></picture></h3>
+<h3><picture><img src=".github/readme/made/da/readme-head.avif" width="100%" alt="Sådan er projektet lavet"></picture></h3>
 
-<p align="center"><b>I din egen kopi kan du se kortet, kildefilerne og vejledningerne til at efterprøve løsningerne.</b></p>
+<p align="center"><b>Kappa har skabt projektet og leder det. Programmer og AI-modeller var værktøjer i det arbejde.</b></p>
 
 <p align="center">
-<a href="pages/your-own-copy.da.md"><img src=".github/readme/links/jump-copy-da.avif" width="449" alt="Kør din egen kopi"></a>
+<a href="pages/how-it-was-made.da.md"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/readme-widen.avif"><img src=".github/readme/made/da/readme-wide.avif" width="100%" alt="Claude, ChatGPT (Codex), AssetRipper, UnityPy og UABEA, AssetStudio, ILSpy og dnSpyEx, Il2CppDumper og capstone, Process Monitor, vgmstream, Open3D, InsideDevTool, Cheat Engine, C# og Mono.Cecil, MCP, InsideMuter, FFmpeg, Python, Blender og Cycles, rust-blender-mcp, inside_extract, Pillow og OpenCV, NumPy og SciPy, Numba og CUDA, Tkinter, av1gpu og Jpegli, JavaScript og Node.js, cosmos.gl, Playwright, SQLite og LadybugDB, Whisper, Wayback Machine, PyMuPDF og fontTools, Git og GitHub."></picture></a>
+</p>
+
+<p align="center">
+<a href="pages/how-it-was-made.da.md"><img src=".github/readme/made/da/readme-all.avif" width="449" alt="Hvad hvert program blev brugt til"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=made"><img src=".github/readme/made/da/readme-site.avif" width="449" alt="Åbn på hjemmesiden"></a>
 </p>
 
 <a id="thanks"></a>
