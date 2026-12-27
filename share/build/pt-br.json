@@ -1,0 +1,32 @@
+{
+  "poster": {
+    "title1": "Mande uma foto do",
+    "title2": "seu adesivo de INSIDE!",
+    "intro": "Ele fica dentro da caixa da edição de colecionador.",
+    "location": "Abra a caixa sem desembrulhar o pacote de papel preto.",
+    "ask": "Tire uma foto que mostre o sinal e o número.",
+    "count": "Ainda faltam {missing} dos {places} sinais. O seu pode ser um deles.",
+    "send": "Envie a foto por aqui"
+  },
+  "routes": {
+    "website": "Site",
+    "free": "Sem cadastro",
+    "discord": "Discord",
+    "talk": "Fale com a equipe",
+    "github": "GitHub",
+    "archive": "Vai para o arquivo da busca"
+  },
+  "head": [
+    "Post curto",
+    "Post médio",
+    "Post detalhado",
+    "Descrição da imagem",
+    "Título para o Reddit"
+  ],
+  "title": "{headline}",
+  "short": "{headline} Mostre o sinal e o número. No GitHub, a foto será pública.\n{links}",
+  "medium": "{headline}\n\n{intro} {location} Ao lado do estojo do jogo para PS4, procure o adesivo branco que fecha o pacote. {ask}\n\nOs adesivos formam um enigma. {count}\n\n{ways}\n\nSe quiser manter a caixa lacrada, não abra. Basta nos avisar.\n\nSe você jogou o papel fora, procure fotos antigas ou vídeos de quando abriu a caixa. Um link para uma foto pública ou um anúncio de venda também ajuda.",
+  "long": "{headline}\n\n{intro} {location} Ao lado do estojo do jogo para PS4, procure o adesivo branco que fecha o pacote. {ask} Confira se dá para ler os três algarismos abaixo do sinal. Deixe endereços e outros dados pessoais fora da foto.\n\nOs adesivos formam um enigma. {count}\n\n{ways}\n\nSe quiser manter a caixa lacrada, não abra. Basta nos avisar.\n\nEstamos tentando descobrir se os sinais dos adesivos formam uma mensagem. Cada adesivo tem uma barra inclinada, um traço horizontal ou um ponto. Os sinais parecem se repetir a cada {places} números. Por exemplo, os adesivos {a}, {b} e {c} têm uma barra inclinada.\n\nTemos fotos de {photos} números diferentes. Com elas, preenchemos {known} das {places} posições da sequência. Uma foto do adesivo {recent} revelou um ponto na posição {recent_place}. Mesmo que já conheçamos o sinal da sua posição, sua foto ajuda a verificar se ele se repete.\n\nSe você jogou o papel fora, procure fotos antigas e vídeos de quando abriu a caixa. Se encontrar um adesivo numa foto pública, num vídeo ou num anúncio de outra pessoa, envie o link. Se tiver certeza de que perdeu o adesivo, avise para que a gente pare de procurar esse exemplar.",
+  "alt": "Na caixa aberta da edição de colecionador de INSIDE, há um pacote de papel preto ao lado do estojo do jogo para PS4. Um adesivo branco com uma barra inclinada fecha o pacote. A segunda foto mostra outro adesivo com um ponto preto sobre o número {recent}. {location} {ask} {need} Envie pelo site sem cadastro, pelo servidor Playdead Unofficial no Discord ou pelo arquivo no GitHub. No GitHub, a publicação e os anexos são públicos.",
+  "channels": "{send}\n\nSite · Confira o número e envie uma foto ou um link sem criar uma conta.\n{hunt}\n\nDiscord · Fale com a equipe no servidor Playdead Unofficial.\n{discord}\n\nGitHub · Acrescente sua descoberta ao arquivo da busca, mantido por twinysam e Raezores. A publicação e os anexos ficam públicos na hora.\n{github}"
+}

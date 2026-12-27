@@ -1,0 +1,32 @@
+{
+  "poster": {
+    "title1": "Send et foto af dit",
+    "title2": "INSIDE-klistermærke!",
+    "intro": "Det sidder i æsken med samlerudgaven.",
+    "location": "Åbn æsken. Lad det sorte papir være lukket.",
+    "ask": "Tag ét foto af tegnet og nummeret.",
+    "count": "Vi mangler stadig {missing} af {places} tegn. Måske er dit et af dem.",
+    "send": "Send dit foto her"
+  },
+  "routes": {
+    "website": "Hjemmeside",
+    "free": "Kræver ingen konto",
+    "discord": "Discord",
+    "talk": "Tal med holdet",
+    "github": "GitHub",
+    "archive": "Dit fund kommer i jagtens arkiv"
+  },
+  "head": [
+    "Kort opslag",
+    "Mellemlangt opslag",
+    "Langt opslag",
+    "Billedbeskrivelse",
+    "Overskrift til Reddit"
+  ],
+  "title": "{headline}",
+  "short": "{headline} Vis tegn og nummer. På GitHub kan alle se fotoet.\n{links}",
+  "medium": "{headline}\n\n{intro} {location} Se ved siden af etuiet til PS4-spillet. Et hvidt klistermærke holder papiret lukket. {ask}\n\nTegnene på klistermærkerne er en del af en gåde. {count}\n\n{ways}\n\nEr æsken stadig forseglet, kan du lade den være lukket. Skriv gerne til os om det.\n\nHar du smidt papiret ud, så kig på gamle fotos eller videoer fra udpakningen. Et link til et offentligt foto eller en salgsannonce hjælper også.",
+  "long": "{headline}\n\n{intro} {location} Se ved siden af etuiet til PS4-spillet. Et hvidt klistermærke holder papiret lukket. {ask} Sørg for, at alle tre cifre under tegnet er tydelige. Undgå at få adresser eller andre personlige oplysninger med på billedet.\n\nTegnene på klistermærkerne er en del af en gåde. {count}\n\n{ways}\n\nEr æsken stadig forseglet, kan du lade den være lukket. Skriv gerne til os om det.\n\nVi prøver at finde ud af, om tegnene på klistermærkerne danner en besked. Hvert klistermærke har en skråstreg, en vandret streg eller en prik. Tegnene ser ud til at gentage sig for hver {places} numre. For eksempel er der en skråstreg på både {a}, {b} og {c}.\n\nVi har fotos af {photos} forskellige numre. De dækker {known} af rækkens {places} pladser. Et foto af klistermærke {recent} viste, at der skulle stå en prik på plads {recent_place}. Kender vi allerede tegnet på din plads, kan dit foto hjælpe os med at tjekke mønstret.\n\nHar du smidt papiret ud, så kig på gamle fotos og videoer fra udpakningen. Ser du et klistermærke på en andens offentlige foto, i en video eller i en salgsannonce, så send os linket. Ved du, at dit klistermærke er gået tabt, så sig til, så vi kan stoppe med at lede efter det.",
+  "alt": "I den åbne æske med samlerudgaven af INSIDE ligger en sort papirpakke ved siden af PS4-etuiet. Et hvidt klistermærke med en skråstreg holder pakken lukket. Det andet foto viser en sort prik over nummeret {recent} på et andet klistermærke. {location} {ask} {need} Du kan sende fotoet via hjemmesiden uden en konto, på Playdead Unofficial på Discord eller i arkivet på GitHub. Alle kan se opslag og vedhæftede filer på GitHub.",
+  "channels": "{send}\n\nHjemmeside · Tjek nummeret og send et foto eller et link uden en konto.\n{hunt}\n\nDiscord · Tal med holdet på serveren Playdead Unofficial.\n{discord}\n\nGitHub · Føj dit fund til arkivet over jagten, som twinysam og Raezores vedligeholder. Alle kan straks se dit opslag og dine vedhæftede filer.\n{github}"
+}

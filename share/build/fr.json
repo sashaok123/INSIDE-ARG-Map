@@ -1,0 +1,32 @@
+{
+  "poster": {
+    "title1": "Envoyez la photo de",
+    "title2": "l’autocollant INSIDE",
+    "intro": "Il se trouve dans la boîte de l’édition collector.",
+    "location": "Ouvrez la boîte sans défaire l’emballage en papier noir.",
+    "ask": "Prenez une photo où l’on voit le signe et le numéro.",
+    "count": "Il nous manque encore {missing} signes sur {places}. Le vôtre en fait peut-être partie.",
+    "send": "Envoyez la photo ici"
+  },
+  "routes": {
+    "website": "Site",
+    "free": "Aucun compte requis",
+    "discord": "Discord",
+    "talk": "Parlez à l’équipe",
+    "github": "GitHub",
+    "archive": "Rejoint les archives de la recherche"
+  },
+  "head": [
+    "Message court",
+    "Message moyen",
+    "Message détaillé",
+    "Description de l’image",
+    "Titre pour Reddit"
+  ],
+  "title": "{headline}",
+  "short": "{headline}. Montrez le signe et le numéro. Photo publique sur GitHub.\n{links}",
+  "medium": "{headline}.\n\n{intro} {location} À côté du boîtier du jeu PS4, un autocollant blanc ferme le paquet. {ask}\n\nLes autocollants forment une énigme. {count}\n\n{ways}\n\nSi vous souhaitez conserver la boîte scellée, ne l’ouvrez pas. Il suffit de nous le dire.\n\nSi vous avez jeté le papier, regardez vos anciennes photos ou vidéos de déballage. Un lien vers une photo publique ou une annonce de vente nous aidera aussi.",
+  "long": "{headline}.\n\n{intro} {location} À côté du boîtier du jeu PS4, un autocollant blanc ferme le paquet. {ask} Vérifiez que les trois chiffres sous le signe sont lisibles et qu’aucune adresse ni autre donnée personnelle n’apparaît sur la photo.\n\nLes autocollants forment une énigme. {count}\n\n{ways}\n\nSi vous souhaitez conserver la boîte scellée, ne l’ouvrez pas. Il suffit de nous le dire.\n\nNous cherchons à savoir si les signes des autocollants forment un message. Chaque autocollant porte une barre oblique, un trait horizontal ou un point. Les signes semblent se répéter tous les {places} numéros. Par exemple, les autocollants {a}, {b} et {c} portent tous une barre oblique.\n\nNous avons des photos de {photos} numéros différents. Elles nous ont permis de remplir {known} des {places} cases de la série. Une photo de l’autocollant {recent} a révélé un point à la case {recent_place}. Même si nous connaissons déjà le signe de votre case, votre photo nous aide à vérifier s’il se répète.\n\nSi vous avez jeté le papier, regardez vos anciennes photos ou vidéos de déballage. Si vous repérez un autocollant sur une photo publique, dans une vidéo ou une annonce de vente, envoyez-nous le lien. Si vous avez la certitude d’avoir perdu le vôtre, dites-le-nous pour que nous arrêtions de chercher cet exemplaire.",
+  "alt": "Dans la boîte ouverte de l’édition collector d’INSIDE, un paquet en papier noir se trouve à côté du boîtier PS4. Un autocollant blanc portant une barre oblique ferme le paquet. La seconde photo montre un autre autocollant, avec un point noir au-dessus du numéro {recent}. {location} {ask} {need} Envoyez la photo via le site sans inscription, sur Playdead Unofficial dans Discord ou dans les archives sur GitHub. Les messages et les pièces jointes sur GitHub sont publics.",
+  "channels": "{send}\n\nSite · Vérifiez votre numéro et envoyez une photo ou un lien sans créer de compte.\n{hunt}\n\nDiscord · Parlez à l’équipe sur le serveur Playdead Unofficial.\n{discord}\n\nGitHub · Ajoutez votre découverte aux archives des recherches tenues par twinysam et Raezores. Le message et les pièces jointes sont immédiatement publics.\n{github}"
+}

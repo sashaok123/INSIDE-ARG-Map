@@ -1,0 +1,230 @@
+{
+  "en": {
+    "poster": {
+      "title1": "Send us a photo of",
+      "title2": "your INSIDE sticker!",
+      "intro": "It is inside the Collector’s Edition box.",
+      "location": "Open the box. Leave the black paper sealed.",
+      "ask": "Take a photo of the sign and the number.",
+      "count": "{missing} of {places} signs are still missing. Yours may be one of them.",
+      "send": "Send it here"
+    },
+    "routes": {
+      "website": "Website",
+      "free": "No account needed",
+      "discord": "Discord",
+      "talk": "Talk to the team",
+      "github": "GitHub",
+      "archive": "Goes to the archive of the hunt"
+    }
+  },
+  "ru": {
+    "poster": {
+      "title1": "Пришлите фото своего",
+      "title2": "стикера из INSIDE!",
+      "intro": "Он лежит в коробке коллекционного издания.",
+      "location": "Откройте коробку. Не разворачивайте чёрную бумагу.",
+      "ask": "Сфотографируйте знак и номер вместе.",
+      "count": "Не хватает {missing} знаков из {places}. Возможно, среди них есть и ваш.",
+      "send": "Пришлите фото сюда"
+    },
+    "routes": {
+      "website": "Сайт",
+      "free": "Без регистрации",
+      "discord": "Discord",
+      "talk": "Поговорите с командой",
+      "github": "GitHub",
+      "archive": "Находка попадёт в архив поисков"
+    }
+  },
+  "da": {
+    "poster": {
+      "title1": "Send et foto af dit",
+      "title2": "INSIDE-klistermærke!",
+      "intro": "Det sidder i æsken med samlerudgaven.",
+      "location": "Åbn æsken. Lad det sorte papir være lukket.",
+      "ask": "Tag ét foto af tegnet og nummeret.",
+      "count": "Vi mangler stadig {missing} af {places} tegn. Måske er dit et af dem.",
+      "send": "Send dit foto her"
+    },
+    "routes": {
+      "website": "Hjemmeside",
+      "free": "Kræver ingen konto",
+      "discord": "Discord",
+      "talk": "Tal med holdet",
+      "github": "GitHub",
+      "archive": "Dit fund kommer i jagtens arkiv"
+    }
+  },
+  "es": {
+    "poster": {
+      "title1": "¡Envía una foto",
+      "title2": "de tu pegatina INSIDE!",
+      "intro": "Está dentro de la caja de la edición coleccionista.",
+      "location": "Abre la caja sin desenvolver el paquete de papel negro.",
+      "ask": "Haz una foto en la que se vean el signo y el número.",
+      "count": "Aún nos faltan {missing} de los {places} signos. El tuyo podría ser uno de ellos.",
+      "send": "Envía la foto aquí"
+    },
+    "routes": {
+      "website": "Web",
+      "free": "Sin cuenta",
+      "discord": "Discord",
+      "talk": "Habla con el equipo",
+      "github": "GitHub",
+      "archive": "Se añade al archivo de la búsqueda"
+    }
+  },
+  "pt-br": {
+    "poster": {
+      "title1": "Mande uma foto do",
+      "title2": "seu adesivo de INSIDE!",
+      "intro": "Ele fica dentro da caixa da edição de colecionador.",
+      "location": "Abra a caixa sem desembrulhar o pacote de papel preto.",
+      "ask": "Tire uma foto que mostre o sinal e o número.",
+      "count": "Ainda faltam {missing} dos {places} sinais. O seu pode ser um deles.",
+      "send": "Envie a foto por aqui"
+    },
+    "routes": {
+      "website": "Site",
+      "free": "Sem cadastro",
+      "discord": "Discord",
+      "talk": "Fale com a equipe",
+      "github": "GitHub",
+      "archive": "Vai para o arquivo da busca"
+    }
+  },
+  "de": {
+    "poster": {
+      "title1": "Schick uns ein Foto",
+      "title2": "vom INSIDE-Sticker!",
+      "intro": "Du findest ihn in der Schachtel der Collector’s Edition.",
+      "location": "Öffne die Schachtel. Lass das schwarze Papier verschlossen.",
+      "ask": "Fotografiere das Zeichen und die Nummer zusammen.",
+      "count": "Uns fehlen noch {missing} von {places} Zeichen. Vielleicht ist deins dabei.",
+      "send": "Schick dein Foto hierher"
+    },
+    "routes": {
+      "website": "Website",
+      "free": "Kein Konto nötig",
+      "discord": "Discord",
+      "talk": "Sprich mit dem Team",
+      "github": "GitHub",
+      "archive": "Dein Fund kommt ins Archiv der Suche"
+    }
+  },
+  "fr": {
+    "poster": {
+      "title1": "Envoyez la photo de",
+      "title2": "l’autocollant INSIDE",
+      "intro": "Il se trouve dans la boîte de l’édition collector.",
+      "location": "Ouvrez la boîte sans défaire l’emballage en papier noir.",
+      "ask": "Prenez une photo où l’on voit le signe et le numéro.",
+      "count": "Il nous manque encore {missing} signes sur {places}. Le vôtre en fait peut-être partie.",
+      "send": "Envoyez la photo ici"
+    },
+    "routes": {
+      "website": "Site",
+      "free": "Aucun compte requis",
+      "discord": "Discord",
+      "talk": "Parlez à l’équipe",
+      "github": "GitHub",
+      "archive": "Rejoint les archives de la recherche"
+    }
+  },
+  "it": {
+    "poster": {
+      "title1": "Invia una foto",
+      "title2": "dell’adesivo di INSIDE!",
+      "intro": "Lo trovi nella scatola dell’edizione da collezione.",
+      "location": "Apri la scatola senza scartare il pacchetto di carta nera.",
+      "ask": "Scatta una foto in cui si vedano il segno e il numero.",
+      "count": "Mancano ancora {missing} segni su {places}. Il tuo potrebbe essere uno di questi.",
+      "send": "Invia qui la foto"
+    },
+    "routes": {
+      "website": "Sito",
+      "free": "Non serve un account",
+      "discord": "Discord",
+      "talk": "Parla con il gruppo",
+      "github": "GitHub",
+      "archive": "Entra nell’archivio della ricerca"
+    }
+  },
+  "pl": {
+    "poster": {
+      "title1": "Wyślij zdjęcie",
+      "title2": "swojej naklejki z INSIDE!",
+      "intro": "Znajdziesz ją w pudełku edycji kolekcjonerskiej.",
+      "location": "Otwórz pudełko. Nie rozwijaj czarnego papieru.",
+      "ask": "Zrób jedno zdjęcie, na którym widać znak i numer.",
+      "count": "Wciąż brakuje nam {missing} ze {places} znaków. Może wśród nich jest twój?",
+      "send": "Wyślij zdjęcie tutaj"
+    },
+    "routes": {
+      "website": "Strona",
+      "free": "Bez konta",
+      "discord": "Discord",
+      "talk": "Porozmawiaj z nami",
+      "github": "GitHub",
+      "archive": "Zdjęcie trafi do archiwum poszukiwań"
+    }
+  },
+  "ja": {
+    "poster": {
+      "title1": "INSIDEのシールの写真を",
+      "title2": "送ってください！",
+      "intro": "コレクターズエディションの箱の中にあります。",
+      "location": "箱を開けてください。黒い包み紙は開けないでください。",
+      "ask": "記号と番号が一緒に写るように写真を1枚撮ってください。",
+      "count": "{places}個の記号のうち、まだ{missing}個を探しています。お手元のシールの記号がその一つかもしれません。",
+      "send": "写真の送り先はこちら"
+    },
+    "routes": {
+      "website": "ウェブサイト",
+      "free": "アカウント不要",
+      "discord": "Discord",
+      "talk": "チームと直接話せます",
+      "github": "GitHub",
+      "archive": "シール探しの記録に追加"
+    }
+  },
+  "ko": {
+    "poster": {
+      "title1": "INSIDE 스티커 사진을",
+      "title2": "보내 주세요!",
+      "intro": "소장판 상자 안에 있어요.",
+      "location": "상자를 열어 보세요. 검은 포장지는 뜯지 마세요.",
+      "ask": "기호와 번호가 함께 보이도록 사진 한 장을 찍어 주세요.",
+      "count": "기호 {places}개 중 아직 {missing}개를 찾고 있어요. 가지고 계신 스티커에 그중 하나가 있을지도 몰라요.",
+      "send": "여기로 보내 주세요"
+    },
+    "routes": {
+      "website": "웹사이트",
+      "free": "계정이 필요 없습니다",
+      "discord": "Discord",
+      "talk": "팀과 대화하세요",
+      "github": "GitHub",
+      "archive": "스티커 찾기 기록에 추가됩니다"
+    }
+  },
+  "zh": {
+    "poster": {
+      "title1": "请把你的《INSIDE》贴纸照片",
+      "title2": "发给我们！",
+      "intro": "贴纸就在收藏版的盒子里。",
+      "location": "打开盒子，别拆黑色纸包。",
+      "ask": "请把记号和编号拍在同一张照片里。",
+      "count": "{places}个记号还缺{missing}个。你的贴纸上可能就有其中一个。",
+      "send": "请把照片发到这里"
+    },
+    "routes": {
+      "website": "网站",
+      "free": "无需注册",
+      "discord": "Discord",
+      "talk": "和团队交流",
+      "github": "GitHub",
+      "archive": "收入贴纸搜寻档案"
+    }
+  }
+}

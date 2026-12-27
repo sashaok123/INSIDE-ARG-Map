@@ -1,0 +1,32 @@
+{
+  "poster": {
+    "title1": "Wyślij zdjęcie",
+    "title2": "swojej naklejki z INSIDE!",
+    "intro": "Znajdziesz ją w pudełku edycji kolekcjonerskiej.",
+    "location": "Otwórz pudełko. Nie rozwijaj czarnego papieru.",
+    "ask": "Zrób jedno zdjęcie, na którym widać znak i numer.",
+    "count": "Wciąż brakuje nam {missing} ze {places} znaków. Może wśród nich jest twój?",
+    "send": "Wyślij zdjęcie tutaj"
+  },
+  "routes": {
+    "website": "Strona",
+    "free": "Bez konta",
+    "discord": "Discord",
+    "talk": "Porozmawiaj z nami",
+    "github": "GitHub",
+    "archive": "Zdjęcie trafi do archiwum poszukiwań"
+  },
+  "head": [
+    "Krótki wpis",
+    "Średni wpis",
+    "Długi wpis",
+    "Opis zdjęć",
+    "Tytuł wpisu na Reddicie"
+  ],
+  "title": "{headline}",
+  "short": "{headline} Pokaż znak i numer. Na GitHubie zdjęcie zobaczą wszyscy.\n{links}",
+  "medium": "{headline}\n\n{intro} {location} Obok pudełka z grą na PS4 znajdziesz pakunek zaklejony białą naklejką. {ask}\n\nZnaki na naklejkach tworzą zagadkę. {count}\n\n{ways}\n\nJeśli chcesz zachować pudełko w stanie fabrycznym, nie otwieraj go. Po prostu daj nam znać.\n\nJeśli nie masz już papieru, sprawdź stare zdjęcia i nagrania z rozpakowywania gry. Przyda się też link do publicznego zdjęcia lub ogłoszenia o sprzedaży.",
+  "long": "{headline}\n\n{intro} {location} Obok pudełka z grą na PS4 znajdziesz pakunek zaklejony białą naklejką. {ask} Sprawdź, czy widać wszystkie trzy cyfry pod znakiem. Zadbaj o to, żeby na zdjęciu nie było adresów ani innych danych osobowych.\n\nZnaki na naklejkach tworzą zagadkę. {count}\n\n{ways}\n\nJeśli chcesz zachować pudełko w stanie fabrycznym, nie otwieraj go. Po prostu daj nam znać.\n\nSprawdzamy, czy znaki na naklejkach tworzą wiadomość. Na każdej naklejce widnieje ukośnik, kreska lub kropka. Wygląda na to, że znaki powtarzają się co {places} numerów. Na przykład na naklejkach {a}, {b} i {c} widnieje ukośnik.\n\nMamy zdjęcia naklejek z {photos} różnymi numerami. Znamy już znaki na {known} ze {places} miejsc w rzędzie. Dzięki zdjęciu naklejki {recent} wpisaliśmy kropkę na miejscu {recent_place}. Nawet jeśli znamy już znak na tym miejscu, twoje zdjęcie pomoże nam sprawdzić, czy układ się powtarza.\n\nJeśli nie masz już papieru, sprawdź stare zdjęcia i nagrania z rozpakowywania gry. Jeśli zauważysz naklejkę na cudzym publicznym zdjęciu, w filmie lub w ogłoszeniu o sprzedaży, prześlij nam link. Jeśli naklejka przepadła, daj nam znać. Przestaniemy wtedy szukać tego egzemplarza.",
+  "alt": "W otwartym pudełku edycji kolekcjonerskiej INSIDE obok pudełka z grą na PS4 leży pakunek z czarnego papieru. Zamyka go biała naklejka z ukośnikiem. Drugie zdjęcie pokazuje inną naklejkę z czarną kropką nad numerem {recent}. {location} {ask} {need} Wyślij zdjęcie przez stronę bez zakładania konta, na serwer Playdead Unofficial na Discordzie lub do archiwum poszukiwań na GitHubie. Wpisy i załączniki na GitHubie są publiczne.",
+  "channels": "{send}\n\nStrona · Sprawdź numer i prześlij zdjęcie lub link. Nie musisz zakładać konta.\n{hunt}\n\nDiscord · Porozmawiaj z nami na serwerze Playdead Unofficial.\n{discord}\n\nGitHub · Dodaj znalezisko do archiwum poszukiwań, które prowadzą twinysam i Raezores. Wpis i załączniki będą widoczne dla wszystkich.\n{github}"
+}

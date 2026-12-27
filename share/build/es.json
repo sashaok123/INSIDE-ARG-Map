@@ -1,0 +1,32 @@
+{
+  "poster": {
+    "title1": "¡Envía una foto",
+    "title2": "de tu pegatina INSIDE!",
+    "intro": "Está dentro de la caja de la edición coleccionista.",
+    "location": "Abre la caja sin desenvolver el paquete de papel negro.",
+    "ask": "Haz una foto en la que se vean el signo y el número.",
+    "count": "Aún nos faltan {missing} de los {places} signos. El tuyo podría ser uno de ellos.",
+    "send": "Envía la foto aquí"
+  },
+  "routes": {
+    "website": "Web",
+    "free": "Sin cuenta",
+    "discord": "Discord",
+    "talk": "Habla con el equipo",
+    "github": "GitHub",
+    "archive": "Se añade al archivo de la búsqueda"
+  },
+  "head": [
+    "Publicación corta",
+    "Publicación mediana",
+    "Publicación detallada",
+    "Descripción de la imagen",
+    "Título para Reddit"
+  ],
+  "title": "{headline}",
+  "short": "{headline} Que se vean el signo y el número. En GitHub será pública.\n{links}",
+  "medium": "{headline}\n\n{intro} {location} Busca junto al estuche del juego de PS4 la pegatina blanca que cierra el paquete. {ask}\n\nLas pegatinas forman un enigma. {count}\n\n{ways}\n\nSi prefieres conservar la caja precintada, no la abras. Basta con que nos lo digas.\n\nSi tiraste el papel, busca en fotos antiguas o vídeos del momento en que abriste la caja. También nos sirve un enlace a una foto pública o a un anuncio de venta.",
+  "long": "{headline}\n\n{intro} {location} Busca junto al estuche del juego de PS4 la pegatina blanca que cierra el paquete. {ask} Comprueba que se lean las tres cifras bajo el signo. Evita que aparezcan direcciones u otros datos personales.\n\nLas pegatinas forman un enigma. {count}\n\n{ways}\n\nSi prefieres conservar la caja precintada, no la abras. Basta con que nos lo digas.\n\nIntentamos averiguar si los signos de las pegatinas forman un mensaje. Cada pegatina lleva una barra inclinada, una raya horizontal o un punto. Los signos parecen repetirse cada {places} números. Por ejemplo, las pegatinas {a}, {b} y {c} llevan una barra inclinada.\n\nTenemos fotos de {photos} números distintos. Con ellas hemos cubierto {known} de las {places} posiciones de la serie. Una foto de la pegatina {recent} nos permitió colocar un punto en la posición {recent_place}. Aunque ya conozcamos el signo de tu posición, tu foto nos ayudará a comprobar si se repite.\n\nSi tiraste el papel, busca fotos antiguas o vídeos de la apertura de la caja. Si ves una pegatina en una foto pública, un vídeo o un anuncio de otra persona, envíanos el enlace. Si sabes que tu pegatina se perdió, avísanos para que dejemos de buscar ese ejemplar.",
+  "alt": "La caja abierta de la edición coleccionista de INSIDE contiene un paquete de papel negro junto al estuche de PS4. Una pegatina blanca con una barra inclinada cierra el paquete. La segunda foto muestra otra pegatina con un punto negro encima del número {recent}. {location} {ask} {need} Envíala por la web sin registrarte, por Playdead Unofficial en Discord o al archivo de GitHub. En GitHub la publicación y los adjuntos son públicos.",
+  "channels": "{send}\n\nWeb · Consulta tu número y envía una foto o un enlace sin crear una cuenta.\n{hunt}\n\nDiscord · Habla con el equipo en el servidor Playdead Unofficial.\n{discord}\n\nGitHub · Añade tu hallazgo al archivo de la búsqueda que mantienen twinysam y Raezores. La publicación y los archivos adjuntos son públicos desde el primer momento.\n{github}"
+}
