@@ -1,22 +1,22 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="stickers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="stickers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский">
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="stickers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="stickers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture>
 </p>
 
-<h1><img src="../.github/readme/banner-stickers-ru.avif" width="100%" alt="Стикеры. Мест без фото: 42, и как помочь"></h1>
+<h1><picture><img src="../.github/readme/banner-stickers-ru.avif" width="100%" alt="Стикеры. Мест без фото: 42, и как помочь"></picture></h1>
 
 <p align="center"><b>Откройте коробку коллекционного издания.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="940" colspan="2"><b>Внутри рядом с диском PS4 белый стикер скрепляет чёрную бумагу.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Внутри рядом с диском PS4 белый стикер скрепляет чёрную бумагу.</b><br>
 Бумагу вскрывать не нужно.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Пришлите одно фото, где видны знак и номер.</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Пришлите одно фото, где видны знак и номер.</b><br>
 Если бумаги уже нет, поищите старые фото или видео распаковки.</td></tr>
 </table>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Важно</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Важно</b><br>
 Если коробка ещё запечатана, можете оставить её закрытой.<br>
 Сообщите нам об этом.</td></tr>
 </table>
@@ -30,11 +30,11 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/network.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Сайт и GitHub</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Сайт и GitHub</b><br>
 Сайт принимает фото без регистрации.<br>
 Вложения на GitHub видны всем.<br>
 Ссылка на GitHub ведёт в архив поисков twinysam (Santi) и Raezores.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/pen.svg" width="44" alt=""></td><td colspan="2"><b>Ваше имя</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Ваше имя</b><br>
 Оставьте адреса и личные данные за кадром.<br>
 Если хотите, ваше имя войдёт в историю поисков на сайте, в книгах и на GitHub.</td></tr>
 </table>
@@ -44,7 +44,7 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Фото Phoenix, Discord, 15 декабря 2019 года"></a></td><td width="880" colspan="2">Фото <img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix">&nbsp;<b>Phoenix</b> <sub>Discord, 15 декабря 2019 года</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Фото Phoenix, Discord, 15 декабря 2019 года"></a></td><td width="880" colspan="2">Фото <picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> <sub>Discord, 15 декабря 2019 года</sub><br>
 Стикер 059 с косой чертой на чёрном бумажном пакете из коллекционного издания.</td></tr>
 </table>
 
@@ -78,11 +78,11 @@
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-field-ru-light.avif"><img src="../.github/readme/hunt-field-ru-dark.avif" width="100%" alt="На снимках игроки различили 84 разных номера. Знаки заполняют 66 мест из 108. Ещё для 42 нужны фото."></picture></a>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Косая черта (36) · Тире (22) · Точка (8)</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Косая черта (36) · Тире (22) · Точка (8)</b><br>
 На снимках игроки различили 84 разных номера.<br>
 Знаки заполняют 66 мест из 108.<br>
 Ещё для 42 нужны фото.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>Обозначения</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2"><b>Обозначения</b><br>
 Вопросительный знак означает, что о знаке рассказали, но фото нет.<br>
 Нижнее подчёркивание обозначает место без сообщения.</td></tr>
 </table>
@@ -119,7 +119,7 @@ _ / _ ? _ _ _ _ /
 <p align="center"><b>Для 42 мест нет снимков.</b></p>
 
 <table>
-<tr><td width="132" align="center"><img src="../.github/readme/icons/number.svg" width="44" alt=""></td><td width="880" colspan="2"><b>Хватит по одному фото из каждой строки.</b><br>
+<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>Хватит по одному фото из каждой строки.</b><br>
 Таблица заканчивается номером 597.<br>
 Это наибольший номер на снимках.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Тираж пока неизвестен."></a></td><td colspan="2"><b>Тираж пока неизвестен.</b></td></tr>
@@ -175,7 +175,7 @@ _ / _ ? _ _ _ _ /
 <a href="sticker-hunt.ru.md#send"><img src="../.github/readme/links/jump-send-ru.avif" width="449" alt="У меня есть стикер"></a>
 </p>
 
-<img src="../.github/readme/links/divider-stickers-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-stickers-1.svg" width="100%" alt=""></picture>
 
 <a id="help"></a>
 
@@ -184,7 +184,7 @@ _ / _ ? _ _ _ _ /
 <p align="center">
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1556284006679580814"><img src="../.github/readme/photo-sticker-043-open-box.avif" width="480" alt="Стикер 043 на чёрной бумаге рядом с диском PS4 в открытой коробке"></a><br>
 <sub>Стикер 043 на чёрной бумаге рядом с диском PS4 в открытой коробке</sub><br>
-<img src="../.github/readme/initials/4c.svg" width="24" align="absmiddle" alt="latcholia">&nbsp;<b>latcholia</b> <sub>4 октября 2026</sub>
+<picture><img src="../.github/readme/initials/4c.svg" width="24" align="absmiddle" alt="latcholia"></picture>&nbsp;<b>latcholia</b> <sub>4 октября 2026</sub>
 </p>
 
 <p align="center"><b>Проверьте номер, чтобы узнать место в ряду.</b></p>
@@ -226,5 +226,5 @@ _ / _ ? _ _ _ _ /
 </table>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="stickers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="stickers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="stickers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="stickers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
 </p>

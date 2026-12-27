@@ -1,6 +1,6 @@
 <a id="top"></a>
 
-<p align="center"><a href="../../README.ru.md"><img src="../../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="README.md"><img src="../../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></p>
+<p align="center"><a href="../../README.ru.md"><img src="../../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="README.md"><img src="../../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture></p>
 
 <div align="center">
 
@@ -11,13 +11,13 @@
 <p align="center"><b>Принтер в INSIDE для macOS выдаёт точки и тире.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../../.github/readme/icons/book.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Пробелы помогают найти соответствующие строки в стихотворении Э. Э. Каммингса.</b><br>
+<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/book.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Пробелы помогают найти соответствующие строки в стихотворении Э. Э. Каммингса.</b><br>
 Точки отмечают буквы сообщения.</td></tr>
 </table>
 
 <p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=macos-printer-16-strings"><img src="../../.github/readme/links/jump-puzzle-map-ru.avif" width="449" alt="Эта загадка на карте"></a> <a href="../README.ru.md"><img src="../../.github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a></p>
 
-<img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -31,7 +31,7 @@
 Выберите моноширинный шрифт.<br>
 Сохраните только 16 строк в <code>poem.txt</code> в кодировке UTF-8.<br>
 Сохраните знаки препинания и пробелы.</td></tr>
-<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>С помощью Python 3.</b><br>
+<tr><td align="center"><picture><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b>С помощью Python 3.</b><br>
 Откройте PowerShell в <code>16-macos-poem</code> и выполните команды.</td></tr>
 </table>
 
@@ -43,7 +43,7 @@ python scripts/poem_overlay.py poem.txt
 ```
 
 <table>
-<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Совет</b><br>
+<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Совет</b><br>
 Сравните файлы в <code>out</code> с образцами.<br>
 Если у вас нет <code>poem.txt</code>, опустите имя файла в команде.<br>
 Сценарий проверит только сохранённые позиции и 34 отмеченные буквы.</td></tr>
@@ -51,7 +51,7 @@ python scripts/poem_overlay.py poem.txt
 
 <p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-ru.avif" width="449" alt="Результаты"></a></p>
 
-<img src="../../.github/readme/links/divider-solutions-printer-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-printer-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -63,17 +63,17 @@ python scripts/poem_overlay.py poem.txt
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725178095811821578"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 24 июня 2020, kobutsu"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725227325750378506"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 24 июня 2020, oliver"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725528444762456227"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, shikshake"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725501557579317268"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, aperson1"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-kobutsu.avif" width="24" align="absmiddle" alt="kobutsu">&nbsp;<b>kobutsu</b> &nbsp;<sub>24 июня 2020</sub><br>
-<img src="../../.github/readme/people-discord-oliver.avif" width="24" align="absmiddle" alt="oliver">&nbsp;<b>oliver</b> &nbsp;<sub>24 июня 2020</sub><br>
-<img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake">&nbsp;<b>shikshake</b> &nbsp;<sub>25 июня 2020</sub><br>
-<img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>25 июня 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725501557579317268"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, aperson1"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/people-discord-kobutsu.avif" width="24" align="absmiddle" alt="kobutsu"></picture>&nbsp;<b>kobutsu</b> &nbsp;<sub>24 июня 2020</sub><br>
+<picture><img src="../../.github/readme/people-discord-oliver.avif" width="24" align="absmiddle" alt="oliver"></picture>&nbsp;<b>oliver</b> &nbsp;<sub>24 июня 2020</sub><br>
+<picture><img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake"></picture>&nbsp;<b>shikshake</b> &nbsp;<sub>25 июня 2020</sub><br>
+<picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>25 июня 2020</sub><br>
 24 июня 2020 года kobutsu сообщил о выпуске версии для macOS.<br>
 Первую строку опубликовал oliver.<br>
 25 июня shikshake насчитал 16 разных строк за 100 попыток.<br>
 Возьмите порядок из списка aperson1.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -82,9 +82,9 @@ python scripts/poem_overlay.py poem.txt
 </div>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Верните пробел</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="880" colspan="2"><b>Верните пробел</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725643425138999346"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Bob_blib"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Bob_blib"></a></td><td colspan="2"><img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib">&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 июня 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Bob_blib"></a></td><td colspan="2"><picture><img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib"></picture>&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 июня 2020</sub><br>
 25 июня 2020 года Bob_blib заметил пропуск и сверился с таблицей.<br>
 Разделите первые 12 тире пробелом после четвёртого.<br>
 Сравните с <code>masks.txt</code>.<br>
@@ -92,15 +92,15 @@ python scripts/poem_overlay.py poem.txt
 </table>
 
 <p align="center">
-<img src="result/1_space.png" width="760" alt="Пропущенный пробел">
+<picture><img src="result/1_space.png" width="760" alt="Пропущенный пробел"></picture>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Совместите пробелы</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td width="880" colspan="2"><b>Совместите пробелы</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, EitherOr"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725846244966137926"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Mykonos"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725847045314707517"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Mykonos"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr">&nbsp;<b>EitherOr</b> &nbsp;<sub>25 июня 2020</sub><br>
-<img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos">&nbsp;<b>Mykonos</b> &nbsp;<sub>25 июня 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725847045314707517"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Mykonos"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr"></picture>&nbsp;<b>EitherOr</b> &nbsp;<sub>25 июня 2020</sub><br>
+<picture><img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25 июня 2020</sub><br>
 25 июня 2020 года <b>EitherOr</b> предложил наложить точки на текст.<br>
 Mykonos выбрал стихотворение по подсказке на окнах из папки 03.<br>
 Учтите и знаки препинания.<br>
@@ -111,15 +111,15 @@ Mykonos выбрал стихотворение по подсказке на о�
 </table>
 
 <p align="center">
-<img src="result/2_overlay.png" width="760" alt="Строка 11 даёт HIBERN">
+<picture><img src="result/2_overlay.png" width="760" alt="Строка 11 даёт HIBERN"></picture>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Прочитайте в порядке стихотворения</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td width="880" colspan="2"><b>Прочитайте в порядке стихотворения</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725846904172314716"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Mykonos"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725847363868033115"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, shikshake"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Mykonos"></a></td><td colspan="2"><img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos">&nbsp;<b>Mykonos</b> &nbsp;<sub>25 июня 2020</sub><br>
-<img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake">&nbsp;<b>shikshake</b> &nbsp;<sub>25 июня 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Mykonos"></a></td><td colspan="2"><picture><img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25 июня 2020</sub><br>
+<picture><img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake"></picture>&nbsp;<b>shikshake</b> &nbsp;<sub>25 июня 2020</sub><br>
 25 июня 2020 года Mykonos подобрал все 16 пар.<br>
 Таблицу опубликовал shikshake.<br>
 Прочитайте строки слева направо.<br>
@@ -130,10 +130,10 @@ Mykonos выбрал стихотворение по подсказке на о�
 </table>
 
 <p align="center">
-<img src="result/3_message.png" width="760" alt="Все 16 пар">
+<picture><img src="result/3_message.png" width="760" alt="Все 16 пар"></picture>
 </p>
 
-<img src="../../.github/readme/links/divider-solutions-printer-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-printer-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -144,9 +144,9 @@ Mykonos выбрал стихотворение по подсказке на о�
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725653427564052530"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, aperson1"></a><br>
 <a href="https://discord.com/channels/460626942190813184/462637922944811028/725815907951050852"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Santi"></a><br>
-<a href="materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · исправленным файлом Bob_blib · materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"></a></td><td width="880" colspan="2"><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>25 июня 2020</sub><br>
-<img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi">&nbsp;<b>Santi</b> &nbsp;<sub>25 июня 2020</sub><br>
-<img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib">&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 июня 2020</sub><br>
+<a href="materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · исправленным файлом Bob_blib · materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>25 июня 2020</sub><br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>25 июня 2020</sub><br>
+<picture><img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib"></picture>&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 июня 2020</sub><br>
 25 июня 2020 года aperson1 усомнился в пользе пробелов.<br>
 Без них длина строки не позволяет различить все пары.<br>
 Таблица теперь возвращает HTTP 410.<br>
@@ -155,7 +155,7 @@ Mykonos выбрал стихотворение по подсказке на о�
 <code>2020-06-25_Bob_​blib_macos_​printer_codes_​corrected.txt</code></td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -166,16 +166,16 @@ Mykonos выбрал стихотворение по подсказке на о�
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725653736130740294"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, thingy"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725653767571374203"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, aperson1"></a><br>
-<a href="https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 26 июня 2020, Santi"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>25 июня 2020</sub><br>
-<img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>25 июня 2020</sub><br>
-<img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi">&nbsp;<b>Santi</b> &nbsp;<sub>26 июня 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 26 июня 2020, Santi"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy"></picture>&nbsp;<b>thingy</b> &nbsp;<sub>25 июня 2020</sub><br>
+<picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>25 июня 2020</sub><br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>26 июня 2020</sub><br>
 Были ли пробелы на самих распечатках?<br>
 Об этом спросил <b>thingy</b> 25 июня 2020 года.<br>
 В тот же день aperson1 ответил утвердительно.<br>
 26 июня Santi показал наложение строк.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-printer-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-printer-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -193,35 +193,35 @@ Mykonos выбрал стихотворение по подсказке на о�
 <tr><td width="132" align="center"><a href="materials/members/2020-06-25_aperson1_order.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/members/2020-06-25_aperson1_order.txt"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725501557579317268"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, aperson1"></a></td><td width="880" colspan="2"><b><code>materials/members/​2020-06-25_​aperson1_order.txt</code></b><br>
 Порядок находок<br>
-Оригинал · <img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
+Оригинал · <picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
 <tr><td align="center"><a href="materials/members/2020-06-25_shikshake_codes.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/members/2020-06-25_shikshake_codes.txt"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725532913600561162"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, shikshake"></a></td><td colspan="2"><b><code>materials/members/​2020-06-25_​shikshake_codes.txt</code></b><br>
 Первый список<br>
-Оригинал · <img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake">&nbsp;<b>shikshake</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
+Оригинал · <picture><img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake"></picture>&nbsp;<b>shikshake</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
 <tr><td align="center"><a href="materials/members/2020-06-25_Twinysam_bits.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/members/2020-06-25_Twinysam_bits.txt"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725545548081528862"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, twinysam"></a></td><td colspan="2"><b><code>materials/members/​2020-06-25_​Twinysam_bits.txt</code></b><br>
 Нули и единицы<br>
 Оригинал: Twinysam<br>
-<img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam">&nbsp;<b>twinysam</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
+<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
 <tr><td align="center"><a href="materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Bob_blib"></a></td><td colspan="2"><b><code>materials/members/​2020-06-25_Bob_​blib_macos_​printer_codes_​corrected.txt</code></b><br>
 Исправленный список<br>
-Оригинал · <img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib">&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
+Оригинал · <picture><img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib"></picture>&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
 <tr><td align="center"><a href="materials/masks.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/masks.txt"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Bob_blib"></a></td><td colspan="2"><b><code>materials/masks.txt</code></b><br>
 Точки и тире в текстовом файле<br>
 Восстановлено для этой карты, основа: Bob_blib<br>
-<img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib">&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
+<picture><img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib"></picture>&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
 <tr><td align="center"><a href="materials/positions.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/positions.txt"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, Mykonos"></a></td><td colspan="2"><b><code>materials/​positions.txt</code></b><br>
 Только отмеченные буквы<br>
 Восстановлено для этой карты, основа: Mykonos<br>
-<img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos">&nbsp;<b>Mykonos</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
+<picture><img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
 <tr><td align="center"><a href="scripts/poem_overlay.py"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · scripts/poem_overlay.py"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2020, EitherOr"></a></td><td colspan="2"><b><code>scripts/poem_​overlay.py</code></b><br>
 Совместить пробелы<br>
 Восстановлено для этой карты, основа: EitherOr, Mykonos и shikshake<br>
-<img src="../../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr">&nbsp;<b>EitherOr</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
+<picture><img src="../../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr"></picture>&nbsp;<b>EitherOr</b> &nbsp;<sub>25 июня 2020</sub></td></tr>
 <tr><td align="center"><a href="result/1_space.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/1_space.png"></a></td><td colspan="2"><b><code>result/1_space.png</code></b><br>
 Пропущенный пробел<br>
 Результат <code>scripts/poem_​overlay.py</code></td></tr>
@@ -240,7 +240,7 @@ Mykonos выбрал стихотворение по подсказке на о�
 
 <!-- /files -->
 
-<img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-printer-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -253,10 +253,10 @@ Mykonos выбрал стихотворение по подсказке на о�
 <table>
 <thead><tr><th>Ссылка</th><th colspan="2">Автор · Что это</th></tr></thead>
 <tr><td width="132" align="center"><a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · pity this busy monster, manunkind"></a></td><td width="880" colspan="2"><b>pity this busy monster, manunkind</b><br>
-<img src="../../.github/readme/initials/45.svg" width="24" align="absmiddle" alt="E. E. Cummings">&nbsp;<b>E. E. Cummings</b><br>
+<picture><img src="../../.github/readme/initials/45.svg" width="24" align="absmiddle" alt="E. E. Cummings"></picture>&nbsp;<b>E. E. Cummings</b><br>
 Mykonos взял текст стихотворения.</td></tr>
 </table>
 
 <!-- /links -->
 
-<p align="center"><a href="../../README.ru.md"><img src="../../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="README.md"><img src="../../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"> <a href="#top"><img src="../../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a></p>
+<p align="center"><a href="../../README.ru.md"><img src="../../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="README.md"><img src="../../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture> <a href="#top"><img src="../../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a></p>

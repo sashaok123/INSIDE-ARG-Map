@@ -1,22 +1,22 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="stickers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="stickers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="stickers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="stickers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
-<h1><img src="../.github/readme/banner-stickers-en.avif" width="100%" alt="The stickers. 42 places still need a photo"></h1>
+<h1><picture><img src="../.github/readme/banner-stickers-en.avif" width="100%" alt="The stickers. 42 places still need a photo"></picture></h1>
 
 <p align="center"><b>Open the Collector’s Edition box.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="940" colspan="2"><b>Inside, a white sticker holds the black paper closed beside the PS4 disc case.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Inside, a white sticker holds the black paper closed beside the PS4 disc case.</b><br>
 Leave the paper sealed.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Send one photo that shows the sign and number.</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Send one photo that shows the sign and number.</b><br>
 If you no longer have the paper, check old photos or unboxing videos.</td></tr>
 </table>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Important</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Important</b><br>
 If the box is still sealed, you can leave it closed.<br>
 Please tell us if you have one.</td></tr>
 </table>
@@ -30,11 +30,11 @@ Please tell us if you have one.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/network.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Website and GitHub</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Website and GitHub</b><br>
 You can use the website without an account.<br>
 Anyone can see attachments on GitHub.<br>
 The GitHub link opens the archive of twinysam (Santi) and Raezores.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/pen.svg" width="44" alt=""></td><td colspan="2"><b>Your name</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Your name</b><br>
 Keep addresses and personal details out of the picture.<br>
 With permission, we’ll record your name in the hunt’s history on our website, in our books and on GitHub.</td></tr>
 </table>
@@ -44,7 +44,7 @@ With permission, we’ll record your name in the hunt’s history on our website
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Photo by Phoenix, Discord, 15 December 2019"></a></td><td width="880" colspan="2">Photo by <img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix">&nbsp;<b>Phoenix</b> <sub>Discord, 15 December 2019</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Photo by Phoenix, Discord, 15 December 2019"></a></td><td width="880" colspan="2">Photo by <picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> <sub>Discord, 15 December 2019</sub><br>
 Sticker 059 with a slash on the black paper bag from the Collector’s Edition.</td></tr>
 </table>
 
@@ -78,10 +78,10 @@ The dashes on stickers 178 and 179 fill places 70 and 71.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=stickers"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-field-en-light.avif"><img src="../.github/readme/hunt-field-en-dark.avif" width="100%" alt="Photos of 84 stickers cover 66 of 108 places. We still need photos for 42."></picture></a>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Slash (36) · Dash (22) · Dot (8)</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Slash (36) · Dash (22) · Dot (8)</b><br>
 Photos of 84 stickers cover 66 of 108 places.<br>
 We still need photos for 42.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>Symbols</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2"><b>Symbols</b><br>
 A question mark means someone reported a sign without a photo.<br>
 An underscore marks a place without a report.</td></tr>
 </table>
@@ -118,7 +118,7 @@ _ / _ ? _ _ _ _ /
 <p align="center"><b>We need photos for 42 places.</b></p>
 
 <table>
-<tr><td width="132" align="center"><img src="../.github/readme/icons/number.svg" width="44" alt=""></td><td width="880" colspan="2"><b>One photo from each row is enough.</b><br>
+<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>One photo from each row is enough.</b><br>
 The table stops at 597, the highest number in a photo.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The size of the print run is unknown."></a></td><td colspan="2"><b>The size of the print run is unknown.</b></td></tr>
 </table>
@@ -173,7 +173,7 @@ The table stops at 597, the highest number in a photo.</td></tr>
 <a href="sticker-hunt.md#send"><img src="../.github/readme/links/jump-send-en.avif" width="449" alt="I have a sticker"></a>
 </p>
 
-<img src="../.github/readme/links/divider-stickers-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-stickers-1.svg" width="100%" alt=""></picture>
 
 <a id="help"></a>
 
@@ -182,7 +182,7 @@ The table stops at 597, the highest number in a photo.</td></tr>
 <p align="center">
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1556284006679580814"><img src="../.github/readme/photo-sticker-043-open-box.avif" width="480" alt="Open box with sticker 043 on the black paper beside the PS4 case"></a><br>
 <sub>Open box with sticker 043 on the black paper beside the PS4 case</sub><br>
-<img src="../.github/readme/initials/4c.svg" width="24" align="absmiddle" alt="latcholia">&nbsp;<b>latcholia</b> <sub>October 4, 2026</sub>
+<picture><img src="../.github/readme/initials/4c.svg" width="24" align="absmiddle" alt="latcholia"></picture>&nbsp;<b>latcholia</b> <sub>October 4, 2026</sub>
 </p>
 
 <p align="center"><b>Check a number to see its place in the row.</b></p>
@@ -224,5 +224,5 @@ A computer can't try all variants while so many places are empty.</td></tr>
 </table>
 
 <p align="center">
-<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="stickers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="stickers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="stickers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="stickers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
 </p>

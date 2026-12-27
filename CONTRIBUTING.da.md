@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="README.da.md"><img src=".github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="CONTRIBUTING.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src=".github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="CONTRIBUTING.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="README.da.md"><img src=".github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="CONTRIBUTING.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src=".github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="CONTRIBUTING.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
 <h1 align="center">Send et fund til kortet</h1>
@@ -9,10 +9,10 @@
 <p align="center"><b>Vælg <b>Send et fund</b> på kortet.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/mail.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Formularen</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/mail.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Formularen</b><br>
 Vælg et klistermærke, en fil, en idé eller en rettelse.<br>
 Formularen viser, hvad du skal sende.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/lock.svg" width="44" alt=""></td><td colspan="2"><b>Hvem kan se dit fund?</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/lock.svg" width="44" alt=""></picture></td><td colspan="2"><b>Hvem kan se dit fund?</b><br>
 Du behøver ikke at have en konto.<br>
 Kun kortets ejer kan se dit fund, indtil det er tjekket.</td></tr>
 </table>
@@ -22,7 +22,7 @@ Kun kortets ejer kan se dit fund, indtil det er tjekket.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Vigtigt</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vigtigt</b><br>
 Du kan også oprette et issue på GitHub.<br>
 <b>Alle kan straks se dit issue og de vedhæftede filer.</b></td></tr>
 </table>
@@ -32,13 +32,13 @@ Du kan også oprette et issue på GitHub.<br>
 <h2 align="center">Tilføj et bidrag, ret et navn eller bed om at få det fjernet</h2>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/pen.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Vælg en rettelse i formularen.</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vælg en rettelse i formularen.</b><br>
 Du behøver ikke en konto.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/people.svg" width="44" alt=""></td><td colspan="2"><b>Navn</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2"><b>Navn</b><br>
 Vil du rette et navn, så send et link til siden og den ønskede stavemåde.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/idea.svg" width="44" alt=""></td><td colspan="2"><b>Bidrag</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/idea.svg" width="44" alt=""></picture></td><td colspan="2"><b>Bidrag</b><br>
 Vil du tilføje et bidrag, så beskriv dit arbejde og vedlæg en kilde med dato.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/review.svg" width="44" alt=""></td><td colspan="2"><b>Fjernelse</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Fjernelse</b><br>
 Vil du have et navn, et foto eller hele bidraget fjernet, så send linket og skriv, hvad vi skal fjerne.<br>
 Du behøver ikke give en grund.</td></tr>
 </table>
@@ -49,17 +49,17 @@ Du behøver ikke give en grund.</td></tr>
 <a href="pages/puzzle-solvers.da.md"><img src=".github/readme/links/jump-solvers-da.avif" width="449" alt="Bidrag til ARG’ens løsning"></a>
 </p>
 
-<img src=".github/readme/links/divider-contributing-1.svg" width="100%" alt="">
+<picture><img src=".github/readme/links/divider-contributing-1.svg" width="100%" alt=""></picture>
 
 <h2 align="center">Hvad skal du sende?</h2>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/box.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Åbn æsken med samlerudgaven.</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/box.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Åbn æsken med samlerudgaven.</b><br>
 Inde i æsken holder et hvidt klistermærke det sorte papir lukket ved siden af PS4-spillet.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/warning.svg" width="44" alt=""></td><td colspan="2"><b>Lad papiret være lukket.</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/warning.svg" width="44" alt=""></picture></td><td colspan="2"><b>Lad papiret være lukket.</b><br>
 Send ét foto, der viser tegnet og nummeret.<br>
 Har du ikke længere papiret, så se efter gamle fotos eller en video fra udpakningen.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/sticker.svg" width="44" alt=""></td><td colspan="2"><b>Forseglet æske</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td colspan="2"><b>Forseglet æske</b><br>
 Er æsken stadig forseglet, kan du lade den være lukket.<br>
 Skriv gerne til os om det.</td></tr>
 </table>
@@ -71,14 +71,14 @@ Skriv gerne til os om det.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/network.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Formularen</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Formularen</b><br>
 Du kan bruge hjemmesiden uden login.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/archive.svg" width="44" alt=""></td><td colspan="2"><b>GitHub</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/archive.svg" width="44" alt=""></picture></td><td colspan="2"><b>GitHub</b><br>
 Alle kan se vedhæftede filer på GitHub.<br>
 Linket på GitHub fører til arkivet hos twinysam (Santi) og Raezores.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/photo.svg" width="44" alt=""></td><td colspan="2"><b>Personlige oplysninger</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt=""></picture></td><td colspan="2"><b>Personlige oplysninger</b><br>
 Sørg for, at billedet ikke viser adresser eller personlige oplysninger.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/book.svg" width="44" alt=""></td><td colspan="2"><b>Navn</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2"><b>Navn</b><br>
 Hvis du vil, nævner vi dig i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
 </table>
 
@@ -91,27 +91,27 @@ Hvis du vil, nævner vi dig i jagtens historie på hjemmesiden, i bøgerne og p�
 <h3 align="center">Andre fund</h3>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="940" colspan="2"><b>Beskriv dit fund.</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Beskriv dit fund.</b><br>
 Hvordan fandt du det?<br>
 Hvad kan det betyde?</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Angiv kilden.</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Angiv kilden.</b><br>
 Det kan være et link, et sted i spillet, en spilversion eller navnet på den, der gjorde fundet.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/step-3.svg" width="44" alt="3"></td><td colspan="2"><b>Angiv datoen for udgivelsen eller den dag, nogen først så det.</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td colspan="2"><b>Angiv datoen for udgivelsen eller den dag, nogen først så det.</b><br>
 Hvis du kun kan gætte på årstallet, så skriv det.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/step-4.svg" width="44" alt="4"></td><td colspan="2"><b>Nævn et beslægtet fund eller et afsnit på kortet.</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-4.svg" width="44" alt="4"></picture></td><td colspan="2"><b>Nævn et beslægtet fund eller et afsnit på kortet.</b><br>
 Forklar hvorfor, hvis der er brug for et nyt afsnit.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/step-5.svg" width="44" alt="5"></td><td colspan="2"><b>Vedhæft billeder, dokumenter, arkiver, lyd eller video.</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-5.svg" width="44" alt="5"></picture></td><td colspan="2"><b>Vedhæft billeder, dokumenter, arkiver, lyd eller video.</b><br>
 Du kan sende op til 20 filer på højst 25 MB hver og 100 MB i alt.</td></tr>
 </table>
 
 <h2 align="center">Hvad skal du udelade?</h2>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/eye.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Personlige oplysninger</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/eye.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Personlige oplysninger</b><br>
 Fjern kontaktoplysninger, adresser og kontonumre.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/disc.svg" width="44" alt=""></td><td colspan="2"><b>Spilfiler</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/disc.svg" width="44" alt=""></picture></td><td colspan="2"><b>Spilfiler</b><br>
 Send ikke hele spilfiler eller materiale, som du ikke må dele.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/computer.svg" width="44" alt=""></td><td colspan="2"><b>Programmer</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/computer.svg" width="44" alt=""></picture></td><td colspan="2"><b>Programmer</b><br>
 Send ikke programmer.<br>
 Kortets ejer kører ikke indsendte programmer.</td></tr>
 </table>
@@ -119,17 +119,17 @@ Kortets ejer kører ikke indsendte programmer.</td></tr>
 <h2 align="center">Når du har sendt formularen</h2>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="940" colspan="2"><b>Gem nummeret på dit fund og dit personlige link.</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Gem nummeret på dit fund og dit personlige link.</b><br>
 Med linket kan du følge sagen på alle enheder.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Kortets ejer læser teksten, ser på filerne og tjekker kilden og datoen.</b></td></tr>
-<tr><td align="center"><img src=".github/readme/icons/step-3.svg" width="44" alt="3"></td><td colspan="2"><b>Hvis ejeren godkender fundet, viser kortet datoen og forbindelserne til andre fund.</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Kortets ejer læser teksten, ser på filerne og tjekker kilden og datoen.</b></td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td colspan="2"><b>Hvis ejeren godkender fundet, viser kortet datoen og forbindelserne til andre fund.</b><br>
 Kun det nødvendige materiale bliver offentligt.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/link.svg" width="44" alt=""></td><td colspan="2"><b>Linket viser, om dit fund er under behandling, på kortet eller afvist.</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/link.svg" width="44" alt=""></picture></td><td colspan="2"><b>Linket viser, om dit fund er under behandling, på kortet eller afvist.</b><br>
 Du kan også se grunden til et afslag, hvis ejeren har angivet den.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/check.svg" width="44" alt=""></td><td colspan="2"><b>Ejeren afviser gentagelser og forkerte oplysninger.</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>Ejeren afviser gentagelser og forkerte oplysninger.</b><br>
 En afvist idé kan stadig stå på kortet, så spillerne kan se, hvad andre allerede har undersøgt.</td></tr>
 </table>
 
 <p align="center">
-<a href="README.da.md"><img src=".github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="CONTRIBUTING.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src=".github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="CONTRIBUTING.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src=".github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
+<a href="README.da.md"><img src=".github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="CONTRIBUTING.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src=".github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="CONTRIBUTING.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src=".github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
 </p>

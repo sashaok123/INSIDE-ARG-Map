@@ -1,18 +1,18 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="solved-puzzles.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="solved-puzzles.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="solved-puzzles.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="solved-puzzles.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
-<h1><img src="../.github/readme/banner-solved-da.avif" width="100%" alt="Løste gåder. Sådan førte det ene svar til det næste"></h1>
+<h1><picture><img src="../.github/readme/banner-solved-da.avif" width="100%" alt="Løste gåder. Sådan førte det ene svar til det næste"></picture></h1>
 
 <p align="center"><b>De fleste af disse gåder gav nøglen til den næste.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Gåderne</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Gåderne</b><br>
 De to første ligger i selve spillet.<br>
 Resten fører ud af det, til en hjemmeside og til klistermærkerne fra samlerudgaven.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/review.svg" width="44" alt=""></td><td colspan="2"><b>Gennemgang</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Gennemgang</b><br>
 "Løst" betyder, at du selv kan efterprøve svaret, at playdead.com eller terminal41.link godtog det, eller at en anden person har bekræftet det.</td></tr>
 </table>
 
@@ -64,15 +64,15 @@ Billedet er gjort lysere.</sub>
 <table>
 <tr><td width="132" align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=963706434"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Skærmbillede fra en guide på Steam, 2017"></a></td><td width="880" colspan="2"><b>Steam</b> &nbsp;<sub>2017</sub><br>
 Skærmbillede fra en guide på Steam, 2017</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/game.svg" width="44" alt=""></td><td colspan="2"><b>Spillet</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td colspan="2"><b>Spillet</b><br>
 En gul ledning fører ind i majsmarken, og ét sted lyder skridtene, som om man går på metal.<br>
 Her fører en luge ned til en hemmelig bunker.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/audio.svg" width="44" alt=""></td><td colspan="2"><b>Melodien</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/audio.svg" width="44" alt=""></picture></td><td colspan="2"><b>Melodien</b><br>
 Døren dernede åbnes med et håndtag og 14 bevægelser.<br>
 De er en melodi, som man kan høre fra en båndoptager og fra radioer i nærheden af nogle af de skjulte kugler.</td></tr>
-<tr><td align="center"><a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="YouTube-kommentar af ZZZZZZach"></a></td><td colspan="2"><img src="../.github/readme/people-youtube-zzzzzzach.avif" width="24" align="absmiddle" alt="ZZZZZZach">&nbsp;<b>ZZZZZZach</b> &nbsp;<sub>29. juni 2016</sub><br>
+<tr><td align="center"><a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="YouTube-kommentar af ZZZZZZach"></a></td><td colspan="2"><picture><img src="../.github/readme/people-youtube-zzzzzzach.avif" width="24" align="absmiddle" alt="ZZZZZZach"></picture>&nbsp;<b>ZZZZZZach</b> &nbsp;<sub>29. juni 2016</sub><br>
 ZZZZZZach åbnede døren den 29. juni 2016, på udgivelsesdagen, og skrev koden i en kommentar.</td></tr>
-<tr><td align="center"><a href="https://www.youtube.com/watch?v=zRJ2-tEb89U&amp;lc=Ugg0za2QMR8uoXgCoAEC"><img src="../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="YouTube-kommentar af petereggboy"></a></td><td colspan="2"><img src="../.github/readme/people-youtube-petereggboy.avif" width="24" align="absmiddle" alt="petereggboy">&nbsp;<b>petereggboy</b> &nbsp;<sub>29. juni 2016</sub><br>
+<tr><td align="center"><a href="https://www.youtube.com/watch?v=zRJ2-tEb89U&amp;lc=Ugg0za2QMR8uoXgCoAEC"><img src="../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="YouTube-kommentar af petereggboy"></a></td><td colspan="2"><picture><img src="../.github/readme/people-youtube-petereggboy.avif" width="24" align="absmiddle" alt="petereggboy"></picture>&nbsp;<b>petereggboy</b> &nbsp;<sub>29. juni 2016</sub><br>
 To timer senere fortalte petereggboy, hvilken melodi det er.</td></tr>
 </table>
 
@@ -81,7 +81,7 @@ To timer senere fortalte petereggboy, hvilken melodi det er.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=how-open-hidden-bunker-hatch"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2016: En melodi åbner en dør"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="windows"></a>
 
@@ -98,14 +98,14 @@ Billede taget i pc-spillet i 4K til dette kort, en lampe er sat bag glasset</sub
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · i_hate_drm · Atøm · 2016"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm">&nbsp;<b>i_hate_drm</b> · <img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm">&nbsp;<b>Atøm</b> &nbsp;<sub>2016 · Steam</sub><br>
-I en tråd på Steam takkede i_hate_drm spillerne <img src="../.github/readme/initials/4d.svg" width="24" align="absmiddle" alt="MrHassanSan">&nbsp;<b>MrHassanSan</b> og <img src="../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="GregUCF90">&nbsp;<b>GregUCF90</b> for at aflæse tallene på vindue 04 og 4.<br>
+<tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · i_hate_drm · Atøm · 2016"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i_hate_drm</b> · <picture><img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>2016 · Steam</sub><br>
+I en tråd på Steam takkede i_hate_drm spillerne <picture><img src="../.github/readme/initials/4d.svg" width="24" align="absmiddle" alt="MrHassanSan"></picture>&nbsp;<b>MrHassanSan</b> og <picture><img src="../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="GregUCF90"></picture>&nbsp;<b>GregUCF90</b> for at aflæse tallene på vindue 04 og 4.<br>
 Den 11. juli 2016 tydede i_hate_drm ordene med en tabel på 5 gange 5 bogstaver og genkendte digtet.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=polybius-square"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Polybios-kvadratet"></a></td><td colspan="2"><b>Polybios-kvadratet</b><br>
-Den 14. juli fandt <img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm">&nbsp;<b>Atøm</b> de manglende tal i spillets filer.<br>
+Den 14. juli fandt <picture><img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> de manglende tal i spillets filer.<br>
 De giver ordene “pity this”, de første to ord i digtet af E. E. Cummings.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725846123058823179"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Mykonos · 25. juni 2020"></a><br>
-<a href="#mac"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Printeren på Mac"></a></td><td colspan="2"><img src="../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos">&nbsp;<b>Mykonos</b> &nbsp;<sub>25. juni 2020</sub><br>
+<a href="#mac"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Printeren på Mac"></a></td><td colspan="2"><picture><img src="../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25. juni 2020</sub><br>
 <b>Printeren på Mac</b><br>
 Hvad digtet skulle bruges til, viste sig først i 2020 med printeren i Mac-versionen.</td></tr>
 </table>
@@ -121,7 +121,7 @@ Tegning til dette kort</sub>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=polybius-square"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2016: Tal på vinduerne"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="email"></a>
 
@@ -137,13 +137,13 @@ Tegning til dette kort</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/461754130369609759"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Cowrus · 28. juni 2018"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-cowrus.avif" width="24" align="absmiddle" alt="Cowrus">&nbsp;<b>Cowrus</b> &nbsp;<sub>28. juni 2018</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/461754130369609759"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Cowrus · 28. juni 2018"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-cowrus.avif" width="24" align="absmiddle" alt="Cowrus"></picture>&nbsp;<b>Cowrus</b> &nbsp;<sub>28. juni 2018</sub><br>
 Skærmbillede: Cowrus, Discord, 28. juni 2018</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=two-emails-anthony-t-setrinamaire"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="E-mails i nuller og ettaller fra Anthony T. Setrinamairé"></a></td><td colspan="2"><b>E-mails i nuller og ettaller fra Anthony T. Setrinamairé</b><br>
 I juni 2018 fik folk, der tastede deres adresse ind på playdead.com, mærkelige e-mails med nuller og ettaller.<br>
 Afsenderen hed Anthony T. Setrinamairé.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-comms-main-viewgate-002"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Hovedsiden på terminal41.link: viewgate_002"></a></td><td colspan="2"><b>Hovedsiden på terminal41.link: viewgate_002</b><br>
-<img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> søgte efter navnet og fandt en YouTube-stream, "Terminal41 emergency comms transmission".<br>
+<picture><img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean"></picture>&nbsp;<b>Sean</b> søgte efter navnet og fandt en YouTube-stream, "Terminal41 emergency comms transmission".<br>
 Titlen førte til en hjemmeside, der lignede en gammel terminal, terminal41.link.</td></tr>
 </table>
 
@@ -152,7 +152,7 @@ Titlen førte til en hjemmeside, der lignede en gammel terminal, terminal41.link
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=two-emails-anthony-t-setrinamaire"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2018: Afsenderen af en e-mail"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="iphone"></a>
 
@@ -169,15 +169,15 @@ Tilsammen giver de <code>MULTIPLEPROBESDISPATCHED</code>.</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. DarkMatter · 4. oktober 2026 · diagram"></a></td><td width="880" colspan="2"><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>4. oktober 2026 · diagram</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. DarkMatter · 4. oktober 2026 · diagram"></a></td><td width="880" colspan="2"><picture><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4. oktober 2026 · diagram</sub><br>
 Tegning til dette kort ud fra rækkerne fra printeren på iOS</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=ios-printer-24-strings"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Printeren på iOS: 24 tegnrækker"></a></td><td colspan="2"><b>Printeren på iOS: 24 tegnrækker</b><br>
 På iPhone giver printeren en ny tegnrække hver time.<br>
-<img src="../media/faces/5acacf162972f4cc.avif" width="24" align="absmiddle" alt="Dodo0303">&nbsp;<b>Dodo0303</b> stillede på telefonens ur for at samle alle 24 på én gang.<br>
-Den 1. juli 2018 delte <img src="../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> hver tegnrække i rækker med fem tegn.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/pen.svg" width="44" alt=""></td><td colspan="2"><b>Bogstaverne</b><br>
+<picture><img src="../media/faces/5acacf162972f4cc.avif" width="24" align="absmiddle" alt="Dodo0303"></picture>&nbsp;<b>Dodo0303</b> stillede på telefonens ur for at samle alle 24 på én gang.<br>
+Den 1. juli 2018 delte <picture><img src="../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> hver tegnrække i rækker med fem tegn.</td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Bogstaverne</b><br>
 Hvert felt viste et bogstav.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>Koden</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2"><b>Koden</b><br>
 Tilsammen gav de <code>MULTIPLEPROBES​DISPATCHED</code>.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=first-printout"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Første udskrift fra playdead.com"></a></td><td colspan="2"><b>Første udskrift fra playdead.com</b><br>
 playdead.com havde et felt til kodeord.<br>
@@ -189,7 +189,7 @@ Hjemmesiden godtog ordet og svarede med en udskrift.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=multipleprobesdispatched"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2018: Printeren på iPhone"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="xbox"></a>
 
@@ -208,10 +208,10 @@ Tegning til dette kort, tegnrækker fra listen på wikien Game Detectives</sub>
 <table>
 <tr><td width="132" align="center"><a href="https://wiki.gamedetectives.net/w/Inside_ARG"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Game Detectives · INSIDE"></a></td><td width="880" colspan="2"><b>Game Detectives · INSIDE</b><br>
 De lange tegnrækker fra Xbox danner en cirkel.<br>
-<img src="../media/faces/de8f55a7a0135889.avif" width="24" align="absmiddle" alt="DAD3ANK">&nbsp;<b>DAD3ANK</b> fik idéen til at vende den ene halvdel, og to minutter senere viste <img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> den lukkede cirkel.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/691426507087675413"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Pitch Bright · 22. marts 2020"></a></td><td colspan="2"><img src="../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>22. marts 2020</sub><br>
+<picture><img src="../media/faces/de8f55a7a0135889.avif" width="24" align="absmiddle" alt="DAD3ANK"></picture>&nbsp;<b>DAD3ANK</b> fik idéen til at vende den ene halvdel, og to minutter senere viste <picture><img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean"></picture>&nbsp;<b>Sean</b> den lukkede cirkel.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/691426507087675413"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Pitch Bright · 22. marts 2020"></a></td><td colspan="2"><picture><img src="../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> &nbsp;<sub>22. marts 2020</sub><br>
 Den 7. juli 2018 kom det frem, at stregerne i den er punktskrift.<br>
-<img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> og Pitch Bright læste den sammen: <code>NEWPLANET​DISCOVERED</code>.<br>
+<picture><img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean"></picture>&nbsp;<b>Sean</b> og Pitch Bright læste den sammen: <code>NEWPLANET​DISCOVERED</code>.<br>
 playdead.com godtog også det ord.</td></tr>
 </table>
 
@@ -227,7 +227,7 @@ Tegning til dette kort</sub>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=newplanetdiscovered"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2018: Printeren på Xbox"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="acorn"></a>
 
@@ -246,8 +246,8 @@ Tegning til dette kort, tegnrækker fra listen på wikien Game Detectives</sub>
 <table>
 <tr><td width="132" align="center"><a href="https://wiki.gamedetectives.net/w/Inside_ARG"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Game Detectives · INSIDE"></a></td><td width="880" colspan="2"><b>Game Detectives · INSIDE</b><br>
 Printeren i pc-versionen har 32 lange tegnrækker med 32 tegn i hver.<br>
-Den 9. juli 2018 lavede <img src="../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> det første billede af dem, og <img src="../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ">&nbsp;<b>LukeFZ</b> lavede det fulde: et agern med tallet 41.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/check.svg" width="44" alt=""></td><td colspan="2"><b>Resultatet</b><br>
+Den 9. juli 2018 lavede <picture><img src="../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen"></picture>&nbsp;<b>Neuralzen</b> det første billede af dem, og <picture><img src="../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ"></picture>&nbsp;<b>LukeFZ</b> lavede det fulde: et agern med tallet 41.</td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>Resultatet</b><br>
 Hjemmesiden godtog ikke "acorn" som kodeord.<br>
 Det tredje ord manglede indtil april 2019.</td></tr>
 </table>
@@ -257,7 +257,7 @@ Det tredje ord manglede indtil april 2019.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=acorn-number-41"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2018: Printeren på pc"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="switch"></a>
 
@@ -277,8 +277,8 @@ Tegning til dette kort</sub>
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=ctrl-con-discon"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="CTRL CON DISCON"></a></td><td width="880" colspan="2"><b>CTRL CON DISCON</b><br>
 På Switch skriver printeren først CTRL CON DISCON i morsekode.<br>
-<img src="../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> fandt den rækkefølge, som controllerne skal kobles fra og til i.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Rozza · 14. april 2019"></a></td><td colspan="2"><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub><br>
+<picture><img src="../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen"></picture>&nbsp;<b>Neuralzen</b> fandt den rækkefølge, som controllerne skal kobles fra og til i.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Rozza · 14. april 2019"></a></td><td colspan="2"><picture><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub><br>
 Derefter giver printeren en af seks koder, for eksempel R2G2B6.<br>
 Koden afhænger af controllernes farve.</td></tr>
 <tr><td align="center"><a href="#gate"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Et billede af støj"></a></td><td colspan="2"><b>Et billede af støj</b><br>
@@ -291,7 +291,7 @@ I 2019 fik de samme farver et billede frem på siden gate/98.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=six-colour-codes-switch"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2018: Printeren på Switch"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="guess"></a>
 
@@ -308,10 +308,10 @@ Hele filen lagt på Discord, 13. april 2019, vendt rigtigt og beskåret til dett
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566462928123985921"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. thingy · 13. april 2019"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13. april 2019</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566462928123985921"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. thingy · 13. april 2019"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy"></picture>&nbsp;<b>thingy</b> &nbsp;<sub>13. april 2019</sub><br>
 Den 13. april 2019 tænkte thingy over, hvilken besked der kunne stå mellem de to kendte, og foreslog "life sign detected".</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=lifedetected"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="LIFEDETECTED"></a></td><td colspan="2"><b>LIFEDETECTED</b><br>
-Ti minutter senere tastede <img src="../.github/readme/people-discord-mkl.avif" width="24" align="absmiddle" alt="MKL">&nbsp;<b>MKL</b> LIFEDETECTED ind på playdead.com.<br>
+Ti minutter senere tastede <picture><img src="../.github/readme/people-discord-mkl.avif" width="24" align="absmiddle" alt="MKL"></picture>&nbsp;<b>MKL</b> LIFEDETECTED ind på playdead.com.<br>
 Det virkede.<br>
 Da alle tre ord var tastet ind, i vilkårlig rækkefølge, gav siden en tegning med en astronaut.</td></tr>
 </table>
@@ -321,7 +321,7 @@ Da alle tre ord var tastet ind, i vilkårlig rækkefølge, gav siden en tegning 
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=lifedetected"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2019: Et gættet ord"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="voice"></a>
 
@@ -338,14 +338,14 @@ Den sidste linje nævner adressen på siden gate/98.</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. DarkMatter · 4. oktober 2026 · diagram"></a></td><td width="880" colspan="2"><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>4. oktober 2026 · diagram</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. DarkMatter · 4. oktober 2026 · diagram"></a></td><td width="880" colspan="2"><picture><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4. oktober 2026 · diagram</sub><br>
 Ord skrevet ned af DarkMatter, tekst sat op på ny til dette kort</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/key.svg" width="44" alt=""></td><td colspan="2"><b>Sporet</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/key.svg" width="44" alt=""></picture></td><td colspan="2"><b>Sporet</b><br>
 I tegningens gennemsigtighed ligger der en lyd.<br>
-<img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> fik den frem samme dag: En stemme læser systemtjek op.</td></tr>
+<picture><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> fik den frem samme dag: En stemme læser systemtjek op.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-gate-98-big-picture"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Siden gate/98 og dens store billede"></a></td><td colspan="2"><b>Siden gate/98 og dens store billede</b><br>
-<img src="../media/faces/4a27f4103e527971.avif" width="24" align="absmiddle" alt="Juicy">&nbsp;<b>Juicy</b> skrev ordene ned, og den sidste linje var en adresse, <code>repo-comms-gate-98-connect</code>.<br>
-<img src="../media/faces/827003be76db8e46.avif" width="24" align="absmiddle" alt="SSSZmeY">&nbsp;<b>SSSZmeY</b> udelod ordet repo og åbnede siden gate/98 på terminal41.link.</td></tr>
+<picture><img src="../media/faces/4a27f4103e527971.avif" width="24" align="absmiddle" alt="Juicy"></picture>&nbsp;<b>Juicy</b> skrev ordene ned, og den sidste linje var en adresse, <code>repo-comms-gate-98-connect</code>.<br>
+<picture><img src="../media/faces/827003be76db8e46.avif" width="24" align="absmiddle" alt="SSSZmeY"></picture>&nbsp;<b>SSSZmeY</b> udelod ordet repo og åbnede siden gate/98 på terminal41.link.</td></tr>
 </table>
 
 <p align="center">
@@ -353,7 +353,7 @@ I tegningens gennemsigtighed ligger der en lyd.<br>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=words-hidden-voice-recording"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2019: En stemme i tegningen"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="gate"></a>
 
@@ -373,9 +373,9 @@ Tegning til dette kort, lavet ud fra billedet fra siden gate/98</sub>
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=six-hidden-colour-layers"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Seks skjulte lag i billedet fra gate/98"></a></td><td width="880" colspan="2"><b>Seks skjulte lag i billedet fra gate/98</b><br>
 På siden gate/98 lå der et billede på 2048 gange 4096 pixels, som ligner ren støj.<br>
-Efter et tip fra <img src="../media/faces/a8c77a3127784000.avif" width="24" align="absmiddle" alt="gsBASE">&nbsp;<b>gsBASE</b> læste <img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> de seks koder fra Switch som farver: R2G2B6 er #020206, næsten sort.<br>
+Efter et tip fra <picture><img src="../media/faces/a8c77a3127784000.avif" width="24" align="absmiddle" alt="gsBASE"></picture>&nbsp;<b>gsBASE</b> læste <picture><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> de seks koder fra Switch som farver: R2G2B6 er #020206, næsten sort.<br>
 Prikkerne i de seks farver viser en planet og under den endnu en adresse.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566797749056700427"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Rozza · 14. april 2019"></a></td><td colspan="2"><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub><br>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566797749056700427"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Rozza · 14. april 2019"></a></td><td colspan="2"><picture><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub><br>
 Rozza åbnede den den 14. april 2019.<br>
 Det var en side, der kunne lukke terminalen ned.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=all-systems-hibernating"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="[all systems hibernating]: hjemmesiden terminal41 går offline"></a></td><td colspan="2"><b>[all systems hibernating]: hjemmesiden terminal41 går offline</b><br>
@@ -387,7 +387,7 @@ Den 17. april sluttede en nedtælling, og så stod der kun "all systems hibernat
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=all-six-layers-together-shutdown-address"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2019: Et billede af støj"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="acorn42"></a>
 
@@ -404,12 +404,12 @@ Den røde prik viser en mulig placering af den manglende pixel.</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. DarkMatter · 4. oktober 2026 · diagram"></a></td><td width="880" colspan="2"><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>4. oktober 2026 · diagram</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. DarkMatter · 4. oktober 2026 · diagram"></a></td><td width="880" colspan="2"><picture><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4. oktober 2026 · diagram</sub><br>
 DarkMatters diagram over ARG'en, Discord, 4. oktober 2026, hvert felt forstørret</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-saf-dat-col"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Siden saf_dat_col på terminal41.link: 2 MB beskadigede data"></a></td><td colspan="2"><b>Siden saf_dat_col på terminal41.link: 2 MB beskadigede data</b><br>
 En adresse stod med sort på sort nederst på en side.<br>
 Den førte til 2 MB beskadigede data.<br>
-<img src="../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ">&nbsp;<b>LukeFZ</b>, <img src="../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b> og <img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> fik et gråt billede ud af dem, et agern med tallet 42.</td></tr>
+<picture><img src="../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ"></picture>&nbsp;<b>LukeFZ</b>, <picture><img src="../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm"></picture>&nbsp;<b>Algorythm</b> og <picture><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> fik et gråt billede ud af dem, et agern med tallet 42.</td></tr>
 </table>
 
 <p align="center">
@@ -417,7 +417,7 @@ Den førte til 2 MB beskadigede data.<br>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=restored-picture-42-42"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2019: Endnu et agern"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="names"></a>
 
@@ -435,10 +435,10 @@ Tegning til dette kort, hashes fra den gemte side</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567045437656268840"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Sean · 14. april 2019"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> &nbsp;<sub>14. april 2019</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567045437656268840"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Sean · 14. april 2019"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean"></picture>&nbsp;<b>Sean</b> &nbsp;<sub>14. april 2019</sub><br>
 Den 14. april 2019 opdagede Sean, at tegnrækkerne på takkesiden på terminal41.link var hashes af spillernes navne.<br>
 Hver hash er et fingeraftryk af et navn lavet med SHA-256.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/check.svg" width="44" alt=""></td><td colspan="2"><b>Resultatet</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>Resultatet</b><br>
 Spillerne har fundet navne til 115 af de 118 forskellige poster.</td></tr>
 </table>
 
@@ -447,7 +447,7 @@ Spillerne har fundet navne til 115 af de 118 forskellige poster.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=people-who-contributed-solving-arg"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2019: En tak i kode"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="stickers"></a>
 
@@ -465,15 +465,15 @@ Bogstaverne giver adressen <code>dat/534brn9653f9j8mmd</code>.</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/704766677287698512"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. twinysam · 28. april 2020"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam">&nbsp;<b>twinysam</b> &nbsp;<sub>28. april 2020</sub><br>
-twinysam (Santi), 28. april 2020 · <img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b>, 20. marts 2020 · Discord</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. aperson1 · 20. marts 2020"></a></td><td colspan="2"><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>20. marts 2020</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/704766677287698512"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. twinysam · 28. april 2020"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>28. april 2020</sub><br>
+twinysam (Santi), 28. april 2020 · <picture><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b>, 20. marts 2020 · Discord</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. aperson1 · 20. marts 2020"></a></td><td colspan="2"><picture><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>20. marts 2020</sub><br>
 Den 20. marts 2020 delte aperson1 en tegning med alle ni baggrunde fra klistermærkerne.<br>
-Den sidste brik kom fra <img src="../.github/readme/people-discord-boognish.avif" width="24" align="absmiddle" alt="Boognish">&nbsp;<b>Boognishs</b> foto af klistermærke 066.<br>
+Den sidste brik kom fra <picture><img src="../.github/readme/people-discord-boognish.avif" width="24" align="absmiddle" alt="Boognish"></picture>&nbsp;<b>Boognishs</b> foto af klistermærke 066.<br>
 Tilsammen viste brikkerne en printer og en del af en adresse.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Panda · 21. april 2020 · adresse"></a></td><td colspan="2"><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda">&nbsp;<b>Panda</b> &nbsp;<sub>21. april 2020 · adresse</sub><br>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Panda · 21. april 2020 · adresse"></a></td><td colspan="2"><picture><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda"></picture>&nbsp;<b>Panda</b> &nbsp;<sub>21. april 2020 · adresse</sub><br>
 Den 21. april fandt Panda hele adressen i den åbne filliste på terminal41.link.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. twinysam · 21. april 2020"></a></td><td colspan="2"><img src="../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam">&nbsp;<b>twinysam</b> &nbsp;<sub>21. april 2020</sub><br>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. twinysam · 21. april 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21. april 2020</sub><br>
 twinysam genkendte teksten fra klistermærkerne.</td></tr>
 </table>
 
@@ -482,7 +482,7 @@ twinysam genkendte teksten fra klistermærkerne.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=nine-sticker-backgrounds-give-address"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2020: Billeder på klistermærkerne"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="yes"></a>
 
@@ -501,19 +501,19 @@ Tegning til dette kort ud fra linjer fra den gemte side</sub>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048910851440650"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Panda · 21. april 2020 · adresse"></a><br>
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-534brn-damaged-picture-text"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Siden 534brn: et beskadiget billede som tekst"></a></td><td width="880" colspan="2"><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda">&nbsp;<b>Panda</b> &nbsp;<sub>21. april 2020 · adresse</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-534brn-damaged-picture-text"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Siden 534brn: et beskadiget billede som tekst"></a></td><td width="880" colspan="2"><picture><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda"></picture>&nbsp;<b>Panda</b> &nbsp;<sub>21. april 2020 · adresse</sub><br>
 <b>Siden 534brn: et beskadiget billede som tekst</b><br>
 Den 21. april 2020 førte siden fra klistermærkerne spillerne til et spørgsmål.<br>
 Skulle de lukke terminalen ned?</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049528551047238"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. aperson1 · 21. april 2020"></a><br>
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=shut-terminal-down-yes-no"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Skal terminalen lukkes ned: ja eller nej"></a></td><td colspan="2"><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>21. april 2020</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=shut-terminal-down-yes-no"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Skal terminalen lukkes ned: ja eller nej"></a></td><td colspan="2"><picture><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>21. april 2020</sub><br>
 <b>Skal terminalen lukkes ned: ja eller nej</b><br>
 aperson1 føjede bogstavet y til adressen.<br>
 Siderne på terminal41.link forsvandt samme dag.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1539129720711544832"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Panda · 18. august 2026"></a></td><td colspan="2"><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda">&nbsp;<b>Panda</b> &nbsp;<sub>18. august 2026, Discord</sub><blockquote>we answered it without thinking it would nuke the entire site</blockquote></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1539129720711544832"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Panda · 18. august 2026"></a></td><td colspan="2"><picture><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda"></picture>&nbsp;<b>Panda</b> &nbsp;<sub>18. august 2026, Discord</sub><blockquote>we answered it without thinking it would nuke the entire site</blockquote></td></tr>
 </table>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="mac"></a>
 
@@ -532,11 +532,11 @@ Tegning til dette kort</sub>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. EitherOr · 25. juni 2020"></a><br>
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=macos-printer-16-strings"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Printeren på macOS: 16 tegnrækker"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr">&nbsp;<b>EitherOr</b> &nbsp;<sub>25. juni 2020</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=macos-printer-16-strings"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Printeren på macOS: 16 tegnrækker"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr"></picture>&nbsp;<b>EitherOr</b> &nbsp;<sub>25. juni 2020</sub><br>
 <b>Printeren på macOS: 16 tegnrækker</b><br>
 Den 25. juni 2020 foreslog EitherOr, at prikkerne i tegnrækkerne fra printeren på Mac kunne markere bogstaver i en tekst.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Mykonos · 25. juni 2020"></a><br>
-<a href="#windows"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Tal på vinduerne"></a></td><td colspan="2"><img src="../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos">&nbsp;<b>Mykonos</b> &nbsp;<sub>25. juni 2020</sub><br>
+<a href="#windows"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Tal på vinduerne"></a></td><td colspan="2"><picture><img src="../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25. juni 2020</sub><br>
 <b>Tal på vinduerne</b><br>
 Mykonos så, at de 16 tegnrækker passede til digtet af E. E. Cummings.</td></tr>
 <tr><td align="center"><a href="still-open.da.md#reboot"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Reboot pending"></a></td><td colspan="2"><b>Reboot pending</b><br>
@@ -548,7 +548,7 @@ Prikkerne gav ordene hibernation in progress reboot pending.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=macos-strings-laid-poem"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2020: Printeren på Mac"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="life"></a>
 
@@ -565,12 +565,12 @@ Tegning til dette kort, beregnet efter reglerne i Game of Life</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../.github/readme/icons/game.svg" width="44" alt=""></td><td width="880" colspan="2"><b>Spillet</b><br>
+<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>Spillet</b><br>
 Conways Game of Life er en simulation, hvor celler lever og dør efter enkle regler.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/check.svg" width="44" alt=""></td><td colspan="2"><b>Resultatet</b><br>
-Den 10. juni 2021 opdagede <img src="../.github/readme/people-discord-4987372.avif" width="24" align="absmiddle" alt="4987372">&nbsp;<b>4987372</b>, at et af dens startmønstre hedder Acorn, altså agern.<br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>Resultatet</b><br>
+Den 10. juni 2021 opdagede <picture><img src="../.github/readme/people-discord-4987372.avif" width="24" align="absmiddle" alt="4987372"></picture>&nbsp;<b>4987372</b>, at et af dens startmønstre hedder Acorn, altså agern.<br>
 Lægger man mønsterets 41. trin oven på agernet fra printeren i pc-versionen, får man det ord, der kun var gættet i 2019.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. DarkMatter · 4. oktober 2026 · diagram"></a></td><td colspan="2"><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>4. oktober 2026 · diagram</sub><br>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. DarkMatter · 4. oktober 2026 · diagram"></a></td><td colspan="2"><picture><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4. oktober 2026 · diagram</sub><br>
 DarkMatters diagram over ARG'en, Discord, 4. oktober 2026, hvert felt forstørret</td></tr>
 </table>
 
@@ -584,7 +584,7 @@ DarkMatters diagram over ARG'en, Discord, 4. oktober 2026, hvert felt forstørre
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=game-life-acorn-step-41"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2021: Sådan gemmer ordet sig i agernet"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="rick"></a>
 
@@ -603,12 +603,12 @@ Sat sammen til dette kort af billeder fra DarkMatter, Discord, den 27. april 202
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../.github/readme/icons/key.svg" width="44" alt=""></td><td width="880" colspan="2"><b>Sporet</b><br>
-Den 25. april 2026 så <img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> omridset af en person i billedet fra gate/98.<br>
+<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/key.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>Sporet</b><br>
+Den 25. april 2026 så <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> omridset af en person i billedet fra gate/98.<br>
 Han foreslog, at det var et billede fra en musikvideo med Rick Astley.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498421988899946726"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. DarkMatter · 27. april 2026"></a></td><td colspan="2"><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27. april 2026</sub><br>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498421988899946726"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. DarkMatter · 27. april 2026"></a></td><td colspan="2"><picture><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27. april 2026</sub><br>
 Den 27. april gjorde DarkMatter billedet tydeligere og fandt det samme billede 2:21 inde i videoen.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/review.svg" width="44" alt=""></td><td colspan="2"><b>Gennemgang</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Gennemgang</b><br>
 Nederst til venstre i billedet ses en tydeligere udgave af det samme.<br>
 Den kommer fra et tjek til dette kort, hvor støjen blev fjernet fra hele videobilledet.<br>
 Ved siden af står billedet fra videoen.</td></tr>
@@ -619,7 +619,7 @@ Ved siden af står billedet fra videoen.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=rick-astley-gate-98-picture"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 2026: Rick Astley"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="more"></a>
 
@@ -630,11 +630,11 @@ Ved siden af står billedet fra videoen.</td></tr>
 </div>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/map.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Kortet</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Kortet</b><br>
 Kortet viser trinene bag 258 fund og beskriver i alt 855 forsøg.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/camera.svg" width="44" alt=""></td><td colspan="2"><b>Animationen</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td colspan="2"><b>Animationen</b><br>
 Sådan blev det løst viser otte løsninger som animationer.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2"><b>Filerne</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2"><b>Filerne</b><br>
 I mappen Løs gåderne selv ligger filer og scripts, så du kan løse en gåde forfra.</td></tr>
 </table>
 
@@ -643,5 +643,5 @@ I mappen Løs gåderne selv ligger filer og scripts, så du kan løse en gåde f
 </p>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="solved-puzzles.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="solved-puzzles.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="solved-puzzles.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="solved-puzzles.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
 </p>

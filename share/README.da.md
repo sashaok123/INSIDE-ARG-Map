@@ -3,7 +3,7 @@
 <p align="center">
 <a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a>
 <a href="README.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a>
-<img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk">
+<picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture>
 <a href="README.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
@@ -12,7 +12,7 @@
 <p align="center"><b>Åbn æsken med samlerudgaven.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Vigtigt</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vigtigt</b><br>
 Lad det sorte papir være lukket.<br>
 Tag ét foto af tegnet og nummeret.<br>
 Vil du beholde æsken forseglet, så skriv bare til os.</td></tr>
@@ -29,7 +29,7 @@ Vil du beholde æsken forseglet, så skriv bare til os.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/archive.svg" width="44" alt=""></td><td width="940" colspan="2"><b>GitHub</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/archive.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>GitHub</b><br>
 twinysam (Santi) og Raezores vedligeholder arkivet.<br>
 Alle kan se dit opslag og dine vedhæftede filer på GitHub.<br>
 Undgå at få adresser og andre personlige oplysninger med på billedet.</td></tr>
@@ -38,28 +38,28 @@ Undgå at få adresser og andre personlige oplysninger med på billedet.</td></t
 <h2 align="center">Vælg et billede og en tekst</h2>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/people.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Læs først gruppens regler.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Læs først gruppens regler.</b><br>
 Del opslaget et sted, hvor folk samler på spil.<br>
 Undgå at sende det samme opslag flere gange.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/message.svg" width="44" alt=""></td><td colspan="2"><b>Discord · Telegram</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/message.svg" width="44" alt=""></picture></td><td colspan="2"><b>Discord · Telegram</b><br>
 Til Discord og Telegram passer det kvadratiske billede og den mellemlange tekst.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/phone.svg" width="44" alt=""></td><td colspan="2"><b>Instagram</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/phone.svg" width="44" alt=""></picture></td><td colspan="2"><b>Instagram</b><br>
 Til Instagram kan du vælge det kvadratiske billede eller en lodret story.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/thread.svg" width="44" alt=""></td><td colspan="2"><b>X</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/thread.svg" width="44" alt=""></picture></td><td colspan="2"><b>X</b><br>
 Til X passer det brede billede og den korte tekst.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/list.svg" width="44" alt=""></td><td colspan="2"><b>Reddit</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/list.svg" width="44" alt=""></picture></td><td colspan="2"><b>Reddit</b><br>
 Til Reddit kan du bruge den foreslåede titel, det brede billede og den lange tekst.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/game.svg" width="44" alt=""></td><td colspan="2"><b>Steam</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td colspan="2"><b>Steam</b><br>
 Til Steam og andre fora kan du bruge den lange tekst og det brede billede.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/printer.svg" width="44" alt=""></td><td colspan="2"><b>A4</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/printer.svg" width="44" alt=""></picture></td><td colspan="2"><b>A4</b><br>
 Brug PDF-filen i A4 til udskrift.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2"><b><code>text.md</code></b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2"><b><code>text.md</code></b><br>
 Hver tekstfil indeholder tre opslag, en billedbeskrivelse og en titel til Reddit.<br>
 Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 </table>
 
 <p align="center">
-<img src="../.github/readme/links/divider-share-1.svg" width="100%" alt="Vælg et sprog">
+<picture><img src="../.github/readme/links/divider-share-1.svg" width="100%" alt="Vælg et sprog"></picture>
 </p>
 
 <h2 align="center">Vælg et sprog</h2>
@@ -72,10 +72,11 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <tr><td width="132" align="center"><sub><b>Tekst og tryk</b></sub><br>
 <a href="en/text.md"><img src="../.github/readme/links/link-inline-share-text-da.avif" height="28" alt="English · Opslag"></a><br>
 <a href="en/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="English · PDF"></a><br>
+<a href="en/leaflet.png"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="English · Billede"></a><br>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="en/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="English · Kvadrat"></a><br>
 <a href="en/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="English · Bred"></a><br>
-<a href="en/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="English · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="en/leaflet.png"><img width="150" src="../.github/readme/share/en.avif" alt="English · Send us a photo of your INSIDE sticker!"></a></p></td></tr>
+<a href="en/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="English · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/en.avif" alt="English · Send us a photo of your INSIDE sticker!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Русский</h3>
@@ -84,10 +85,11 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <tr><td width="132" align="center"><sub><b>Tekst og tryk</b></sub><br>
 <a href="ru/text.md"><img src="../.github/readme/links/link-inline-share-text-da.avif" height="28" alt="Русский · Opslag"></a><br>
 <a href="ru/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Русский · PDF"></a><br>
+<a href="ru/leaflet.png"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="Русский · Billede"></a><br>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="ru/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="Русский · Kvadrat"></a><br>
 <a href="ru/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="Русский · Bred"></a><br>
-<a href="ru/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Русский · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="ru/leaflet.png"><img width="150" src="../.github/readme/share/ru.avif" alt="Русский · Пришлите фото своего стикера из INSIDE!"></a></p></td></tr>
+<a href="ru/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Русский · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/ru.avif" alt="Русский · Пришлите фото своего стикера из INSIDE!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Dansk</h3>
@@ -96,10 +98,11 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <tr><td width="132" align="center"><sub><b>Tekst og tryk</b></sub><br>
 <a href="da/text.md"><img src="../.github/readme/links/link-inline-share-text-da.avif" height="28" alt="Dansk · Opslag"></a><br>
 <a href="da/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Dansk · PDF"></a><br>
+<a href="da/leaflet.png"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="Dansk · Billede"></a><br>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="da/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="Dansk · Kvadrat"></a><br>
 <a href="da/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="Dansk · Bred"></a><br>
-<a href="da/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Dansk · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="da/leaflet.png"><img width="150" src="../.github/readme/share/da.avif" alt="Dansk · Send et foto af dit INSIDE-klistermærke!"></a></p></td></tr>
+<a href="da/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Dansk · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/da.avif" alt="Dansk · Send et foto af dit INSIDE-klistermærke!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Español</h3>
@@ -108,10 +111,11 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <tr><td width="132" align="center"><sub><b>Tekst og tryk</b></sub><br>
 <a href="es/text.md"><img src="../.github/readme/links/link-inline-share-text-da.avif" height="28" alt="Español · Opslag"></a><br>
 <a href="es/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Español · PDF"></a><br>
+<a href="es/leaflet.png"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="Español · Billede"></a><br>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="es/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="Español · Kvadrat"></a><br>
 <a href="es/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="Español · Bred"></a><br>
-<a href="es/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Español · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="es/leaflet.png"><img width="150" src="../.github/readme/share/es.avif" alt="Español · ¡Envía una foto de tu pegatina INSIDE!"></a></p></td></tr>
+<a href="es/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Español · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/es.avif" alt="Español · ¡Envía una foto de tu pegatina INSIDE!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Português (Brasil)</h3>
@@ -120,10 +124,11 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <tr><td width="132" align="center"><sub><b>Tekst og tryk</b></sub><br>
 <a href="pt-br/text.md"><img src="../.github/readme/links/link-inline-share-text-da.avif" height="28" alt="Português (Brasil) · Opslag"></a><br>
 <a href="pt-br/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Português (Brasil) · PDF"></a><br>
+<a href="pt-br/leaflet.png"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="Português (Brasil) · Billede"></a><br>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="pt-br/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="Português (Brasil) · Kvadrat"></a><br>
 <a href="pt-br/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="Português (Brasil) · Bred"></a><br>
-<a href="pt-br/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Português (Brasil) · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="pt-br/leaflet.png"><img width="150" src="../.github/readme/share/pt-br.avif" alt="Português (Brasil) · Mande uma foto do seu adesivo de INSIDE!"></a></p></td></tr>
+<a href="pt-br/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Português (Brasil) · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/pt-br.avif" alt="Português (Brasil) · Mande uma foto do seu adesivo de INSIDE!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Deutsch</h3>
@@ -132,10 +137,11 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <tr><td width="132" align="center"><sub><b>Tekst og tryk</b></sub><br>
 <a href="de/text.md"><img src="../.github/readme/links/link-inline-share-text-da.avif" height="28" alt="Deutsch · Opslag"></a><br>
 <a href="de/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Deutsch · PDF"></a><br>
+<a href="de/leaflet.png"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="Deutsch · Billede"></a><br>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="de/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="Deutsch · Kvadrat"></a><br>
 <a href="de/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="Deutsch · Bred"></a><br>
-<a href="de/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Deutsch · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="de/leaflet.png"><img width="150" src="../.github/readme/share/de.avif" alt="Deutsch · Schick uns ein Foto vom INSIDE-Sticker!"></a></p></td></tr>
+<a href="de/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Deutsch · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/de.avif" alt="Deutsch · Schick uns ein Foto vom INSIDE-Sticker!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Français</h3>
@@ -144,10 +150,11 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <tr><td width="132" align="center"><sub><b>Tekst og tryk</b></sub><br>
 <a href="fr/text.md"><img src="../.github/readme/links/link-inline-share-text-da.avif" height="28" alt="Français · Opslag"></a><br>
 <a href="fr/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Français · PDF"></a><br>
+<a href="fr/leaflet.png"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="Français · Billede"></a><br>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="fr/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="Français · Kvadrat"></a><br>
 <a href="fr/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="Français · Bred"></a><br>
-<a href="fr/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Français · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="fr/leaflet.png"><img width="150" src="../.github/readme/share/fr.avif" alt="Français · Envoyez la photo de l’autocollant INSIDE"></a></p></td></tr>
+<a href="fr/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Français · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/fr.avif" alt="Français · Envoyez la photo de l’autocollant INSIDE"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Italiano</h3>
@@ -156,10 +163,11 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <tr><td width="132" align="center"><sub><b>Tekst og tryk</b></sub><br>
 <a href="it/text.md"><img src="../.github/readme/links/link-inline-share-text-da.avif" height="28" alt="Italiano · Opslag"></a><br>
 <a href="it/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Italiano · PDF"></a><br>
+<a href="it/leaflet.png"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="Italiano · Billede"></a><br>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="it/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="Italiano · Kvadrat"></a><br>
 <a href="it/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="Italiano · Bred"></a><br>
-<a href="it/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Italiano · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="it/leaflet.png"><img width="150" src="../.github/readme/share/it.avif" alt="Italiano · Invia una foto dell’adesivo di INSIDE!"></a></p></td></tr>
+<a href="it/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Italiano · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/it.avif" alt="Italiano · Invia una foto dell’adesivo di INSIDE!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Polski</h3>
@@ -168,10 +176,11 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <tr><td width="132" align="center"><sub><b>Tekst og tryk</b></sub><br>
 <a href="pl/text.md"><img src="../.github/readme/links/link-inline-share-text-da.avif" height="28" alt="Polski · Opslag"></a><br>
 <a href="pl/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="Polski · PDF"></a><br>
+<a href="pl/leaflet.png"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="Polski · Billede"></a><br>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="pl/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="Polski · Kvadrat"></a><br>
 <a href="pl/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="Polski · Bred"></a><br>
-<a href="pl/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Polski · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="pl/leaflet.png"><img width="150" src="../.github/readme/share/pl.avif" alt="Polski · Wyślij zdjęcie swojej naklejki z INSIDE!"></a></p></td></tr>
+<a href="pl/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="Polski · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/pl.avif" alt="Polski · Wyślij zdjęcie swojej naklejki z INSIDE!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">日本語</h3>
@@ -180,10 +189,11 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <tr><td width="132" align="center"><sub><b>Tekst og tryk</b></sub><br>
 <a href="ja/text.md"><img src="../.github/readme/links/link-inline-share-text-da.avif" height="28" alt="日本語 · Opslag"></a><br>
 <a href="ja/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="日本語 · PDF"></a><br>
+<a href="ja/leaflet.png"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="日本語 · Billede"></a><br>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="ja/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="日本語 · Kvadrat"></a><br>
 <a href="ja/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="日本語 · Bred"></a><br>
-<a href="ja/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="日本語 · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="ja/leaflet.png"><img width="150" src="../.github/readme/share/ja.avif" alt="日本語 · INSIDEのシールの写真を送ってください！"></a></p></td></tr>
+<a href="ja/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="日本語 · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/ja.avif" alt="日本語 · INSIDEのシールの写真を送ってください！"></picture></p></td></tr>
 </table>
 
 <h3 align="center">한국어</h3>
@@ -192,10 +202,11 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <tr><td width="132" align="center"><sub><b>Tekst og tryk</b></sub><br>
 <a href="ko/text.md"><img src="../.github/readme/links/link-inline-share-text-da.avif" height="28" alt="한국어 · Opslag"></a><br>
 <a href="ko/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="한국어 · PDF"></a><br>
+<a href="ko/leaflet.png"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="한국어 · Billede"></a><br>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="ko/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="한국어 · Kvadrat"></a><br>
 <a href="ko/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="한국어 · Bred"></a><br>
-<a href="ko/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="한국어 · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="ko/leaflet.png"><img width="150" src="../.github/readme/share/ko.avif" alt="한국어 · INSIDE 스티커 사진을 보내 주세요!"></a></p></td></tr>
+<a href="ko/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="한국어 · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/ko.avif" alt="한국어 · INSIDE 스티커 사진을 보내 주세요!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">简体中文</h3>
@@ -204,21 +215,22 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <tr><td width="132" align="center"><sub><b>Tekst og tryk</b></sub><br>
 <a href="zh/text.md"><img src="../.github/readme/links/link-inline-share-text-da.avif" height="28" alt="简体中文 · Opslag"></a><br>
 <a href="zh/leaflet.pdf"><img src="../.github/readme/links/link-share-pdf-en.svg" height="28" alt="简体中文 · PDF"></a><br>
+<a href="zh/leaflet.png"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="简体中文 · Billede"></a><br>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="zh/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="简体中文 · Kvadrat"></a><br>
 <a href="zh/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="简体中文 · Bred"></a><br>
-<a href="zh/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="简体中文 · Story"></a></td><td width="880" colspan="2"><p align="center"><a href="zh/leaflet.png"><img width="150" src="../.github/readme/share/zh.avif" alt="简体中文 · 请把你的《INSIDE》贴纸照片发给我们！"></a></p></td></tr>
+<a href="zh/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="简体中文 · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/zh.avif" alt="简体中文 · 请把你的《INSIDE》贴纸照片发给我们！"></picture></p></td></tr>
 </table>
 
 <p align="center">
-<img src="../.github/readme/links/divider-share-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-share-2.svg" width="100%" alt=""></picture>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/pen.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Er et af sprogene dit modersmål?</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Er et af sprogene dit modersmål?</b><br>
 Fortæl os gerne, hvad der lyder forkert.<br>
 Send sætningen og dit forslag via et af de tre links ovenfor.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b><code>build/build.py</code></b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b><code>build/build.py</code></b><br>
 Byg alle opslag og galleriet fra de gemte data med <code>python build/build.py</code>.<br>
 Kontrollér filerne med <code>python build/build.py --check</code>.</td></tr>
 </table>
@@ -226,7 +238,7 @@ Kontrollér filerne med <code>python build/build.py --check</code>.</td></tr>
 <p align="center">
 <a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a>
 <a href="README.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a>
-<img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk">
+<picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture>
 <a href="README.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
 </p>

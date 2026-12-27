@@ -1,19 +1,19 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="README.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="README.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="README.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="README.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
 <h1 align="center">Indbakke</h1>
 
 <p align="center"><b>Nye fund havner ikke længere i denne mappe.</b></p>
 
-<img src="../.github/readme/links/divider-inbox-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-inbox-1.svg" width="100%" alt=""></picture>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/mail.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Formularen</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/mail.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Formularen</b><br>
 Siden 23. december 2026 har formularen på kortet sendt dem til en privat indbakke.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/review.svg" width="44" alt=""></td><td colspan="2"><b>Gennemgang</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Gennemgang</b><br>
 Kortets ejer gennemgår hvert fund, før det vises på kortet.</td></tr>
 </table>
 
@@ -22,5 +22,5 @@ Kortets ejer gennemgår hvert fund, før det vises på kortet.</td></tr>
 </p>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="README.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="README.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="README.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="README.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
 </p>

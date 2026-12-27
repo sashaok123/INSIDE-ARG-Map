@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="sticker-hunt.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="sticker-hunt.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="sticker-hunt.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="sticker-hunt.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
 <h1><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/banner-hunt-da-light.avif"><img src="../.github/readme/banner-hunt-da-dark.avif" width="100%" alt="Jagten på klistermærker"></picture></h1>
@@ -10,7 +10,7 @@
 Tegnene danner en række med 108 pladser, som spillerne endnu ikke kan læse, så de mangler fotos til de sidste 42 pladser.</p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Fotos af 84 klistermærker dækker 66 af 108 pladser.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Fotos af 84 klistermærker dækker 66 af 108 pladser.</b><br>
 Der mangler fotos til 42 pladser.</td></tr>
 </table>
 
@@ -166,7 +166,7 @@ Nu er 66 af 108 pladser fyldt, og 42 er tomme.</td></tr>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 27. september 2026 · To nye videoer fra Oddheader"></a></td><td width="880" colspan="2"><sub>27. september 2026</sub> · <b>To nye videoer fra Oddheader</b><br>
 Efter video to kom 476 fra TheNinjaDefuse, 072 fra ColinFrick og 317 via ColinFrick.<br>
 Efter video tre kom meldinger om prikker på 369 og 427 uden fotos.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/search.svg" width="44" alt=""></td><td colspan="2"><b>Videoen i september fik pex med i jagten.</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Videoen i september fik pex med i jagten.</b><br>
 Fra pex kom nye kilder til 021, 223 og 324.<br>
 Et svar på Reddit gav post U47 om to forseglede eksemplarer.</td></tr>
 </table>
@@ -224,31 +224,31 @@ Den 21. april genkendte twinysam (Santi) adressen, som Panda fandt.</td></tr>
 
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/328.da.html"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="INSIDE · Klistermærke 328"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · dragonslayer875 · 26. januar 2020"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-dragonslayer875.avif" width="24" align="absmiddle" alt="dragonslayer875">&nbsp;<b>dragonslayer875</b> <sub>26. januar 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · dragonslayer875 · 26. januar 2020"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-dragonslayer875.avif" width="24" align="absmiddle" alt="dragonslayer875"></picture>&nbsp;<b>dragonslayer875</b> <sub>26. januar 2020</sub><br>
 <b>Brik D · Mærke 328</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/154.da.html"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="INSIDE · Klistermærke 154"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671101293586022408"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pitch Bright · 26. januar 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>26. januar 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671101293586022408"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pitch Bright · 26. januar 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>26. januar 2020</sub><br>
 <b>Brik A · Mærke 154</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/245.da.html"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="INSIDE · Klistermærke 245"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671093484068929540"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pitch Bright · 26. januar 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>26. januar 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671093484068929540"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pitch Bright · 26. januar 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>26. januar 2020</sub><br>
 <b>Brik B · Mærke 245</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/059.da.html"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="INSIDE · Klistermærke 059"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671031377411571771"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Athelas · 26. januar 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-athelas.avif" width="24" align="absmiddle" alt="Athelas">&nbsp;<b>Athelas</b> <sub>26. januar 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671031377411571771"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Athelas · 26. januar 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-athelas.avif" width="24" align="absmiddle" alt="Athelas"></picture>&nbsp;<b>Athelas</b> <sub>26. januar 2020</sub><br>
 <b>Brik E · Mærke 059</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/097.da.html"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="INSIDE · Klistermærke 097"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · HTML_Earth · 26. januar 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-html_earth.avif" width="24" align="absmiddle" alt="HTML_Earth">&nbsp;<b>HTML_Earth</b> <sub>26. januar 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · HTML_Earth · 26. januar 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-html_earth.avif" width="24" align="absmiddle" alt="HTML_Earth"></picture>&nbsp;<b>HTML_Earth</b> <sub>26. januar 2020</sub><br>
 <b>Brik G · Mærke 097</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/242.da.html"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="INSIDE · Klistermærke 242"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671855798691037185"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pitch Bright · 28. januar 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>28. januar 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671855798691037185"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pitch Bright · 28. januar 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>28. januar 2020</sub><br>
 <b>Brik H · Mærke 242</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/171.da.html"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="INSIDE · Klistermærke 171"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671518233269895170"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pitch Bright · 28. januar 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>28. januar 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671518233269895170"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pitch Bright · 28. januar 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>28. januar 2020</sub><br>
 <b>Brik I · Mærke 171</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/132.da.html"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="INSIDE · Klistermærke 132"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/673007871105040412"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pitch Bright · 1. februar 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>1. februar 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/673007871105040412"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pitch Bright · 1. februar 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>1. februar 2020</sub><br>
 <b>Brik F · Mærke 132</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/066.da.html"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="INSIDE · Klistermærke 066"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/690392670685626520"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · aperson1 · 20. marts 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-aperson1.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> <sub>20. marts 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/690392670685626520"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · aperson1 · 20. marts 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-aperson1.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> <sub>20. marts 2020</sub><br>
 <b>Brik C · Mærke 066</b></td></tr>
 </table>
 
@@ -269,7 +269,7 @@ twinysam genkendte den fra mærkernes baggrunde.</td></tr>
 <a href="sticker-hunters.da.md#github"><img src="../.github/readme/links/jump-hunters-da.avif" width="449" alt="Sådan gemte spillerne historien"></a>
 </p>
 
-<img src="../.github/readme/links/divider-sticker-hunt-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-sticker-hunt-1.svg" width="100%" alt=""></picture>
 
 <a id="stories"></a>
 
@@ -284,11 +284,11 @@ twinysam genkendte den fra mærkernes baggrunde.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Boognish · 20. marts 2020"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-boognish.avif" width="24" align="absmiddle" alt="Boognish">&nbsp;<b>Boognish</b> <sub>20. marts 2020</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Boognish · 20. marts 2020"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-boognish.avif" width="24" align="absmiddle" alt="Boognish"></picture>&nbsp;<b>Boognish</b> <sub>20. marts 2020</sub><br>
 Boognish delte et foto af 066 på Discord.<br>
 Bag skråstregen genkendte aperson1 den manglende del af billedet af printeren.<br>
 Nu kunne spillerne se alle ni brikker sammen.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · aperson1"></a></td><td colspan="2"><img src="../.github/readme/people-discord-aperson1.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · aperson1"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-aperson1.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b></td></tr>
 </table>
 
 <a id="sticker-154"></a>
@@ -300,11 +300,11 @@ Nu kunne spillerne se alle ni brikker sammen.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores · 2. december 2026"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>2. december 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores · 2. december 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>2. december 2026</sub><br>
 Klistermærke 154 fulgte med Raezores’ samlerudgave.<br>
 Raezores sendte det til Playdead, og Andreas sendte et foto tilbage, hvor firkanter dækkede næsten alt andet.<br>
 Den 2. december 2026 delte Raezores fotoet i chatten på Discord.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/675407645871439922"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Foto · Raezores · 7. februar 2020"></a></td><td colspan="2">Foto · <img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>7. februar 2020</sub></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/675407645871439922"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Foto · Raezores · 7. februar 2020"></a></td><td colspan="2">Foto · <picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>7. februar 2020</sub></td></tr>
 </table>
 
 <a id="sticker-300"></a>
@@ -316,11 +316,11 @@ Den 2. december 2026 delte Raezores fotoet i chatten på Discord.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores · 25. december 2026"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>25. december 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores · 25. december 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>25. december 2026</sub><br>
 En besked fra eBay førte Raezores til et foto af papirposen med klistermærke 300.<br>
 Prikken udfyldte plads 84.<br>
 Nu er 66 af 108 pladser fyldt, og 42 er tomme.</td></tr>
-<tr><td align="center"><a href="https://www.ebay.com/itm/198890038074"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="eBay · Foto · noir.sol · 25. december 2026"></a></td><td colspan="2">Foto · <img src="../.github/readme/initials/4e.svg" width="24" align="absmiddle" alt="noir.sol">&nbsp;<b>noir.sol</b> <sub>25. december 2026</sub></td></tr>
+<tr><td align="center"><a href="https://www.ebay.com/itm/198890038074"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="eBay · Foto · noir.sol · 25. december 2026"></a></td><td colspan="2">Foto · <picture><img src="../.github/readme/initials/4e.svg" width="24" align="absmiddle" alt="noir.sol"></picture>&nbsp;<b>noir.sol</b> <sub>25. december 2026</sub></td></tr>
 </table>
 
 <a id="sticker-324"></a>
@@ -332,12 +332,12 @@ Nu er 66 af 108 pladser fyldt, og 42 er tomme.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552077397493424272/1560012109432102975"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Kappa · 25. september 2026"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-kappa.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> <sub>25. september 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552077397493424272/1560012109432102975"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Kappa · 25. september 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-kappa.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> <sub>25. september 2026</sub><br>
 Raezores delte et foto af 324 fra Twitter.<br>
 Da Kappa satte tegnene i et gitter på 9 gange 12, fik skråstregen den sidste plads.<br>
 Tallet 324 kan deles med 108 uden rest.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/715772744062730281"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores"></a></td><td colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b></td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/715776548334075965"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Foto · ItsaMeFernando · 29. maj 2020"></a></td><td colspan="2">Foto · <img src="../.github/readme/people-reddit-itsamefernando.avif" width="24" align="absmiddle" alt="ItsaMeFernando">&nbsp;<b>ItsaMeFernando</b> <sub>29. maj 2020</sub></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/715772744062730281"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores"></a></td><td colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/715776548334075965"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Foto · ItsaMeFernando · 29. maj 2020"></a></td><td colspan="2">Foto · <picture><img src="../.github/readme/people-reddit-itsamefernando.avif" width="24" align="absmiddle" alt="ItsaMeFernando"></picture>&nbsp;<b>ItsaMeFernando</b> <sub>29. maj 2020</sub></td></tr>
 </table>
 
 <a id="sticker-296"></a>
@@ -349,8 +349,8 @@ Tallet 324 kan deles med 108 uden rest.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/744629490113708203"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores · 16. august 2020 · Foto · metsallica"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>16. august 2020</sub><br>
-Foto · <img src="../.github/readme/people-reddit-metsallica.avif" width="24" align="absmiddle" alt="metsallica">&nbsp;<b>metsallica</b><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/744629490113708203"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores · 16. august 2020 · Foto · metsallica"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>16. august 2020</sub><br>
+Foto · <picture><img src="../.github/readme/people-reddit-metsallica.avif" width="24" align="absmiddle" alt="metsallica"></picture>&nbsp;<b>metsallica</b><br>
 Raezores skrev til ejeren i marts.<br>
 Æsken stod på kontoret.<br>
 I august, næsten fem måneder senere, delte Raezores et foto af mærke 296.</td></tr>
@@ -365,8 +365,8 @@ I august, næsten fem måneder senere, delte Raezores et foto af mærke 296.</td
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937015367539228752"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores · 29. januar 2022 · Foto · roma_kreu"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>29. januar 2022</sub><br>
-Foto · <img src="../.github/readme/initials/52.svg" width="24" align="absmiddle" alt="roma_kreu">&nbsp;<b>roma_kreu</b><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937015367539228752"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores · 29. januar 2022 · Foto · roma_kreu"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>29. januar 2022</sub><br>
+Foto · <picture><img src="../.github/readme/initials/52.svg" width="24" align="absmiddle" alt="roma_kreu"></picture>&nbsp;<b>roma_kreu</b><br>
 Raezores bad en sælger på eBay om et tydeligere foto af mærke 178.<br>
 Sælgeren havde to eksemplarer og sendte fotos af begge mærker, 178 og 179.</td></tr>
 </table>
@@ -410,14 +410,14 @@ Nummeret kom ikke på listen.</td></tr>
 Så skrev Raezores til ejerne.</p>
 
 <table>
-<tr><td width="132" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"><br>
+<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Se gamle opslag, annoncer og videoer af udpakninger."></a></td><td width="880" colspan="2"><b>Se gamle opslag, annoncer og videoer af udpakninger.</b></td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L66"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Sammenlign fotoet med listen."></a></td><td colspan="2"><b>Sammenlign fotoet med listen.</b><br>
 En æske kan skifte ejer.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-3.svg" width="44" alt="3"><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-3.svg" width="44" alt="3"></picture><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1254231720748777563"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Se efter et billede, der viser både tegn og nummer."></a></td><td colspan="2"><b>Se efter et billede, der viser både tegn og nummer.</b></td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-4.svg" width="44" alt="4"></td><td colspan="2"><b>Spørg én gang, hvis der mangler et foto.</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-4.svg" width="44" alt="4"></picture></td><td colspan="2"><b>Spørg én gang, hvis der mangler et foto.</b><br>
 Respekter et nej eller et manglende svar.</td></tr>
 </table>
 
@@ -481,14 +481,14 @@ Hvert kort om et mistet eller ukendt mærke har et link til posten.</td></tr>
 <p align="center"><b>Åbn æsken med samlerudgaven.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="940" colspan="2"><b>Inde i æsken holder et hvidt klistermærke det sorte papir lukket ved siden af PS4-spillet.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Inde i æsken holder et hvidt klistermærke det sorte papir lukket ved siden af PS4-spillet.</b><br>
 Lad papiret være lukket.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Send ét foto, der viser tegnet og nummeret.</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Send ét foto, der viser tegnet og nummeret.</b><br>
 Har du ikke længere papiret, så se efter gamle fotos eller en video fra udpakningen.</td></tr>
 </table>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Vigtigt</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vigtigt</b><br>
 Er æsken stadig forseglet, kan du lade den være lukket.<br>
 Skriv gerne til os om det.</td></tr>
 </table>
@@ -502,11 +502,11 @@ Skriv gerne til os om det.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/network.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Hjemmesiden og GitHub</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Hjemmesiden og GitHub</b><br>
 Du kan bruge hjemmesiden uden login.<br>
 Alle kan se vedhæftede filer på GitHub.<br>
 Linket på GitHub fører til arkivet hos twinysam og Raezores.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/pen.svg" width="44" alt=""></td><td colspan="2"><b>Dit navn</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Dit navn</b><br>
 Sørg for, at billedet ikke viser adresser eller personlige oplysninger.<br>
 Hvis du vil, nævner vi dig i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
 </table>
@@ -514,13 +514,13 @@ Hvis du vil, nævner vi dig i jagtens historie på hjemmesiden, i bøgerne og p�
 <p align="center">
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1556284006679580814"><img src="../.github/readme/photo-sticker-043-open-box.avif" width="480" alt="Klistermærke 043 på det sorte papir ved siden af PS4-spillet i den åbne æske"></a><br>
 <sub>Klistermærke 043 på det sorte papir ved siden af PS4-spillet i den åbne æske</sub><br>
-<img src="../.github/readme/initials/4c.svg" width="24" align="absmiddle" alt="latcholia">&nbsp;<b>latcholia</b> <sub>4. oktober 2026</sub>
+<picture><img src="../.github/readme/initials/4c.svg" width="24" align="absmiddle" alt="latcholia"></picture>&nbsp;<b>latcholia</b> <sub>4. oktober 2026</sub>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/number.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Pladser uden foto</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Pladser uden foto</b><br>
 1, 6, 8, 11, 16, 22, 25, 27, 28, 33, 34, 35, 41, 45, 49, 50, 52, 54, 55, 58, 61, 62, 64, 67, 68, 73, 77, 82, 83, 87, 88, 91, 93, 94, 99, 100, 102, 103, 104, 105, 106, 107</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/question.svg" width="44" alt=""></td><td colspan="2"><b>Har du set en andens mærke?</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Har du set en andens mærke?</b><br>
 Send et link til annoncen, fotoet eller videoen.<br>
 Har du mistet dit eget mærke, så skriv til os, så vi kan afslutte søgningen efter det.</td></tr>
 </table>
@@ -618,5 +618,5 @@ Kappa samlede dele af billederne og læste ordene “the end”.</td></tr>
 </p>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="sticker-hunt.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="sticker-hunt.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="sticker-hunt.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="sticker-hunt.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
 </p>

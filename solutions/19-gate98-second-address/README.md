@@ -1,6 +1,6 @@
 <a id="top"></a>
 
-<p align="center"><a href="../../README.md"><img src="../../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a></p>
+<p align="center"><a href="../../README.md"><img src="../../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a></p>
 
 <div align="center">
 
@@ -11,13 +11,13 @@
 <p align="center"><b>In 2019 the group read a path from six colors in folder 12.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../../.github/readme/icons/eye.svg" width="44" alt=""></td><td width="940" colspan="2"><b>In 2026 they found the first line again among the dark points below.</b><br>
+<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/eye.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>In 2026 they found the first line again among the dark points below.</b><br>
 The second line is almost entirely hidden.</td></tr>
 </table>
 
 <p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=text-repo-sys-activate-shutdown-prot"><img src="../../.github/readme/links/jump-puzzle-map-en.avif" width="449" alt="This puzzle on the map"></a> <a href="../README.md"><img src="../../.github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a></p>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -26,12 +26,12 @@ The second line is almost entirely hidden.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="../12-gate98-six-layers/materials/gate98.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · gate98.png · ../12-gate98-six-layers/materials/gate98.png"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-ssszmey.avif" width="24" align="absmiddle" alt="SSSZmeY">&nbsp;<b>SSSZmeY</b> &nbsp;<sub>13 April 2019</sub><br>
+<tr><td width="132" align="center"><a href="../12-gate98-six-layers/materials/gate98.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · gate98.png · ../12-gate98-six-layers/materials/gate98.png"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/people-discord-ssszmey.avif" width="24" align="absmiddle" alt="SSSZmeY"></picture>&nbsp;<b>SSSZmeY</b> &nbsp;<sub>13 April 2019</sub><br>
 <b>By hand.</b><br>
 Place folder 12 beside this folder.<br>
 Both use the same <code>gate98.png</code>.<br>
 Count from zero at the upper left.</td></tr>
-<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>With Python 3.</b><br>
+<tr><td align="center"><picture><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b>With Python 3.</b><br>
 Open PowerShell in <code>19-gate98-second-​address</code> and run these commands.</td></tr>
 </table>
 
@@ -43,7 +43,7 @@ python scripts/second_address.py
 ```
 
 <table>
-<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Tip</b><br>
+<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Tip</b><br>
 Compare <code>out</code> with the results.<br>
 You can also give the script the path to the PNG in quotes.<br>
 Check the 1,409 × 537 crop.<br>
@@ -52,7 +52,7 @@ Read the letters yourself.</td></tr>
 
 <p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-en.avif" width="449" alt="Results"></a></p>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -62,15 +62,15 @@ Read the letters yourself.</td></tr>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1452027356330856643"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 20 December 2025, EropKol"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/1497695757216645151"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 April 2026, EropKol"></a></td><td width="880" colspan="2"><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>20 December 2025</sub><br>
-<img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>25 April 2026</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1497695757216645151"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 April 2026, EropKol"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>20 December 2025</sub><br>
+<picture><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>25 April 2026</sub><br>
 On 20 December 2025, EropKol inverted the picture and kept the brightest points.<br>
 On 25 April 2026, EropKol pointed to possible letters in the lower half.<br>
 Open the original PNG.<br>
 Use the JPG for comparison only.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -79,8 +79,8 @@ Use the JPG for comparison only.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Keep a value of one</b></td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, ripecentipede"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede">&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 April 2026</sub><br>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="880" colspan="2"><b>Keep a value of one</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, ripecentipede"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede"></picture>&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 April 2026</sub><br>
 On 27 April 2026, <b>ripecentipede</b> kept only values of 1.<br>
 In GIMP choose Colors → Components → Decompose → RGB.<br>
 For each layer use Colors → Threshold with both limits at 1.<br>
@@ -93,14 +93,14 @@ The script checks that crop against <code>value1.png</code>.</td></tr>
 </table>
 
 <p align="center">
-<img src="result/1_filter.png" width="760" alt="One color sample before and after the filter">
+<picture><img src="result/1_filter.png" width="760" alt="One color sample before and after the filter"></picture>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Reduce the height</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td width="880" colspan="2"><b>Reduce the height</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371498392551487"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, ripecentipede"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498372050409226280"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, EropKol"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede">&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 April 2026</sub><br>
-<img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>27 April 2026</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498372050409226280"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, EropKol"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede"></picture>&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 April 2026</sub><br>
+<picture><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>27 April 2026</sub><br>
 On 27 April 2026, <b>ripecentipede</b> read the beginning.<br>
 EropKol confirmed <code>REPO/SYS/ACTIVATE_​SHU</code>.<br>
 To make the letters easier to see, crop the lower 2048 × 2048 pixels.<br>
@@ -113,12 +113,12 @@ Inspect rows 212 to 369 of <code>lower.png</code>.</td></tr>
 </table>
 
 <p align="center">
-<a href="result/2_quarter.png"><img src="../../.github/readme/solutions/step-19-2_quarter.avif" width="760" alt="Open the full image. The row of letters"></a>
+<picture><img src="../../.github/readme/solutions/step-19-2_quarter.avif" width="760" alt="The row of letters"></picture>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Compare the reading</b></td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td width="880" colspan="2"><b>Compare the reading</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
 On 27 April 2026, DarkMatter gave the whole first line and noted the dotted rule above it.<br>
 Compare it with <code>2_address.png</code> in folder 12.<br>
 For contrast we counted channel matches in 4 × 4 squares across rows 3060 to 3319.<br>
@@ -127,10 +127,10 @@ The script does not recognize letters.</td></tr>
 </table>
 
 <p align="center">
-<a href="result/3_reading.png"><img src="../../.github/readme/solutions/step-19-3_reading.avif" width="760" alt="Open the full image. Dots and text"></a>
+<picture><img src="../../.github/readme/solutions/step-19-3_reading.avif" width="760" alt="Dots and text"></picture>
 </p>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -139,7 +139,7 @@ The script does not recognize letters.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498374644703432856"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, EropKol"></a></td><td width="880" colspan="2"><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>27 April 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498374644703432856"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, EropKol"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>27 April 2026</sub><br>
 On 27 April 2026, EropKol looked just below the text.<br>
 On 24 December, a separate check for the map showed three strokes in the positions of <code>y</code>, <code>g</code> and <code>y</code>.<br>
 Compare them with <code>OCOL/PROT6y723g90​ty9r80234</code> in folder 12.<br>
@@ -148,10 +148,10 @@ The diagram below shows the separate check.</td></tr>
 </table>
 
 <p align="center">
-<a href="result/december.png"><img src="../../.github/readme/solutions/step-19-december.avif" width="760" alt="Open the full image. Three letter tails in December"></a>
+<picture><img src="../../.github/readme/solutions/step-19-december.avif" width="760" alt="Three letter tails in December"></picture>
 </p>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -160,12 +160,12 @@ The diagram below shows the separate check.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td width="880" colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
 The April crop did not give the whole second line.<br>
 DarkMatter suggested that the band hid part of the path.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -176,9 +176,9 @@ DarkMatter suggested that the band hid part of the path.</td></tr>
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498379182898544763"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, Man"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498379214011760942"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, EropKol"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=69#c1679189548052448061"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 17 April 2019, AsinoEsel"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-man.avif" width="24" align="absmiddle" alt="Man">&nbsp;<b>Man</b> &nbsp;<sub>27 April 2026</sub><br>
-<img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>27 April 2026</sub><br>
-<img src="../../.github/readme/people-steam-asinoesel.avif" width="24" align="absmiddle" alt="AsinoEsel">&nbsp;<b>AsinoEsel</b> &nbsp;<sub>17 April 2019</sub><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=69#c1679189548052448061"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 17 April 2019, AsinoEsel"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/people-discord-man.avif" width="24" align="absmiddle" alt="Man"></picture>&nbsp;<b>Man</b> &nbsp;<sub>27 April 2026</sub><br>
+<picture><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>27 April 2026</sub><br>
+<picture><img src="../../.github/readme/people-steam-asinoesel.avif" width="24" align="absmiddle" alt="AsinoEsel"></picture>&nbsp;<b>AsinoEsel</b> &nbsp;<sub>17 April 2019</sub><br>
 Was this path new?<br>
 Man asked on 27 April 2026.<br>
 EropKol linked the 2019 record that day.<br>
@@ -186,7 +186,7 @@ EropKol linked the 2019 record that day.<br>
 The group had found another copy of the same text.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -205,12 +205,12 @@ The group had found another copy of the same text.</td></tr>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, ripecentipede"></a></td><td width="880" colspan="2"><b><code>materials/window.​txt</code></b><br>
 Column, row, width and height<br>
 Rebuilt for this map after ripecentipede<br>
-<img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede">&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+<picture><img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede"></picture>&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="scripts/second_address.py"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · scripts/second_address.py"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, ripecentipede"></a></td><td colspan="2"><b><code>scripts/second_​address.py</code></b><br>
 Filter and compare the dots<br>
 Rebuilt for this map after ripecentipede, EropKol and DarkMatter<br>
-<img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede">&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+<picture><img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede"></picture>&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="result/1_filter.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/1_filter.png"></a></td><td colspan="2"><b><code>result/1_filter.png</code></b><br>
 One color sample before and after the filter<br>
 Comes out of <code>scripts/second_​address.py</code></td></tr>
@@ -235,30 +235,30 @@ Made for this map</td></tr>
 <tr><td align="center"><a href="result/members/2025-12-20_EropKol_thing.jpg"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2025-12-20_EropKol_thing.jpg"></a><br>
 <a href="https://discord.com/channels/460626942190813184/463106924708233216/1452027356330856643"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 20 December 2025, EropKol"></a></td><td colspan="2"><b><code>result/members/​2025-12-20_​EropKol_thing.jpg</code></b><br>
 First trace<br>
-Original · <img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>20 December 2025</sub></td></tr>
+Original · <picture><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>20 December 2025</sub></td></tr>
 <tr><td align="center"><a href="result/members/2026-04-25_EropKol_letters.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-04-25_EropKol_letters.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1497695757216645151"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 April 2026, EropKol"></a></td><td colspan="2"><b><code>result/members/​2026-04-25_​EropKol_letters.png</code></b><br>
 Possible letters<br>
-Original · <img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>25 April 2026</sub></td></tr>
+Original · <picture><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>25 April 2026</sub></td></tr>
 <tr><td align="center"><a href="result/members/2026-04-27_ripecentipede_value1.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-04-27_ripecentipede_value1.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371372592795699"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, ripecentipede"></a></td><td colspan="2"><b><code>result/members/​2026-04-27_​ripecentipede_​value1.png</code></b><br>
 Only values of 1<br>
-Original · <img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede">&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+Original · <picture><img src="../../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede"></picture>&nbsp;<b>ripecentipede</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="result/members/2026-04-27_EropKol_part.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-04-27_EropKol_part.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498372050409226280"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, EropKol"></a></td><td colspan="2"><b><code>result/members/​2026-04-27_​EropKol_part.png</code></b><br>
 The first letters<br>
-Original · <img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+Original · <picture><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="result/members/2026-04-27_DarkMatter_line.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-04-27_DarkMatter_line.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><b><code>result/members/​2026-04-27_​DarkMatter_line.png</code></b><br>
 The dotted line<br>
-Original · <img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+Original · <picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 </table>
 
 </details>
 
 <!-- /files -->
 
-<img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -276,4 +276,4 @@ Use the menus in the manual steps.</td></tr>
 
 <!-- /links -->
 
-<p align="center"><a href="../../README.md"><img src="../../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a></p>
+<p align="center"><a href="../../README.md"><img src="../../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a></p>

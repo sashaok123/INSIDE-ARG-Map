@@ -1,6 +1,6 @@
 <a id="top"></a>
 
-<p align="center"><a href="../../README.md"><img src="../../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a></p>
+<p align="center"><a href="../../README.md"><img src="../../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a></p>
 
 <div align="center">
 
@@ -11,13 +11,13 @@
 <p align="center"><b>The six colors in folder 12 reveal a path.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../../.github/readme/icons/photo.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Another part of the same picture shows a person.</b><br>
+<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/photo.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Another part of the same picture shows a person.</b><br>
 You can compare the red channel, the portrait and the later color correction.</td></tr>
 </table>
 
 <p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=rick-astley-gate-98-picture"><img src="../../.github/readme/links/jump-puzzle-map-en.avif" width="449" alt="This puzzle on the map"></a> <a href="../README.md"><img src="../../.github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a></p>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -26,12 +26,12 @@ You can compare the red channel, the portrait and the later color correction.</t
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="../12-gate98-six-layers/materials/gate98.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · gate98.png · ../12-gate98-six-layers/materials/gate98.png"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-ssszmey.avif" width="24" align="absmiddle" alt="SSSZmeY">&nbsp;<b>SSSZmeY</b> &nbsp;<sub>13 April 2019</sub><br>
+<tr><td width="132" align="center"><a href="../12-gate98-six-layers/materials/gate98.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · gate98.png · ../12-gate98-six-layers/materials/gate98.png"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/people-discord-ssszmey.avif" width="24" align="absmiddle" alt="SSSZmeY"></picture>&nbsp;<b>SSSZmeY</b> &nbsp;<sub>13 April 2019</sub><br>
 <b>By hand.</b><br>
 Place folder 12 beside this folder.<br>
 Both use the same <code>gate98.png</code>.<br>
 Count from zero at the upper left.</td></tr>
-<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>With Python 3.</b><br>
+<tr><td align="center"><picture><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b>With Python 3.</b><br>
 Open PowerShell in <code>18-gate98-rick-​astley</code> and run these commands.</td></tr>
 </table>
 
@@ -43,7 +43,7 @@ python scripts/values_200_207.py
 ```
 
 <table>
-<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Tip</b><br>
+<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Tip</b><br>
 Compare <code>out</code> with the results.<br>
 If the PNG is elsewhere, add its path in quotes.<br>
 The script checks the full red and color pictures before the hue correction.</td></tr>
@@ -54,8 +54,8 @@ The script checks the full red and color pictures before the hue correction.</td
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1497696086121250987"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 April 2026, Kappa"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498130462999318540"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498146577544515785"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td width="880" colspan="2"><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub><br>
-<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498146577544515785"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub><br>
+<picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
 <b>Eight more images.</b><br>
 To reproduce the two RGB planes by Kappa, 25 April 2026, add <code>--sheets</code> to the command.<br>
 The same option restores the six charts by DarkMatter from 27 April 2026.<br>
@@ -64,7 +64,7 @@ The full charts use 8 × 8 squares.<br>
 The script checks the pixels against the original images and saves the files in <code>out/sheets</code>.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -73,13 +73,13 @@ The script checks the pixels against the original images and saves the files in 
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1497690221154930810"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 April 2026, Kappa"></a></td><td width="880" colspan="2"><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1497690221154930810"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 April 2026, Kappa"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub><br>
 On 25 April 2026, Kappa noticed a silhouette near the center.<br>
 Use horizontal rows 1025 to 2048 when counting from one.<br>
 These are rows 1024 to 2047 in the script.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -88,10 +88,10 @@ These are rows 1024 to 2047 in the script.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Inspect two bits of red</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="880" colspan="2"><b>Inspect two bits of red</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1497696086121250987"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 April 2026, Kappa"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/1497797707753062410"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 26 April 2026, Indruna,Project 4 CEO"></a></td><td colspan="2"><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub><br>
-<img src="../../.github/readme/initials/49.svg" width="24" align="absmiddle" alt="Indruna,Project 4 CEO">&nbsp;<b>Indruna,Project 4 CEO</b> &nbsp;<sub>26 April 2026</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1497797707753062410"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 26 April 2026, Indruna,Project 4 CEO"></a></td><td colspan="2"><picture><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub><br>
+<picture><img src="../../.github/readme/initials/49.svg" width="24" align="absmiddle" alt="Indruna,Project 4 CEO"></picture>&nbsp;<b>Indruna,Project 4 CEO</b> &nbsp;<sub>26 April 2026</sub><br>
 Kappa suggested a Rickroll on 25 April 2026.<br>
 Indruna named Rick Astley the next day.<br>
 Open the two files ending in <code>R_bitplane_1.png</code> and <code>R_bitplane_2.png</code>.<br>
@@ -102,13 +102,13 @@ The script compares both full planes with the files from Kappa.</td></tr>
 </table>
 
 <p align="center">
-<a href="result/1_planes.png"><img src="../../.github/readme/solutions/step-18.avif" width="760" alt="Open the full image. Red bits 1 and 2"></a>
+<picture><img src="../../.github/readme/solutions/step-18.avif" width="760" alt="Red bits 1 and 2"></picture>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Count values in one square</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td width="880" colspan="2"><b>Count values in one square</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498130462999318540"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498352589702693035"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498352589702693035"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
 On 27 April 2026, DarkMatter separated the three channels and showed a 4 × 4 count.<br>
 In GIMP use the Color Picker without averaging.<br>
 Start at column 900, row 1356.<br>
@@ -121,13 +121,13 @@ Here 202 appears five times.</td></tr>
 </table>
 
 <p align="center">
-<img src="result/2_square.png" width="760" alt="Five samples of 202">
+<picture><img src="result/2_square.png" width="760" alt="Five samples of 202"></picture>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Combine the channels</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td width="880" colspan="2"><b>Combine the channels</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498351531949297886"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498134297209733151"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498134297209733151"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
 DarkMatter assigned brightness 8/8 to 200 and 1/8 to 207 on 27 April 2026.<br>
 Subtract the value from 208 and divide by 8.<br>
 Multiply by 255 and round.<br>
@@ -137,13 +137,13 @@ The script combines the channels and compares every pixel with the color picture
 </table>
 
 <p align="center">
-<img src="result/3_channels.png" width="760" alt="Three channel crops">
+<picture><img src="result/3_channels.png" width="760" alt="Three channel crops"></picture>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-4.svg" width="44" alt="4"></td><td width="880" colspan="2"><b>Check the colors</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-4.svg" width="44" alt="4"></picture></td><td width="880" colspan="2"><b>Check the colors</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498421988899946726"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498446592938741860"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498446592938741860"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
 On 27 April 2026, DarkMatter identified the shot at 2:21 in Never Gonna Give You Up and rotated the hue.<br>
 The post omits a change of scale.<br>
 To match the second picture, give 200 a value of 1/8 and 207 a value of 8/8.<br>
@@ -155,10 +155,10 @@ The diagram shows the center before and after the change.</td></tr>
 </table>
 
 <p align="center">
-<img src="result/4_hue.png" width="760" alt="The two scales and the change in hue">
+<picture><img src="result/4_hue.png" width="760" alt="The two scales and the change in hue"></picture>
 </p>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -167,16 +167,16 @@ The diagram shows the center before and after the change.</td></tr>
 </div>
 
 <table>
-<tr><td width="72" align="center"><img src="../../.github/readme/icons/review.svg" width="44" alt=""></td><td width="940" colspan="2"><b>On 24 December 2026, <img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> compared a separate estimate from the noise with the April picture.</b><br>
+<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>On 24 December 2026, <picture><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> compared a separate estimate from the noise with the April picture.</b><br>
 This is the saved estimate.<br>
 The script above repeats the April method only.</td></tr>
 </table>
 
 <p align="center">
-<a href="result/december.png"><img src="../../.github/readme/solutions/step-18-december.avif" width="760" alt="Open the full image. December estimate by Kappa"></a>
+<picture><img src="../../.github/readme/solutions/step-18-december.avif" width="760" alt="December estimate by Kappa"></picture>
 </p>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -185,12 +185,12 @@ The script above repeats the April method only.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498023934019375344"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 26 April 2026, EropKol"></a></td><td width="880" colspan="2"><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>26 April 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498023934019375344"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 26 April 2026, EropKol"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>26 April 2026</sub><br>
 On 26 April 2026, EropKol doubted the identification because the shoulder looked different.<br>
 The first scale also gave the jacket the wrong color.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -202,10 +202,10 @@ The first scale also gave the jacket the wrong color.</td></tr>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498387674350751986"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, EropKol"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498388347368771604"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1502119355629043762"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 8 May 2026, Kappa"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/1502132402003382313"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 8 May 2026, BigDusty"></a></td><td width="880" colspan="2"><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b> &nbsp;<sub>27 April 2026</sub><br>
-<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
-<img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> &nbsp;<sub>8 May 2026</sub><br>
-<img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty">&nbsp;<b>BigDusty</b> &nbsp;<sub>8 May 2026</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1502132402003382313"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 8 May 2026, BigDusty"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>27 April 2026</sub><br>
+<picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
+<picture><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>8 May 2026</sub><br>
+<picture><img src="../../.github/readme/people-discord-bigdusty.avif" width="24" align="absmiddle" alt="BigDusty"></picture>&nbsp;<b>BigDusty</b> &nbsp;<sub>8 May 2026</sub><br>
 Why does the person also appear at 60?<br>
 EropKol asked on 27 April 2026.<br>
 DarkMatter replied that the image occurs at several values and 200 to 207 gave a clear result.<br>
@@ -214,7 +214,7 @@ On 8 May, Kappa asked if the name or subtitles gave a clue.<br>
 The saved discussions give no confirmed answer.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -233,16 +233,16 @@ The saved discussions give no confirmed answer.</td></tr>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498351531949297886"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td width="880" colspan="2"><b><code>materials/levels.​txt</code></b><br>
 Brightness in eighths<br>
 Rebuilt for this map after DarkMatter<br>
-<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+<picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="tools/members/2026-04-27_DarkMatter_selection.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · tools/members/2026-04-27_DarkMatter_selection.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498352589702693035"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><b><code>tools/members/​2026-04-27_​DarkMatter_​selection.png</code></b><br>
 Calculation in Mathematica<br>
-Original · <img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+Original · <picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="scripts/values_200_207.py"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · scripts/values_200_207.py"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498352589702693035"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><b><code>scripts/values_​200_207.py</code></b><br>
 Count values and rotate hue<br>
 Rebuilt for this map after Kappa and DarkMatter<br>
-<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+<picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="result/1_planes.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/1_planes.png"></a></td><td colspan="2"><b><code>result/1_planes.png</code></b><br>
 Red bits 1 and 2<br>
 Comes out of <code>scripts/values_​200_207.py</code></td></tr>
@@ -279,51 +279,51 @@ Made for this map</td></tr>
 <tr><td align="center"><a href="result/members/2026-04-25_Kappa_bitplane_G_b0.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-04-25_Kappa_bitplane_G_b0.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1497696086121250987"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 April 2026, Kappa"></a></td><td colspan="2"><b><code>result/members/​2026-04-25_Kappa_​bitplane_G_b0.png</code></b><br>
 G · 0<br>
-Original · <img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub></td></tr>
+Original · <picture><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub></td></tr>
 <tr><td align="center"><a href="result/members/2026-04-25_Kappa_bitplane_G_b2.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-04-25_Kappa_bitplane_G_b2.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1497696086121250987"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 April 2026, Kappa"></a></td><td colspan="2"><b><code>result/members/​2026-04-25_Kappa_​bitplane_G_b2.png</code></b><br>
 G · 2<br>
-Original · <img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub></td></tr>
+Original · <picture><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub></td></tr>
 <tr><td align="center"><a href="result/members/2026-04-25_Kappa_png_R_bitplane_1.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-04-25_Kappa_png_R_bitplane_1.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1497690221154930810"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 April 2026, Kappa"></a></td><td colspan="2"><b><code>result/members/​2026-04-25_Kappa_​png_R_bitplane_1.​png</code></b><br>
 R · 1<br>
-Original · <img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub></td></tr>
+Original · <picture><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub></td></tr>
 <tr><td align="center"><a href="result/members/2026-04-25_Kappa_png_R_bitplane_2.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-04-25_Kappa_png_R_bitplane_2.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1497690221154930810"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 April 2026, Kappa"></a></td><td colspan="2"><b><code>result/members/​2026-04-25_Kappa_​png_R_bitplane_2.​png</code></b><br>
 R · 2<br>
-Original · <img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub></td></tr>
+Original · <picture><img src="../../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>25 April 2026</sub></td></tr>
 <tr><td align="center"><a href="result/members/2026-04-27_DarkMatter_200to207.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-04-27_DarkMatter_200to207.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498134297209733151"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><b><code>result/members/​2026-04-27_​DarkMatter_​200to207.png</code></b><br>
 RGB · 200...207<br>
-Original · <img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+Original · <picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="result/members/2026-04-27_DarkMatter_red200to207.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-04-27_DarkMatter_red200to207.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498351531949297886"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><b><code>result/members/​2026-04-27_​DarkMatter_​red200to207.png</code></b><br>
 R · 200...207<br>
-Original · <img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+Original · <picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="result/members/2026-04-27_DarkMatter_rick_hue_inverted.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/members/2026-04-27_DarkMatter_rick_hue_inverted.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498446592938741860"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><b><code>result/members/​2026-04-27_​DarkMatter_rick_​hue_inverted.png</code></b><br>
 Hue correction<br>
-Original · <img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+Original · <picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="materials/headings/detail.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/headings/detail.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498130462999318540"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><b><code>materials/​headings/detail.png</code></b><br>
 Column labels · RGB · 1/4<br>
 Rebuilt for this map after DarkMatter<br>
-<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+<picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="materials/headings/blue.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/headings/blue.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498146577544515785"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><b><code>materials/​headings/blue.png</code></b><br>
 Column labels · B · 1/8<br>
 Rebuilt for this map after DarkMatter<br>
-<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+<picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="materials/headings/green.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/headings/green.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498146577544515785"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><b><code>materials/​headings/green.png</code></b><br>
 Column labels · G · 1/8<br>
 Rebuilt for this map after DarkMatter<br>
-<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+<picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="materials/headings/red.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/headings/red.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498146577544515785"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><b><code>materials/​headings/red.png</code></b><br>
 Column labels · R · 1/8<br>
 Rebuilt for this map after DarkMatter<br>
-<img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
+<picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub></td></tr>
 <tr><td align="center"><a href="materials/sheets.json"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/sheets.json"></a></td><td colspan="2"><b><code>materials/sheets.​json</code></b><br>
 Checksums for eight original images<br>
 Made for this map</td></tr>
@@ -333,7 +333,7 @@ Made for this map</td></tr>
 
 <!-- /files -->
 
-<img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-transmission-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -346,7 +346,7 @@ Made for this map</td></tr>
 <table>
 <thead><tr><th>Link</th><th colspan="2">By · What it is</th></tr></thead>
 <tr><td width="132" align="center"><a href="https://www.wolfram.com/mathematica/"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · Mathematica"></a></td><td width="880" colspan="2"><b>Mathematica</b><br>
-<img src="../../.github/readme/initials/57.svg" width="24" align="absmiddle" alt="Wolfram">&nbsp;<b>Wolfram</b><br>
+<picture><img src="../../.github/readme/initials/57.svg" width="24" align="absmiddle" alt="Wolfram"></picture>&nbsp;<b>Wolfram</b><br>
 DarkMatter used this program for the calculation.</td></tr>
 <tr><td align="center"><a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · GIMP"></a></td><td colspan="2"><b>GIMP</b><br>
 Use the menus in the manual steps.</td></tr>
@@ -354,4 +354,4 @@ Use the menus in the manual steps.</td></tr>
 
 <!-- /links -->
 
-<p align="center"><a href="../../README.md"><img src="../../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a></p>
+<p align="center"><a href="../../README.md"><img src="../../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a></p>

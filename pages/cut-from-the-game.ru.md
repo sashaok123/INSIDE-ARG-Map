@@ -1,17 +1,17 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="cut-from-the-game.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="cut-from-the-game.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский">
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="cut-from-the-game.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="cut-from-the-game.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture>
 </p>
 
-<h1><img src="../.github/readme/banner-cut-ru.avif" width="100%" alt="Вырезано из игры. Сцены и места, которых не видно в игре"></h1>
+<h1><picture><img src="../.github/readme/banner-cut-ru.avif" width="100%" alt="Вырезано из игры. Сцены и места, которых не видно в игре"></picture></h1>
 
 <p align="center"><b>В файлах INSIDE лежит то, чего игрок никогда не увидит: лифт вниз из тайного бункера, светящиеся часы для мальчика, другая концовка на берегу.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/controller.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Моды</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Моды</b><br>
 Игроки достают всё это из файлов и возвращают в игру с помощью модов.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/review.svg" width="44" alt=""></td><td colspan="2"><b>Проверка</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Проверка</b><br>
 Подписи поясняют, где игроки изменили игру, а где воссоздали сцену отдельно.<br>
 Связь этих сцен с решениями загадок пока не подтверждена.</td></tr>
 </table>
@@ -42,37 +42,37 @@
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=the_end"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../.github/readme/end-still.avif"><img src="../.github/readme/end.avif" width="100%" alt="Кадры из четырёх столбцов вырезанного листа в файлах игры. Картинка исчезает, остаются тёмные куски, и ниже из них складываются слова the end, буквы очень широкие. Потом кадры растягиваются до 16:9, и буквы становятся нормальными"></picture></a>
 
 <table>
-<tr><td width="132" align="center"><img src="../.github/readme/icons/file.svg" width="44" alt=""></td><td width="880" colspan="2"><b>Файлы</b><br>
+<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>Файлы</b><br>
 В файлах игры лежит картинка <code>FX_​TheSecretScreens</code>.<br>
 Это вырезанный лист, на нём 128 маленьких кадров.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/camera.svg" width="44" alt=""></td><td colspan="2"><b>Анимация</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td colspan="2"><b>Анимация</b><br>
 Лист читают от последнего ряда вверх.<br>
 Люди на кадрах обмякают и падают.<br>
 Поверх изображения виден шум.</td></tr>
 <tr><td align="center"><a href="#floor"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Этаж под бункером"></a></td><td colspan="2"><b>Этаж под бункером</b><br>
 В готовой игре этот лист нигде не показан.<br>
 На него ссылается только выключенный этаж под бункером.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/pen.svg" width="44" alt=""></td><td colspan="2"><b>Буквы</b><br>
-24 декабря 2026 года <img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> прочитал в помехах слова <b>the end</b>, «конец».<br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Буквы</b><br>
+24 декабря 2026 года <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> прочитал в помехах слова <b>the end</b>, «конец».<br>
 Буквы складываются из фрагментов четырёх столбцов с кадрами.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/eye.svg" width="44" alt=""></td><td colspan="2"><b>Изображение</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/eye.svg" width="44" alt=""></picture></td><td colspan="2"><b>Изображение</b><br>
 В букве d не хватает одной полоски.<br>
 При соотношении сторон 16:9 буквы похожи на шрифт Arial.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/idea.svg" width="44" alt=""></td><td colspan="2"><b>Идеи</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/idea.svg" width="44" alt=""></picture></td><td colspan="2"><b>Идеи</b><br>
 К этой находке вели догадки с 2016 года.<br>
-Их высказывали <img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm">&nbsp;<b>Atøm</b>, <img src="../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm">&nbsp;<b>i_hate_drm</b>, <img src="../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b>, <img src="../media/faces/7e4edb681efa71bd.avif" width="24" align="absmiddle" alt="Pickles">&nbsp;<b>Pickles</b>, <img src="../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b>, <img src="../media/faces/529fe4662915aaec.avif" width="24" align="absmiddle" alt="HurgBurg">&nbsp;<b>HurgBurg</b> и <img src="../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="pingwheel">&nbsp;<b>pingwheel</b>.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/question.svg" width="44" alt=""></td><td colspan="2"><b>Вопрос</b><br>
+Их высказывали <picture><img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b>, <picture><img src="../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i_hate_drm</b>, <picture><img src="../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm"></picture>&nbsp;<b>Algorythm</b>, <picture><img src="../media/faces/7e4edb681efa71bd.avif" width="24" align="absmiddle" alt="Pickles"></picture>&nbsp;<b>Pickles</b>, <picture><img src="../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b>, <picture><img src="../media/faces/529fe4662915aaec.avif" width="24" align="absmiddle" alt="HurgBurg"></picture>&nbsp;<b>HurgBurg</b> и <picture><img src="../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="pingwheel"></picture>&nbsp;<b>pingwheel</b>.</td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Вопрос</b><br>
 Зачем там эти слова, неизвестно.<br>
 Может быть, это титр вырезанной концовки.<br>
 А может, для шума взяли титр из старого фильма.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>Повторить самому</b>: там описан каждый шаг, вручную и скриптом.</td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b>Повторить самому</b>: там описан каждый шаг, вручную и скриптом.</td></tr>
 </table>
 
 <p align="center">
 <a href="../solutions/20-the-end/README.ru.md"><img src="../.github/readme/links/jump-solutions-ru.avif" width="449" alt="Повторить самому"></a>
 </p>
 
-<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt=""></picture>
 
 <a id="floor"></a>
 
@@ -95,21 +95,21 @@
 <a href="#the-end"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Слова «the end»"></a></td><td colspan="2"><b>Четыре экрана глубоко под бункером</b><br>
 <b>Слова «the end»</b><br>
 Если верить меткам в файлах, ехать на нём метров 25 вниз, а внизу стоят четыре экрана для вырезанного листа с кадрами.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/location.svg" width="44" alt=""></td><td colspan="2"><b>Комната</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/location.svg" width="44" alt=""></picture></td><td colspan="2"><b>Комната</b><br>
 Ни стен, ни пола для комнаты в файлах нет.<br>
-Комната на картинке взята из мода <img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b>.</td></tr>
+Комната на картинке взята из мода <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b>.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&amp;item=puppet"><img src="../.github/readme/links/link-inline-item-ru.avif" height="28" alt="Кукла, которая повторяет движения мальчика"></a></td><td colspan="2"><b>Кукла, которая повторяет движения мальчика</b><br>
 Под потолком висит кукла, которая ходит, прыгает и останавливается вместе с мальчиком.<br>
 В вышедшей игре в последней комнате вместо неё висит связка трубок.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/controller.svg" width="44" alt=""></td><td colspan="2"><b>Моды</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Моды</b><br>
 7 ноября 2020 года в игру вернули кабину лифта.<br>
 3 апреля 2026 года появилась запись с движущейся куклой.<br>
-Обе работы принадлежат <img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith">&nbsp;<b>ghaith</b>.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/screen.svg" width="44" alt=""></td><td colspan="2"><b>Экраны</b><br>
-30 июля 2026 года кадры появились на экранах в игре (<img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b>).</td></tr>
+Обе работы принадлежат <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b>.</td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Экраны</b><br>
+30 июля 2026 года кадры появились на экранах в игре (<picture><img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b>).</td></tr>
 </table>
 
-<img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt=""></picture>
 
 <a id="console"></a>
 
@@ -126,18 +126,18 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/game.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Игра</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Игра</b><br>
 В вышедшей игре круглую дверь бункера открывает рычаг на небольшой стойке.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/screen.svg" width="44" alt=""></td><td colspan="2"><b>Экраны</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Экраны</b><br>
 А в файлах для этого места есть высокий пульт с экраном.<br>
 Он поднимается из пола, когда подходит мальчик со светящимися часами, и на каждое движение рычага показывает знак.<br>
-Экран удалось увидеть в игре 31 марта 2026 года (<img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith">&nbsp;<b>ghaith</b>).</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/time.svg" width="44" alt=""></td><td colspan="2"><b>Часы</b><br>
-26 июня 2018 года появилось сообщение <img src="../media/faces/7a4ddd7d25c89c81.avif" width="24" align="absmiddle" alt="Jojokesuke">&nbsp;<b>Jojokesuke</b> о невидимом объекте WristSecret на запястье мальчика.<br>
+Экран удалось увидеть в игре 31 марта 2026 года (<picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b>).</td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/time.svg" width="44" alt=""></picture></td><td colspan="2"><b>Часы</b><br>
+26 июня 2018 года появилось сообщение <picture><img src="../media/faces/7a4ddd7d25c89c81.avif" width="24" align="absmiddle" alt="Jojokesuke"></picture>&nbsp;<b>Jojokesuke</b> о невидимом объекте WristSecret на запястье мальчика.<br>
 Без него рычаг не принимает код.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/controller.svg" width="44" alt=""></td><td colspan="2"><b>Моды</b><br>
-7 ноября 2020 года часы вернулись в игру благодаря <img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith">&nbsp;<b>ghaith</b>.<br>
-12 апреля 2026 года удалось включить подсветку экрана (<img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b>).</td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Моды</b><br>
+7 ноября 2020 года часы вернулись в игру благодаря <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b>.<br>
+12 апреля 2026 года удалось включить подсветку экрана (<picture><img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b>).</td></tr>
 </table>
 
 <p align="center">
@@ -145,7 +145,7 @@
 <sub>Мод Kappa, 2026 год: часы светятся на запястье мальчика</sub>
 </p>
 
-<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt=""></picture>
 
 <a id="orb"></a>
 
@@ -161,19 +161,19 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/game.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Игра</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Игра</b><br>
 В игре спрятано 14 сфер.<br>
 Когда на щите горят все 13 ламп, открывается последняя, гигантская.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2"><b>Файлы</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2"><b>Файлы</b><br>
 Комната внутри неё в игре есть, но в файлах для неё припасено больше: четыре анимации мальчика у люка, перила, которые может сорвать ударной волной, и таймер.<br>
 Если время вышло, а штекер не выдернут, голова мальчика взрывается.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/controller.svg" width="44" alt=""></td><td colspan="2"><b>Моды</b><br>
-<img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> собрал эти части в мод.<br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Моды</b><br>
+<picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> собрал эти части в мод.<br>
 Люк в нём вышибает взрывом, на всё есть 12 секунд, а уходит мальчик с часами.<br>
 Эти три вещи Kappa придумал сам.</td></tr>
 </table>
 
-<img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt=""></picture>
 
 <a id="birth"></a>
 
@@ -189,17 +189,17 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/book.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Концовка</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/book.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Концовка</b><br>
 Huddle называют ком из тел, частью которого мальчик становится ближе к концу игры.<br>
 Для последнего берега в файлах есть другая концовка: игрок держит стик в пяти направлениях, и мальчик выходит из Huddle и остаётся лежать на песке.<br>
 То, что должно запускать эту сцену, отключено.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/play.svg" width="44" alt=""></td><td colspan="2"><b>Сцена</b><br>
-Видео с рождением появилось в чате в октябре 2025 года, а 29 марта 2026-го там описали и спрятанную головоломку со стиком (<img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith">&nbsp;<b>ghaith</b>).<br>
-В тот же вечер сцена заработала в самой игре: нашлись два байта, которые надо было поменять (<img src="../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede">&nbsp;<b>ripecentipede</b>).<br>
-29 сентября её снова показали <img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower">&nbsp;<b>Meower</b> и <img src="../media/faces/a5a0da51fbc8b950.avif" width="24" align="absmiddle" alt="Cr4nkSt4r">&nbsp;<b>Cr4nkSt4r</b>.</td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2"><b>Сцена</b><br>
+Видео с рождением появилось в чате в октябре 2025 года, а 29 марта 2026-го там описали и спрятанную головоломку со стиком (<picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b>).<br>
+В тот же вечер сцена заработала в самой игре: нашлись два байта, которые надо было поменять (<picture><img src="../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede"></picture>&nbsp;<b>ripecentipede</b>).<br>
+29 сентября её снова показали <picture><img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower"></picture>&nbsp;<b>Meower</b> и <picture><img src="../media/faces/a5a0da51fbc8b950.avif" width="24" align="absmiddle" alt="Cr4nkSt4r"></picture>&nbsp;<b>Cr4nkSt4r</b>.</td></tr>
 </table>
 
-<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt=""></picture>
 
 <a id="early"></a>
 
@@ -215,15 +215,15 @@ Huddle называют ком из тел, частью которого мал
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/game.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Игра</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Игра</b><br>
 Частью Huddle мальчик становится в большом баке с водой.<br>
 Ранняя версия этого момента так и осталась на уровне, только отключена: когда мальчик подплывает, к нему тянутся ещё семь рук, а камера переходит к Huddle.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/camera.svg" width="44" alt=""></td><td colspan="2"><b>Анимация</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td colspan="2"><b>Анимация</b><br>
 Анимации самого мальчика не хватает, от неё осталось одно название: <code>HuddleEnter_​Symbiotically</code>.<br>
-На рендере <img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> вместо неё стоит другая.</td></tr>
+На рендере <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> вместо неё стоит другая.</td></tr>
 </table>
 
-<img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt=""></picture>
 
 <a id="office"></a>
 
@@ -239,17 +239,17 @@ Huddle называют ком из тел, частью которого мал
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/computer.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Кабинет</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/computer.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Кабинет</b><br>
 В вышедшей игре Huddle вылетает в окно вместе с директором.<br>
 В файлах есть другой вариант.<br>
 Директор закрывает голову руками, и она взрывается.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/controller.svg" width="44" alt=""></td><td colspan="2"><b>Моды</b><br>
-24 апреля 2026 года <img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> запустил эту сцену в игре.<br>
-В тот же день анимация заработала благодаря отдельному скрипту (<img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol">&nbsp;<b>EropKol</b>).<br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Моды</b><br>
+24 апреля 2026 года <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> запустил эту сцену в игре.<br>
+В тот же день анимация заработала благодаря отдельному скрипту (<picture><img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b>).<br>
 Момент взрыва в моде Kappa выбрал сам.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/people.svg" width="44" alt=""></td><td colspan="2"><b>Столовая</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2"><b>Столовая</b><br>
 В вырезанной сцене в столовой у работников рядом с Huddle взрываются головы.<br>
-29 сентября 2026 года <img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> воссоздал сцену отдельно, а 27 октября показал её в игре.</td></tr>
+29 сентября 2026 года <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> воссоздал сцену отдельно, а 27 октября показал её в игре.</td></tr>
 </table>
 
 <p align="center">
@@ -257,7 +257,7 @@ Huddle называют ком из тел, частью которого мал
 <sub>Мод Kappa: Huddle среди работников в столовой</sub>
 </p>
 
-<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt=""></picture>
 
 <a id="patient"></a>
 
@@ -273,16 +273,16 @@ Huddle называют ком из тел, частью которого мал
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/camera.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Анимация</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Анимация</b><br>
 В игре раненый пациент внезапно появляется у стекла.<br>
 В файлах сохранилась анимация длиной 19 секунд.<br>
 Пациент падает, встаёт, подходит к стеклу и касается его.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/play.svg" width="44" alt=""></td><td colspan="2"><b>Сцена</b><br>
-30 сентября 2026 года <img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> воссоздал сцену отдельно.<br>
-В тот же день появилась запись сцены в игре (<img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower">&nbsp;<b>Meower</b>).</td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2"><b>Сцена</b><br>
+30 сентября 2026 года <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> воссоздал сцену отдельно.<br>
+В тот же день появилась запись сцены в игре (<picture><img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower"></picture>&nbsp;<b>Meower</b>).</td></tr>
 </table>
 
-<img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt=""></picture>
 
 <a id="animals"></a>
 
@@ -300,15 +300,15 @@ Huddle называют ком из тел, частью которого мал
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/file.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Файлы</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Файлы</b><br>
 В файлах последнего берега есть олени, рыбы и птицы.<br>
 В вышедшей игре их не видно.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/controller.svg" width="44" alt=""></td><td colspan="2"><b>Моды</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Моды</b><br>
 1 апреля 2026 года в игру вернулся олень, а 5 августа появились птицы.<br>
-В обоих случаях животных удалось включить благодаря <img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith">&nbsp;<b>ghaith</b>.</td></tr>
+В обоих случаях животных удалось включить благодаря <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b>.</td></tr>
 </table>
 
-<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt=""></picture>
 
 <a id="more"></a>
 
@@ -349,7 +349,7 @@ Huddle называют ком из тел, частью которого мал
 <p align="center"><b>343 движения, которых мальчик никогда не делает</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/map.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Карта</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Карта</b><br>
 Всё это есть на странице карты Вырезано из игры.<br>
 Каждая вещь там показана во весь экран, чаще всего в своей сцене и с видео.</td></tr>
 </table>
@@ -359,5 +359,5 @@ Huddle называют ком из тел, частью которого мал
 </p>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="cut-from-the-game.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="cut-from-the-game.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="cut-from-the-game.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="cut-from-the-game.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
 </p>

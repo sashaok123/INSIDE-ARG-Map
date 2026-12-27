@@ -1,10 +1,10 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="thanks.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="thanks.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский">
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="thanks.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="thanks.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture>
 </p>
 
-<h1><img src="../.github/readme/banner-thanks-ru.avif" width="100%" alt="Благодарности. Кто что сделал и откуда это известно"></h1>
+<h1><picture><img src="../.github/readme/banner-thanks-ru.avif" width="100%" alt="Благодарности. Кто что сделал и откуда это известно"></picture></h1>
 
 <a id="people"></a>
 
@@ -198,7 +198,7 @@ O Código Secreto de 10 Anos que os Fãs de INSIDE Jogaram no Lixo</td></tr>
 <a href="../CONTRIBUTING.ru.md#corrections"><img src="../.github/readme/links/jump-correct-ru.avif" width="449" alt="Как добавить находку, исправить имя или убрать его"></a>
 </p>
 
-<img src="../.github/readme/links/divider-thanks-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-thanks-1.svg" width="100%" alt=""></picture>
 
 <a id="sources"></a>
 
@@ -212,8 +212,8 @@ O Código Secreto de 10 Anos que os Fãs de INSIDE Jogaram no Lixo</td></tr>
 <tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="twinysam/INSIDE-ARG"></a></td><td colspan="2"><b>twinysam/INSIDE-ARG</b>, список стикеров с фото, сохранённые страницы и пояснения</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1482394588298739836"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Схема ARG от DarkMatter"></a></td><td colspan="2">схема <b>DarkMatter</b>, вся ARG на одной картинке, и страница об INSIDE в вики Game Detectives</td></tr>
 <tr><td align="center"><a href="https://github.com/gamesbyian/GRA-EDISNI"><img src="../.github/readme/links/link-inline-github-en.avif" height="28" alt="gamesbyian/GRA-EDISNI"></a></td><td colspan="2"><b>gamesbyian/GRA-EDISNI</b>, исследование стикеров</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/archive.svg" width="44" alt=""></td><td colspan="2">копии playdead.com и terminal41.link в <b>Wayback Machine</b></td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/game.svg" width="44" alt=""></td><td colspan="2"><b>файлы самой игры на разных платформах</b></td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/archive.svg" width="44" alt=""></picture></td><td colspan="2">копии playdead.com и terminal41.link в <b>Wayback Machine</b></td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td colspan="2"><b>файлы самой игры на разных платформах</b></td></tr>
 </table>
 
 <p align="center">
@@ -222,11 +222,11 @@ O Código Secreto de 10 Anos que os Fãs de INSIDE Jogaram no Lixo</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/project.svg" width="44" alt=""></td><td width="940" colspan="2"><b>О проекте</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>О проекте</b><br>
 INSIDE и её графика принадлежат Playdead.<br>
 Это проект поклонников игры, Playdead и iam8bit к нему отношения не имеют.</td></tr>
 </table>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="thanks.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="thanks.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="thanks.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="thanks.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
 </p>

@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="puzzle-solvers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="puzzle-solvers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="puzzle-solvers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="puzzle-solvers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
 <h1><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/banner-arg-en-light.avif"><img src="../.github/readme/banner-arg-en-dark.avif" width="100%" alt="ARG contributors"></picture></h1>
@@ -154,7 +154,7 @@ Each section also credits the players who shared clues, tested ideas or kept rec
 <a href="#channel_snarp_fangle" title="Snarp Fangle Podcast Network discussed the puzzles that led INSIDE players beyond the game in episode 126."><img src="../.github/readme/contributors/channel_snarp_fangle.avif" width="102" alt="Snarp Fangle Podcast Network"></a>
 </p>
 
-<img src="../.github/readme/links/divider-puzzle-solvers-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-puzzle-solvers-1.svg" width="100%" alt=""></picture>
 
 <a id="puzzles"></a>
 
@@ -13185,5 +13185,5 @@ Max Stirner asked if the update might bring new clues.
 </p>
 
 <p align="center">
-<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="puzzle-solvers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="puzzle-solvers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="puzzle-solvers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="puzzle-solvers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
 </p>

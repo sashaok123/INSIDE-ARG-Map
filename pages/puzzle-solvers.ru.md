@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="puzzle-solvers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="puzzle-solvers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский">
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="puzzle-solvers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="puzzle-solvers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture>
 </p>
 
 <h1><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/banner-arg-ru-light.avif"><img src="../.github/readme/banner-arg-ru-dark.avif" width="100%" alt="Вклад в разгадку ARG"></picture></h1>
@@ -154,7 +154,7 @@
 <a href="#channel_snarp_fangle" title="В выпуске 126 подкаста Snarp Fangle Podcast Network обсуждают загадки, которые вывели игроков за пределы INSIDE."><img src="../.github/readme/contributors/channel_snarp_fangle.avif" width="102" alt="Snarp Fangle Podcast Network"></a>
 </p>
 
-<img src="../.github/readme/links/divider-puzzle-solvers-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-puzzle-solvers-1.svg" width="100%" alt=""></picture>
 
 <a id="puzzles"></a>
 
@@ -13283,5 +13283,5 @@ twinysam включил часть этих сведений в свою пра�
 </p>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="puzzle-solvers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="puzzle-solvers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="puzzle-solvers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="puzzle-solvers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
 </p>

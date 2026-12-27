@@ -1,6 +1,6 @@
 <a id="top"></a>
 
-<p align="center"><a href="../../README.md"><img src="../../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a></p>
+<p align="center"><a href="../../README.md"><img src="../../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a></p>
 
 <div align="center">
 
@@ -11,13 +11,13 @@
 <p align="center"><b>The third printout shows an astronaut.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../../.github/readme/icons/audio.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Part of the drawing controls how much you can see through it.</b><br>
+<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/audio.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Part of the drawing controls how much you can see through it.</b><br>
 Play this part as sound to hear the path to gate/98.</td></tr>
 </table>
 
 <p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=third-printout-new-art"><img src="../../.github/readme/links/jump-puzzle-map-en.avif" width="449" alt="This puzzle on the map"></a> <a href="../README.md"><img src="../../.github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a></p>
 
-<img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -30,7 +30,7 @@ Play this part as sound to hear the path to gate/98.</td></tr>
 Open the mask in GIMP.<br>
 Use Photosounder to hear the strip, or listen to our recording from 29 seconds.<br>
 <code>voice.wav</code></td></tr>
-<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>With Python 3.</b><br>
+<tr><td align="center"><picture><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b>With Python 3.</b><br>
 Open PowerShell in <code>11-hidden-voice</code> and run these commands.</td></tr>
 </table>
 
@@ -42,7 +42,7 @@ python scripts/pdf_alpha_to_sound.py
 ```
 
 <table>
-<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Tip</b><br>
+<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Tip</b><br>
 Compare <code>out</code> with the results.<br>
 Check the 3,800,576 pixels in the strip.<br>
 Listen to the words yourself.<br>
@@ -51,7 +51,7 @@ The script does not recognize speech.</td></tr>
 
 <p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-en.avif" width="449" alt="Results"></a></p>
 
-<img src="../../.github/readme/links/divider-solutions-website-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-website-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -63,14 +63,14 @@ The script does not recognize speech.</td></tr>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566476576229687316"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/566476863187320862"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/566710882235580427"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/566476924952772618"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13 April 2019</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566476924952772618"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy"></picture>&nbsp;<b>thingy</b> &nbsp;<sub>13 April 2019</sub><br>
 On 13 April 2019, <b>thingy</b> saw two images in the PDF and used Origami.<br>
 The separate grayscale image was the transparency mask.<br>
 Start with the copy that thingy posted.<br>
 All the posts below are from 13 April 2019.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -79,10 +79,10 @@ All the posts below are from 13 April 2019.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Select the strip</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="880" colspan="2"><b>Select the strip</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566617353639559191"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/566631920268607509"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Rozza"></a></td><td colspan="2"><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13 April 2019</sub><br>
-<img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13 April 2019</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566631920268607509"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Rozza"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy"></picture>&nbsp;<b>thingy</b> &nbsp;<sub>13 April 2019</sub><br>
+<picture><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> &nbsp;<sub>13 April 2019</sub><br>
 <b>thingy</b> asked if the pattern showed sound frequencies.<br>
 Rozza saw transparency at the top.<br>
 Open <code>image_3.png</code> in <code>materials/members</code>.<br>
@@ -94,12 +94,12 @@ We measured the width against the image in step 2.</td></tr>
 </table>
 
 <p align="center">
-<img src="result/1_mask.png" width="760" alt="Columns 1739 to 2309">
+<picture><img src="result/1_mask.png" width="760" alt="Columns 1739 to 2309"></picture>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Match the picture that Rozza used</b></td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566646857229402182"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Rozza"></a></td><td colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13 April 2019</sub><br>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td width="880" colspan="2"><b>Match the picture that Rozza used</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566646857229402182"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Rozza"></a></td><td colspan="2"><picture><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> &nbsp;<sub>13 April 2019</sub><br>
 Rozza posted the exact input.<br>
 Choose Image → Transform → Rotate 90° counterclockwise, then Colors → Invert.<br>
 Export a PNG.<br>
@@ -110,14 +110,14 @@ The script checks each pixel and increases contrast only in the diagram below.</
 </table>
 
 <p align="center">
-<img src="result/2_voice.png" width="760" alt="Strip and enlarged end">
+<picture><img src="result/2_voice.png" width="760" alt="Strip and enlarged end"></picture>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Play the strip</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td width="880" colspan="2"><b>Play the strip</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566645855017369621"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Rozza"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/566649693267034136"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Juicy"></a></td><td colspan="2"><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13 April 2019</sub><br>
-<img src="../../media/faces/4a27f4103e527971.avif" width="24" align="absmiddle" alt="Juicy">&nbsp;<b>Juicy</b> &nbsp;<sub>13 April 2019</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566649693267034136"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Juicy"></a></td><td colspan="2"><picture><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> &nbsp;<sub>13 April 2019</sub><br>
+<picture><img src="../../media/faces/4a27f4103e527971.avif" width="24" align="absmiddle" alt="Juicy"></picture>&nbsp;<b>Juicy</b> &nbsp;<sub>13 April 2019</sub><br>
 Rozza recorded the voice.<br>
 Open <code>strip.png</code> in Photosounder and press Play.<br>
 Juicy wrote the words down.<br>
@@ -127,10 +127,10 @@ The end is orange below.</td></tr>
 </table>
 
 <p align="center">
-<img src="result/3_wave.png" width="760" alt="Volume in the last seconds">
+<picture><img src="result/3_wave.png" width="760" alt="Volume in the last seconds"></picture>
 </p>
 
-<img src="../../.github/readme/links/divider-solutions-website-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-website-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -141,8 +141,8 @@ The end is orange below.</td></tr>
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566713360221995030"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, SSSZmeY"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/566714219131699230"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Pitch Bright"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/566715678804017182"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, SSSZmeY"></a></td><td width="880" colspan="2"><img src="../../media/faces/827003be76db8e46.avif" width="24" align="absmiddle" alt="SSSZmeY">&nbsp;<b>SSSZmeY</b> &nbsp;<sub>13 April 2019</sub><br>
-<img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>13 April 2019</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566715678804017182"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, SSSZmeY"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/827003be76db8e46.avif" width="24" align="absmiddle" alt="SSSZmeY"></picture>&nbsp;<b>SSSZmeY</b> &nbsp;<sub>13 April 2019</sub><br>
+<picture><img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> &nbsp;<sub>13 April 2019</sub><br>
 SSSZmeY reported <code>comms/gate/98/​connect.html</code>.<br>
 Pitch Bright had included <code>repo</code>.<br>
 SSSZmeY explained that <code>repo</code> came before the path in another entry.<br>
@@ -150,7 +150,7 @@ Compare the words on paper.<br>
 The next folder has the saved picture.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -161,14 +161,14 @@ The next folder has the saved picture.</td></tr>
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566623034320879636"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/566656510789287946"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/566692545531346975"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13 April 2019</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566692545531346975"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy"></picture>&nbsp;<b>thingy</b> &nbsp;<sub>13 April 2019</sub><br>
 The first Photosounder test by <b>thingy</b> failed.<br>
 Later, thingy heard the voice in BeepMap.<br>
 The file <code>Playdead1.pdf</code> belongs to LIFEDETECTED.<br>
 Its mask is only 2,222 pixels wide.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-website-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-website-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -178,8 +178,8 @@ Its mask is only 2,222 pixels wide.</td></tr>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566646754733195284"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/566646782562402307"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Rozza"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13 April 2019</sub><br>
-<img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13 April 2019</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/566646782562402307"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Rozza"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy"></picture>&nbsp;<b>thingy</b> &nbsp;<sub>13 April 2019</sub><br>
+<picture><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> &nbsp;<sub>13 April 2019</sub><br>
 Which settings did Rozza use?<br>
 On 13 April 2019, <b>thingy</b> asked.<br>
 Rozza answered “just normal settings”.<br>
@@ -188,7 +188,7 @@ We chose 44,100 samples per second and 256 samples per column.<br>
 Our version lasts 38.638 seconds.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -203,16 +203,16 @@ Our version lasts 38.638 seconds.</td></tr>
 <tr><td width="132" align="center"><a href="materials/members/2019-04-13_thingy_image_3.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/members/2019-04-13_thingy_image_3.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/566476924952772618"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a></td><td width="880" colspan="2"><b><code>materials/members/​2019-04-13_thingy_​image_3.png</code></b><br>
 Transparency mask<br>
-Original · <img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13 April 2019</sub></td></tr>
+Original · <picture><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy"></picture>&nbsp;<b>thingy</b> &nbsp;<sub>13 April 2019</sub></td></tr>
 <tr><td align="center"><a href="materials/members/2019-04-13_Rozza_spec2.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/members/2019-04-13_Rozza_spec2.png"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/566646857229402182"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Rozza"></a></td><td colspan="2"><b><code>materials/members/​2019-04-13_Rozza_​spec2.png</code></b><br>
 Input for Photosounder<br>
-Original · <img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13 April 2019</sub></td></tr>
+Original · <picture><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> &nbsp;<sub>13 April 2019</sub></td></tr>
 <tr><td align="center"><a href="scripts/pdf_alpha_to_sound.py"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · scripts/pdf_alpha_to_sound.py"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/566646857229402182"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Rozza"></a></td><td colspan="2"><b><code>scripts/pdf_alpha_​to_sound.py</code></b><br>
 Read the mask and play the strip<br>
 Rebuilt for this map after thingy and Rozza<br>
-<img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>13 April 2019</sub></td></tr>
+<picture><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> &nbsp;<sub>13 April 2019</sub></td></tr>
 <tr><td align="center"><a href="result/1_mask.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/1_mask.png"></a></td><td colspan="2"><b><code>result/1_mask.png</code></b><br>
 Columns 1739 to 2309<br>
 Comes out of <code>scripts/pdf_alpha_​to_sound.py</code></td></tr>
@@ -235,7 +235,7 @@ Comes out of <code>scripts/pdf_alpha_​to_sound.py</code></td></tr>
 
 <!-- /files -->
 
-<img src="../../.github/readme/links/divider-solutions-website-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-website-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -250,12 +250,12 @@ Comes out of <code>scripts/pdf_alpha_​to_sound.py</code></td></tr>
 <tr><td width="132" align="center"><a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · GIMP"></a></td><td width="880" colspan="2"><b>GIMP</b><br>
 Use the menus in the manual steps.</td></tr>
 <tr><td align="center"><a href="https://github.com/gdelugre/origami"><img src="../../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Origami"></a></td><td colspan="2"><b>Origami</b><br>
-<img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="gdelugre">&nbsp;<b>gdelugre</b><br>
+<picture><img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="gdelugre"></picture>&nbsp;<b>gdelugre</b><br>
 thingy extracted the two images.</td></tr>
 <tr><td align="center"><a href="https://photosounder.com/"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · Photosounder"></a></td><td colspan="2"><b>Photosounder</b><br>
 Rozza played the strip.</td></tr>
 <tr><td align="center"><a href="https://drive.google.com/file/d/18Ue0MB3xlrsoMVE_U9W_rAdXcAFk6Uqt/view"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · Photosounder recording"></a></td><td colspan="2"><b>Photosounder recording</b><br>
-<img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b><br>
+<picture><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b><br>
 The screen and the voice.</td></tr>
 <tr><td align="center"><a href="https://arss.sourceforge.net/"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · ARSS"></a></td><td colspan="2"><b>ARSS</b><br>
 gsBASE suggested this program.</td></tr>
@@ -265,10 +265,10 @@ Not tested here (HTTP 403).</td></tr>
 <tr><td align="center"><a href="https://www.sonicvisualiser.org/"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · Sonic Visualiser"></a></td><td colspan="2"><b>Sonic Visualiser</b><br>
 Zet suggested this program to see frequencies.</td></tr>
 <tr><td align="center"><a href="https://github.com/ReFirmLabs/binwalk"><img src="../../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Binwalk"></a></td><td colspan="2"><b>Binwalk</b><br>
-<img src="../../.github/readme/initials/52.svg" width="24" align="absmiddle" alt="ReFirmLabs">&nbsp;<b>ReFirmLabs</b><br>
+<picture><img src="../../.github/readme/initials/52.svg" width="24" align="absmiddle" alt="ReFirmLabs"></picture>&nbsp;<b>ReFirmLabs</b><br>
 thingy suggested a search for embedded files.</td></tr>
 </table>
 
 <!-- /links -->
 
-<p align="center"><a href="../../README.md"><img src="../../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a></p>
+<p align="center"><a href="../../README.md"><img src="../../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a></p>

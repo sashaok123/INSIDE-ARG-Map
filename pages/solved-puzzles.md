@@ -1,18 +1,18 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="solved-puzzles.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="solved-puzzles.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="solved-puzzles.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="solved-puzzles.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
-<h1><img src="../.github/readme/banner-solved-en.avif" width="100%" alt="Solved puzzles. How one answer led to the next"></h1>
+<h1><picture><img src="../.github/readme/banner-solved-en.avif" width="100%" alt="Solved puzzles. How one answer led to the next"></picture></h1>
 
 <p align="center"><b>Most of these puzzles gave the key to the next one.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></td><td width="940" colspan="2"><b>The puzzles</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The puzzles</b><br>
 The first two are in the game itself.<br>
 The rest lead out of it, to a website and to the stickers from the Collector's Edition.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/review.svg" width="44" alt=""></td><td colspan="2"><b>Review</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Review</b><br>
 "Solved" means that you can repeat the answer yourself, that playdead.com or terminal41.link accepted it, or that a second person confirmed it.</td></tr>
 </table>
 
@@ -64,15 +64,15 @@ The picture is brightened.</sub>
 <table>
 <tr><td width="132" align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=963706434"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="Screenshot from a Steam guide, 2017"></a></td><td width="880" colspan="2"><b>Steam</b> &nbsp;<sub>2017</sub><br>
 Screenshot from a Steam guide, 2017</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/game.svg" width="44" alt=""></td><td colspan="2"><b>The game</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td colspan="2"><b>The game</b><br>
 A yellow wire leads into the cornfield, and at one spot the steps sound like metal.<br>
 A hatch there goes down to a secret bunker.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/audio.svg" width="44" alt=""></td><td colspan="2"><b>The tune</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/audio.svg" width="44" alt=""></picture></td><td colspan="2"><b>The tune</b><br>
 Its inner door opens with a lever and 14 moves.<br>
 They are a tune: a tape recorder and radios near some of the hidden orbs play it.</td></tr>
-<tr><td align="center"><a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../.github/readme/links/link-inline-youtube-en.avif" height="28" alt="YouTube comment by ZZZZZZach"></a></td><td colspan="2"><img src="../.github/readme/people-youtube-zzzzzzach.avif" width="24" align="absmiddle" alt="ZZZZZZach">&nbsp;<b>ZZZZZZach</b> &nbsp;<sub>29 June 2016</sub><br>
+<tr><td align="center"><a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../.github/readme/links/link-inline-youtube-en.avif" height="28" alt="YouTube comment by ZZZZZZach"></a></td><td colspan="2"><picture><img src="../.github/readme/people-youtube-zzzzzzach.avif" width="24" align="absmiddle" alt="ZZZZZZach"></picture>&nbsp;<b>ZZZZZZach</b> &nbsp;<sub>29 June 2016</sub><br>
 ZZZZZZach opened the door on 29 June 2016, the day of the release, and wrote the code in a comment.</td></tr>
-<tr><td align="center"><a href="https://www.youtube.com/watch?v=zRJ2-tEb89U&amp;lc=Ugg0za2QMR8uoXgCoAEC"><img src="../.github/readme/links/link-inline-youtube-en.avif" height="28" alt="YouTube comment by petereggboy"></a></td><td colspan="2"><img src="../.github/readme/people-youtube-petereggboy.avif" width="24" align="absmiddle" alt="petereggboy">&nbsp;<b>petereggboy</b> &nbsp;<sub>29 June 2016</sub><br>
+<tr><td align="center"><a href="https://www.youtube.com/watch?v=zRJ2-tEb89U&amp;lc=Ugg0za2QMR8uoXgCoAEC"><img src="../.github/readme/links/link-inline-youtube-en.avif" height="28" alt="YouTube comment by petereggboy"></a></td><td colspan="2"><picture><img src="../.github/readme/people-youtube-petereggboy.avif" width="24" align="absmiddle" alt="petereggboy"></picture>&nbsp;<b>petereggboy</b> &nbsp;<sub>29 June 2016</sub><br>
 Two hours later petereggboy named the tune.</td></tr>
 </table>
 
@@ -81,7 +81,7 @@ Two hours later petereggboy named the tune.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=how-open-hidden-bunker-hatch"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2016: A tune opens a door"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="windows"></a>
 
@@ -98,14 +98,14 @@ Frame taken in the PC game in 4K for this map, a lamp was set behind the glass</
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · i_hate_drm · Atøm · 2016"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm">&nbsp;<b>i_hate_drm</b> · <img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm">&nbsp;<b>Atøm</b> &nbsp;<sub>2016 · Steam</sub><br>
-In a Steam discussion, i_hate_drm credited <img src="../.github/readme/initials/4d.svg" width="24" align="absmiddle" alt="MrHassanSan">&nbsp;<b>MrHassanSan</b> and <img src="../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="GregUCF90">&nbsp;<b>GregUCF90</b> with reading the numbers on windows 04 and 4.<br>
+<tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · i_hate_drm · Atøm · 2016"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i_hate_drm</b> · <picture><img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>2016 · Steam</sub><br>
+In a Steam discussion, i_hate_drm credited <picture><img src="../.github/readme/initials/4d.svg" width="24" align="absmiddle" alt="MrHassanSan"></picture>&nbsp;<b>MrHassanSan</b> and <picture><img src="../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="GregUCF90"></picture>&nbsp;<b>GregUCF90</b> with reading the numbers on windows 04 and 4.<br>
 On 11 July 2016 i_hate_drm used a 5 by 5 letter grid to read the words and identified the poem.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=polybius-square"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Polybius square"></a></td><td colspan="2"><b>Polybius square</b><br>
-On 14 July <img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm">&nbsp;<b>Atøm</b> found the missing numbers in the game files.<br>
+On 14 July <picture><img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> found the missing numbers in the game files.<br>
 They spell “pity this”, the first two words of the poem by E. E. Cummings.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725846123058823179"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Mykonos · 25 June 2020"></a><br>
-<a href="#mac"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="The printer on the Mac"></a></td><td colspan="2"><img src="../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos">&nbsp;<b>Mykonos</b> &nbsp;<sub>25 June 2020</sub><br>
+<a href="#mac"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="The printer on the Mac"></a></td><td colspan="2"><picture><img src="../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25 June 2020</sub><br>
 <b>The printer on the Mac</b><br>
 What the poem is for came out only in 2020, with the Mac printer.</td></tr>
 </table>
@@ -121,7 +121,7 @@ Drawing for this map</sub>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=polybius-square"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2016: Numbers on the windows"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="email"></a>
 
@@ -137,13 +137,13 @@ Drawing for this map</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/461754130369609759"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Cowrus · 28 June 2018"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-cowrus.avif" width="24" align="absmiddle" alt="Cowrus">&nbsp;<b>Cowrus</b> &nbsp;<sub>28 June 2018</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/461754130369609759"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Cowrus · 28 June 2018"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-cowrus.avif" width="24" align="absmiddle" alt="Cowrus"></picture>&nbsp;<b>Cowrus</b> &nbsp;<sub>28 June 2018</sub><br>
 Screenshot: Cowrus, Discord, 28 June 2018</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=two-emails-anthony-t-setrinamaire"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Emails in zeros and ones from Anthony T. Setrinamairé"></a></td><td colspan="2"><b>Emails in zeros and ones from Anthony T. Setrinamairé</b><br>
 In June 2018 people who typed their address on playdead.com got strange emails of zeros and ones.<br>
 The sender was called Anthony T. Setrinamairé.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-comms-main-viewgate-002"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Main page of terminal41.link: viewgate_002"></a></td><td colspan="2"><b>Main page of terminal41.link: viewgate_002</b><br>
-<img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> searched for this name and found a YouTube stream, "Terminal41 emergency comms transmission".<br>
+<picture><img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean"></picture>&nbsp;<b>Sean</b> searched for this name and found a YouTube stream, "Terminal41 emergency comms transmission".<br>
 The title led to a website that looked like an old terminal, terminal41.link.</td></tr>
 </table>
 
@@ -152,7 +152,7 @@ The title led to a website that looked like an old terminal, terminal41.link.</t
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=two-emails-anthony-t-setrinamaire"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2018: The sender of an email"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="iphone"></a>
 
@@ -169,15 +169,15 @@ Together they read <code>MULTIPLEPROBESDISPATCHED</code>.</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 4 October 2026 · flowchart"></a></td><td width="880" colspan="2"><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 October 2026 · flowchart</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 4 October 2026 · flowchart"></a></td><td width="880" colspan="2"><picture><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 October 2026 · flowchart</sub><br>
 Drawing for this map from the strings of the iOS printer</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=ios-printer-24-strings"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="iOS printer: 24 strings"></a></td><td colspan="2"><b>iOS printer: 24 strings</b><br>
 On an iPhone the printer gives a different string each hour.<br>
-<img src="../media/faces/5acacf162972f4cc.avif" width="24" align="absmiddle" alt="Dodo0303">&nbsp;<b>Dodo0303</b> changed the time on the phone to collect all 24 strings in one session.<br>
-On 1 July 2018 <img src="../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> split each string into rows of five characters.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/pen.svg" width="44" alt=""></td><td colspan="2"><b>The letters</b><br>
+<picture><img src="../media/faces/5acacf162972f4cc.avif" width="24" align="absmiddle" alt="Dodo0303"></picture>&nbsp;<b>Dodo0303</b> changed the time on the phone to collect all 24 strings in one session.<br>
+On 1 July 2018 <picture><img src="../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> split each string into rows of five characters.</td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>The letters</b><br>
 Each block showed a letter.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>The code</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2"><b>The code</b><br>
 Together they spelled <code>MULTIPLEPROBES​DISPATCHED</code>.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=first-printout"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="First printout from playdead.com"></a></td><td colspan="2"><b>First printout from playdead.com</b><br>
 playdead.com had a field for code words.<br>
@@ -189,7 +189,7 @@ It accepted the word and gave back a printout.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=multipleprobesdispatched"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2018: The printer on the iPhone"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="xbox"></a>
 
@@ -208,10 +208,10 @@ Drawing for this map, strings from the list of the Game Detectives wiki</sub>
 <table>
 <tr><td width="132" align="center"><a href="https://wiki.gamedetectives.net/w/Inside_ARG"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="Game Detectives · INSIDE"></a></td><td width="880" colspan="2"><b>Game Detectives · INSIDE</b><br>
 The long strings of the Xbox form a circle.<br>
-<img src="../media/faces/de8f55a7a0135889.avif" width="24" align="absmiddle" alt="DAD3ANK">&nbsp;<b>DAD3ANK</b> had the idea to turn one half over, and two minutes later <img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> posted the closed circle.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/691426507087675413"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Pitch Bright · 22 March 2020"></a></td><td colspan="2"><img src="../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> &nbsp;<sub>22 March 2020</sub><br>
+<picture><img src="../media/faces/de8f55a7a0135889.avif" width="24" align="absmiddle" alt="DAD3ANK"></picture>&nbsp;<b>DAD3ANK</b> had the idea to turn one half over, and two minutes later <picture><img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean"></picture>&nbsp;<b>Sean</b> posted the closed circle.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/691426507087675413"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Pitch Bright · 22 March 2020"></a></td><td colspan="2"><picture><img src="../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> &nbsp;<sub>22 March 2020</sub><br>
 On 7 July 2018 the dashes in it turned out to be Braille.<br>
-<img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> and Pitch Bright read them together: <code>NEWPLANET​DISCOVERED</code>.<br>
+<picture><img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean"></picture>&nbsp;<b>Sean</b> and Pitch Bright read them together: <code>NEWPLANET​DISCOVERED</code>.<br>
 playdead.com accepted this word too.</td></tr>
 </table>
 
@@ -227,7 +227,7 @@ Drawing for this map</sub>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=newplanetdiscovered"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2018: The printer on the Xbox"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="acorn"></a>
 
@@ -246,8 +246,8 @@ Drawing for this map, strings from the list of the Game Detectives wiki</sub>
 <table>
 <tr><td width="132" align="center"><a href="https://wiki.gamedetectives.net/w/Inside_ARG"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="Game Detectives · INSIDE"></a></td><td width="880" colspan="2"><b>Game Detectives · INSIDE</b><br>
 The PC printer has 32 long strings of 32 signs.<br>
-On 9 July 2018 <img src="../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> made the first picture out of them, and <img src="../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ">&nbsp;<b>LukeFZ</b> the full one: an acorn with the number 41.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/check.svg" width="44" alt=""></td><td colspan="2"><b>The result</b><br>
+On 9 July 2018 <picture><img src="../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen"></picture>&nbsp;<b>Neuralzen</b> made the first picture out of them, and <picture><img src="../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ"></picture>&nbsp;<b>LukeFZ</b> the full one: an acorn with the number 41.</td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>The result</b><br>
 The site did not accept "acorn" as a code word.<br>
 The third word was missing until April 2019.</td></tr>
 </table>
@@ -257,7 +257,7 @@ The third word was missing until April 2019.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=acorn-number-41"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2018: The printer on the PC"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="switch"></a>
 
@@ -277,8 +277,8 @@ Drawing for this map</sub>
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=ctrl-con-discon"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="CTRL CON DISCON"></a></td><td width="880" colspan="2"><b>CTRL CON DISCON</b><br>
 On Switch the printer first gives CTRL CON DISCON in Morse code.<br>
-<img src="../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen">&nbsp;<b>Neuralzen</b> found the order for disconnecting and reconnecting the controllers.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Rozza · 14 April 2019"></a></td><td colspan="2"><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14 April 2019</sub><br>
+<picture><img src="../.github/readme/people-discord-neuralzen.avif" width="24" align="absmiddle" alt="Neuralzen"></picture>&nbsp;<b>Neuralzen</b> found the order for disconnecting and reconnecting the controllers.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Rozza · 14 April 2019"></a></td><td colspan="2"><picture><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> &nbsp;<sub>14 April 2019</sub><br>
 The printer then gives one of six codes, such as R2G2B6.<br>
 The code depends on the color of the controllers.</td></tr>
 <tr><td align="center"><a href="#gate"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="A picture made of noise"></a></td><td colspan="2"><b>A picture made of noise</b><br>
@@ -291,7 +291,7 @@ In 2019 the same colors revealed a picture on gate/98.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=six-colour-codes-switch"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2018: The printer on the Switch"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="guess"></a>
 
@@ -308,10 +308,10 @@ Full file posted in Discord, 13 April 2019, turned upright and cut for this map<
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566462928123985921"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. thingy · 13 April 2019"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy">&nbsp;<b>thingy</b> &nbsp;<sub>13 April 2019</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566462928123985921"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. thingy · 13 April 2019"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy"></picture>&nbsp;<b>thingy</b> &nbsp;<sub>13 April 2019</sub><br>
 On 13 April 2019 thingy thought about what message might stand between the two known ones, and suggested "life sign detected".</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=lifedetected"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="LIFEDETECTED"></a></td><td colspan="2"><b>LIFEDETECTED</b><br>
-Ten minutes later <img src="../.github/readme/people-discord-mkl.avif" width="24" align="absmiddle" alt="MKL">&nbsp;<b>MKL</b> typed LIFEDETECTED on playdead.com.<br>
+Ten minutes later <picture><img src="../.github/readme/people-discord-mkl.avif" width="24" align="absmiddle" alt="MKL"></picture>&nbsp;<b>MKL</b> typed LIFEDETECTED on playdead.com.<br>
 It worked.<br>
 Once all three words had been entered, in any order, the site gave a drawing with an astronaut.</td></tr>
 </table>
@@ -321,7 +321,7 @@ Once all three words had been entered, in any order, the site gave a drawing wit
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=lifedetected"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2019: A guessed word"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="voice"></a>
 
@@ -338,14 +338,14 @@ The last line names the address of the page gate/98.</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 4 October 2026 · flowchart"></a></td><td width="880" colspan="2"><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 October 2026 · flowchart</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 4 October 2026 · flowchart"></a></td><td width="880" colspan="2"><picture><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 October 2026 · flowchart</sub><br>
 Words written down by DarkMatter, text set anew for this map</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/key.svg" width="44" alt=""></td><td colspan="2"><b>The clue</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/key.svg" width="44" alt=""></picture></td><td colspan="2"><b>The clue</b><br>
 The transparency of the drawing holds a sound.<br>
-<img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> made it audible the same day: a voice reads out system checks.</td></tr>
+<picture><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> made it audible the same day: a voice reads out system checks.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-gate-98-big-picture"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Page gate/98 and its big picture"></a></td><td colspan="2"><b>Page gate/98 and its big picture</b><br>
-<img src="../media/faces/4a27f4103e527971.avif" width="24" align="absmiddle" alt="Juicy">&nbsp;<b>Juicy</b> wrote down the words, and the last line was an address, <code>repo-comms-gate-98-connect</code>.<br>
-<img src="../media/faces/827003be76db8e46.avif" width="24" align="absmiddle" alt="SSSZmeY">&nbsp;<b>SSSZmeY</b> left out the word repo and opened the page gate/98 on terminal41.link.</td></tr>
+<picture><img src="../media/faces/4a27f4103e527971.avif" width="24" align="absmiddle" alt="Juicy"></picture>&nbsp;<b>Juicy</b> wrote down the words, and the last line was an address, <code>repo-comms-gate-98-connect</code>.<br>
+<picture><img src="../media/faces/827003be76db8e46.avif" width="24" align="absmiddle" alt="SSSZmeY"></picture>&nbsp;<b>SSSZmeY</b> left out the word repo and opened the page gate/98 on terminal41.link.</td></tr>
 </table>
 
 <p align="center">
@@ -353,7 +353,7 @@ The transparency of the drawing holds a sound.<br>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=words-hidden-voice-recording"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2019: A voice in the drawing"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="gate"></a>
 
@@ -373,9 +373,9 @@ Drawing for this map, made from the picture of the page gate/98</sub>
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=six-hidden-colour-layers"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Six hidden layers of the gate/98 picture"></a></td><td width="880" colspan="2"><b>Six hidden layers of the gate/98 picture</b><br>
 The page gate/98 held a picture of 2048 by 4096 pixels that looks like noise.<br>
-After a hint from <img src="../media/faces/a8c77a3127784000.avif" width="24" align="absmiddle" alt="gsBASE">&nbsp;<b>gsBASE</b>, <img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> read the six codes of the Switch as colours: R2G2B6 is #020206, almost black.<br>
+After a hint from <picture><img src="../media/faces/a8c77a3127784000.avif" width="24" align="absmiddle" alt="gsBASE"></picture>&nbsp;<b>gsBASE</b>, <picture><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> read the six codes of the Switch as colours: R2G2B6 is #020206, almost black.<br>
 The dots of these six colours show a planet and below it one more address.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566797749056700427"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Rozza · 14 April 2019"></a></td><td colspan="2"><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> &nbsp;<sub>14 April 2019</sub><br>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566797749056700427"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Rozza · 14 April 2019"></a></td><td colspan="2"><picture><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> &nbsp;<sub>14 April 2019</sub><br>
 Rozza opened it on 14 April 2019.<br>
 It was a page for shutting the terminal down.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=all-systems-hibernating"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="[all systems hibernating]: the site terminal41 goes offline"></a></td><td colspan="2"><b>[all systems hibernating]: the site terminal41 goes offline</b><br>
@@ -387,7 +387,7 @@ On 17 April a countdown ended, and almost every page of the site said only "all 
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=all-six-layers-together-shutdown-address"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2019: A picture made of noise"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="acorn42"></a>
 
@@ -404,12 +404,12 @@ Red marks a possible location of the missing pixel.</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 4 October 2026 · flowchart"></a></td><td width="880" colspan="2"><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 October 2026 · flowchart</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 4 October 2026 · flowchart"></a></td><td width="880" colspan="2"><picture><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 October 2026 · flowchart</sub><br>
 Chart of the ARG by DarkMatter, Discord, 4 October 2026, every square enlarged</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-saf-dat-col"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Page saf_dat_col on terminal41.link: 2 MB of damaged data"></a></td><td colspan="2"><b>Page saf_dat_col on terminal41.link: 2 MB of damaged data</b><br>
 One address stood black on black at the bottom of a page.<br>
 It led to 2 MB of damaged data.<br>
-<img src="../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ">&nbsp;<b>LukeFZ</b>, <img src="../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm">&nbsp;<b>Algorythm</b> and <img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza">&nbsp;<b>Rozza</b> worked a grey picture out of it, an acorn with the number 42.</td></tr>
+<picture><img src="../media/faces/99b969ec486f0bf3.avif" width="24" align="absmiddle" alt="LukeFZ"></picture>&nbsp;<b>LukeFZ</b>, <picture><img src="../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm"></picture>&nbsp;<b>Algorythm</b> and <picture><img src="../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> worked a grey picture out of it, an acorn with the number 42.</td></tr>
 </table>
 
 <p align="center">
@@ -417,7 +417,7 @@ It led to 2 MB of damaged data.<br>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=restored-picture-42-42"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2019: A second acorn"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="names"></a>
 
@@ -435,10 +435,10 @@ Drawing for this map, hashes from the saved page</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567045437656268840"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Sean · 14 April 2019"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean">&nbsp;<b>Sean</b> &nbsp;<sub>14 April 2019</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567045437656268840"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Sean · 14 April 2019"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-sean.avif" width="24" align="absmiddle" alt="Sean"></picture>&nbsp;<b>Sean</b> &nbsp;<sub>14 April 2019</sub><br>
 On 14 April 2019 Sean recognized the strings on the thank-you page of terminal41.link as SHA-256 hashes.<br>
 Each hash acts as a fingerprint of a player’s name.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/check.svg" width="44" alt=""></td><td colspan="2"><b>The result</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>The result</b><br>
 Players have matched names to 115 of the 118 distinct entries.</td></tr>
 </table>
 
@@ -447,7 +447,7 @@ Players have matched names to 115 of the 118 distinct entries.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=people-who-contributed-solving-arg"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2019: Thanks in code"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="stickers"></a>
 
@@ -465,15 +465,15 @@ The letters give the address <code>dat/534brn9653f9j8mmd</code>.</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/704766677287698512"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. twinysam · 28 April 2020"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam">&nbsp;<b>twinysam</b> &nbsp;<sub>28 April 2020</sub><br>
-twinysam (Santi), 28 April 2020 · <img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b>, 20 March 2020 · Discord</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. aperson1 · 20 March 2020"></a></td><td colspan="2"><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>20 March 2020</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/704766677287698512"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. twinysam · 28 April 2020"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>28 April 2020</sub><br>
+twinysam (Santi), 28 April 2020 · <picture><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b>, 20 March 2020 · Discord</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. aperson1 · 20 March 2020"></a></td><td colspan="2"><picture><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>20 March 2020</sub><br>
 On 20 March 2020 aperson1 shared a drawing that joined all nine sticker backgrounds.<br>
-Sticker 066 from <img src="../.github/readme/people-discord-boognish.avif" width="24" align="absmiddle" alt="Boognish">&nbsp;<b>Boognish</b> supplied the last piece.<br>
+Sticker 066 from <picture><img src="../.github/readme/people-discord-boognish.avif" width="24" align="absmiddle" alt="Boognish"></picture>&nbsp;<b>Boognish</b> supplied the last piece.<br>
 Together the pieces showed a printer and part of an address.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Panda · 21 April 2020 · address"></a></td><td colspan="2"><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda">&nbsp;<b>Panda</b> &nbsp;<sub>21 April 2020 · address</sub><br>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Panda · 21 April 2020 · address"></a></td><td colspan="2"><picture><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda"></picture>&nbsp;<b>Panda</b> &nbsp;<sub>21 April 2020 · address</sub><br>
 On 21 April Panda found the full address in the public file list on terminal41.link.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. twinysam · 21 April 2020"></a></td><td colspan="2"><img src="../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam">&nbsp;<b>twinysam</b> &nbsp;<sub>21 April 2020</sub><br>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. twinysam · 21 April 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21 April 2020</sub><br>
 twinysam recognized the lettering from the stickers.</td></tr>
 </table>
 
@@ -482,7 +482,7 @@ twinysam recognized the lettering from the stickers.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=nine-sticker-backgrounds-give-address"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2020: Pictures on the stickers"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="yes"></a>
 
@@ -501,19 +501,19 @@ Drawing for this map, based on lines from the saved page</sub>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048910851440650"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Panda · 21 April 2020 · address"></a><br>
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-534brn-damaged-picture-text"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Page 534brn: a damaged picture as text"></a></td><td width="880" colspan="2"><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda">&nbsp;<b>Panda</b> &nbsp;<sub>21 April 2020 · address</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-534brn-damaged-picture-text"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Page 534brn: a damaged picture as text"></a></td><td width="880" colspan="2"><picture><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda"></picture>&nbsp;<b>Panda</b> &nbsp;<sub>21 April 2020 · address</sub><br>
 <b>Page 534brn: a damaged picture as text</b><br>
 On 21 April 2020 the sticker page led players to a question.<br>
 Should they shut the terminal down?</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049528551047238"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. aperson1 · 21 April 2020"></a><br>
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=shut-terminal-down-yes-no"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Shut the terminal down: yes or no"></a></td><td colspan="2"><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> &nbsp;<sub>21 April 2020</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=shut-terminal-down-yes-no"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Shut the terminal down: yes or no"></a></td><td colspan="2"><picture><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>21 April 2020</sub><br>
 <b>Shut the terminal down: yes or no</b><br>
 aperson1 added the letter y to the address.<br>
 The pages on terminal41.link disappeared that day.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1539129720711544832"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Panda · 18 August 2026"></a></td><td colspan="2"><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda">&nbsp;<b>Panda</b> &nbsp;<sub>18 August 2026, Discord</sub><blockquote>we answered it without thinking it would nuke the entire site</blockquote></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1539129720711544832"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Panda · 18 August 2026"></a></td><td colspan="2"><picture><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda"></picture>&nbsp;<b>Panda</b> &nbsp;<sub>18 August 2026, Discord</sub><blockquote>we answered it without thinking it would nuke the entire site</blockquote></td></tr>
 </table>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="mac"></a>
 
@@ -532,11 +532,11 @@ Drawing for this map</sub>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. EitherOr · 25 June 2020"></a><br>
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=macos-printer-16-strings"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="macOS printer: 16 strings"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr">&nbsp;<b>EitherOr</b> &nbsp;<sub>25 June 2020</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=macos-printer-16-strings"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="macOS printer: 16 strings"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr"></picture>&nbsp;<b>EitherOr</b> &nbsp;<sub>25 June 2020</sub><br>
 <b>macOS printer: 16 strings</b><br>
 On 25 June 2020 EitherOr suggested that the dots in the Mac printer strings might mark letters in a text.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Mykonos · 25 June 2020"></a><br>
-<a href="#windows"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="Numbers on the windows"></a></td><td colspan="2"><img src="../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos">&nbsp;<b>Mykonos</b> &nbsp;<sub>25 June 2020</sub><br>
+<a href="#windows"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="Numbers on the windows"></a></td><td colspan="2"><picture><img src="../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25 June 2020</sub><br>
 <b>Numbers on the windows</b><br>
 Mykonos matched the 16 strings to the poem by E. E. Cummings.</td></tr>
 <tr><td align="center"><a href="still-open.md#reboot"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="Reboot pending"></a></td><td colspan="2"><b>Reboot pending</b><br>
@@ -548,7 +548,7 @@ The dots spelled hibernation in progress reboot pending.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=macos-strings-laid-poem"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2020: The printer on the Mac"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="life"></a>
 
@@ -565,12 +565,12 @@ Drawing for this map, calculated by the rules of the Game of Life</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../.github/readme/icons/game.svg" width="44" alt=""></td><td width="880" colspan="2"><b>The game</b><br>
+<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>The game</b><br>
 Conway's Game of Life is a simulation in which cells live and die by simple rules.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/check.svg" width="44" alt=""></td><td colspan="2"><b>The result</b><br>
-On 10 June 2021 <img src="../.github/readme/people-discord-4987372.avif" width="24" align="absmiddle" alt="4987372">&nbsp;<b>4987372</b> found that one of its start patterns is called Acorn.<br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>The result</b><br>
+On 10 June 2021 <picture><img src="../.github/readme/people-discord-4987372.avif" width="24" align="absmiddle" alt="4987372"></picture>&nbsp;<b>4987372</b> found that one of its start patterns is called Acorn.<br>
 Its 41st step, laid over the acorn from the PC printer, gives the word that had only been guessed in 2019.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 4 October 2026 · flowchart"></a></td><td colspan="2"><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 October 2026 · flowchart</sub><br>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 4 October 2026 · flowchart"></a></td><td colspan="2"><picture><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 October 2026 · flowchart</sub><br>
 Chart of the ARG by DarkMatter, Discord, 4 October 2026, every square enlarged</td></tr>
 </table>
 
@@ -584,7 +584,7 @@ Chart of the ARG by DarkMatter, Discord, 4 October 2026, every square enlarged</
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=game-life-acorn-step-41"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2021: How the guess comes out of the acorn"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="rick"></a>
 
@@ -603,11 +603,11 @@ Put together for this map from pictures by DarkMatter, Discord, 27 April 2026, a
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../.github/readme/icons/key.svg" width="44" alt=""></td><td width="880" colspan="2"><b>The clue</b><br>
-On 25 April 2026 <img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> spotted a human silhouette in the picture from gate/98 and suggested a Rick Astley video.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498421988899946726"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 27 April 2026"></a></td><td colspan="2"><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter">&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
+<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/key.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>The clue</b><br>
+On 25 April 2026 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> spotted a human silhouette in the picture from gate/98 and suggested a Rick Astley video.</td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498421988899946726"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 27 April 2026"></a></td><td colspan="2"><picture><img src="../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
 On 27 April DarkMatter made the silhouette clearer and matched it to the frame at 2:21 in the video.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/review.svg" width="44" alt=""></td><td colspan="2"><b>Review</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Review</b><br>
 The lower left part of the picture is a clearer variant of the same frame.<br>
 It comes from a check for this map: the noise was removed from the whole frame.<br>
 Beside it stands the frame of the video.</td></tr>
@@ -618,7 +618,7 @@ Beside it stands the frame of the video.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=rick-astley-gate-98-picture"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 2026: Rick Astley"></a>
 </p>
 
-<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
 
 <a id="more"></a>
 
@@ -629,11 +629,11 @@ Beside it stands the frame of the video.</td></tr>
 </div>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/map.svg" width="44" alt=""></td><td width="940" colspan="2"><b>The map</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The map</b><br>
 The map shows the steps for 258 finds and records 855 attempts.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/camera.svg" width="44" alt=""></td><td colspan="2"><b>The animation</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td colspan="2"><b>The animation</b><br>
 How it was solved shows eight solutions in animations.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2"><b>The files</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2"><b>The files</b><br>
 In Solve the puzzles yourself you get the files and scripts to do a puzzle again.</td></tr>
 </table>
 
@@ -642,5 +642,5 @@ In Solve the puzzles yourself you get the files and scripts to do a puzzle again
 </p>
 
 <p align="center">
-<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="solved-puzzles.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="solved-puzzles.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="solved-puzzles.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="solved-puzzles.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
 </p>

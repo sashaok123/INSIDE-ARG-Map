@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<img src=".github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<picture><img src=".github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 <p align="center">We still need photos for 42 of the 108 places in the row of signs.</p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Important</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Important</b><br>
 Leave the black paper closed and take one photo showing both the sign and the number.<br>
 If the box is sealed, just tell us.</td></tr>
 </table>
@@ -46,17 +46,17 @@ If the box is sealed, just tell us.</td></tr>
 <a href="#hunters"><img src=".github/readme/links/jump-hunters-en.avif" width="449" alt="Who helped the hunt"></a>
 </p>
 
-<img src=".github/readme/links/divider-readme-1.svg" width="100%" alt="">
+<picture><img src=".github/readme/links/divider-readme-1.svg" width="100%" alt=""></picture>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/game.svg" width="44" alt="The game"></td><td width="940" colspan="2"><b>The game</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/game.svg" width="44" alt="The game"></picture></td><td width="940" colspan="2"><b>The game</b><br>
 Playdead, a Danish studio, released INSIDE in 2016.<br>
 A boy runs through a forest, a farm and a city to a laboratory.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/printer.svg" width="44" alt="The puzzle"></td><td colspan="2"><b>The puzzle</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/printer.svg" width="44" alt="The puzzle"></picture></td><td colspan="2"><b>The puzzle</b><br>
 A printer there starts a puzzle that continues on a secret website, in a YouTube stream and on stickers from the Collector’s Edition.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/arg.svg" width="44" alt="What does ARG mean?"></td><td colspan="2"><b>What does ARG mean?</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/arg.svg" width="44" alt="What does ARG mean?"></picture></td><td colspan="2"><b>What does ARG mean?</b><br>
 This is an alternate reality game, or ARG.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/map.svg" width="44" alt="The map"></td><td colspan="2"><b>The map</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/map.svg" width="44" alt="The map"></picture></td><td colspan="2"><b>The map</b><br>
 The map shows what players found, how the finds connect and which questions remain.</td></tr>
 </table>
 
@@ -66,7 +66,7 @@ The map shows what players found, how the finds connect and which questions rema
 
 <a id="inside"></a>
 
-<h3><img src=".github/readme/head-inside-en.avif" width="100%" alt="What is on the map"></h3>
+<h3><picture><img src=".github/readme/head-inside-en.avif" width="100%" alt="What is on the map"></picture></h3>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow"><img src=".github/readme/wide-map-en.avif" width="100%" alt="Open all groups on the interactive map"></a>
@@ -77,10 +77,10 @@ The count below is for the current version.</sub>
 <p align="center"><b>The map shows 319 finds in 12 groups.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/thread.svg" width="44" alt="Threads"></td><td width="940" colspan="2"><b>Threads</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Threads"></picture></td><td width="940" colspan="2"><b>Threads</b><br>
 A thick red thread connects the groups.<br>
 Thin threads link finds within each group.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/question.svg" width="44" alt="Yellow question mark"></td><td colspan="2"><b>Yellow question mark</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Yellow question mark"></picture></td><td colspan="2"><b>Yellow question mark</b><br>
 A yellow question mark indicates an unsolved puzzle.</td></tr>
 </table>
 
@@ -105,7 +105,7 @@ A yellow question mark indicates an unsolved puzzle.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/card.svg" width="44" alt="The find card"></td><td width="940" colspan="2"><b>The find card</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/card.svg" width="44" alt="The find card"></picture></td><td width="940" colspan="2"><b>The find card</b><br>
 Select a find to see what led to it.<br>
 The card shows what players found, who reported it and which sources support it.</td></tr>
 </table>
@@ -120,7 +120,7 @@ The card shows what players found, who reported it and which sources support it.
 
 <a id="pages"></a>
 
-<h3><img src=".github/readme/head-pages-en.avif" width="100%" alt="Read more here"></h3>
+<h3><picture><img src=".github/readme/head-pages-en.avif" width="100%" alt="Read more here"></picture></h3>
 
 <p align="center">
 <a href="pages/solved-puzzles.md"><img src=".github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a>
@@ -130,7 +130,7 @@ The card shows what players found, who reported it and which sources support it.
 
 <a id="years"></a>
 
-<h3><img src=".github/readme/head-years-en.avif" width="100%" alt="What happened"></h3>
+<h3><picture><img src=".github/readme/head-years-en.avif" width="100%" alt="What happened"></picture></h3>
 
 <table>
 <tr>
@@ -181,13 +181,13 @@ Why does its name, Acorn43, end in 43?</td>
 
 <a id="open"></a>
 
-<h3><img src=".github/readme/head-open-en.avif" width="100%" alt="Not solved yet"></h3>
+<h3><picture><img src=".github/readme/head-open-en.avif" width="100%" alt="Not solved yet"></picture></h3>
 
 <p align="center"><b>What does the row of signs on the stickers mean?</b><br>
 Players have yet to read it.</p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/photo.svg" width="44" alt="Photos"></td><td width="940" colspan="2"><b>Photos</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt="Photos"></picture></td><td width="940" colspan="2"><b>Photos</b><br>
 Photos of 84 stickers cover 66 of 108 places.<br>
 We still need photos for 42.</td></tr>
 </table>
@@ -199,10 +199,10 @@ We still need photos for 42.</td></tr>
 
 <a id="send"></a>
 
-<h3><img src=".github/readme/head-send-en.avif" width="100%" alt="Send a find"></h3>
+<h3><picture><img src=".github/readme/head-send-en.avif" width="100%" alt="Send a find"></picture></h3>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/review.svg" width="44" alt="Review"></td><td width="940" colspan="2"><b>Review</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/review.svg" width="44" alt="Review"></picture></td><td width="940" colspan="2"><b>Review</b><br>
 You can send a file, an idea or a correction through the map without an account.<br>
 Only the map owner sees the submission before review.<br>
 If the owner accepts it, you can choose to show your name.</td></tr>
@@ -214,7 +214,7 @@ If the owner accepts it, you can choose to show your name.</td></tr>
 
 <a id="code"></a>
 
-<h3><img src=".github/readme/head-code-en.avif" width="100%" alt="For developers"></h3>
+<h3><picture><img src=".github/readme/head-code-en.avif" width="100%" alt="For developers"></picture></h3>
 
 <p align="center"><b>The local copy includes the map, the source files and instructions for checking the solutions.</b></p>
 
@@ -224,7 +224,7 @@ If the owner accepts it, you can choose to show your name.</td></tr>
 
 <a id="thanks"></a>
 
-<h3><img src=".github/readme/head-thanks-en.avif" width="100%" alt="Thanks"></h3>
+<h3><picture><img src=".github/readme/head-thanks-en.avif" width="100%" alt="Thanks"></picture></h3>
 
 <a id="hunters"></a>
 
@@ -239,13 +239,13 @@ If the owner accepts it, you can choose to show your name.</td></tr>
 </p>
 
 <p align="center">
-<img src=".github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src=".github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+<picture><img src=".github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src=".github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
 </p>
 
 <a id="playdead"></a>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/project.svg" width="44" alt=""></td><td width="940" colspan="2"><b>About the project</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>About the project</b><br>
 Playdead created INSIDE and owns the game and its artwork.<br>
 This is a fan project with no connection to Playdead or iam8bit.</td></tr>
 </table>

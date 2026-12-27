@@ -1,16 +1,16 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="your-own-copy.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="your-own-copy.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="your-own-copy.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="your-own-copy.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
-<h1><img src="../.github/readme/banner-copy-da.avif" width="100%" alt="Kør din egen kopi. Hjemmesiden på din egen computer"></h1>
+<h1><picture><img src="../.github/readme/banner-copy-da.avif" width="100%" alt="Kør din egen kopi. Hjemmesiden på din egen computer"></picture></h1>
 
 <p align="center"><b>Hjemmesiden kræver en lokal webserver.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="940" colspan="2"><b>Installér først Git og Python.</b></td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Kør kommandoerne i PowerShell.</b></td></tr>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Installér først Git og Python.</b></td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Kør kommandoerne i PowerShell.</b></td></tr>
 </table>
 
 ```powershell
@@ -26,7 +26,7 @@ python -m http.server --bind 127.0.0.1
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></td><td width="940" colspan="2"><b>macOS · Linux</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>macOS · Linux</b><br>
 På macOS og Linux skal du efter overførslen køre <code>cd INSIDE-ARG-Map</code> og <code>python3 -m http.server --bind 127.0.0.1</code>.</td></tr>
 </table>
 
@@ -50,14 +50,14 @@ Videoer og billeder i fuld størrelse ligger i et andet arkiv.</td></tr>
 <tr><td align="center"><code>live/</code></td><td colspan="2">spillernes liste over klistermærker fra GitHub, som tjekkes én gang om dagen</td></tr>
 </table>
 
-<img src="../.github/readme/links/divider-your-own-copy-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-your-own-copy-1.svg" width="100%" alt=""></picture>
 
 <a id="files"></a>
 
 <h2 align="center">Kun fundene</h2>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/code.svg" width="44" alt=""></td><td width="940" colspan="2"><b>JSON</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>JSON</b><br>
 Du behøver ikke hele hjemmesiden for at arbejde med fundene.<br>
 På siden <b>Om kortet</b> kan du hente dem som JSON, printerens tegnrækker som ren tekst og alle fund som en bog.<br>
 Vil du bygge noget med dem, så brug dem bare.</td></tr>
@@ -76,9 +76,9 @@ Vil du bygge noget med dem, så brug dem bare.</td></tr>
 <table>
 <tr><td width="132" align="center"><a href="../data/people.json"><img src="../.github/readme/links/link-inline-file-da.avif" height="28" alt="data/people.json"></a></td><td width="880" colspan="2">Hver person har ét <b><code>id</code></b>.<br>
 I <b><code>lists.stickers</code></b> står bidragene under hvert sted.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></td><td colspan="2">I <b><code>lists.arg.items</code></b> står deltagerens trin.<br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td colspan="2">I <b><code>lists.arg.items</code></b> står deltagerens trin.<br>
 Hvert trin har en gåde, et bidrag og en kilde.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/people.svg" width="44" alt=""></td><td colspan="2"><b><code>arg_order</code></b> angiver rækkefølgen af navnene.<br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2"><b><code>arg_order</code></b> angiver rækkefølgen af navnene.<br>
 Navnene øverst på ARG-siden har værdien <b><code>true</code></b> i <b><code>lists.arg.core</code></b>.<br>
 Feltet <b><code>lists.arg.text</code></b> beskriver kort personens bidrag.</td></tr>
 </table>
@@ -88,10 +88,10 @@ Feltet <b><code>lists.arg.text</code></b> beskriver kort personens bidrag.</td><
 <table>
 <tr><td width="132" align="center"><a href="../data/hunt.json"><img src="../.github/readme/links/link-inline-file-da.avif" height="28" alt="data/hunt.json"></a></td><td width="880" colspan="2">Listen <b><code>arrivals</code></b> viser nummer, tegn, plads, dato og kilde.<br>
 I <b><code>sum</code></b> står antallet af numre og pladser hver for sig.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></td><td colspan="2"><b><code>reported</code></b> samler meldinger uden fotos.<br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td colspan="2"><b><code>reported</code></b> samler meldinger uden fotos.<br>
 <b><code>cards</code></b> beskriver tab og uafklarede sager.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/book.svg" width="44" alt=""></td><td colspan="2">Brug <b><code>credits</code></b> til at nævne bidragyderne.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/file.svg" width="44" alt=""></td><td colspan="2">Begge JSON-filer bruger UTF-8.<br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2">Brug <b><code>credits</code></b> til at nævne bidragyderne.</td></tr>
+<tr><td align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2">Begge JSON-filer bruger UTF-8.<br>
 Vælg <b><code>en</code></b>, <b><code>ru</code></b> eller <b><code>da</code></b> for oversatte felter.<br>
 En manglende værdi står som <b><code>null</code></b> eller en tom liste.</td></tr>
 </table>
@@ -104,5 +104,5 @@ En manglende værdi står som <b><code>null</code></b> eller en tom liste.</td><
 </p>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="your-own-copy.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="your-own-copy.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="your-own-copy.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="your-own-copy.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
 </p>

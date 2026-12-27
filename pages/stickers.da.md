@@ -1,22 +1,22 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="stickers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="stickers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="stickers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="stickers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
-<h1><img src="../.github/readme/banner-stickers-da.avif" width="100%" alt="Klistermærkerne. 42 pladser mangler et foto"></h1>
+<h1><picture><img src="../.github/readme/banner-stickers-da.avif" width="100%" alt="Klistermærkerne. 42 pladser mangler et foto"></picture></h1>
 
 <p align="center"><b>Åbn æsken med samlerudgaven.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="940" colspan="2"><b>Inde i æsken holder et hvidt klistermærke det sorte papir lukket ved siden af PS4-spillet.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Inde i æsken holder et hvidt klistermærke det sorte papir lukket ved siden af PS4-spillet.</b><br>
 Lad papiret være lukket.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Send ét foto, der viser tegnet og nummeret.</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Send ét foto, der viser tegnet og nummeret.</b><br>
 Har du ikke længere papiret, så se efter gamle fotos eller en video fra udpakningen.</td></tr>
 </table>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Vigtigt</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vigtigt</b><br>
 Er æsken stadig forseglet, kan du lade den være lukket.<br>
 Skriv gerne til os om det.</td></tr>
 </table>
@@ -30,11 +30,11 @@ Skriv gerne til os om det.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/network.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Hjemmesiden og GitHub</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Hjemmesiden og GitHub</b><br>
 Du kan bruge hjemmesiden uden login.<br>
 Alle kan se vedhæftede filer på GitHub.<br>
 Linket på GitHub fører til arkivet hos twinysam (Santi) og Raezores.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/pen.svg" width="44" alt=""></td><td colspan="2"><b>Dit navn</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Dit navn</b><br>
 Sørg for, at billedet ikke viser adresser eller personlige oplysninger.<br>
 Hvis du vil, nævner vi dig i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
 </table>
@@ -44,7 +44,7 @@ Hvis du vil, nævner vi dig i jagtens historie på hjemmesiden, i bøgerne og p�
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Foto af Phoenix, Discord, 15. december 2019"></a></td><td width="880" colspan="2">Foto af <img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix">&nbsp;<b>Phoenix</b> <sub>Discord, 15. december 2019</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Foto af Phoenix, Discord, 15. december 2019"></a></td><td width="880" colspan="2">Foto af <picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> <sub>Discord, 15. december 2019</sub><br>
 Klistermærke 059 med en skråstreg på den sorte papirpose fra samlerudgaven.</td></tr>
 </table>
 
@@ -78,10 +78,10 @@ Stregerne på mærke 178 og 179 fik plads 70 og 71.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-field-da-light.avif"><img src="../.github/readme/hunt-field-da-dark.avif" width="100%" alt="Fotos af 84 klistermærker dækker 66 af 108 pladser. Der mangler fotos til 42 pladser."></picture></a>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Skråstreg (36) · Streg (22) · Prik (8)</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Skråstreg (36) · Streg (22) · Prik (8)</b><br>
 Fotos af 84 klistermærker dækker 66 af 108 pladser.<br>
 Der mangler fotos til 42 pladser.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/code.svg" width="44" alt=""></td><td colspan="2"><b>Symboler</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2"><b>Symboler</b><br>
 Et spørgsmålstegn viser et tegn, som nogen har beskrevet uden et foto.<br>
 En understregning viser en plads uden en melding.</td></tr>
 </table>
@@ -118,7 +118,7 @@ _ / _ ? _ _ _ _ /
 <p align="center"><b>Der mangler fotos til 42 pladser.</b></p>
 
 <table>
-<tr><td width="132" align="center"><img src="../.github/readme/icons/number.svg" width="44" alt=""></td><td width="880" colspan="2"><b>Ét foto fra hver række er nok.</b><br>
+<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>Ét foto fra hver række er nok.</b><br>
 Tabellen slutter ved 597, det højeste tal på et foto.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Oplaget er stadig ukendt."></a></td><td colspan="2"><b>Oplaget er stadig ukendt.</b></td></tr>
 </table>
@@ -173,7 +173,7 @@ Tabellen slutter ved 597, det højeste tal på et foto.</td></tr>
 <a href="sticker-hunt.da.md#send"><img src="../.github/readme/links/jump-send-da.avif" width="449" alt="Jeg har et klistermærke"></a>
 </p>
 
-<img src="../.github/readme/links/divider-stickers-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-stickers-1.svg" width="100%" alt=""></picture>
 
 <a id="help"></a>
 
@@ -182,7 +182,7 @@ Tabellen slutter ved 597, det højeste tal på et foto.</td></tr>
 <p align="center">
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1556284006679580814"><img src="../.github/readme/photo-sticker-043-open-box.avif" width="480" alt="Klistermærke 043 på det sorte papir ved siden af PS4-spillet i den åbne æske"></a><br>
 <sub>Klistermærke 043 på det sorte papir ved siden af PS4-spillet i den åbne æske</sub><br>
-<img src="../.github/readme/initials/4c.svg" width="24" align="absmiddle" alt="latcholia">&nbsp;<b>latcholia</b> <sub>4. oktober 2026</sub>
+<picture><img src="../.github/readme/initials/4c.svg" width="24" align="absmiddle" alt="latcholia"></picture>&nbsp;<b>latcholia</b> <sub>4. oktober 2026</sub>
 </p>
 
 <p align="center"><b>Tjek et nummer for at se dets plads i rækken.</b></p>
@@ -224,5 +224,5 @@ En computer kan ikke prøve alle varianter, så længe så mange pladser er tomm
 </table>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="stickers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="stickers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="stickers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="stickers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
 </p>

@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="sticker-hunt.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="sticker-hunt.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="sticker-hunt.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="sticker-hunt.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
 <h1><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/banner-hunt-en-light.avif"><img src="../.github/readme/banner-hunt-en-dark.avif" width="100%" alt="Sticker hunt"></picture></h1>
@@ -10,7 +10,7 @@
 The signs form a row of 108 places that players can’t yet read, so they need photos for the 42 empty places.</p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Photos of 84 stickers cover 66 of 108 places.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Photos of 84 stickers cover 66 of 108 places.</b><br>
 We still need photos for 42.</td></tr>
 </table>
 
@@ -165,7 +165,7 @@ That brought the total to 66 of 108 places, with 42 still empty.</td></tr>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · September 27, 2026 · Two more videos by Oddheader"></a></td><td width="880" colspan="2"><sub>September 27, 2026</sub> · <b>Two more videos by Oddheader</b><br>
 After the second video came 476 from TheNinjaDefuse, 072 from ColinFrick and 317 via ColinFrick.<br>
 After the third came reports of dots on 369 and 427 without photos.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/search.svg" width="44" alt=""></td><td colspan="2"><b>The September video brought pex to the hunt.</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>The September video brought pex to the hunt.</b><br>
 New sources for 021, 223 and 324 came from pex.<br>
 A Reddit reply led to U47, two sealed copies.</td></tr>
 </table>
@@ -223,31 +223,31 @@ On 21 April twinysam (Santi) recognized the address Panda found.</td></tr>
 
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/328.html"><img src="../.github/readme/links/link-inline-image-en.avif" height="28" alt="INSIDE · Sticker 328"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · dragonslayer875 · January 26, 2020"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-dragonslayer875.avif" width="24" align="absmiddle" alt="dragonslayer875">&nbsp;<b>dragonslayer875</b> <sub>January 26, 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · dragonslayer875 · January 26, 2020"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-dragonslayer875.avif" width="24" align="absmiddle" alt="dragonslayer875"></picture>&nbsp;<b>dragonslayer875</b> <sub>January 26, 2020</sub><br>
 <b>Piece D · Sticker 328</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/154.html"><img src="../.github/readme/links/link-inline-image-en.avif" height="28" alt="INSIDE · Sticker 154"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671101293586022408"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Pitch Bright · January 26, 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>January 26, 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671101293586022408"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Pitch Bright · January 26, 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>January 26, 2020</sub><br>
 <b>Piece A · Sticker 154</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/245.html"><img src="../.github/readme/links/link-inline-image-en.avif" height="28" alt="INSIDE · Sticker 245"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671093484068929540"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Pitch Bright · January 26, 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>January 26, 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671093484068929540"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Pitch Bright · January 26, 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>January 26, 2020</sub><br>
 <b>Piece B · Sticker 245</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/059.html"><img src="../.github/readme/links/link-inline-image-en.avif" height="28" alt="INSIDE · Sticker 059"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671031377411571771"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Athelas · January 26, 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-athelas.avif" width="24" align="absmiddle" alt="Athelas">&nbsp;<b>Athelas</b> <sub>January 26, 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671031377411571771"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Athelas · January 26, 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-athelas.avif" width="24" align="absmiddle" alt="Athelas"></picture>&nbsp;<b>Athelas</b> <sub>January 26, 2020</sub><br>
 <b>Piece E · Sticker 059</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/097.html"><img src="../.github/readme/links/link-inline-image-en.avif" height="28" alt="INSIDE · Sticker 097"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · HTML_Earth · January 26, 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-html_earth.avif" width="24" align="absmiddle" alt="HTML_Earth">&nbsp;<b>HTML_Earth</b> <sub>January 26, 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · HTML_Earth · January 26, 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-html_earth.avif" width="24" align="absmiddle" alt="HTML_Earth"></picture>&nbsp;<b>HTML_Earth</b> <sub>January 26, 2020</sub><br>
 <b>Piece G · Sticker 097</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/242.html"><img src="../.github/readme/links/link-inline-image-en.avif" height="28" alt="INSIDE · Sticker 242"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671855798691037185"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Pitch Bright · January 28, 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>January 28, 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671855798691037185"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Pitch Bright · January 28, 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>January 28, 2020</sub><br>
 <b>Piece H · Sticker 242</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/171.html"><img src="../.github/readme/links/link-inline-image-en.avif" height="28" alt="INSIDE · Sticker 171"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671518233269895170"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Pitch Bright · January 28, 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>January 28, 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671518233269895170"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Pitch Bright · January 28, 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>January 28, 2020</sub><br>
 <b>Piece I · Sticker 171</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/132.html"><img src="../.github/readme/links/link-inline-image-en.avif" height="28" alt="INSIDE · Sticker 132"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/673007871105040412"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Pitch Bright · February 1, 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>February 1, 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/673007871105040412"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Pitch Bright · February 1, 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>February 1, 2020</sub><br>
 <b>Piece F · Sticker 132</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/066.html"><img src="../.github/readme/links/link-inline-image-en.avif" height="28" alt="INSIDE · Sticker 066"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/690392670685626520"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · aperson1 · March 20, 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-aperson1.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> <sub>March 20, 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/690392670685626520"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · aperson1 · March 20, 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-aperson1.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> <sub>March 20, 2020</sub><br>
 <b>Piece C · Sticker 066</b></td></tr>
 </table>
 
@@ -268,7 +268,7 @@ twinysam recognized it from the sticker backgrounds.</td></tr>
 <a href="sticker-hunters.md#github"><img src="../.github/readme/links/jump-hunters-en.avif" width="449" alt="How players kept the records"></a>
 </p>
 
-<img src="../.github/readme/links/divider-sticker-hunt-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-sticker-hunt-1.svg" width="100%" alt=""></picture>
 
 <a id="stories"></a>
 
@@ -283,11 +283,11 @@ twinysam recognized it from the sticker backgrounds.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Boognish · March 20, 2020"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-boognish.avif" width="24" align="absmiddle" alt="Boognish">&nbsp;<b>Boognish</b> <sub>March 20, 2020</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Boognish · March 20, 2020"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-boognish.avif" width="24" align="absmiddle" alt="Boognish"></picture>&nbsp;<b>Boognish</b> <sub>March 20, 2020</sub><br>
 Boognish posted a photo of 066 on Discord.<br>
 Behind the slash, aperson1 recognized the missing piece of the printer picture.<br>
 Players could finally see all nine pieces together.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · aperson1"></a></td><td colspan="2"><img src="../.github/readme/people-discord-aperson1.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · aperson1"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-aperson1.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b></td></tr>
 </table>
 
 <a id="sticker-154"></a>
@@ -299,11 +299,11 @@ Players could finally see all nine pieces together.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores · December 2, 2026"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>December 2, 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores · December 2, 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>December 2, 2026</sub><br>
 Sticker 154 came from Raezores’s Collector’s Edition.<br>
 Raezores sent it to Playdead, and Andreas sent back a photo with almost everything else covered by squares.<br>
 Raezores posted it in the Discord chat on 2 December 2026.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/675407645871439922"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Photo · Raezores · February 7, 2020"></a></td><td colspan="2">Photo · <img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>February 7, 2020</sub></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/675407645871439922"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Photo · Raezores · February 7, 2020"></a></td><td colspan="2">Photo · <picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>February 7, 2020</sub></td></tr>
 </table>
 
 <a id="sticker-300"></a>
@@ -315,11 +315,11 @@ Raezores posted it in the Discord chat on 2 December 2026.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores · December 25, 2026"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>December 25, 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores · December 25, 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>December 25, 2026</sub><br>
 An eBay alert led Raezores to a photo of sticker 300 on the paper bag.<br>
 The dot filled place 84.<br>
 That brought the total to 66 of 108 places, with 42 still empty.</td></tr>
-<tr><td align="center"><a href="https://www.ebay.com/itm/198890038074"><img src="../.github/readme/links/link-inline-image-en.avif" height="28" alt="eBay · Photo · noir.sol · December 25, 2026"></a></td><td colspan="2">Photo · <img src="../.github/readme/initials/4e.svg" width="24" align="absmiddle" alt="noir.sol">&nbsp;<b>noir.sol</b> <sub>December 25, 2026</sub></td></tr>
+<tr><td align="center"><a href="https://www.ebay.com/itm/198890038074"><img src="../.github/readme/links/link-inline-image-en.avif" height="28" alt="eBay · Photo · noir.sol · December 25, 2026"></a></td><td colspan="2">Photo · <picture><img src="../.github/readme/initials/4e.svg" width="24" align="absmiddle" alt="noir.sol"></picture>&nbsp;<b>noir.sol</b> <sub>December 25, 2026</sub></td></tr>
 </table>
 
 <a id="sticker-324"></a>
@@ -331,12 +331,12 @@ That brought the total to 66 of 108 places, with 42 still empty.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552077397493424272/1560012109432102975"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Kappa · September 25, 2026"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-kappa.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> <sub>September 25, 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552077397493424272/1560012109432102975"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Kappa · September 25, 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-kappa.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> <sub>September 25, 2026</sub><br>
 Raezores shared a photo of 324 from Twitter.<br>
 When Kappa arranged the signs in a grid of 9 by 12, this slash went in the last place.<br>
 The number divides evenly by 108.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/715772744062730281"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores"></a></td><td colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b></td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/715776548334075965"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Photo · ItsaMeFernando · May 29, 2020"></a></td><td colspan="2">Photo · <img src="../.github/readme/people-reddit-itsamefernando.avif" width="24" align="absmiddle" alt="ItsaMeFernando">&nbsp;<b>ItsaMeFernando</b> <sub>May 29, 2020</sub></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/715772744062730281"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores"></a></td><td colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/715776548334075965"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Photo · ItsaMeFernando · May 29, 2020"></a></td><td colspan="2">Photo · <picture><img src="../.github/readme/people-reddit-itsamefernando.avif" width="24" align="absmiddle" alt="ItsaMeFernando"></picture>&nbsp;<b>ItsaMeFernando</b> <sub>May 29, 2020</sub></td></tr>
 </table>
 
 <a id="sticker-296"></a>
@@ -348,8 +348,8 @@ The number divides evenly by 108.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/744629490113708203"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores · August 16, 2020 · Photo · metsallica"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>August 16, 2020</sub><br>
-Photo · <img src="../.github/readme/people-reddit-metsallica.avif" width="24" align="absmiddle" alt="metsallica">&nbsp;<b>metsallica</b><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/744629490113708203"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores · August 16, 2020 · Photo · metsallica"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>August 16, 2020</sub><br>
+Photo · <picture><img src="../.github/readme/people-reddit-metsallica.avif" width="24" align="absmiddle" alt="metsallica"></picture>&nbsp;<b>metsallica</b><br>
 Raezores first wrote to the owner in March.<br>
 The box was at the office.<br>
 In August, almost five months later, Raezores shared the photo of sticker 296.</td></tr>
@@ -364,8 +364,8 @@ In August, almost five months later, Raezores shared the photo of sticker 296.</
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937015367539228752"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores · January 29, 2022 · Photo · roma_kreu"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>January 29, 2022</sub><br>
-Photo · <img src="../.github/readme/initials/52.svg" width="24" align="absmiddle" alt="roma_kreu">&nbsp;<b>roma_kreu</b><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937015367539228752"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores · January 29, 2022 · Photo · roma_kreu"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>January 29, 2022</sub><br>
+Photo · <picture><img src="../.github/readme/initials/52.svg" width="24" align="absmiddle" alt="roma_kreu"></picture>&nbsp;<b>roma_kreu</b><br>
 Raezores asked an eBay seller for a clearer photo of sticker 178.<br>
 The seller had a second copy and sent photos of both stickers, 178 and 179.</td></tr>
 </table>
@@ -408,14 +408,14 @@ The number never reached the list.</td></tr>
 <p align="center"><b>Raezores wrote to owners after searching Twitter, Reddit, forums and comments on news stories as far back as the March 2018 announcement.</b></p>
 
 <table>
-<tr><td width="132" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"><br>
+<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Check old posts, listings and unboxing videos."></a></td><td width="880" colspan="2"><b>Check old posts, listings and unboxing videos.</b></td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L66"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Compare the photo with the list."></a></td><td colspan="2"><b>Compare the photo with the list.</b><br>
 The same box can change hands.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-3.svg" width="44" alt="3"><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-3.svg" width="44" alt="3"></picture><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1254231720748777563"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Look for a frame that shows both the sign and the number."></a></td><td colspan="2"><b>Look for a frame that shows both the sign and the number.</b></td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-4.svg" width="44" alt="4"></td><td colspan="2"><b>If a photo is missing, ask once.</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-4.svg" width="44" alt="4"></picture></td><td colspan="2"><b>If a photo is missing, ask once.</b><br>
 Respect a refusal or no reply.</td></tr>
 </table>
 
@@ -479,14 +479,14 @@ Each lost or unknown sticker links to its entry.</td></tr>
 <p align="center"><b>Open the Collector’s Edition box.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="940" colspan="2"><b>Inside, a white sticker holds the black paper closed beside the PS4 disc case.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Inside, a white sticker holds the black paper closed beside the PS4 disc case.</b><br>
 Leave the paper sealed.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Send one photo that shows the sign and number.</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Send one photo that shows the sign and number.</b><br>
 If you no longer have the paper, check old photos or unboxing videos.</td></tr>
 </table>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Important</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Important</b><br>
 If the box is still sealed, you can leave it closed.<br>
 Please tell us if you have one.</td></tr>
 </table>
@@ -500,11 +500,11 @@ Please tell us if you have one.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/network.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Website and GitHub</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Website and GitHub</b><br>
 You can use the website without an account.<br>
 Anyone can see attachments on GitHub.<br>
 The GitHub link opens the archive of twinysam and Raezores.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/pen.svg" width="44" alt=""></td><td colspan="2"><b>Your name</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Your name</b><br>
 Keep addresses and personal details out of the picture.<br>
 With permission, we’ll record your name in the hunt’s history on our website, in our books and on GitHub.</td></tr>
 </table>
@@ -512,13 +512,13 @@ With permission, we’ll record your name in the hunt’s history on our website
 <p align="center">
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1556284006679580814"><img src="../.github/readme/photo-sticker-043-open-box.avif" width="480" alt="Open box with sticker 043 on the black paper beside the PS4 case"></a><br>
 <sub>Open box with sticker 043 on the black paper beside the PS4 case</sub><br>
-<img src="../.github/readme/initials/4c.svg" width="24" align="absmiddle" alt="latcholia">&nbsp;<b>latcholia</b> <sub>October 4, 2026</sub>
+<picture><img src="../.github/readme/initials/4c.svg" width="24" align="absmiddle" alt="latcholia"></picture>&nbsp;<b>latcholia</b> <sub>October 4, 2026</sub>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/number.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Places without a photo</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Places without a photo</b><br>
 1, 6, 8, 11, 16, 22, 25, 27, 28, 33, 34, 35, 41, 45, 49, 50, 52, 54, 55, 58, 61, 62, 64, 67, 68, 73, 77, 82, 83, 87, 88, 91, 93, 94, 99, 100, 102, 103, 104, 105, 106, 107</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/question.svg" width="44" alt=""></td><td colspan="2"><b>Saw someone else’s sticker?</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Saw someone else’s sticker?</b><br>
 Send a link to the listing, photo or video.<br>
 If you lost yours, tell us so we can close the search for that box.</td></tr>
 </table>
@@ -616,5 +616,5 @@ Kappa arranged pieces of the frames to read “the end”.</td></tr>
 </p>
 
 <p align="center">
-<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="sticker-hunt.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="sticker-hunt.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="sticker-hunt.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="sticker-hunt.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
 </p>

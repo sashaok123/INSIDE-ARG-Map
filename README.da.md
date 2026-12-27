@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="README.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src=".github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="README.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src=".github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 <p align="center">Vi mangler stadig fotos til 42 af de 108 pladser i rækken af tegn.</p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Vigtigt</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vigtigt</b><br>
 Lad det sorte papir være lukket, og tag ét foto, der viser både tegn og nummer.<br>
 Er æsken forseglet, så skriv bare til os.</td></tr>
 </table>
@@ -46,18 +46,18 @@ Er æsken forseglet, så skriv bare til os.</td></tr>
 <a href="#hunters"><img src=".github/readme/links/jump-hunters-da.avif" width="449" alt="Hvem hjalp med jagten?"></a>
 </p>
 
-<img src=".github/readme/links/divider-readme-1.svg" width="100%" alt="">
+<picture><img src=".github/readme/links/divider-readme-1.svg" width="100%" alt=""></picture>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/game.svg" width="44" alt="Spillet"></td><td width="940" colspan="2"><b>Spillet</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/game.svg" width="44" alt="Spillet"></picture></td><td width="940" colspan="2"><b>Spillet</b><br>
 Det danske studie Playdead udgav INSIDE i 2016.<br>
 En dreng løber gennem en skov, en gård og en by til et laboratorium.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/printer.svg" width="44" alt="Gåden"></td><td colspan="2"><b>Gåden</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/printer.svg" width="44" alt="Gåden"></picture></td><td colspan="2"><b>Gåden</b><br>
 En printer i laboratoriet er begyndelsen på en gåde.<br>
 Den fortsætter på en hemmelig hjemmeside, i en YouTube-stream og på klistermærker fra samlerudgaven.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/arg.svg" width="44" alt="Hvad betyder ARG?"></td><td colspan="2"><b>Hvad betyder ARG?</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/arg.svg" width="44" alt="Hvad betyder ARG?"></picture></td><td colspan="2"><b>Hvad betyder ARG?</b><br>
 Sådan en gåde kaldes en ARG, et alternate reality game.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/map.svg" width="44" alt="Kortet"></td><td colspan="2"><b>Kortet</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/map.svg" width="44" alt="Kortet"></picture></td><td colspan="2"><b>Kortet</b><br>
 Kortet viser, hvad spillerne fandt, hvordan fundene hænger sammen, og hvilke spørgsmål der står åbne.</td></tr>
 </table>
 
@@ -67,7 +67,7 @@ Kortet viser, hvad spillerne fandt, hvordan fundene hænger sammen, og hvilke sp
 
 <a id="inside"></a>
 
-<h3><img src=".github/readme/head-inside-da.avif" width="100%" alt="Det finder du på kortet"></h3>
+<h3><picture><img src=".github/readme/head-inside-da.avif" width="100%" alt="Det finder du på kortet"></picture></h3>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow"><img src=".github/readme/wide-map-da.avif" width="100%" alt="Åbn alle grupper på kortet"></a>
@@ -78,10 +78,10 @@ Tallene under billedet gælder den aktuelle version.</sub>
 <p align="center"><b>Kortet viser 319 fund i 12 grupper.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/thread.svg" width="44" alt="Tråde"></td><td width="940" colspan="2"><b>Tråde</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Tråde"></picture></td><td width="940" colspan="2"><b>Tråde</b><br>
 En tyk rød tråd viser, hvordan den ene gruppe førte til den næste.<br>
 Tynde tråde forbinder fundene i hver gruppe.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/question.svg" width="44" alt="Gult spørgsmålstegn"></td><td colspan="2"><b>Gult spørgsmålstegn</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Gult spørgsmålstegn"></picture></td><td colspan="2"><b>Gult spørgsmålstegn</b><br>
 Et gult spørgsmålstegn markerer en uløst gåde.</td></tr>
 </table>
 
@@ -106,7 +106,7 @@ Et gult spørgsmålstegn markerer en uløst gåde.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/card.svg" width="44" alt="Fundkort"></td><td width="940" colspan="2"><b>Fundkort</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/card.svg" width="44" alt="Fundkort"></picture></td><td width="940" colspan="2"><b>Fundkort</b><br>
 Tryk på et fund for at se, hvad der førte til det.<br>
 På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.</td></tr>
 </table>
@@ -121,7 +121,7 @@ På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.</
 
 <a id="pages"></a>
 
-<h3><img src=".github/readme/head-pages-da.avif" width="100%" alt="Læs mere her"></h3>
+<h3><picture><img src=".github/readme/head-pages-da.avif" width="100%" alt="Læs mere her"></picture></h3>
 
 <p align="center">
 <a href="pages/solved-puzzles.da.md"><img src=".github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a>
@@ -131,7 +131,7 @@ På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.</
 
 <a id="years"></a>
 
-<h3><img src=".github/readme/head-years-da.avif" width="100%" alt="Det er der sket"></h3>
+<h3><picture><img src=".github/readme/head-years-da.avif" width="100%" alt="Det er der sket"></picture></h3>
 
 <table>
 <tr>
@@ -181,13 +181,13 @@ Hvorfor ender navnet på deres fælles model, Acorn43, på 43?</td>
 
 <a id="open"></a>
 
-<h3><img src=".github/readme/head-open-da.avif" width="100%" alt="Ikke løst endnu"></h3>
+<h3><picture><img src=".github/readme/head-open-da.avif" width="100%" alt="Ikke løst endnu"></picture></h3>
 
 <p align="center"><b>Hvad betyder tegnene på klistermærkerne?</b><br>
 Spillerne har endnu ikke tydet rækken.</p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/photo.svg" width="44" alt="Fotos"></td><td width="940" colspan="2"><b>Fotos</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt="Fotos"></picture></td><td width="940" colspan="2"><b>Fotos</b><br>
 Fotos af 84 klistermærker dækker 66 af 108 pladser.<br>
 Der mangler fotos til 42 pladser.</td></tr>
 </table>
@@ -199,10 +199,10 @@ Der mangler fotos til 42 pladser.</td></tr>
 
 <a id="send"></a>
 
-<h3><img src=".github/readme/head-send-da.avif" width="100%" alt="Send et fund"></h3>
+<h3><picture><img src=".github/readme/head-send-da.avif" width="100%" alt="Send et fund"></picture></h3>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/review.svg" width="44" alt="Gennemgang"></td><td width="940" colspan="2"><b>Gennemgang</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/review.svg" width="44" alt="Gennemgang"></picture></td><td width="940" colspan="2"><b>Gennemgang</b><br>
 Du kan sende en fil, en idé eller en rettelse via kortet uden en konto.<br>
 Kun kortets ejer ser dit fund, indtil det er tjekket.<br>
 Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
@@ -214,7 +214,7 @@ Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
 
 <a id="code"></a>
 
-<h3><img src=".github/readme/head-code-da.avif" width="100%" alt="Til udviklere"></h3>
+<h3><picture><img src=".github/readme/head-code-da.avif" width="100%" alt="Til udviklere"></picture></h3>
 
 <p align="center"><b>I din egen kopi kan du se kortet, kildefilerne og vejledningerne til at efterprøve løsningerne.</b></p>
 
@@ -224,7 +224,7 @@ Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
 
 <a id="thanks"></a>
 
-<h3><img src=".github/readme/head-thanks-da.avif" width="100%" alt="Tak"></h3>
+<h3><picture><img src=".github/readme/head-thanks-da.avif" width="100%" alt="Tak"></picture></h3>
 
 <a id="hunters"></a>
 
@@ -239,13 +239,13 @@ Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
 </p>
 
 <p align="center">
-<a href="README.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src=".github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src=".github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
+<a href="README.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src=".github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src=".github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
 </p>
 
 <a id="playdead"></a>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/project.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Om projektet</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Om projektet</b><br>
 Playdead skabte INSIDE og ejer spillet og dets grafik.<br>
 Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.</td></tr>
 </table>

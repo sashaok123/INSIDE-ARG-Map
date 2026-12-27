@@ -1,6 +1,6 @@
 <a id="top"></a>
 
-<p align="center"><a href="../../README.ru.md"><img src="../../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="README.md"><img src="../../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></p>
+<p align="center"><a href="../../README.ru.md"><img src="../../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="README.md"><img src="../../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture></p>
 
 <div align="center">
 
@@ -11,13 +11,13 @@
 <p align="center"><b>В INSIDE крупные цифры обозначают номера окон.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../../.github/readme/icons/code.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Каждая пара мелких цифр даёт одну букву.</b><br>
+<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Каждая пара мелких цифр даёт одну букву.</b><br>
 По словам игроки узнали стихотворение Э. Э. Каммингса.</td></tr>
 </table>
 
 <p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=polybius-square"><img src="../../.github/readme/links/jump-puzzle-map-ru.avif" width="449" alt="Эта загадка на карте"></a> <a href="../README.ru.md"><img src="../../.github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a></p>
 
-<img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -26,9 +26,9 @@
 </div>
 
 <table>
-<tr><td width="72" align="center"><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Вручную.</b><br>
+<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Вручную.</b><br>
 Откройте три снимка в materials и возьмите бумагу в клетку.</td></tr>
-<tr><td align="center"><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></td><td colspan="2"><b>С помощью Python 3.</b><br>
+<tr><td align="center"><picture><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b>С помощью Python 3.</b><br>
 Откройте PowerShell в <code>03-window-digits</code> и выполните команды.</td></tr>
 </table>
 
@@ -40,7 +40,7 @@ python scripts/polybius_windows.py
 ```
 
 <table>
-<tr><td width="72" align="center"><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Совет</b><br>
+<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Совет</b><br>
 Сравните файлы в <code>out</code> с образцами.<br>
 Сценарий читает пары из текстовых файлов.<br>
 Он не распознаёт цифры на снимках.</td></tr>
@@ -48,7 +48,7 @@ python scripts/polybius_windows.py
 
 <p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-ru.avif" width="449" alt="Результаты"></a></p>
 
-<img src="../../.github/readme/links/divider-solutions-game_world-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-game_world-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -58,8 +58,8 @@ python scripts/polybius_windows.py
 
 <table>
 <tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 10 июля 2016, i_hate_drm"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547950465523"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 10 июля 2016, MASTAN"></a></td><td width="880" colspan="2"><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm">&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 июля 2016</sub><br>
-<img src="../../.github/readme/people-steam-mastan.avif" width="24" align="absmiddle" alt="MASTAN">&nbsp;<b>MASTAN</b> &nbsp;<sub>10 июля 2016</sub><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547950465523"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 10 июля 2016, MASTAN"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 июля 2016</sub><br>
+<picture><img src="../../.github/readme/people-steam-mastan.avif" width="24" align="absmiddle" alt="MASTAN"></picture>&nbsp;<b>MASTAN</b> &nbsp;<sub>10 июля 2016</sub><br>
 10 июля 2016 года в Steam появилась запись <b>i_hate_drm</b> с двумя рядами цифр для каждого окна, 04 и 4.<br>
 В ней есть благодарность MrHassanSan и GregUCF90.<br>
 В тот же день в ответе MASTAN появились снимки в 4K.<br>
@@ -67,10 +67,10 @@ python scripts/polybius_windows.py
 </table>
 
 <p align="center">
-<a href="materials/0_glass_04.png"><img src="../../.github/readme/solutions/step-03.avif" width="760" alt="Открыть полный рисунок. Окно 04 с двумя рядами цифр"></a>
+<picture><img src="../../.github/readme/solutions/step-03.avif" width="760" alt="Окно 04 с двумя рядами цифр"></picture>
 </p>
 
-<img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -79,8 +79,8 @@ python scripts/polybius_windows.py
 </div>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="880" colspan="2"><b>Начертите квадрат Полибия</b></td></tr>
-<tr><td align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 11 июля 2016, i_hate_drm"></a></td><td colspan="2"><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm">&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 июля 2016</sub><br>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="880" colspan="2"><b>Начертите квадрат Полибия</b></td></tr>
+<tr><td align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 11 июля 2016, i_hate_drm"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 июля 2016</sub><br>
 11 июля 2016 года в Steam появилось описание таблицы <b>i_hate_drm</b>.<br>
 Пронумеруйте пять столбцов слева направо и пять строк сверху вниз.<br>
 Впишите по строкам буквы от A до X.<br>
@@ -89,13 +89,13 @@ python scripts/polybius_windows.py
 </table>
 
 <p align="center">
-<img src="result/1_square.png" width="760" alt="В столбце 2 на строке 1 стоит B">
+<picture><img src="result/1_square.png" width="760" alt="В столбце 2 на строке 1 стоит B"></picture>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td width="880" colspan="2"><b>Прочитайте окно 04</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td width="880" colspan="2"><b>Прочитайте окно 04</b></td></tr>
 <tr><td align="center"><a href="materials/glass_04.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · 21 · materials/glass_04.txt"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 11 июля 2016, i_hate_drm"></a></td><td colspan="2"><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm">&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 июля 2016</sub><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 11 июля 2016, i_hate_drm"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 июля 2016</sub><br>
 Начните с 21.<br>
 Первая цифра задаёт столбец, вторая задаёт строку.<br>
 Получится B.<br>
@@ -106,17 +106,17 @@ python scripts/polybius_windows.py
 </table>
 
 <p align="center">
-<img src="result/2_glass_04.png" width="760" alt="Окно 04 даёт BUSY MONSTER">
+<picture><img src="result/2_glass_04.png" width="760" alt="Окно 04 даёт BUSY MONSTER"></picture>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></td><td width="880" colspan="2"><b>Прочитайте окно 4 отдельно</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td width="880" colspan="2"><b>Прочитайте окно 4 отдельно</b></td></tr>
 <tr><td align="center"><a href="materials/0_glass_4.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · кадр · materials/0_glass_4.png"></a><br>
 <a href="materials/glass_4.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · парами цифр · materials/glass_4.txt"></a><br>
 <a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · стихотворение"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 11 июля 2016, i_hate_drm"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547957395966"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 12 июля 2016, camdevs"></a></td><td colspan="2"><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm">&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 июля 2016</sub><br>
-<img src="../../.github/readme/initials/43.svg" width="24" align="absmiddle" alt="camdevs">&nbsp;<b>camdevs</b> &nbsp;<sub>12 июля 2016</sub><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547957395966"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 12 июля 2016, camdevs"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 июля 2016</sub><br>
+<picture><img src="../../.github/readme/initials/43.svg" width="24" align="absmiddle" alt="camdevs"></picture>&nbsp;<b>camdevs</b> &nbsp;<sub>12 июля 2016</sub><br>
 Сравните кадр с парами цифр.<br>
 Начните с 33.<br>
 Это M.<br>
@@ -129,18 +129,18 @@ python scripts/polybius_windows.py
 </table>
 
 <p align="center">
-<img src="result/3_glass_4.png" width="760" alt="Окно 4 даёт MANUN KIND">
+<picture><img src="result/3_glass_4.png" width="760" alt="Окно 4 даёт MANUN KIND"></picture>
 </p>
 
 <table>
-<tr><td width="132" align="center"><img src="../../.github/readme/icons/step-4.svg" width="44" alt="4"></td><td width="880" colspan="2"><b>Проверьте окно 03</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-4.svg" width="44" alt="4"></picture></td><td width="880" colspan="2"><b>Проверьте окно 03</b></td></tr>
 <tr><td align="center"><a href="materials/glass_03.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · ещё два ряда · materials/glass_03.txt"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942101890476"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 14 июля 2016, Atøm"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=11#c361798516960606150"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 23 августа 2016, Atøm"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436756933303"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 28 августа 2016, Atøm"></a><br>
-<a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · кадром с подсветкой стекла · materials/0_glass_03.png"></a></td><td colspan="2"><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm">&nbsp;<b>Atøm</b> &nbsp;<sub>14 июля 2016</sub><br>
-<img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm">&nbsp;<b>Atøm</b> &nbsp;<sub>23 августа 2016</sub><br>
-<img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm">&nbsp;<b>Atøm</b> &nbsp;<sub>28 августа 2016</sub><br>
+<a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · кадром с подсветкой стекла · materials/0_glass_03.png"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>14 июля 2016</sub><br>
+<picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>23 августа 2016</sub><br>
+<picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>28 августа 2016</sub><br>
 14 июля в сообщении <b>Atøm</b> появились ещё два ряда.<br>
 Прочитайте 14 как P.<br>
 В записи Atøm от 23 августа есть догадка об окне 03.<br>
@@ -153,10 +153,10 @@ python scripts/polybius_windows.py
 </table>
 
 <p align="center">
-<img src="result/4_glass_03.png" width="760" alt="Окно 03 даёт PITY THIS">
+<picture><img src="result/4_glass_03.png" width="760" alt="Окно 03 даёт PITY THIS"></picture>
 </p>
 
-<img src="../../.github/readme/links/divider-solutions-game_world-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-game_world-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -166,13 +166,13 @@ python scripts/polybius_windows.py
 
 <table>
 <tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=3#c360670708781011813"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 28 июля 2016, Santi"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436756933303"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 28 августа 2016, Atøm"></a></td><td width="880" colspan="2"><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi">&nbsp;<b>Santi</b> &nbsp;<sub>28 июля 2016</sub><br>
-<img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm">&nbsp;<b>Atøm</b> &nbsp;<sub>28 августа 2016</sub><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436756933303"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 28 августа 2016, Atøm"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>28 июля 2016</sub><br>
+<picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>28 августа 2016</sub><br>
 28 июля 2016 года Santi не удалось различить цифры на окне 03.<br>
 Более чёткая фотография <b>Atøm</b> подтвердила место.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -183,16 +183,16 @@ python scripts/polybius_windows.py
 <table>
 <tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=3#c360670708781011813"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 28 июля 2016, Santi"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436756933303"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 28 августа 2016, Atøm"></a><br>
-<a href="https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 26 июня 2020, Santi"></a></td><td width="880" colspan="2"><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi">&nbsp;<b>Santi</b> &nbsp;<sub>28 июля 2016</sub><br>
-<img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm">&nbsp;<b>Atøm</b> &nbsp;<sub>28 августа 2016</sub><br>
-<img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi">&nbsp;<b>Santi</b> &nbsp;<sub>26 июня 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 26 июня 2020, Santi"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>28 июля 2016</sub><br>
+<picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>28 августа 2016</sub><br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>26 июня 2020</sub><br>
 Что написано на окне 03?<br>
 На вопрос Santi от 28 июля 2016 года есть ответ <b>Atøm</b> от 28 августа 2016 года.<br>
 На стекле написано PITY THIS.<br>
 26 июня 2020 года в сводке Santi появилось объяснение связи стихотворения с распечаткой macOS.</td></tr>
 </table>
 
-<img src="../../.github/readme/links/divider-solutions-game_world-2.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-game_world-2.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -214,7 +214,7 @@ python scripts/polybius_windows.py
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 10 июля 2016, i_hate_drm"></a></td><td colspan="2"><b><code>materials/glass_​04.txt</code></b><br>
 Пары цифр на окне 04<br>
 Восстановлено для этой карты, основа: i_hate_drm<br>
-<img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm">&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 июля 2016</sub></td></tr>
+<picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 июля 2016</sub></td></tr>
 <tr><td align="center"><a href="materials/0_glass_4.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · materials/0_glass_4.png"></a></td><td colspan="2"><b><code>materials/0_glass_​4.png</code></b><br>
 Окно 4 с двумя рядами цифр<br>
 Сделано для этой карты</td></tr>
@@ -222,7 +222,7 @@ python scripts/polybius_windows.py
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 10 июля 2016, i_hate_drm"></a></td><td colspan="2"><b><code>materials/glass_4.​txt</code></b><br>
 Пары цифр на окне 4<br>
 Восстановлено для этой карты, основа: i_hate_drm<br>
-<img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm">&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 июля 2016</sub></td></tr>
+<picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 июля 2016</sub></td></tr>
 <tr><td align="center"><a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · materials/0_glass_03.png"></a></td><td colspan="2"><b><code>materials/0_glass_​03.png</code></b><br>
 Окно 03 с двумя рядами цифр<br>
 Сделано для этой карты</td></tr>
@@ -230,12 +230,12 @@ python scripts/polybius_windows.py
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942101890476"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 14 июля 2016, Atøm"></a></td><td colspan="2"><b><code>materials/glass_​03.txt</code></b><br>
 Пары цифр на окне 03<br>
 Восстановлено для этой карты, основа: Atøm<br>
-<img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm">&nbsp;<b>Atøm</b> &nbsp;<sub>14 июля 2016</sub></td></tr>
+<picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>14 июля 2016</sub></td></tr>
 <tr><td align="center"><a href="scripts/polybius_windows.py"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · scripts/polybius_windows.py"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 11 июля 2016, i_hate_drm"></a></td><td colspan="2"><b><code>scripts/polybius_​windows.py</code></b><br>
 Прочитать сначала столбец, затем строку<br>
 Восстановлено для этой карты, основа: i_hate_drm и Atøm<br>
-<img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm">&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 июля 2016</sub></td></tr>
+<picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 июля 2016</sub></td></tr>
 <tr><td align="center"><a href="result/1_square.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · result/1_square.png"></a></td><td colspan="2"><b><code>result/1_square.png</code></b><br>
 В столбце 2 на строке 1 стоит B<br>
 Результат <code>scripts/polybius_​windows.py</code></td></tr>
@@ -257,7 +257,7 @@ python scripts/polybius_windows.py
 
 <!-- /files -->
 
-<img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt="">
+<picture><img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -270,10 +270,10 @@ python scripts/polybius_windows.py
 <table>
 <thead><tr><th>Ссылка</th><th colspan="2">Автор · Что это</th></tr></thead>
 <tr><td width="132" align="center"><a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · pity this busy monster, manunkind"></a></td><td width="880" colspan="2"><b>pity this busy monster, manunkind</b><br>
-<img src="../../.github/readme/initials/45.svg" width="24" align="absmiddle" alt="E. E. Cummings">&nbsp;<b>E. E. Cummings</b><br>
+<picture><img src="../../.github/readme/initials/45.svg" width="24" align="absmiddle" alt="E. E. Cummings"></picture>&nbsp;<b>E. E. Cummings</b><br>
 Сравнить слова с первой строкой</td></tr>
 </table>
 
 <!-- /links -->
 
-<p align="center"><a href="../../README.ru.md"><img src="../../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="README.md"><img src="../../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"> <a href="#top"><img src="../../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a></p>
+<p align="center"><a href="../../README.ru.md"><img src="../../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="README.md"><img src="../../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src="../../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture> <a href="#top"><img src="../../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a></p>

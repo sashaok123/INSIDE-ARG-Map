@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="README.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src=".github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский">
+<a href="README.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src=".github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 <p align="center">В ряду знаков не хватает фото для 42 из 108 мест.</p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Важно</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Важно</b><br>
 Не разворачивайте чёрную бумагу.<br>
 Снимите знак и номер на одном фото.<br>
 Если коробка запечатана, просто напишите нам.</td></tr>
@@ -47,18 +47,18 @@
 <a href="#hunters"><img src=".github/readme/links/jump-hunters-ru.avif" width="449" alt="Кто помог в охоте"></a>
 </p>
 
-<img src=".github/readme/links/divider-readme-1.svg" width="100%" alt="">
+<picture><img src=".github/readme/links/divider-readme-1.svg" width="100%" alt=""></picture>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/game.svg" width="44" alt="Игра"></td><td width="940" colspan="2"><b>Игра</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/game.svg" width="44" alt="Игра"></picture></td><td width="940" colspan="2"><b>Игра</b><br>
 Датская студия Playdead выпустила INSIDE в 2016 году.<br>
 Мальчик бежит через лес, ферму и город и попадает в лабораторию.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/printer.svg" width="44" alt="Загадка"></td><td colspan="2"><b>Загадка</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/printer.svg" width="44" alt="Загадка"></picture></td><td colspan="2"><b>Загадка</b><br>
 С принтера в лаборатории начинается загадка.<br>
 Она продолжается на секретном сайте, в трансляции на YouTube и на стикерах из коллекционного издания.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/arg.svg" width="44" alt="Что значит ARG?"></td><td colspan="2"><b>Что значит ARG?</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/arg.svg" width="44" alt="Что значит ARG?"></picture></td><td colspan="2"><b>Что значит ARG?</b><br>
 Такие загадки называют ARG, играми в альтернативной реальности.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/map.svg" width="44" alt="Карта"></td><td colspan="2"><b>Карта</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/map.svg" width="44" alt="Карта"></picture></td><td colspan="2"><b>Карта</b><br>
 На карте видно, что нашли игроки, как связаны находки и какие вопросы остались.</td></tr>
 </table>
 
@@ -68,7 +68,7 @@
 
 <a id="inside"></a>
 
-<h3><img src=".github/readme/head-inside-ru.avif" width="100%" alt="Что есть на карте"></h3>
+<h3><picture><img src=".github/readme/head-inside-ru.avif" width="100%" alt="Что есть на карте"></picture></h3>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow"><img src=".github/readme/wide-map-ru.avif" width="100%" alt="Открыть все группы на карте"></a>
@@ -79,10 +79,10 @@
 <p align="center"><b>На карте 319 находок в 12 группах.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/thread.svg" width="44" alt="Нити"></td><td width="940" colspan="2"><b>Нити</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Нити"></picture></td><td width="940" colspan="2"><b>Нити</b><br>
 Толстая красная нить показывает, как одна группа привела к другой.<br>
 Тонкие нити соединяют находки внутри группы.</td></tr>
-<tr><td align="center"><img src=".github/readme/icons/question.svg" width="44" alt="Жёлтый вопросительный знак"></td><td colspan="2"><b>Жёлтый вопросительный знак</b><br>
+<tr><td align="center"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Жёлтый вопросительный знак"></picture></td><td colspan="2"><b>Жёлтый вопросительный знак</b><br>
 У открытых загадок стоит жёлтый вопросительный знак.</td></tr>
 </table>
 
@@ -107,7 +107,7 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/card.svg" width="44" alt="Карточка находки"></td><td width="940" colspan="2"><b>Карточка находки</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/card.svg" width="44" alt="Карточка находки"></picture></td><td width="940" colspan="2"><b>Карточка находки</b><br>
 Нажмите на находку, чтобы увидеть, что к ней привело.<br>
 На карточке видно, что обнаружили игроки, кто об этом сообщил и откуда это известно.</td></tr>
 </table>
@@ -122,7 +122,7 @@
 
 <a id="pages"></a>
 
-<h3><img src=".github/readme/head-pages-ru.avif" width="100%" alt="Почитать прямо здесь"></h3>
+<h3><picture><img src=".github/readme/head-pages-ru.avif" width="100%" alt="Почитать прямо здесь"></picture></h3>
 
 <p align="center">
 <a href="pages/solved-puzzles.ru.md"><img src=".github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a>
@@ -132,7 +132,7 @@
 
 <a id="years"></a>
 
-<h3><img src=".github/readme/head-years-ru.avif" width="100%" alt="Что произошло"></h3>
+<h3><picture><img src=".github/readme/head-years-ru.avif" width="100%" alt="Что произошло"></picture></h3>
 
 <table>
 <tr>
@@ -184,13 +184,13 @@
 
 <a id="open"></a>
 
-<h3><img src=".github/readme/head-open-ru.avif" width="100%" alt="Ещё не решено"></h3>
+<h3><picture><img src=".github/readme/head-open-ru.avif" width="100%" alt="Ещё не решено"></picture></h3>
 
 <p align="center"><b>Что означают знаки на стикерах?</b><br>
 Смысл ряда пока неясен.</p>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/photo.svg" width="44" alt="Снимки"></td><td width="940" colspan="2"><b>Снимки</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt="Снимки"></picture></td><td width="940" colspan="2"><b>Снимки</b><br>
 На снимках игроки различили 84 разных номера.<br>
 Знаки заполняют 66 мест из 108.<br>
 Ещё для 42 нужны фото.</td></tr>
@@ -203,10 +203,10 @@
 
 <a id="send"></a>
 
-<h3><img src=".github/readme/head-send-ru.avif" width="100%" alt="Прислать находку"></h3>
+<h3><picture><img src=".github/readme/head-send-ru.avif" width="100%" alt="Прислать находку"></picture></h3>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/review.svg" width="44" alt="Проверка"></td><td width="940" colspan="2"><b>Проверка</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/review.svg" width="44" alt="Проверка"></picture></td><td width="940" colspan="2"><b>Проверка</b><br>
 Чтобы прислать через карту файл, идею или исправление, аккаунт не нужен.<br>
 До конца проверки находку видит только владелец карты.<br>
 Если он примет находку, на карте можно будет указать ваше имя.</td></tr>
@@ -218,7 +218,7 @@
 
 <a id="code"></a>
 
-<h3><img src=".github/readme/head-code-ru.avif" width="100%" alt="Разработчикам"></h3>
+<h3><picture><img src=".github/readme/head-code-ru.avif" width="100%" alt="Разработчикам"></picture></h3>
 
 <p align="center"><b>В своей копии можно изучить карту, исходные файлы и инструкции по проверке решений.</b></p>
 
@@ -228,7 +228,7 @@
 
 <a id="thanks"></a>
 
-<h3><img src=".github/readme/head-thanks-ru.avif" width="100%" alt="Спасибо"></h3>
+<h3><picture><img src=".github/readme/head-thanks-ru.avif" width="100%" alt="Спасибо"></picture></h3>
 
 <a id="hunters"></a>
 
@@ -243,13 +243,13 @@
 </p>
 
 <p align="center">
-<a href="README.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src=".github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"> <a href="#top"><img src=".github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+<a href="README.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src=".github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture> <a href="#top"><img src=".github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
 </p>
 
 <a id="playdead"></a>
 
 <table>
-<tr><td width="72" align="center"><img src=".github/readme/icons/project.svg" width="44" alt=""></td><td width="940" colspan="2"><b>О проекте</b><br>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>О проекте</b><br>
 Студия Playdead создала INSIDE и владеет правами на игру и её графику.<br>
 Это проект поклонников игры, Playdead и iam8bit к нему отношения не имеют.</td></tr>
 </table>

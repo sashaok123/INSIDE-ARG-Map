@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="sticker-hunt.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="sticker-hunt.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский">
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="sticker-hunt.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="sticker-hunt.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture>
 </p>
 
 <h1><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/banner-hunt-ru-light.avif"><img src="../.github/readme/banner-hunt-ru-dark.avif" width="100%" alt="Охота на стикеры"></picture></h1>
@@ -10,7 +10,7 @@
 Знаки образуют ряд из 108 мест, но смысл ряда пока неясен, и игроки ищут снимки для 42 пустых мест.</p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></td><td width="940" colspan="2"><b>На снимках игроки различили 84 разных номера.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>На снимках игроки различили 84 разных номера.</b><br>
 Знаки заполняют 66 мест из 108.<br>
 Ещё для 42 нужны фото.</td></tr>
 </table>
@@ -168,7 +168,7 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 27 сентября 2026 · Ещё два ролика Oddheader"></a></td><td width="880" colspan="2"><sub>27 сентября 2026</sub> · <b>Ещё два ролика Oddheader</b><br>
 После второго ролика пришли фото 476 от TheNinjaDefuse, 072 от ColinFrick и 317 через ColinFrick.<br>
 После третьего зрители сообщили о точках на 369 и 427 без фото.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/search.svg" width="44" alt=""></td><td colspan="2"><b>После сентябрьского ролика от pex пришли новые источники по 021, 223 и 324.</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>После сентябрьского ролика от pex пришли новые источники по 021, 223 и 324.</b><br>
 Ответ на Reddit дал запись U47 о двух запечатанных изданиях.</td></tr>
 </table>
 
@@ -225,31 +225,31 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/328.ru.html"><img src="../.github/readme/links/link-inline-image-ru.avif" height="28" alt="INSIDE · Стикер 328"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · dragonslayer875 · 26 января 2020"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-dragonslayer875.avif" width="24" align="absmiddle" alt="dragonslayer875">&nbsp;<b>dragonslayer875</b> <sub>26 января 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · dragonslayer875 · 26 января 2020"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-dragonslayer875.avif" width="24" align="absmiddle" alt="dragonslayer875"></picture>&nbsp;<b>dragonslayer875</b> <sub>26 января 2020</sub><br>
 <b>Фрагмент D · Стикер 328</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/154.ru.html"><img src="../.github/readme/links/link-inline-image-ru.avif" height="28" alt="INSIDE · Стикер 154"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671101293586022408"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Pitch Bright · 26 января 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>26 января 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671101293586022408"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Pitch Bright · 26 января 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>26 января 2020</sub><br>
 <b>Фрагмент A · Стикер 154</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/245.ru.html"><img src="../.github/readme/links/link-inline-image-ru.avif" height="28" alt="INSIDE · Стикер 245"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671093484068929540"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Pitch Bright · 26 января 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>26 января 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671093484068929540"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Pitch Bright · 26 января 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>26 января 2020</sub><br>
 <b>Фрагмент B · Стикер 245</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/059.ru.html"><img src="../.github/readme/links/link-inline-image-ru.avif" height="28" alt="INSIDE · Стикер 059"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671031377411571771"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Athelas · 26 января 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-athelas.avif" width="24" align="absmiddle" alt="Athelas">&nbsp;<b>Athelas</b> <sub>26 января 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671031377411571771"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Athelas · 26 января 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-athelas.avif" width="24" align="absmiddle" alt="Athelas"></picture>&nbsp;<b>Athelas</b> <sub>26 января 2020</sub><br>
 <b>Фрагмент E · Стикер 059</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/097.ru.html"><img src="../.github/readme/links/link-inline-image-ru.avif" height="28" alt="INSIDE · Стикер 097"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · HTML_Earth · 26 января 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-html_earth.avif" width="24" align="absmiddle" alt="HTML_Earth">&nbsp;<b>HTML_Earth</b> <sub>26 января 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · HTML_Earth · 26 января 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-html_earth.avif" width="24" align="absmiddle" alt="HTML_Earth"></picture>&nbsp;<b>HTML_Earth</b> <sub>26 января 2020</sub><br>
 <b>Фрагмент G · Стикер 097</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/242.ru.html"><img src="../.github/readme/links/link-inline-image-ru.avif" height="28" alt="INSIDE · Стикер 242"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671855798691037185"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Pitch Bright · 28 января 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>28 января 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671855798691037185"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Pitch Bright · 28 января 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>28 января 2020</sub><br>
 <b>Фрагмент H · Стикер 242</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/171.ru.html"><img src="../.github/readme/links/link-inline-image-ru.avif" height="28" alt="INSIDE · Стикер 171"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/671518233269895170"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Pitch Bright · 28 января 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>28 января 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/671518233269895170"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Pitch Bright · 28 января 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>28 января 2020</sub><br>
 <b>Фрагмент I · Стикер 171</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/132.ru.html"><img src="../.github/readme/links/link-inline-image-ru.avif" height="28" alt="INSIDE · Стикер 132"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/673007871105040412"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Pitch Bright · 1 февраля 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright">&nbsp;<b>Pitch Bright</b> <sub>1 февраля 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/673007871105040412"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Pitch Bright · 1 февраля 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-pitch_bright.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> <sub>1 февраля 2020</sub><br>
 <b>Фрагмент F · Стикер 132</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/066.ru.html"><img src="../.github/readme/links/link-inline-image-ru.avif" height="28" alt="INSIDE · Стикер 066"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/690392670685626520"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · aperson1 · 20 марта 2020"></a></td><td colspan="2"><img src="../.github/readme/people-discord-aperson1.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b> <sub>20 марта 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/690392670685626520"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · aperson1 · 20 марта 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-aperson1.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> <sub>20 марта 2020</sub><br>
 <b>Фрагмент C · Стикер 066</b></td></tr>
 </table>
 
@@ -270,7 +270,7 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 <a href="sticker-hunters.ru.md#github"><img src="../.github/readme/links/jump-hunters-ru.avif" width="449" alt="Как игроки сохраняли историю поисков"></a>
 </p>
 
-<img src="../.github/readme/links/divider-sticker-hunt-1.svg" width="100%" alt="">
+<picture><img src="../.github/readme/links/divider-sticker-hunt-1.svg" width="100%" alt=""></picture>
 
 <a id="stories"></a>
 
@@ -285,11 +285,11 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Boognish · 20 марта 2020"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-discord-boognish.avif" width="24" align="absmiddle" alt="Boognish">&nbsp;<b>Boognish</b> <sub>20 марта 2020</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Boognish · 20 марта 2020"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-boognish.avif" width="24" align="absmiddle" alt="Boognish"></picture>&nbsp;<b>Boognish</b> <sub>20 марта 2020</sub><br>
 В Discord появилось фото стикера 066 от Boognish.<br>
 За косой чертой на снимке aperson1 разглядел недостающую часть принтера.<br>
 Теперь игроки видели все девять фрагментов вместе.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · aperson1"></a></td><td colspan="2"><img src="../.github/readme/people-discord-aperson1.avif" width="24" align="absmiddle" alt="aperson1">&nbsp;<b>aperson1</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · aperson1"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-aperson1.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b></td></tr>
 </table>
 
 <a id="sticker-154"></a>
@@ -301,11 +301,11 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores · 2 декабря 2026"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>2 декабря 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores · 2 декабря 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>2 декабря 2026</sub><br>
 Стикер 154 был в коллекционном издании Raezores.<br>
 В Playdead он пришёл от Raezores.<br>
 В ответ Андреас прислал фото, где квадраты закрывали почти всё, кроме стикера.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/675407645871439922"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Фото · Raezores · 7 февраля 2020"></a></td><td colspan="2">Фото · <img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>7 февраля 2020</sub></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/675407645871439922"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Фото · Raezores · 7 февраля 2020"></a></td><td colspan="2">Фото · <picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>7 февраля 2020</sub></td></tr>
 </table>
 
 <a id="sticker-300"></a>
@@ -317,11 +317,11 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores · 25 декабря 2026"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>25 декабря 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores · 25 декабря 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>25 декабря 2026</sub><br>
 По уведомлению eBay нашлось фото бумажного пакета со стикером 300 (Raezores).<br>
 Точка заняла место 84.<br>
 Из 108 мест игроки заполнили 66, ещё 42 остались пустыми.</td></tr>
-<tr><td align="center"><a href="https://www.ebay.com/itm/198890038074"><img src="../.github/readme/links/link-inline-image-ru.avif" height="28" alt="eBay · Фото · noir.sol · 25 декабря 2026"></a></td><td colspan="2">Фото · <img src="../.github/readme/initials/4e.svg" width="24" align="absmiddle" alt="noir.sol">&nbsp;<b>noir.sol</b> <sub>25 декабря 2026</sub></td></tr>
+<tr><td align="center"><a href="https://www.ebay.com/itm/198890038074"><img src="../.github/readme/links/link-inline-image-ru.avif" height="28" alt="eBay · Фото · noir.sol · 25 декабря 2026"></a></td><td colspan="2">Фото · <picture><img src="../.github/readme/initials/4e.svg" width="24" align="absmiddle" alt="noir.sol"></picture>&nbsp;<b>noir.sol</b> <sub>25 декабря 2026</sub></td></tr>
 </table>
 
 <a id="sticker-324"></a>
@@ -333,12 +333,12 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552077397493424272/1560012109432102975"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Kappa · 25 сентября 2026"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-kappa.avif" width="24" align="absmiddle" alt="Kappa">&nbsp;<b>Kappa</b> <sub>25 сентября 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552077397493424272/1560012109432102975"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Kappa · 25 сентября 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-kappa.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> <sub>25 сентября 2026</sub><br>
 В Discord появилось фото стикера 324 из Twitter от Raezores.<br>
 Kappa разложил знаки в сетке 9 на 12.<br>
 Косая черта заняла последнее место, потому что 324 делится на 108 без остатка.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/715772744062730281"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores"></a></td><td colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b></td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/715776548334075965"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Фото · ItsaMeFernando · 29 мая 2020"></a></td><td colspan="2">Фото · <img src="../.github/readme/people-reddit-itsamefernando.avif" width="24" align="absmiddle" alt="ItsaMeFernando">&nbsp;<b>ItsaMeFernando</b> <sub>29 мая 2020</sub></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/715772744062730281"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores"></a></td><td colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b></td></tr>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/715776548334075965"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Фото · ItsaMeFernando · 29 мая 2020"></a></td><td colspan="2">Фото · <picture><img src="../.github/readme/people-reddit-itsamefernando.avif" width="24" align="absmiddle" alt="ItsaMeFernando"></picture>&nbsp;<b>ItsaMeFernando</b> <sub>29 мая 2020</sub></td></tr>
 </table>
 
 <a id="sticker-296"></a>
@@ -350,8 +350,8 @@ Kappa разложил знаки в сетке 9 на 12.<br>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/744629490113708203"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores · 16 августа 2020 · Фото · metsallica"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>16 августа 2020</sub><br>
-Фото · <img src="../.github/readme/people-reddit-metsallica.avif" width="24" align="absmiddle" alt="metsallica">&nbsp;<b>metsallica</b><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/744629490113708203"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores · 16 августа 2020 · Фото · metsallica"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>16 августа 2020</sub><br>
+Фото · <picture><img src="../.github/readme/people-reddit-metsallica.avif" width="24" align="absmiddle" alt="metsallica"></picture>&nbsp;<b>metsallica</b><br>
 В марте владельцу ушло первое письмо от Raezores.<br>
 Коробка лежала в офисе.<br>
 Почти через пять месяцев, в августе, от Raezores пришло фото стикера 296.</td></tr>
@@ -366,8 +366,8 @@ Kappa разложил знаки в сетке 9 на 12.<br>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937015367539228752"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores · 29 января 2022 · Фото · roma_kreu"></a></td><td width="880" colspan="2"><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores">&nbsp;<b>Raezores</b> <sub>29 января 2022</sub><br>
-Фото · <img src="../.github/readme/initials/52.svg" width="24" align="absmiddle" alt="roma_kreu">&nbsp;<b>roma_kreu</b><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937015367539228752"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores · 29 января 2022 · Фото · roma_kreu"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>29 января 2022</sub><br>
+Фото · <picture><img src="../.github/readme/initials/52.svg" width="24" align="absmiddle" alt="roma_kreu"></picture>&nbsp;<b>roma_kreu</b><br>
 В письме от Raezores была просьба снять стикер 178 почётче.<br>
 У продавца с eBay оказалось два издания.<br>
 Он прислал фото обоих стикеров, 178 и 179.</td></tr>
@@ -413,14 +413,14 @@ Kappa разложил знаки в сетке 9 на 12.<br>
 Читали и комментарии к новостям вплоть до анонса в марте 2018 года.</p>
 
 <table>
-<tr><td width="132" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"><br>
+<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Проверьте старые сообщения, объявления и распаковки."></a></td><td width="880" colspan="2"><b>Проверьте старые сообщения, объявления и распаковки.</b></td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L66"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Сравните снимок со списком."></a></td><td colspan="2"><b>Сравните снимок со списком.</b><br>
 Одна коробка может сменить владельца.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-3.svg" width="44" alt="3"><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-3.svg" width="44" alt="3"></picture><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1254231720748777563"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Поищите кадр, где видны и знак, и номер."></a></td><td colspan="2"><b>Поищите кадр, где видны и знак, и номер.</b></td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-4.svg" width="44" alt="4"></td><td colspan="2"><b>Если фото нет, спросите один раз.</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-4.svg" width="44" alt="4"></picture></td><td colspan="2"><b>Если фото нет, спросите один раз.</b><br>
 После отказа или молчания больше не пишите.</td></tr>
 </table>
 
@@ -485,14 +485,14 @@ Kappa собрал находки на карте и в книге.<br>
 <p align="center"><b>Откройте коробку коллекционного издания.</b></p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></td><td width="940" colspan="2"><b>Внутри рядом с диском PS4 белый стикер скрепляет чёрную бумагу.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Внутри рядом с диском PS4 белый стикер скрепляет чёрную бумагу.</b><br>
 Бумагу вскрывать не нужно.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></td><td colspan="2"><b>Пришлите одно фото, где видны знак и номер.</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Пришлите одно фото, где видны знак и номер.</b><br>
 Если бумаги уже нет, поищите старые фото или видео распаковки.</td></tr>
 </table>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Важно</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Важно</b><br>
 Если коробка ещё запечатана, можете оставить её закрытой.<br>
 Сообщите нам об этом.</td></tr>
 </table>
@@ -506,11 +506,11 @@ Kappa собрал находки на карте и в книге.<br>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/network.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Сайт и GitHub</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Сайт и GitHub</b><br>
 Сайт принимает фото без регистрации.<br>
 Вложения на GitHub видны всем.<br>
 Ссылка на GitHub ведёт в архив поисков twinysam и Raezores.</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/pen.svg" width="44" alt=""></td><td colspan="2"><b>Ваше имя</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Ваше имя</b><br>
 Оставьте адреса и личные данные за кадром.<br>
 Если хотите, ваше имя войдёт в историю поисков на сайте, в книгах и на GitHub.</td></tr>
 </table>
@@ -518,13 +518,13 @@ Kappa собрал находки на карте и в книге.<br>
 <p align="center">
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/1556284006679580814"><img src="../.github/readme/photo-sticker-043-open-box.avif" width="480" alt="Стикер 043 на чёрной бумаге рядом с диском PS4 в открытой коробке"></a><br>
 <sub>Стикер 043 на чёрной бумаге рядом с диском PS4 в открытой коробке</sub><br>
-<img src="../.github/readme/initials/4c.svg" width="24" align="absmiddle" alt="latcholia">&nbsp;<b>latcholia</b> <sub>4 октября 2026</sub>
+<picture><img src="../.github/readme/initials/4c.svg" width="24" align="absmiddle" alt="latcholia"></picture>&nbsp;<b>latcholia</b> <sub>4 октября 2026</sub>
 </p>
 
 <table>
-<tr><td width="72" align="center"><img src="../.github/readme/icons/number.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Места без фото</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Места без фото</b><br>
 1, 6, 8, 11, 16, 22, 25, 27, 28, 33, 34, 35, 41, 45, 49, 50, 52, 54, 55, 58, 61, 62, 64, 67, 68, 73, 77, 82, 83, 87, 88, 91, 93, 94, 99, 100, 102, 103, 104, 105, 106, 107</td></tr>
-<tr><td align="center"><img src="../.github/readme/icons/question.svg" width="44" alt=""></td><td colspan="2"><b>Видели чужой стикер?</b><br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Видели чужой стикер?</b><br>
 Пришлите ссылку на объявление, фото или ролик.<br>
 Если потеряли свой стикер, сообщите об этом.<br>
 Тогда игроки прекратят искать этот экземпляр.</td></tr>
@@ -620,5 +620,5 @@ Kappa собрал находки на карте и в книге.<br>
 </p>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="sticker-hunt.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="sticker-hunt.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="sticker-hunt.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="sticker-hunt.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
 </p>
