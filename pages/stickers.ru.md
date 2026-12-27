@@ -1,106 +1,122 @@
+<a id="top"></a>
+
 <p align="center">
-<a href="stickers.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-en-light.avif"><img src="../.github/readme/lang-en-dark.avif" height="39" alt="English"></picture></a>
-<a href="stickers.da.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-da-light.avif"><img src="../.github/readme/lang-da-dark.avif" height="39" alt="Dansk"></picture></a>
-<a href="stickers.ru.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-ru-now-light.avif"><img src="../.github/readme/lang-ru-now-dark.avif" height="39" alt="Русский"></picture></a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="stickers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="stickers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский">
 </p>
 
 <h1><img src="../.github/readme/banner-stickers-ru.avif" width="100%" alt="Стикеры. Мест без фото: 42, и как помочь"></h1>
 
+Откройте коробку коллекционного издания.<br>
+Внутри рядом с диском PS4 белый стикер скрепляет чёрную бумагу.<br>
+Бумагу вскрывать не нужно.<br>
+Пришлите одно фото, где видны знак и номер.<br>
+Если бумаги уже нет, поищите старые фото или видео распаковки.
+
+Если коробка ещё запечатана, можете оставить её закрытой.<br>
+Сообщите нам об этом.
+
+Выберите, куда отправить снимок.
+
 <p align="center">
-<a href="../README.ru.md">Главная</a> |
-<a href="solved-puzzles.ru.md">Решённые загадки</a> |
-<a href="still-open.ru.md">Ещё не решено</a> |
-<b>Стикеры</b> |
-<a href="cut-from-the-game.ru.md">Вырезано из игры</a> |
-<a href="thanks.ru.md">Благодарности</a> |
-<a href="your-own-copy.ru.md">Запустить у себя</a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src="../.github/readme/links/card-website-ru.avif" width="32%" alt="Сайт без регистрации"></a>
+<a href="https://discord.gg/dS7uYDNzrw"><img src="../.github/readme/links/card-discord-ru.avif" width="32%" alt="Сервер Playdead Unofficial в Discord"></a>
+<a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src="../.github/readme/links/card-github-ru.avif" width="32%" alt="GitHub (вложения видны всем)"></a>
 </p>
 
-Коллекционное издание INSIDE от магазина iam8bit дошло до покупателей в декабре 2019 года. Игра в нём лежит в чёрном бумажном пакете, который заклеен белым стикером. На стикере номер, знак и бледный фрагмент картинки.
+Сайт принимает фото без регистрации.<br>
+Вложения на GitHub видны всем.
+
+Ссылка на GitHub ведёт в архив поисков twinysam (Santi) и Raezores.<br>
+Оставьте адреса и личные данные за кадром.
+
+Если хотите, ваше имя войдёт в историю поисков на сайте, в книгах и на GitHub.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=collectors-edition-2019-stickers"><img src="../media/flow/collectors_edition-large.avif" width="729" alt="Стикер 154 на чёрном бумажном пакете из коллекционного издания: косая черта, номер и едва заметный фрагмент фона."></a><br>
-<sub>Стикер 154 на чёрном бумажном пакете из коллекционного издания: косая черта, номер и едва заметный фрагмент фона.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/675407645871439922">Фото: Raezores, Discord, 7 февраля 2020 года</a></sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=collectors-edition-2019-stickers"><img src="../.github/readme/small/collectors_edition-large.avif" width="729" alt="Стикер 059 с косой чертой на чёрном бумажном пакете из коллекционного издания."></a><br>
+<sub>Стикер 059 с косой чертой на чёрном бумажном пакете из коллекционного издания.<br>
+Фото Phoenix, Discord, 15 декабря 2019 года<br>
+<a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord · Фото Phoenix, Discord, 15 декабря 2019 года"></a></sub>
 </p>
 
-С девятью разными фрагментами разобрались: вместе они дали адрес. Со знаками пока нет.
+Из девяти фрагментов игроки сложили рисунок и прочли адрес.<br>
+Что означают знаки, пока неясно.
 
 <a id="contents"></a>
 
-<div align="center">
-
-**На этой странице**
-
-[108 мест](#places) · [Каких номеров не хватает](#missing) · [Как помочь](#help) · [Что уже пробовали](#tried)
-
-</div>
-
-<div align="center">
-
-**Подробнее:** [Картинки на стикерах](solved-puzzles.ru.md#stickers)
-
-</div>
+<p align="center">
+<a href="sticker-hunt.ru.md"><img src="../.github/readme/links/jump-hunt-ru.avif" width="449" alt="Охота на стикеры"></a>
+<a href="#missing"><img src="../.github/readme/links/jump-numbers-ru.avif" width="449" alt="Каких номеров не хватает"></a>
+<a href="#tried"><img src="../.github/readme/links/jump-attempts-ru.avif" width="449" alt="Что уже пробовали"></a>
+<a href="solved-puzzles.ru.md#stickers"><img src="../.github/readme/links/jump-pieces-ru.avif" width="449" alt="Картинки на стикерах"></a>
+</p>
 
 <a id="places"></a>
 
-<div align="center">
-
 ## 108 мест
 
-</div>
+В марте один из игроков заметил, что для повтора знаков нужно хотя бы 108 мест.<br>
+В декабре появился расчёт DarkMatter.<br>
+Если на одно место попадали разные знаки, такая длина ряда не годилась.<br>
+Подошли ряды из 108 мест и некоторые более длинные.
 
-Судя по найденным стикерам, через 108 номеров знаки повторяются. Стикер 154 попадает на то же место, что и 046, потому что 154 больше 46 ровно на 108. Поэтому мест всего 108.
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord · В марте один из игроков заметил, что для повтора знаков нужно хотя бы 108 мест."></a>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers"><img src="../.github/readme/places.avif" width="100%" alt="108 мест: со знаком 66, пустых 40, а места 45 и 103 известны только по комментариям на YouTube"></a>
+На фото видны и знак, и номер.<br>
+Чтобы найти место знака, разделите номер на 108 и возьмите остаток.<br>
+Нулю соответствует место 108.<br>
+Так тире со стикеров 178 и 179 заняли места 70 и 71.
 
-На 25 декабря 2026 года фото есть для 66 мест: косая черта на 36, тире на 22, точка на 8. Тире встречаются только до места 75, а точки только начиная с места 84. О местах 45 и 103 есть только комментарии на YouTube, фото для них тоже нужны.
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord · На фото видны и знак, и номер."></a>
+
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-field-ru-light.avif"><img src="../.github/readme/hunt-field-ru-dark.avif" width="100%" alt="На снимках игроки различили 84 разных номера. Знаки заполняют 66 мест из 108. Ещё для 42 нужны фото."></picture></a>
+
+На снимках игроки различили 84 разных номера.<br>
+Знаки заполняют 66 мест из 108.<br>
+Ещё для 42 нужны фото.
+
+Косая черта (36) · Тире (22) · Точка (8)
+
+Вопросительный знак означает, что о знаке рассказали, но фото нет.<br>
+Нижнее подчёркивание обозначает место без сообщения.
+
+369 → 45<br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord · 369 → 45"></a><br>
+427 → 103<br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord · 427 → 103"></a>
 
 <details>
-<summary><b>Показать знаки текстом, чтобы скопировать</b></summary>
+<summary><b>Скопировать знаки</b></summary>
 
-```text
-_ / - - / _ / _ /
-- _ - / - / _ / -
-- / - _ - - _ - _
-_ / / - / _ _ _ /
-- / / / _ / / - ?
-/ / / _ _ - _ - _
-_ / - _ / / _ _ /
-_ / / _ _ / - - -
-_ - - / _ / / / /
-_ _ . . / _ _ . .
-_ . _ _ . / . . _
-_ / _ ? _ _ _ _ /
-```
+    _ / - - / _ / _ /
+    - _ - / - / _ / -
+    - / - _ - - _ - _
+    _ / / - / _ _ _ /
+    - / / / _ / / - ?
+    / / / _ _ - _ - _
+    _ / - _ / / _ _ /
+    _ / / _ _ / - - -
+    _ - - / _ / / / /
+    _ _ . . / _ _ . .
+    _ . _ _ . / . . _
+    _ / _ ? _ _ _ _ /
 
 </details>
 
-<div align="center">
-
-[К списку](#contents)
-
-</div>
-
----
-
 <a id="missing"></a>
-
-<div align="center">
 
 ## Каких номеров не хватает
 
-</div>
+Для 42 мест нет снимков.<br>
+Хватит по одному фото из каждой строки.<br>
+Таблица заканчивается номером 597.<br>
+Это наибольший номер на снимках.
 
-Мест без фото пока 42. Хватит одного стикера из строки. В таблице номера до 597, это самый большой из известных. Сколько всего стикеров, неизвестно: iam8bit этого не говорит.
+Тираж пока неизвестен.
 
-<details>
-<summary><b>Показать места без фото (42) и подходящие стикеры</b></summary>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord · Тираж пока неизвестен."></a>
 
-<div align="center">
-
-| Место | Подходящие стикеры |
-| :--- | :--- |
+| Место | Подходящие номера |
+| ---: | --- |
 | 1 | 001, 109, 217, 325, 433, 541 |
 | 6 | 006, 114, 222, 330, 438, 546 |
 | 8 | 008, 116, 224, 332, 440, 548 |
@@ -144,71 +160,66 @@ _ / _ ? _ _ _ _ /
 | 106 | 106, 214, 322, 430, 538 |
 | 107 | 107, 215, 323, 431, 539 |
 
-</div>
+<p align="center">
+<a href="sticker-hunt.ru.md#send"><img src="../.github/readme/links/jump-send-ru.avif" width="449" alt="У меня есть стикер"></a>
+</p>
 
-</details>
-
-<div align="center">
-
-[К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-stickers-1.svg" width="100%" alt="">
 
 <a id="help"></a>
 
-<div align="center">
-
 ## Как помочь
 
-</div>
+<p align="center">
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1556284006679580814"><img src="../.github/readme/photo-sticker-043-open-box.avif" width="480" alt="Стикер 043 на чёрной бумаге рядом с диском PS4 в открытой коробке"></a><br>
+<sub>Стикер 043 на чёрной бумаге рядом с диском PS4 в открытой коробке · latcholia · 4 октября 2026</sub>
+</p>
 
-1. Посмотрите номер под знаком. Вскрыть нужно только коробку, в которой издание пришло по почте, само издание останется запечатанным.
-2. Сфотографируйте стикер так, чтобы были видны и номер, и знак.
-3. [Пришлите фото](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=add). Аккаунт не нужен, а присланное видит только владелец карты.
+Проверьте номер, чтобы узнать место в ряду.
 
-Если набрать номер на странице [Стикеры](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers), она покажет его место и всё, что о нём известно. Список с фото игроки ведут в [twinysam/INSIDE-ARG](https://github.com/twinysam/INSIDE-ARG). Поисками владельцев с 2020 года занимается <img src="../media/faces/873834502e184dbb.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Raezores**.
+Игроки ведут список с фотографиями в архиве twinysam.
 
-<div align="center">
+<a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-archive-ru.avif" height="28" alt="GitHub · Игроки ведут список с фотографиями в архиве twinysam."></a>
 
-[К списку](#contents)
+Raezores ищет владельцев с 2020 года.
 
-</div>
+<a href="https://discord.com/channels/460626942190813184/461275526716194818/689150938384039977"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord · Raezores ищет владельцев с 2020 года."></a>
 
----
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers&amp;at=hunt"><img src="../.github/readme/links/jump-check-ru.avif" width="449" alt="Проверьте номер, чтобы узнать место в ряду."></a>
+<a href="sticker-hunt.ru.md#records"><img src="../.github/readme/links/jump-story-ru.avif" width="449" alt="Как игроки сохраняли историю поисков"></a>
+<a href="sticker-hunters.ru.md"><img src="../.github/readme/links/jump-hunters-ru.avif" width="449" alt="Вклад в охоту на стикеры"></a>
+<a href="sticker-hunt.ru.md#credits"><img src="../.github/readme/links/jump-credits-ru.avif" width="449" alt="Для авторов роликов"></a>
+</p>
 
 <a id="tried"></a>
 
-<div align="center">
-
 ## Что уже пробовали
 
-</div>
+Эти идеи не подтвердились.<br>
+Почему, рассказано по ссылкам.
 
-Эти идеи не подтвердились. Почему, рассказано по ссылкам.
+### Знаки и движения
 
-- [Азбука Морзе](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=stickers-morse-code)
-- [Три знака как одна буква](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=sticker-symbols-read-threes)
-- [Движения рычага в бункере](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=sticker-symbols-lever-moves)
-- [QR-код или Data Matrix](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=stickers-matrix-code-data-matrix-qr)
-- [Штрихкод Code 128](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=symbols-code-128-barcode)
+Азбука Морзе<br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=stickers-morse-code"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="INSIDE ARG Map · Азбука Морзе"></a><br>
+Три знака как одна буква<br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=sticker-symbols-read-threes"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="INSIDE ARG Map · Три знака как одна буква"></a><br>
+Движения рычага в бункере<br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=sticker-symbols-lever-moves"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="INSIDE ARG Map · Движения рычага в бункере"></a>
+
+### Штрихкоды
+
+QR-код или Data Matrix<br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=stickers-matrix-code-data-matrix-qr"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="INSIDE ARG Map · QR-код или Data Matrix"></a><br>
+Штрихкод Code 128<br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=symbols-code-128-barcode"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="INSIDE ARG Map · Штрихкод Code 128"></a>
 
 Перебрать все варианты на компьютере не выйдет, пока пустых мест так много.
 
-<div align="center">
-
-**На карте:** [Перебор всех вариантов сетки стикеров на компьютере](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=all-variants-sticker-grid-tried-computer)
-
-[К списку](#contents)
-
-</div>
+Перебор всех вариантов сетки стикеров на компьютере<br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=all-variants-sticker-grid-tried-computer"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="INSIDE ARG Map · Перебор всех вариантов сетки стикеров на компьютере"></a>
 
 <p align="center">
-<a href="../README.ru.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/button-front-ru-light.avif"><img src="../.github/readme/button-front-ru-dark.avif" height="44" alt="На главную"></picture></a>
-</p>
-
-<p align="center">
-Предыдущая страница: <a href="still-open.ru.md">Ещё не решено</a> |
-Следующая страница: <a href="cut-from-the-game.ru.md">Вырезано из игры</a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="stickers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="stickers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
 </p>

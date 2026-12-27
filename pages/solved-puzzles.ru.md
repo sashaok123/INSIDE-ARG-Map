@@ -1,41 +1,46 @@
+<a id="top"></a>
+
 <p align="center">
-<a href="solved-puzzles.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-en-light.avif"><img src="../.github/readme/lang-en-dark.avif" height="39" alt="English"></picture></a>
-<a href="solved-puzzles.da.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-da-light.avif"><img src="../.github/readme/lang-da-dark.avif" height="39" alt="Dansk"></picture></a>
-<a href="solved-puzzles.ru.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-ru-now-light.avif"><img src="../.github/readme/lang-ru-now-dark.avif" height="39" alt="Русский"></picture></a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="solved-puzzles.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="solved-puzzles.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский">
 </p>
 
 <h1><img src="../.github/readme/banner-solved-ru.avif" width="100%" alt="Решённые загадки. Как один ответ вёл к другому"></h1>
 
-<p align="center">
-<a href="../README.ru.md">Главная</a> |
-<b>Решённые загадки</b> |
-<a href="still-open.ru.md">Ещё не решено</a> |
-<a href="stickers.ru.md">Стикеры</a> |
-<a href="cut-from-the-game.ru.md">Вырезано из игры</a> |
-<a href="thanks.ru.md">Благодарности</a> |
-<a href="your-own-copy.ru.md">Запустить у себя</a>
-</p>
-
-Почти каждая из этих загадок давала ключ к следующей. Первые две целиком в самой игре. Остальные уводят из неё: на сайт и к стикерам из коллекционного издания.
+Почти каждая из этих загадок давала ключ к следующей.<br>
+Первые две целиком в самой игре.<br>
+Остальные уводят из неё: на сайт и к стикерам из коллекционного издания.
 
 «Решено» значит, что ответ можно повторить самому, что его принял сайт (playdead.com или terminal41.link) или что его подтвердил ещё один человек.
 
 <a id="contents"></a>
 
-<div align="center">
+<p align="center">
+<b>На этой странице</b>
+</p>
 
-**На этой странице**
+<b>2016</b><br>
+<a href="#door"><img src="../.github/readme/links/link-toc-solved-door-ru.avif" height="28" alt="Мелодия открывает дверь"></a> <a href="#windows"><img src="../.github/readme/links/link-toc-solved-windows-ru.avif" height="28" alt="Числа на окнах"></a>
 
-| Год | Загадки |
-| :--- | :--- |
-| **2016** | [Мелодия открывает дверь](#door) · [Числа на окнах](#windows) |
-| **2018** | [Кто прислал письмо](#email) · [Принтер на iPhone](#iphone) · [Принтер на Xbox](#xbox) · [Принтер на ПК](#acorn) · [Принтер на Switch](#switch) |
-| **2019** | [Угаданное слово](#guess) · [Голос в рисунке](#voice) · [Картинка из шума](#gate) · [Второй жёлудь](#acorn42) · [Благодарность шифром](#names) |
-| **2020** | [Картинки на стикерах](#stickers) · [Да или нет](#yes) · [Принтер на Mac](#mac) |
-| **2021** | [Как слово получается из жёлудя](#life) |
-| **2026** | [Рик Эстли](#rick) |
+<b>2018 · Письмо</b><br>
+<a href="#email"><img src="../.github/readme/links/link-toc-solved-email-ru.avif" height="28" alt="Кто прислал письмо"></a>
 
-</div>
+<b>2018 · Принтеры</b><br>
+<a href="#iphone"><img src="../.github/readme/links/link-toc-solved-iphone-ru.avif" height="28" alt="Принтер на iPhone"></a> <a href="#xbox"><img src="../.github/readme/links/link-toc-solved-xbox-ru.avif" height="28" alt="Принтер на Xbox"></a> <a href="#acorn"><img src="../.github/readme/links/link-toc-solved-acorn-ru.avif" height="28" alt="Принтер на ПК"></a> <a href="#switch"><img src="../.github/readme/links/link-toc-solved-switch-ru.avif" height="28" alt="Принтер на Switch"></a>
+
+<b>2019 · Сайт</b><br>
+<a href="#guess"><img src="../.github/readme/links/link-toc-solved-guess-ru.avif" height="28" alt="Угаданное слово"></a> <a href="#voice"><img src="../.github/readme/links/link-toc-solved-voice-ru.avif" height="28" alt="Голос в рисунке"></a> <a href="#gate"><img src="../.github/readme/links/link-toc-solved-gate-ru.avif" height="28" alt="Картинка из шума"></a>
+
+<b>2019 · Данные и имена</b><br>
+<a href="#acorn42"><img src="../.github/readme/links/link-toc-solved-acorn42-ru.avif" height="28" alt="Второй жёлудь"></a> <a href="#names"><img src="../.github/readme/links/link-toc-solved-names-ru.avif" height="28" alt="Благодарность шифром"></a>
+
+<b>2020</b><br>
+<a href="#stickers"><img src="../.github/readme/links/link-toc-solved-stickers-ru.avif" height="28" alt="Картинки на стикерах"></a> <a href="#yes"><img src="../.github/readme/links/link-toc-solved-yes-ru.avif" height="28" alt="Да или нет"></a> <a href="#mac"><img src="../.github/readme/links/link-toc-solved-mac-ru.avif" height="28" alt="Принтер на Mac"></a>
+
+<b>2021</b><br>
+<a href="#life"><img src="../.github/readme/links/link-toc-solved-life-ru.avif" height="28" alt="Как слово получается из жёлудя"></a>
+
+<b>2026</b><br>
+<a href="#rick"><img src="../.github/readme/links/link-toc-solved-rick-ru.avif" height="28" alt="Рик Эстли"></a>
 
 <a id="door"></a>
 
@@ -46,24 +51,36 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=how-open-hidden-bunker-hatch"><img src="../media/flow/cornfield_hatch-large.avif" width="838" alt="Мальчик у открытого люка в кукурузном поле. Люк слева от него: это тёмная плита. Снимок осветлён."></a><br>
-<sub>Мальчик у открытого люка в кукурузном поле. Люк слева от него: это тёмная плита. Снимок осветлён.<br>
-<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=963706434">Снимок из руководства в Steam, 2017 год</a></sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=how-open-hidden-bunker-hatch"><img src="../.github/readme/small/cornfield_hatch-large.avif" width="838" alt="Мальчик у открытого люка в кукурузном поле. Люк слева от него: это тёмная плита. Снимок осветлён."></a><br>
+<sub>Мальчик у открытого люка в кукурузном поле.<br>
+Люк слева от него: это тёмная плита.<br>
+Снимок осветлён.<br>
+Снимок из руководства в Steam, 2017 год</sub>
 </p>
 
-В кукурузное поле уходит жёлтый провод, и в одном месте шаги звучат так, будто под ногами металл. Там люк, а под ним тайный бункер. Дверь внутри открывает рычаг, если сделать 14 движений. Движения повторяют мелодию: её играют магнитофон и радиоприёмники возле некоторых спрятанных сфер.
+<p align="center">
+<sub>Steam · 2017</sub> <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=963706434"><img src="../.github/readme/links/link-web-ru.avif" height="28" alt="Снимок из руководства в Steam, 2017 год"></a>
+</p>
 
-Код появился в комментарии 29 июня 2016 года, прямо в день выхода игры (**ZZZZZZach**, [YouTube](https://www.youtube.com/watch?v=m-faFj_rW8Y&lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R)). Через два часа там же написали, что это за мелодия (**petereggboy**, [YouTube](https://www.youtube.com/watch?v=zRJ2-tEb89U&lc=Ugg0za2QMR8uoXgCoAEC)).
+В кукурузное поле уходит жёлтый провод, и в одном месте шаги звучат так, будто под ногами металл.<br>
+Там люк, а под ним тайный бункер.<br>
+Дверь внутри открывает рычаг, если сделать 14 движений.<br>
+Движения повторяют мелодию: её играют магнитофон и радиоприёмники возле некоторых спрятанных сфер.
 
-<div align="center">
+Код появился в комментарии 29 июня 2016 года, прямо в день выхода игры (**ZZZZZZach**).<br>
+Через два часа там же написали, что это за мелодия (**petereggboy**).
 
-**На карте:** [Как открыть тайный бункер в кукурузном поле](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=how-open-hidden-bunker-hatch)
+<p align="center">
+<sub>ZZZZZZach · 29 июня 2016 года</sub> <a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../.github/readme/links/link-youtube-ru.avif" height="28" alt="Комментарий на YouTube от ZZZZZZach"></a><br>
+<sub>petereggboy · 29 июня 2016 года</sub> <a href="https://www.youtube.com/watch?v=zRJ2-tEb89U&amp;lc=Ugg0za2QMR8uoXgCoAEC"><img src="../.github/readme/links/link-youtube-ru.avif" height="28" alt="Комментарий на YouTube от petereggboy"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=how-open-hidden-bunker-hatch): 5 шагов, 2 попытки · [К списку](#contents)
+<p align="center">
+<sub>5 шагов, 2 попытки</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=how-open-hidden-bunker-hatch"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2016: Мелодия открывает дверь"></a>
+</p>
 
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
 
 <a id="windows"></a>
 
@@ -74,32 +91,43 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=window-03-numbers-pity-this"><img src="../media/flow/glass_03-large.avif" width="838" alt="Окно 03 в затопленной части лаборатории: 14-42-54-55 и 54-32-42-44."></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=window-03-numbers-pity-this"><img src="../.github/readme/small/glass_03-large.avif" width="838" alt="Окно 03 в затопленной части лаборатории: 14-42-54-55 и 54-32-42-44."></a><br>
 <sub>Окно 03 в затопленной части лаборатории: 14-42-54-55 и 54-32-42-44.<br>
-<a href="https://discord.com/channels/460626942190813184/460626942190813186/717724329202417697">Кадр снят в игре на ПК в 4K для этой карты, за стеклом поставлена лампа</a></sub>
+Кадр снят в игре на ПК в 4K для этой карты, за стеклом поставлена лампа</sub>
 </p>
 
-На трёх окнах лаборатории написаны ряды цифр. Каждая пара цифр указывает на букву в таблице 5 на 5. Два окна прочитали в июле 2016 года (**i_hate_drm**), третье через несколько дней (**Atøm**). Вместе получилась первая строка стихотворения Э. Э. Каммингса.
+Цифры на окнах 04 и 4 разглядели **MrHassanSan** и **GregUCF90**, как сказано в обсуждении в Steam.<br>
+11 июля 2016 года по таблице букв 5 на 5 удалось прочитать слова и узнать стихотворение (**i_hate_drm**).<br>
+14 июля в файлах игры нашлись недостающие числа (**Atøm**).<br>
+Они дают «pity this», первые два слова стихотворения Э. Э. Каммингса.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=e-e-cummings-poem"><img src="../media/flow/cummings_poem-large.avif" width="838" alt="Слова с окон 03, 04 и 4 складываются в первую строку стихотворения Э. Э. Каммингса."></a><br>
+<sub>Steam · i_hate_drm · Atøm · 2016</sub> <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../.github/readme/links/link-discussion-ru.avif" height="28" alt="Steam · i_hate_drm · Atøm · 2016"></a>
+</p>
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=e-e-cummings-poem"><img src="../.github/readme/small/cummings_poem-large.avif" width="838" alt="Слова с окон 03, 04 и 4 складываются в первую строку стихотворения Э. Э. Каммингса."></a><br>
 <sub>Слова с окон 03, 04 и 4 складываются в первую строку стихотворения Э. Э. Каммингса.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725846123058823179">Рисунок для этой карты</a></sub>
+Рисунок для этой карты</sub>
+</p>
+
+<p align="center">
+<sub>Mykonos · 25 июня 2020 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/725846123058823179"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. Mykonos · 25 июня 2020 года"></a>
 </p>
 
 Для чего нужно стихотворение, стало понятно только в 2020 году, когда добрались до принтера на Mac.
 
-<div align="center">
+<p align="center">
+<sub>Квадрат Полибия</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=polybius-square"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="Квадрат Полибия"></a><br>
+<sub>Принтер на Mac</sub> <a href="#mac"><img src="../.github/readme/links/link-web-ru.avif" height="28" alt="Принтер на Mac"></a>
+</p>
 
-**На карте:** [Квадрат Полибия](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=polybius-square) · [Стихотворение «pity this busy monster, manunkind»](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=e-e-cummings-poem)
+<p align="center">
+<sub>5 шагов</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=polybius-square"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2016: Числа на окнах"></a>
+</p>
 
-**Подробнее:** [Принтер на Mac](#mac)
-
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=polybius-square): 5 шагов · [К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
 
 <a id="email"></a>
 
@@ -110,22 +138,31 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=stream-terminal41-emergency-comms"><img src="../media/flow/youtube_stream-large.avif" width="838" alt="Страница трансляции «Terminal41 emergency comms transmission» 28 июня 2018 года: эфира нет, ждут 2 человека."></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=stream-terminal41-emergency-comms"><img src="../.github/readme/small/youtube_stream-large.avif" width="838" alt="Страница трансляции «Terminal41 emergency comms transmission» 28 июня 2018 года: эфира нет, ждут 2 человека."></a><br>
 <sub>Страница трансляции «Terminal41 emergency comms transmission» 28 июня 2018 года: эфира нет, ждут 2 человека.<br>
-<a href="https://discord.com/channels/460626942190813184/461275526716194818/461754130369609759">Снимок экрана: Cowrus, Discord, 28 июня 2018 года</a></sub>
+Снимок экрана: Cowrus, Discord, 28 июня 2018 года</sub>
 </p>
 
-В июне 2018 года тем, кто вводил свой адрес на playdead.com, приходили странные письма из нулей и единиц. Отправителя звали Anthony T. Setrinamairé. По этому имени нашлась трансляция на YouTube, «Terminal41 emergency comms transmission» (**Sean**). А её название привело на сайт, похожий на старый терминал: terminal41.link.
+<p align="center">
+<sub>Cowrus · 28 июня 2018 года</sub> <a href="https://discord.com/channels/460626942190813184/461275526716194818/461754130369609759"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. Cowrus · 28 июня 2018 года"></a>
+</p>
 
-<div align="center">
+В июне 2018 года тем, кто вводил свой адрес на playdead.com, приходили странные письма из нулей и единиц.<br>
+Отправителя звали Anthony T. Setrinamairé.<br>
+По этому имени нашлась трансляция на YouTube, «Terminal41 emergency comms transmission» (**Sean**).<br>
+А её название привело на сайт, похожий на старый терминал: terminal41.link.
 
-**На карте:** [Письма из нулей и единиц от Anthony T. Setrinamairé](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=two-emails-anthony-t-setrinamaire) · [Трансляция «Terminal41 emergency comms transmission»](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=stream-terminal41-emergency-comms) · [Главная страница terminal41.link: viewgate_002](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=page-comms-main-viewgate-002)
+<p align="center">
+<sub>Письма из нулей и единиц от Anthony T. Setrinamairé</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=two-emails-anthony-t-setrinamaire"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="Письма из нулей и единиц от Anthony T. Setrinamairé"></a><br>
+<sub>Главная страница terminal41.link: viewgate_002</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=page-comms-main-viewgate-002"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="Главная страница terminal41.link: viewgate_002"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=two-emails-anthony-t-setrinamaire): 5 шагов, 18 попыток · [К списку](#contents)
+<p align="center">
+<sub>5 шагов, 18 попыток</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=two-emails-anthony-t-setrinamaire"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2018: Кто прислал письмо"></a>
+</p>
 
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
 
 <a id="iphone"></a>
 
@@ -137,23 +174,37 @@
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=multipleprobesdispatched"><img src="../media/flow/multipleprobesdispatched-large.avif" width="838" alt="Каждая из 24 строк с iOS складывается в букву 5 на 5 клеток. Вместе получается MULTIPLEPROBESDISPATCHED."></a><br>
-<sub>Каждая из 24 строк с iOS складывается в букву 5 на 5 клеток. Вместе получается MULTIPLEPROBESDISPATCHED.<br>
-<a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779">Рисунок для этой карты по строкам принтера iOS</a></sub>
+<sub>Каждая из 24 строк с iOS складывается в букву 5 на 5 клеток.<br>
+Вместе получается MULTIPLEPROBESDISPATCHED.<br>
+Рисунок для этой карты по строкам принтера iOS</sub>
 </p>
 
-Принтер в лаборатории игры на каждой платформе печатает своё. На iPhone строка зависит от часа. Чтобы не ждать сутки, часы на телефоне просто переводили (<img src="../media/faces/5acacf162972f4cc.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Dodo0303**), и так собрали все 24. 1 июля 2018 года каждую строку разбили на ряды по пять знаков (<img src="../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Pitch Bright**), и в каждой показалась буква: MULTIPLEPROBESDISPATCHED.
+<p align="center">
+<sub>DarkMatter · 4 октября 2026 года · схема</sub> <a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. DarkMatter · 4 октября 2026 года · схема"></a>
+</p>
 
-На playdead.com было поле для кодовых слов. Сайт принял это слово и выдал распечатку.
+На iPhone строка принтера зависит от часа.<br>
+Все 24 строки удалось собрать за один раз.<br>
+Для этого достаточно было перевести часы на телефоне (<img src="../media/faces/5acacf162972f4cc.avif" width="20" height="20" align="absmiddle" alt="Dodo0303">&nbsp;**Dodo0303**).<br>
+1 июля 2018 года в Discord появился способ прочитать строки (<img src="../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="Pitch Bright">&nbsp;**Pitch Bright**).<br>
+Каждую строку нужно было разбить на ряды по пять знаков.<br>
+В каждом квадрате появилась буква.<br>
+Вместе они дали MULTIPLEPROBESDISPATCHED.
 
-<div align="center">
+На playdead.com было поле для кодовых слов.<br>
+Сайт принял это слово и выдал распечатку.
 
-**На карте:** [Принтер на iOS: 24 строки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=ios-printer-24-strings) · [Первая распечатка с playdead.com](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=first-printout)
+<p align="center">
+<sub>Принтер на iOS: 24 строки</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=ios-printer-24-strings"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="Принтер на iOS: 24 строки"></a><br>
+<sub>Первая распечатка с playdead.com</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=first-printout"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="Первая распечатка с playdead.com"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=multipleprobesdispatched): 6 шагов, 9 попыток · [К списку](#contents)
+<p align="center">
+<sub>6 шагов, 9 попыток</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=multipleprobesdispatched"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2018: Принтер на iPhone"></a>
+</p>
 
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
 
 <a id="xbox"></a>
 
@@ -166,26 +217,36 @@
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=circle-xbox-strings"><img src="../media/flow/xbox_circle-large.avif" width="640" alt="Круг из 36 длинных строк принтера на Xbox: тире синие, косые черты красные, точки оранжевые."></a><br>
 <sub>Круг из 36 длинных строк принтера на Xbox: тире синие, косые черты красные, точки оранжевые.<br>
-<a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779">Рисунок для этой карты, строки по списку из вики Game Detectives</a></sub>
+Рисунок для этой карты, строки по списку из вики Game Detectives</sub>
 </p>
-
-Длинные строки с Xbox складываются в круг. Идея перевернуть одну половину пришла от <img src="../media/faces/de8f55a7a0135889.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**DAD3ANK**, а через две минуты в чате появился замкнутый круг (**Sean**). 7 июля 2018 года в тире внутри него узнали шрифт Брайля. Sean и <img src="../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Pitch Bright** прочитали его вдвоём: NEWPLANETDISCOVERED. Это слово playdead.com тоже принял.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=circle-read-braille"><img src="../media/flow/braille-large.avif" width="709" alt="Просветы в круге Xbox, прочитанные по Брайлю. Среди цифр стоят буквы NEWPLANETDI!COVERED."></a><br>
-<sub>Просветы в круге Xbox, прочитанные по Брайлю. Среди цифр стоят буквы NEWPLANETDI!COVERED.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/691426507087675413">Рисунок для этой карты</a></sub>
+<sub>Game Detectives · INSIDE</sub> <a href="https://wiki.gamedetectives.net/w/Inside_ARG"><img src="../.github/readme/links/link-web-ru.avif" height="28" alt="Game Detectives · INSIDE"></a>
 </p>
 
-<div align="center">
+Длинные строки с Xbox складываются в круг.<br>
+Идея перевернуть одну половину пришла от <img src="../media/faces/de8f55a7a0135889.avif" width="20" height="20" align="absmiddle" alt="DAD3ANK">&nbsp;**DAD3ANK**, а через две минуты в чате появился замкнутый круг (**Sean**).<br>
+7 июля 2018 года в тире внутри него узнали шрифт Брайля.<br>
+Sean и <img src="../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="Pitch Bright">&nbsp;**Pitch Bright** прочитали его вдвоём: NEWPLANETDISCOVERED.<br>
+Это слово playdead.com тоже принял.
 
-**На карте:** [Круг из строк принтера Xbox](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=circle-xbox-strings) · [Круг из строк Xbox, прочитанный по Брайлю](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=circle-read-braille)
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=circle-read-braille"><img src="../.github/readme/small/braille-large.avif" width="709" alt="Просветы в круге Xbox, прочитанные по Брайлю. Среди цифр стоят буквы NEWPLANETDI!COVERED."></a><br>
+<sub>Просветы в круге Xbox, прочитанные по Брайлю.<br>
+Среди цифр стоят буквы NEWPLANETDI!COVERED.<br>
+Рисунок для этой карты</sub>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=newplanetdiscovered): 7 шагов, 3 попытки · [К списку](#contents)
+<p align="center">
+<sub>Pitch Bright · 22 марта 2020 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/691426507087675413"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. Pitch Bright · 22 марта 2020 года"></a>
+</p>
 
-</div>
+<p align="center">
+<sub>7 шагов, 3 попытки</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=newplanetdiscovered"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2018: Принтер на Xbox"></a>
+</p>
 
----
+<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
 
 <a id="acorn"></a>
 
@@ -198,20 +259,24 @@
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=acorn-number-41"><img src="../media/flow/acorn_41-large.avif" width="640" alt="Жёлудь из 32 длинных строк принтера на ПК, внизу число 41."></a><br>
 <sub>Жёлудь из 32 длинных строк принтера на ПК, внизу число 41.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/466032834197323787">Рисунок для этой карты, строки по списку из вики Game Detectives</a></sub>
+Рисунок для этой карты, строки по списку из вики Game Detectives</sub>
 </p>
 
-На ПК принтер печатает 32 длинные строки по 32 знака. Первая картинка из них появилась 9 июля 2018 года (**Neuralzen**), а следом и полная (<img src="../media/faces/99b969ec486f0bf3.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**LukeFZ**): жёлудь и число 41. Слово acorn, «жёлудь», сайт не принял. Третьего слова не хватало до апреля 2019 года.
+<p align="center">
+<sub>Game Detectives · INSIDE</sub> <a href="https://wiki.gamedetectives.net/w/Inside_ARG"><img src="../.github/readme/links/link-web-ru.avif" height="28" alt="Game Detectives · INSIDE"></a>
+</p>
 
-<div align="center">
+На ПК принтер печатает 32 длинные строки по 32 знака.<br>
+Первая картинка из них появилась 9 июля 2018 года (**Neuralzen**), а следом и полная (<img src="../media/faces/99b969ec486f0bf3.avif" width="20" height="20" align="absmiddle" alt="LukeFZ">&nbsp;**LukeFZ**): жёлудь и число 41.<br>
+Слово acorn, «жёлудь», сайт не принял.<br>
+Третьего слова не хватало до апреля 2019 года.
 
-**На карте:** [Жёлудь с числом 41](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=acorn-number-41)
+<p align="center">
+<sub>8 шагов, 21 попытка</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=acorn-number-41"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2018: Принтер на ПК"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=acorn-number-41): 8 шагов, 21 попытка · [К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
 
 <a id="switch"></a>
 
@@ -222,24 +287,34 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=six-colour-codes-switch"><img src="../media/flow/switch_rgb_codes-large.avif" width="838" alt="Шесть кодов цвета из строк Switch и сами цвета. На деле они почти чёрные, здесь сильно осветлены."></a><br>
-<sub>Шесть кодов цвета из строк Switch и сами цвета. На деле они почти чёрные, здесь сильно осветлены.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528">Рисунок для этой карты</a></sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=six-colour-codes-switch"><img src="../.github/readme/small/switch_rgb_codes-large.avif" width="838" alt="Шесть кодов цвета из строк Switch и сами цвета. На деле они почти чёрные, здесь сильно осветлены."></a><br>
+<sub>Шесть кодов цвета из строк Switch и сами цвета.<br>
+На деле они почти чёрные, здесь сильно осветлены.<br>
+Рисунок для этой карты</sub>
 </p>
 
-На Switch принтер сначала печатает азбукой Морзе CTRL CON DISCON. Контроллеры нужно отключать и подключать в определённом порядке, и его нашли (**Neuralzen**). После этого принтер выдаёт код, который зависит от цвета контроллеров. Всего кодов шесть, например R2G2B6. Сайт их принял и открыл новые страницы, но зачем они нужны, никто не понимал. Ответ нашёлся в большой картинке 2019 года.
+<p align="center">
+<sub>Rozza · 14 апреля 2019 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/566788275755286528"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. Rozza · 14 апреля 2019 года"></a>
+</p>
 
-<div align="center">
+На Switch принтер сначала печатает азбукой Морзе CTRL CON DISCON.<br>
+Благодаря **Neuralzen** удалось выяснить, в каком порядке отключать и подключать контроллеры.<br>
+После этого принтер выдаёт один из шести кодов, например R2G2B6.<br>
+Выбор зависит от цвета контроллеров.<br>
+Коды открывали страницы на playdead.com.<br>
+В 2019 году те же цвета помогли увидеть рисунок на странице gate/98.
 
-**На карте:** [CTRL CON DISCON](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=ctrl-con-discon) · [Шесть кодов цвета с принтера Switch, например R2G2B6](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=six-colour-codes-switch)
+<p align="center">
+<sub>CTRL CON DISCON</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=ctrl-con-discon"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="CTRL CON DISCON"></a><br>
+<sub>Картинка из шума</sub> <a href="#gate"><img src="../.github/readme/links/link-web-ru.avif" height="28" alt="Картинка из шума"></a>
+</p>
 
-**Подробнее:** [Картинка из шума](#gate)
+<p align="center">
+<sub>11 шагов, 9 попыток</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=six-colour-codes-switch"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2018: Принтер на Switch"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=six-colour-codes-switch): 11 шагов, 9 попыток · [К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
 
 <a id="guess"></a>
 
@@ -250,22 +325,29 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=third-printout-new-art"><img src="../media/flow/printout_3-large.avif" width="838" alt="Рисунок из третьей распечатки: человек в скафандре перед огромным коробом на опорах."></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=third-printout-new-art"><img src="../.github/readme/small/printout_3-large.avif" width="838" alt="Рисунок из третьей распечатки: человек в скафандре перед огромным коробом на опорах."></a><br>
 <sub>Рисунок из третьей распечатки: человек в скафандре перед огромным коробом на опорах.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/566462928123985921">Полный файл из Discord, 13 апреля 2019 года, повёрнут и обрезан для этой карты</a></sub>
+Полный файл из Discord, 13 апреля 2019 года, повёрнут и обрезан для этой карты</sub>
 </p>
 
-13 апреля 2019 года в чате гадали, какое сообщение могло бы стоять между двумя известными, и появился вариант «life sign detected» (**thingy**). Через десять минут на playdead.com проверили слово LIFEDETECTED (**MKL**), и оно подошло. Когда все три слова были введены (порядок не важен), сайт выдал рисунок с космонавтом.
+<p align="center">
+<sub>thingy · 13 апреля 2019 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/566462928123985921"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. thingy · 13 апреля 2019 года"></a>
+</p>
 
-<div align="center">
+13 апреля 2019 года в чате гадали, какое сообщение могло бы стоять между двумя известными, и появился вариант «life sign detected» (**thingy**).<br>
+Через десять минут на playdead.com проверили слово LIFEDETECTED (**MKL**), и оно подошло.<br>
+Когда все три слова были введены (порядок не важен), сайт выдал рисунок с космонавтом.
 
-**На карте:** [LIFEDETECTED](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=lifedetected) · [Третья распечатка с playdead.com: рисунок с космонавтом](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=third-printout-new-art)
+<p align="center">
+<sub>LIFEDETECTED</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=lifedetected"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="LIFEDETECTED"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=lifedetected): 11 шагов, 55 попыток · [К списку](#contents)
+<p align="center">
+<sub>11 шагов, 55 попыток</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=lifedetected"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2019: Угаданное слово"></a>
+</p>
 
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
 
 <a id="voice"></a>
 
@@ -276,22 +358,31 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=words-hidden-voice-recording"><img src="../media/flow/hidden_voice-large.avif" width="738" alt="Что говорит спрятанный голос. В последней строке адрес страницы gate/98."></a><br>
-<sub>Что говорит спрятанный голос. В последней строке адрес страницы gate/98.<br>
-<a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779">Запись слов: DarkMatter, текст набран заново для этой карты</a></sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=words-hidden-voice-recording"><img src="../.github/readme/small/hidden_voice-large.avif" width="738" alt="Что говорит спрятанный голос. В последней строке адрес страницы gate/98."></a><br>
+<sub>Что говорит спрятанный голос.<br>
+В последней строке адрес страницы gate/98.<br>
+Запись слов: DarkMatter, текст набран заново для этой карты</sub>
 </p>
 
-В прозрачности рисунка спрятан звук. В тот же день его удалось услышать (<img src="../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Rozza**): голос перечисляет проверки систем. Слова записали (<img src="../media/faces/4a27f4103e527971.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Juicy**), и последней строкой оказался адрес, repo-comms-gate-98-connect. Без слова repo по нему открылась страница gate/98 на terminal41.link (<img src="../media/faces/827003be76db8e46.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**SSSZmeY**).
+<p align="center">
+<sub>DarkMatter · 4 октября 2026 года · схема</sub> <a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. DarkMatter · 4 октября 2026 года · схема"></a>
+</p>
 
-<div align="center">
+В прозрачности рисунка спрятан звук.<br>
+В тот же день его удалось услышать (<img src="../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Rozza">&nbsp;**Rozza**): голос перечисляет проверки систем.<br>
+Слова записали (<img src="../media/faces/4a27f4103e527971.avif" width="20" height="20" align="absmiddle" alt="Juicy">&nbsp;**Juicy**), и последней строкой оказался адрес, repo-comms-gate-98-connect.<br>
+Без слова repo по нему открылась страница gate/98 на terminal41.link (<img src="../media/faces/827003be76db8e46.avif" width="20" height="20" align="absmiddle" alt="SSSZmeY">&nbsp;**SSSZmeY**).
 
-**На карте:** [Голос, спрятанный в третьей распечатке](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=words-hidden-voice-recording) · [Страница gate/98 и её большая картинка](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=page-gate-98-big-picture)
+<p align="center">
+<sub>Страница gate/98 и её большая картинка</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=page-gate-98-big-picture"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="Страница gate/98 и её большая картинка"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=words-hidden-voice-recording): 5 шагов, 7 попыток · [К списку](#contents)
+<p align="center">
+<sub>5 шагов, 7 попыток</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=words-hidden-voice-recording"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2019: Голос в рисунке"></a>
+</p>
 
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
 
 <a id="gate"></a>
 
@@ -302,24 +393,35 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=all-six-layers-together-shutdown-address"><img src="../media/flow/shutdown_address-large.webp" width="640" alt="Все шесть цветов вместе, сильно осветлённые: планета, а под ней REPO/SYS/ACTIVATE_SHUTDOWN_PROTOCOL/PROT6y723g90ty9r80234. Точки планеты нарисованы крупнее."></a><br>
-<sub>Все шесть цветов вместе, сильно осветлённые: планета, а под ней REPO/SYS/ACTIVATE_SHUTDOWN_PROTOCOL/PROT6y723g90ty9r80234. Точки планеты нарисованы крупнее.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/566797749056700427">Рисунок для этой карты, сделан по картинке со страницы gate/98</a></sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=all-six-layers-together-shutdown-address"><img src="../.github/readme/shutdown-address.avif" width="640" alt="Все шесть цветов вместе, сильно осветлённые: планета, а под ней REPO/SYS/ACTIVATE_SHUTDOWN_PROTOCOL/PROT6y723g90ty9r80234. Точки планеты нарисованы крупнее."></a><br>
+<sub>Все шесть цветов вместе, сильно осветлённые: планета, а под ней REPO/SYS/ACTIVATE_SHUTDOWN_PROTOCOL/PROT6y723g90ty9r80234.<br>
+Точки планеты нарисованы крупнее.<br>
+Рисунок для этой карты, сделан по картинке со страницы gate/98</sub>
 </p>
 
-На странице gate/98 лежала картинка 2048 на 4096 пикселей, похожая на сплошной шум. После подсказки <img src="../media/faces/a8c77a3127784000.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**gsBASE** коды со Switch удалось прочитать как цвета (<img src="../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Rozza**): R2G2B6 превращается в #020206, почти чёрный. Точки этих шести цветов складываются в планету, а под ней стоит ещё один адрес.
+<p align="center">
+<sub>Rozza · 14 апреля 2019 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/566797749056700427"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. Rozza · 14 апреля 2019 года"></a>
+</p>
 
-14 апреля 2019 года адрес открыли (Rozza). Это была страница отключения терминала. 17 апреля закончился обратный отсчёт, и почти на всех страницах сайта осталась одна строка: «all systems hibernating».
+На странице gate/98 лежала картинка 2048 на 4096 пикселей, похожая на сплошной шум.<br>
+После подсказки <img src="../media/faces/a8c77a3127784000.avif" width="20" height="20" align="absmiddle" alt="gsBASE">&nbsp;**gsBASE** коды со Switch удалось прочитать как цвета (<img src="../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Rozza">&nbsp;**Rozza**): R2G2B6 превращается в #020206, почти чёрный.<br>
+Точки этих шести цветов складываются в планету, а под ней стоит ещё один адрес.
 
-<div align="center">
+14 апреля 2019 года адрес открыли (Rozza).<br>
+Это была страница отключения терминала.<br>
+17 апреля закончился обратный отсчёт, и почти на всех страницах сайта осталась одна строка: «all systems hibernating».
 
-**На карте:** [Шесть скрытых слоёв картинки gate/98](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=six-hidden-colour-layers) · [Адрес страницы отключения из шести слоёв картинки gate/98](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=all-six-layers-together-shutdown-address) · [[all systems hibernating]: сайт terminal41 отключается](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=all-systems-hibernating)
+<p align="center">
+<sub>Шесть скрытых слоёв картинки gate/98</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=six-hidden-colour-layers"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="Шесть скрытых слоёв картинки gate/98"></a><br>
+<sub>[all systems hibernating]: сайт terminal41 отключается</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=all-systems-hibernating"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="[all systems hibernating]: сайт terminal41 отключается"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=all-six-layers-together-shutdown-address): 7 шагов, 9 попыток · [К списку](#contents)
+<p align="center">
+<sub>7 шагов, 9 попыток</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=all-six-layers-together-shutdown-address"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2019: Картинка из шума"></a>
+</p>
 
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
 
 <a id="acorn42"></a>
 
@@ -330,22 +432,30 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=restored-picture-42-42"><img src="../media/flow/acorn_42-large.avif" width="640" alt="Картинка, восстановленная из saf_dat_col: 42 на 42 квадрата, один из них красный."></a><br>
-<sub>Картинка, восстановленная из saf_dat_col: 42 на 42 квадрата, один из них красный.<br>
-<a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779">Схема ARG от DarkMatter, Discord, 4 октября 2026 года, квадраты увеличены</a></sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=restored-picture-42-42"><img src="../media/flow/acorn_42-large.avif" width="640" alt="Игроки восстановили картинку размером 42 на 42 пикселя из данных saf_dat_col. Красным отметили одно из возможных мест пропавшего пикселя."></a><br>
+<sub>Игроки восстановили картинку размером 42 на 42 пикселя из данных saf_dat_col.<br>
+Красным отметили одно из возможных мест пропавшего пикселя.<br>
+Схема ARG от DarkMatter, Discord, 4 октября 2026 года, квадраты увеличены</sub>
 </p>
 
-Ещё один адрес был написан чёрным по чёрному внизу одной из страниц. Он вёл к 2 МБ испорченных данных. <img src="../media/faces/99b969ec486f0bf3.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**LukeFZ**, <img src="../media/faces/e7d9d524bf7ba965.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Algorythm** и <img src="../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Rozza** вытащили из них серую картинку: жёлудь с числом 42.
+<p align="center">
+<sub>DarkMatter · 4 октября 2026 года · схема</sub> <a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. DarkMatter · 4 октября 2026 года · схема"></a>
+</p>
 
-<div align="center">
+Ещё один адрес был написан чёрным по чёрному внизу одной из страниц.<br>
+Он вёл к 2 МБ испорченных данных.<br>
+<img src="../media/faces/99b969ec486f0bf3.avif" width="20" height="20" align="absmiddle" alt="LukeFZ">&nbsp;**LukeFZ**, <img src="../media/faces/e7d9d524bf7ba965.avif" width="20" height="20" align="absmiddle" alt="Algorythm">&nbsp;**Algorythm** и <img src="../media/faces/a564a9019b71ee1b.avif" width="20" height="20" align="absmiddle" alt="Rozza">&nbsp;**Rozza** вытащили из них серую картинку: жёлудь с числом 42.
 
-**На карте:** [Страница saf_dat_col на terminal41.link: 2 МБ испорченных данных](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=page-saf-dat-col) · [Жёлудь с числом 42: серая картинка, восстановленная из текста](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=restored-picture-42-42)
+<p align="center">
+<sub>Страница saf_dat_col на terminal41.link: 2 МБ испорченных данных</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=page-saf-dat-col"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="Страница saf_dat_col на terminal41.link: 2 МБ испорченных данных"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=restored-picture-42-42): 10 шагов, 12 попыток · [К списку](#contents)
+<p align="center">
+<sub>10 шагов, 12 попыток</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=restored-picture-42-42"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2019: Второй жёлудь"></a>
+</p>
 
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
 
 <a id="names"></a>
 
@@ -356,22 +466,27 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=people-who-contributed-solving-arg"><img src="../media/flow/contributors-large.avif" width="838" alt="Хеши со страницы и имена, которые за ними стоят. Внизу три хеша, к которым имени пока нет."></a><br>
-<sub>Хеши со страницы и имена, которые за ними стоят. Внизу три хеша, к которым имени пока нет.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/567045437656268840">Рисунок для этой карты, хеши с сохранённой страницы</a></sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Хеши со страницы и имена, которые за ними стоят. Внизу три хеша, к которым имени пока нет."></a><br>
+<sub>Хеши со страницы и имена, которые за ними стоят.<br>
+Внизу три хеша, к которым имени пока нет.<br>
+Рисунок для этой карты, хеши с сохранённой страницы</sub>
 </p>
 
-На terminal41.link был список длинных строк. 14 апреля 2019 года выяснилось, что это имена игроков (**Sean**). Их пропустили через SHA-256, а это вычисление обратного хода не имеет. Поэтому имена просто перебирали одно за другим. Из 118 известны 115.
+<p align="center">
+<sub>Sean · 14 апреля 2019 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/567045437656268840"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. Sean · 14 апреля 2019 года"></a>
+</p>
 
-<div align="center">
+14 апреля 2019 года стало понятно, что означают строки на странице благодарностей terminal41.link (**Sean**).<br>
+Каждая строка содержит хеш SHA-256 одного имени, его цифровой отпечаток.<br>
+В списке 118 разных записей.<br>
+Для 115 из них игроки нашли имена.
 
-**На карте:** [Имена в списке участников на terminal41.link](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=people-who-contributed-solving-arg)
+<p align="center">
+<sub>4 шага, 12 попыток</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=people-who-contributed-solving-arg"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2019: Благодарность шифром"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=people-who-contributed-solving-arg): 4 шага, 12 попыток · [К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
 
 <a id="stickers"></a>
 
@@ -382,22 +497,35 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=nine-sticker-backgrounds-give-address"><img src="../media/flow/sticker_backgrounds-large.avif" width="838" alt="Слева по одному стикеру из каждой из девяти групп: контраст сильно увеличен, знаки закрашены красным. Справа те же девять частей, перерисованные в одну картинку. Буквы дают адрес dat/534brn9653f9j8mmd."></a><br>
-<sub>Слева по одному стикеру из каждой из девяти групп: контраст сильно увеличен, знаки закрашены красным. Справа те же девять частей, перерисованные в одну картинку. Буквы дают адрес dat/534brn9653f9j8mmd.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/704766677287698512">Прислали Santi (28 апреля 2020 года) и aperson1 (20 марта 2020 года), Discord</a></sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=nine-sticker-backgrounds-give-address"><img src="../.github/readme/small/sticker_backgrounds-large.avif" width="838" alt="Слева по одному стикеру из каждой из девяти групп: контраст сильно увеличен, знаки закрашены красным. Справа те же девять частей, перерисованные в одну картинку. Буквы дают адрес dat/534brn9653f9j8mmd."></a><br>
+<sub>Слева по одному стикеру из каждой из девяти групп: контраст сильно увеличен, знаки закрашены красным.<br>
+Справа те же девять частей, перерисованные в одну картинку.<br>
+Буквы дают адрес dat/534brn9653f9j8mmd.<br>
+twinysam (Santi), 28 апреля 2020 года · aperson1, 20 марта 2020 года · Discord</sub>
 </p>
 
-Коллекционное издание от iam8bit дошло до покупателей в декабре 2019 года, и в каждом был один стикер. В январе 2020-го за знаком разглядели бледную картинку. Разных картинок девять, и вместе они показывают принтер с адресом. Полный адрес нашёлся 21 апреля 2020 года в открытом списке файлов terminal41.link (<img src="../media/faces/75653099ed7ae167.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Panda**).
+<p align="center">
+<sub>twinysam · 28 апреля 2020 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/704766677287698512"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. twinysam · 28 апреля 2020 года"></a><br>
+<sub>aperson1 · 20 марта 2020 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. aperson1 · 20 марта 2020 года"></a>
+</p>
 
-<div align="center">
+20 марта 2020 года в Discord появился рисунок из девяти фонов стикеров (aperson1).<br>
+Последнюю часть дал снимок стикера 066 от Boognish.<br>
+На рисунке видны принтер и часть адреса.<br>
+21 апреля полный адрес нашёлся в открытом списке файлов terminal41.link (<img src="../media/faces/75653099ed7ae167.avif" width="20" height="20" align="absmiddle" alt="Panda">&nbsp;**Panda**).<br>
+В нём удалось узнать надпись со стикеров (twinysam).
 
-**На карте:** [Девять фонов стикеров складываются в адрес](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=nine-sticker-backgrounds-give-address)
+<p align="center">
+<sub>Panda · 21 апреля 2020 года · адрес</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. Panda · 21 апреля 2020 года · адрес"></a><br>
+<sub>twinysam · 21 апреля 2020 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. twinysam · 21 апреля 2020 года"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=nine-sticker-backgrounds-give-address): 9 шагов, 9 попыток · [К списку](#contents)
+<p align="center">
+<sub>9 шагов, 9 попыток</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=nine-sticker-backgrounds-give-address"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2020: Картинки на стикерах"></a>
+</p>
 
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
 
 <a id="yes"></a>
 
@@ -408,29 +536,39 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=answer-yes-shutdown-question"><img src="../media/flow/terminate_yes-large.avif" width="838" alt="Вопрос терминала с ответами y и n. Ответ y открывал адрес с /y/, а оттуда перекидывало на terminateall."></a><br>
-<sub>Вопрос терминала с ответами y и n. Ответ y открывал адрес с /y/, а оттуда перекидывало на terminateall.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/702048910851440650">Рисунок для этой карты по строкам сохранённой страницы</a></sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=answer-yes-shutdown-question"><img src="../.github/readme/small/terminate_yes-large.avif" width="838" alt="Вопрос терминала с ответами y и n. Ответ y открывал адрес с /y/, а оттуда перекидывало на terminateall."></a><br>
+<sub>Вопрос терминала с ответами y и n.<br>
+Ответ y открывал адрес с /y/, а оттуда перекидывало на terminateall.<br>
+Рисунок для этой карты по строкам сохранённой страницы</sub>
 </p>
 
-В конце страницы со стикеров был путь к вопросу: отключить терминал, да или нет? Оказалось, что ответ нужно дописать прямо в адрес, и туда поставили букву y (<img src="../media/faces/5dcaf663ebaca40a.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**aperson1**). В тот же день terminal41.link исчез.
+<p align="center">
+<sub>Panda · 21 апреля 2020 года · адрес</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/702048910851440650"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. Panda · 21 апреля 2020 года · адрес"></a>
+</p>
 
-<div align="center">
-<table><tr>
-<td><img src="../media/faces/75653099ed7ae167.avif" width="40" height="40" align="absmiddle" alt=""></td>
-<td align="left"><b>Panda</b> <sub>18 августа 2026 года, Discord</sub><br>Отвечали, не думая, что это снесёт весь сайт.</td>
-</tr></table>
-</div>
+21 апреля 2020 года страница со стикеров привела игроков к вопросу об отключении терминала.<br>
+В сообщении от <img src="../media/faces/5dcaf663ebaca40a.avif" width="20" height="20" align="absmiddle" alt="aperson1">&nbsp;**aperson1** к адресу добавилась буква y.<br>
+Она означала «да».<br>
+В тот же день страницы terminal41.link исчезли.
 
-<div align="center">
+<p align="center">
+<sub>aperson1 · 21 апреля 2020 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/702049528551047238"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. aperson1 · 21 апреля 2020 года"></a>
+</p>
 
-**На карте:** [Страница 534brn: повреждённая картинка в виде текста](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=page-534brn-damaged-picture-text) · [Отключить терминал: да или нет](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=shut-terminal-down-yes-no) · [Ответ «да» отключает terminal41.link](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=answer-yes-shutdown-question)
+<p align="center">
+<img src="../media/faces/75653099ed7ae167.avif" width="40" height="40" align="absmiddle" alt="Panda"> <b>Panda</b> <sub>18 августа 2026 года, Discord</sub><br>we answered it without thinking it would nuke the entire site
+</p>
 
-[К списку](#contents)
+<p align="center">
+<sub>Panda · 18 августа 2026 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/1539129720711544832"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. Panda · 18 августа 2026 года"></a>
+</p>
 
-</div>
+<p align="center">
+<sub>Страница 534brn: повреждённая картинка в виде текста</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=page-534brn-damaged-picture-text"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="Страница 534brn: повреждённая картинка в виде текста"></a><br>
+<sub>Отключить терминал: да или нет</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=shut-terminal-down-yes-no"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="Отключить терминал: да или нет"></a>
+</p>
 
----
+<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
 
 <a id="mac"></a>
 
@@ -441,24 +579,36 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=macos-strings-laid-poem"><img src="../media/flow/poem_overlay-large.avif" width="838" alt="Первая строчка стихотворения и строка принтера под ней. Буквы над точками дают «hibern», начало фразы."></a><br>
-<sub>Первая строчка стихотворения и строка принтера под ней. Буквы над точками дают «hibern», начало фразы.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042">Рисунок для этой карты</a></sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=macos-strings-laid-poem"><img src="../.github/readme/small/poem_overlay-large.avif" width="838" alt="Первая строчка стихотворения и строка принтера под ней. Буквы над точками дают «hibern», начало фразы."></a><br>
+<sub>Первая строчка стихотворения и строка принтера под ней.<br>
+Буквы над точками дают «hibern», начало фразы.<br>
+Рисунок для этой карты</sub>
 </p>
 
-В июне 2020 года в версии для Mac нашлись 16 новых строк. Группы знаков в них оказались такой же длины, как слова в стихотворении Каммингса с окон (<img src="../media/faces/db6dc7d19a8ca7e2.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Mykonos**). Если наложить строки на стихотворение, точки отметят буквы: hibernation in progress reboot pending, «идёт гибернация, ожидается перезагрузка». Куда ведёт эта фраза, пока неизвестно.
+<p align="center">
+<sub>EitherOr · 25 июня 2020 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. EitherOr · 25 июня 2020 года"></a>
+</p>
 
-<div align="center">
+25 июня 2020 года появилась догадка, что точки в строках принтера на Mac отмечают буквы в тексте (EitherOr).<br>
+К 16 строкам подошло стихотворение Э. Э. Каммингса (<img src="../media/faces/db6dc7d19a8ca7e2.avif" width="20" height="20" align="absmiddle" alt="Mykonos">&nbsp;**Mykonos**).<br>
+Точки указали на буквы фразы hibernation in progress reboot pending, «идёт гибернация, ожидается перезагрузка».
 
-**На карте:** [Принтер на macOS: 16 строк](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=macos-printer-16-strings) · [Стихотворение Каммингса под строками принтера macOS](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=macos-strings-laid-poem)
+<p align="center">
+<sub>Mykonos · 25 июня 2020 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. Mykonos · 25 июня 2020 года"></a>
+</p>
 
-**Подробнее:** [Числа на окнах](#windows) · [Reboot pending](still-open.ru.md#reboot)
+<p align="center">
+<sub>Принтер на macOS: 16 строк</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=macos-printer-16-strings"><img src="../.github/readme/links/link-find-ru.avif" height="28" alt="Принтер на macOS: 16 строк"></a><br>
+<sub>Числа на окнах</sub> <a href="#windows"><img src="../.github/readme/links/link-web-ru.avif" height="28" alt="Числа на окнах"></a><br>
+<sub>Reboot pending</sub> <a href="still-open.ru.md#reboot"><img src="../.github/readme/links/link-web-ru.avif" height="28" alt="Reboot pending"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=macos-strings-laid-poem): 7 шагов, 6 попыток · [К списку](#contents)
+<p align="center">
+<sub>7 шагов, 6 попыток</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=macos-strings-laid-poem"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2020: Принтер на Mac"></a>
+</p>
 
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
 
 <a id="life"></a>
 
@@ -469,28 +619,31 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=game-life-acorn-step-41"><img src="../media/flow/life_step_41-large.avif" width="838" alt="Начальный «Жёлудь» из семи клеток и он же через 41 шаг."></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=game-life-acorn-step-41"><img src="../.github/readme/small/life_step_41-large.avif" width="838" alt="Начальный «Жёлудь» из семи клеток и он же через 41 шаг."></a><br>
 <sub>Начальный «Жёлудь» из семи клеток и он же через 41 шаг.<br>
-<a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779">Рисунок для этой карты, рассчитан по правилам игры «Жизнь»</a></sub>
+Рисунок для этой карты, рассчитан по правилам игры «Жизнь»</sub>
 </p>
 
-В игре «Жизнь» Конвея клетки живут и умирают по простым правилам. 10 июня 2021 года обнаружилось, что одна из её начальных фигур называется Acorn, «жёлудь» (**4987372**). Если наложить её 41-й шаг на жёлудь с принтера на ПК, получится то самое слово, которое в 2019 году просто угадали.
+<p align="center">
+<sub>DarkMatter · 4 октября 2026 года · схема</sub> <a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. DarkMatter · 4 октября 2026 года · схема"></a>
+</p>
+
+В игре «Жизнь» Конвея клетки живут и умирают по простым правилам.<br>
+10 июня 2021 года обнаружилось, что одна из её начальных фигур называется Acorn, «жёлудь» (**4987372**).<br>
+Если наложить её 41-й шаг на жёлудь с принтера на ПК, получится то самое слово, которое в 2019 году просто угадали.
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=lifedetected"><img src="../media/flow/lifedetected-large.avif" width="838" alt="LIFE DETECTED: буквы, которые видны на жёлуде с ПК, если наложить на него 41-й шаг игры «Жизнь»."></a><br>
 <sub>LIFE DETECTED: буквы, которые видны на жёлуде с ПК, если наложить на него 41-й шаг игры «Жизнь».<br>
-<a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779">Схема ARG от DarkMatter, Discord, 4 октября 2026 года, квадраты увеличены</a></sub>
+Схема ARG от DarkMatter, Discord, 4 октября 2026 года, квадраты увеличены</sub>
 </p>
 
-<div align="center">
+<p align="center">
+<sub>4 шага, 10 попыток</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=game-life-acorn-step-41"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2021: Как слово получается из жёлудя"></a>
+</p>
 
-**На карте:** [Игра «Жизнь»: «Жёлудь», шаг 41](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=game-life-acorn-step-41)
-
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=game-life-acorn-step-41): 4 шага, 10 попыток · [К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt="">
 
 <a id="rick"></a>
 
@@ -501,24 +654,31 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=rick-astley-gate-98-picture"><img src="../media/flow/rick_astley-large.avif" width="838" alt="Сверху картинка от DarkMatter, апрель 2026 года. Снизу слева более чёткий вариант, сделанный для этой карты: шум убран со всего кадра. Справа та же часть кадра из клипа, тоже от DarkMatter."></a><br>
-<sub>Сверху картинка от DarkMatter, апрель 2026 года. Снизу слева более чёткий вариант, сделанный для этой карты: шум убран со всего кадра. Справа та же часть кадра из клипа, тоже от DarkMatter.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/1498421988899946726">Собрано для этой карты из картинок DarkMatter, Discord, 27 апреля 2026 года, и картинки со страницы gate/98</a></sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=rick-astley-gate-98-picture"><img src="../.github/readme/small/rick_astley-large.avif" width="838" alt="Сверху картинка от DarkMatter, апрель 2026 года. Снизу слева более чёткий вариант, сделанный для этой карты: шум убран со всего кадра. Справа та же часть кадра из клипа, тоже от DarkMatter."></a><br>
+<sub>Сверху картинка от DarkMatter, апрель 2026 года.<br>
+Снизу слева более чёткий вариант, сделанный для этой карты: шум убран со всего кадра.<br>
+Справа та же часть кадра из клипа, тоже от DarkMatter.<br>
+Собрано для этой карты из картинок DarkMatter, Discord, 27 апреля 2026 года, и картинки со страницы gate/98</sub>
 </p>
 
-В большой картинке с gate/98 нашлось ещё кое-что. 25 апреля 2026 года <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** заметил в ней силуэт человека и понял, что это рикролл. Потом картинку сделали чёткой и нашли точный кадр клипа, 2:21 (<img src="../media/faces/ed6235fbab268f3c.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**DarkMatter**).
+<p align="center">
+<sub>DarkMatter · 27 апреля 2026 года</sub> <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498421988899946726"><img src="../.github/readme/links/link-message-ru.avif" height="28" alt="Discord. DarkMatter · 27 апреля 2026 года"></a>
+</p>
 
-Слева внизу на картинке тот же кадр, но чётче. Это проверка для этой карты: шум убрали со всего кадра. Рядом стоит сам кадр из клипа.
+25 апреля 2026 года <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa** заметил силуэт человека на картинке с gate/98.<br>
+Он предположил, что это кадр из клипа Рика Эстли.<br>
+27 апреля удалось сделать силуэт чётче и найти тот же кадр на отметке 2:21 (<img src="../media/faces/ed6235fbab268f3c.avif" width="20" height="20" align="absmiddle" alt="DarkMatter">&nbsp;**DarkMatter**).
 
-<div align="center">
+Слева внизу на картинке тот же кадр, но чётче.<br>
+Это проверка для этой карты: шум убрали со всего кадра.<br>
+Рядом стоит сам кадр из клипа.
 
-**На карте:** [Рик Эстли в картинке gate/98](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=rick-astley-gate-98-picture)
+<p align="center">
+<sub>7 шагов, 6 попыток</sub><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=rick-astley-gate-98-picture"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 2026: Рик Эстли"></a>
+</p>
 
-[Все шаги и попытки](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&at=rick-astley-gate-98-picture): 7 шагов, 6 попыток · [К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt="">
 
 <a id="more"></a>
 
@@ -528,20 +688,16 @@
 
 </div>
 
-За этими ответами стоит много догадок, которые никуда не привели. На карте есть страницы со всеми шагами и попытками, их 82, а попыток на них 471. Кроме того, [восемь загадок показаны в анимации](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=solved).
+На карте можно проследить ход поисков для 258 находок.<br>
+В них вошли 855 попыток.<br>
+Анимации показывают восемь решений.
 
-В папке [Решите загадки сами](../solutions/README.ru.md) лежат файлы и скрипты, с которыми загадку можно пройти заново.
-
-<div align="center">
-
-[К списку](#contents)
-
-</div>
+В папке Решите загадки сами лежат файлы и скрипты, с которыми загадку можно пройти заново.
 
 <p align="center">
-<a href="../README.ru.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/button-front-ru-light.avif"><img src="../.github/readme/button-front-ru-dark.avif" height="44" alt="На главную"></picture></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=solved"><img src="../.github/readme/links/jump-solved-ru.avif" width="449" alt="Анимации показывают восемь решений"></a> <a href="../solutions/README.ru.md"><img src="../.github/readme/links/jump-solutions-ru.avif" width="449" alt="Решите загадки сами"></a>
 </p>
 
 <p align="center">
-Следующая страница: <a href="still-open.ru.md">Ещё не решено</a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="solved-puzzles.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="solved-puzzles.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
 </p>

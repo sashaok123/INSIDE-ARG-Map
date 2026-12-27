@@ -1,0 +1,4123 @@
+{
+  "sum": {
+    "lost": 49,
+    "unknown": 52,
+    "photos": 84,
+    "places": 66,
+    "total": 108,
+    "by_year": {
+      "2019": 3,
+      "2020": 49,
+      "2021": 5,
+      "2022": 2,
+      "2023": 0,
+      "2024": 1,
+      "2025": 4,
+      "2026": 2
+    },
+    "text": {
+      "en": "Each entry in the team list counts once. A sticker needs a photo to count towards the 108 places. Several numbers can share a place.",
+      "ru": "Каждую запись списка команды учли один раз. Место засчитывают по фото стикера. У нескольких номеров может быть одно место.",
+      "da": "Hver post på holdets liste tæller én gang. En plads tæller først med, når der er et foto. Flere numre kan have samme plads."
+    },
+    "numbers_by_year": {
+      "2019": 3,
+      "2020": 58,
+      "2021": 6,
+      "2022": 3,
+      "2023": 1,
+      "2024": 3,
+      "2025": 6,
+      "2026": 4
+    },
+    "places_label": {
+      "en": "New places by year",
+      "ru": "Новые места по годам",
+      "da": "Nye pladser pr. år"
+    },
+    "numbers_label": {
+      "en": "New sticker numbers in photos by year",
+      "ru": "Новые номера стикеров на фото по годам",
+      "da": "Nye numre på fotos pr. år"
+    },
+    "reported": 2,
+    "missing": 42,
+    "years": 7,
+    "not_confirmed": 31,
+    "owner_confirmed": 21
+  },
+  "arrivals": [
+    {
+      "number": 59,
+      "place": 59,
+      "symbol": "/",
+      "day": "2019-12-15",
+      "by": "Phoenix",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759",
+      "where": "Discord"
+    },
+    {
+      "number": 171,
+      "place": 63,
+      "symbol": "/",
+      "day": "2019-12-15",
+      "by": "kobutsu",
+      "dated": false,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077",
+      "where": "Reddit"
+    },
+    {
+      "number": 245,
+      "place": 29,
+      "symbol": "/",
+      "day": "2019-12-17",
+      "by": "Elliott",
+      "dated": false,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/656317009440538658",
+      "where": "Discord"
+    },
+    {
+      "number": 95,
+      "place": 95,
+      "symbol": ".",
+      "day": "2020-01-04",
+      "by": "DAD3ANK",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/663124561780539395",
+      "where": "YouTube"
+    },
+    {
+      "number": 221,
+      "place": 5,
+      "symbol": "/",
+      "day": "2020-01-04",
+      "by": "DAD3ANK",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/663138999417962537",
+      "where": "YouTube"
+    },
+    {
+      "number": 38,
+      "place": 38,
+      "symbol": "/",
+      "day": "2020-01-09",
+      "by": "dragonslayer875",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655935628640277",
+      "where": "eBay"
+    },
+    {
+      "number": 193,
+      "place": 85,
+      "symbol": ".",
+      "day": "2020-01-09",
+      "by": "dragonslayer875",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655935628640277",
+      "where": "eBay"
+    },
+    {
+      "number": 194,
+      "place": 86,
+      "symbol": "/",
+      "day": "2020-01-09",
+      "by": "dragonslayer875",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655935628640277",
+      "where": "eBay"
+    },
+    {
+      "number": 252,
+      "place": 36,
+      "symbol": "/",
+      "day": "2020-01-09",
+      "by": "dragonslayer875",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655935628640277",
+      "where": "eBay"
+    },
+    {
+      "number": 242,
+      "place": 26,
+      "symbol": "-",
+      "day": "2020-01-14",
+      "by": "Depunked",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/666449330324111412",
+      "where": "Discord"
+    },
+    {
+      "number": 247,
+      "place": 31,
+      "symbol": "-",
+      "day": "2020-01-16",
+      "by": "BN64",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/667161342611816473",
+      "where": "Discord"
+    },
+    {
+      "number": 248,
+      "place": 32,
+      "symbol": "/",
+      "day": "2020-01-16",
+      "by": "BN64",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/667161342611816473",
+      "where": "Discord"
+    },
+    {
+      "number": 597,
+      "place": 57,
+      "symbol": "-",
+      "day": "2020-01-16",
+      "by": "Pitch Bright",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/667502729169469440",
+      "where": "YouTube"
+    },
+    {
+      "number": 154,
+      "place": 46,
+      "symbol": "/",
+      "day": "2020-01-24",
+      "by": "Pitch Bright",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/670402106167001088",
+      "where": "Discord"
+    },
+    {
+      "number": 312,
+      "place": 96,
+      "symbol": "/",
+      "day": "2020-01-25",
+      "by": "Pitch Bright",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/670700035146776576",
+      "where": "eBay"
+    },
+    {
+      "number": 328,
+      "place": 4,
+      "symbol": "-",
+      "day": "2020-01-26",
+      "by": "dragonslayer875",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915",
+      "where": "Reddit"
+    },
+    {
+      "number": 132,
+      "place": 24,
+      "symbol": "-",
+      "day": "2020-01-28",
+      "by": "Pitch Bright",
+      "dated": false,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/671520901862391849",
+      "where": "Discord"
+    },
+    {
+      "number": 347,
+      "place": 23,
+      "symbol": "-",
+      "day": "2020-01-30",
+      "by": "Darthwahl",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/672336828514172928",
+      "where": "Discord"
+    },
+    {
+      "number": 126,
+      "place": 18,
+      "symbol": "-",
+      "day": "2020-02-14",
+      "by": "Pitch Bright",
+      "dated": false,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/677871488447152128",
+      "where": "Discord"
+    },
+    {
+      "number": 182,
+      "place": 74,
+      "symbol": "-",
+      "day": "2020-02-19",
+      "by": "midmelon",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/679602539343118341",
+      "where": "Discord"
+    },
+    {
+      "number": 184,
+      "place": 76,
+      "symbol": "/",
+      "day": "2020-02-19",
+      "by": "midmelon",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/679602539343118341",
+      "where": "Discord"
+    },
+    {
+      "number": 306,
+      "place": 90,
+      "symbol": ".",
+      "day": "2020-02-26",
+      "by": "dragonslayer875",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/682116563809468451",
+      "where": "Reddit"
+    },
+    {
+      "number": 32,
+      "place": 32,
+      "symbol": "/",
+      "day": "2020-03-18",
+      "by": "ken9k",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/689905572346069075",
+      "where": "Discord"
+    },
+    {
+      "number": 231,
+      "place": 15,
+      "symbol": "/",
+      "day": "2020-03-18",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/689931647105368066",
+      "where": "Twitter"
+    },
+    {
+      "number": 343,
+      "place": 19,
+      "symbol": "-",
+      "day": "2020-03-18",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/689900059759869963",
+      "where": "Twitter"
+    },
+    {
+      "number": 20,
+      "place": 20,
+      "symbol": "/",
+      "day": "2020-03-19",
+      "by": "CallMeKayd",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690249699785048182",
+      "where": "Discord"
+    },
+    {
+      "number": 47,
+      "place": 47,
+      "symbol": "/",
+      "day": "2020-03-19",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690280877703692379",
+      "where": "Twitter"
+    },
+    {
+      "number": 53,
+      "place": 53,
+      "symbol": "-",
+      "day": "2020-03-19",
+      "by": "TylerCushing",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690307286605889567",
+      "where": "Discord"
+    },
+    {
+      "number": 66,
+      "place": 66,
+      "symbol": "/",
+      "day": "2020-03-20",
+      "by": "Boognish",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739",
+      "where": "Discord"
+    },
+    {
+      "number": 156,
+      "place": 48,
+      "symbol": "/",
+      "day": "2020-03-22",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/691414464997752888",
+      "where": "Discord"
+    },
+    {
+      "number": 206,
+      "place": 98,
+      "symbol": ".",
+      "day": "2020-03-24",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/692146778447020052",
+      "where": "Twitter"
+    },
+    {
+      "number": 258,
+      "place": 42,
+      "symbol": "/",
+      "day": "2020-04-04",
+      "by": "Silverfish",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696128613774262272",
+      "where": "Discord"
+    },
+    {
+      "number": 65,
+      "place": 65,
+      "symbol": "/",
+      "day": "2020-04-05",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696439628881985546",
+      "where": "Facebook"
+    },
+    {
+      "number": 263,
+      "place": 47,
+      "symbol": "/",
+      "day": "2020-04-05",
+      "by": "Skadoosh",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696213698406252604",
+      "where": "Discord"
+    },
+    {
+      "number": 21,
+      "place": 21,
+      "symbol": "-",
+      "day": "2020-04-06",
+      "by": "DeadHero",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696749987991650315",
+      "where": "Discord"
+    },
+    {
+      "number": 39,
+      "place": 39,
+      "symbol": "/",
+      "day": "2020-04-09",
+      "by": "vhbalmana",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/697921626934607892",
+      "where": "Discord"
+    },
+    {
+      "number": 92,
+      "place": 92,
+      "symbol": ".",
+      "day": "2020-04-10",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/698209458593071165",
+      "where": "collectedit.com"
+    },
+    {
+      "number": 187,
+      "place": 79,
+      "symbol": "/",
+      "day": "2020-04-11",
+      "by": "mistergladstone",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/698666250095820800",
+      "where": "Discord"
+    },
+    {
+      "number": 267,
+      "place": 51,
+      "symbol": "-",
+      "day": "2020-04-13",
+      "by": "Faded Echo",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/699270380287819796",
+      "where": "Discord"
+    },
+    {
+      "number": 334,
+      "place": 10,
+      "symbol": "-",
+      "day": "2020-04-13",
+      "by": "midway23",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/699065915123433522",
+      "where": "Discord"
+    },
+    {
+      "number": 125,
+      "place": 17,
+      "symbol": "/",
+      "day": "2020-04-14",
+      "by": "MattTøp94",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/699595600844423178",
+      "where": "Discord"
+    },
+    {
+      "number": 37,
+      "place": 37,
+      "symbol": "-",
+      "day": "2020-04-16",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/700485759144034435",
+      "where": "Twitter"
+    },
+    {
+      "number": 3,
+      "place": 3,
+      "symbol": "-",
+      "day": "2020-04-28",
+      "by": "Game Trade Gregg",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/704696632951832647",
+      "where": "Discord"
+    },
+    {
+      "number": 354,
+      "place": 30,
+      "symbol": "/",
+      "day": "2020-05-09",
+      "by": "ScenicStump",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/708692898882781184",
+      "where": "Discord"
+    },
+    {
+      "number": 384,
+      "place": 60,
+      "symbol": "/",
+      "day": "2020-05-09",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/708792112635969636",
+      "where": "Instagram"
+    },
+    {
+      "number": 405,
+      "place": 81,
+      "symbol": "/",
+      "day": "2020-05-09",
+      "by": "nailhead79",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/708822301121970288",
+      "where": "Discord"
+    },
+    {
+      "number": 324,
+      "place": 108,
+      "symbol": "/",
+      "day": "2020-05-29",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/715772744062730281",
+      "where": "Twitter"
+    },
+    {
+      "number": 336,
+      "place": 12,
+      "symbol": "-",
+      "day": "2020-06-03",
+      "by": "Deleted User",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/717864261858230314",
+      "where": "Discord"
+    },
+    {
+      "number": 123,
+      "place": 15,
+      "symbol": "/",
+      "day": "2020-06-04",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/718196534407069717",
+      "where": "Twitter"
+    },
+    {
+      "number": 338,
+      "place": 14,
+      "symbol": "-",
+      "day": "2020-06-05",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/718527232816971906",
+      "where": "Twitter"
+    },
+    {
+      "number": 364,
+      "place": 40,
+      "symbol": "/",
+      "day": "2020-06-06",
+      "by": "The-Demon-Crab",
+      "dated": true,
+      "link": "https://www.reddit.com/r/PlaydeadsInside/comments/gxx2zo/the_sticker_from_the_collectors_edition_of_inside/",
+      "where": "Reddit"
+    },
+    {
+      "number": 366,
+      "place": 42,
+      "symbol": "/",
+      "day": "2020-06-18",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/723263393037025310",
+      "where": "Twitter"
+    },
+    {
+      "number": 362,
+      "place": 38,
+      "symbol": "/",
+      "day": "2020-06-19",
+      "by": "slimjim",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/723566578209259611",
+      "where": "Discord"
+    },
+    {
+      "number": 282,
+      "place": 66,
+      "symbol": "/",
+      "day": "2020-07-04",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/729020759023943773",
+      "where": "eBay"
+    },
+    {
+      "number": 2,
+      "place": 2,
+      "symbol": "/",
+      "day": "2020-07-11",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566",
+      "where": "Facebook"
+    },
+    {
+      "number": 164,
+      "place": 56,
+      "symbol": "/",
+      "day": "2020-07-14",
+      "by": "MrGood Bytes",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/732613620210335908",
+      "where": "Discord"
+    },
+    {
+      "number": 339,
+      "place": 15,
+      "symbol": "/",
+      "day": "2020-08-12",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/743172013798981642",
+      "where": "eBay"
+    },
+    {
+      "number": 296,
+      "place": 80,
+      "symbol": "/",
+      "day": "2020-08-16",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/744629490113708203",
+      "where": "ResetEra"
+    },
+    {
+      "number": 183,
+      "place": 75,
+      "symbol": "-",
+      "day": "2020-08-19",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/745688839376338996",
+      "where": "eBay"
+    },
+    {
+      "number": 118,
+      "place": 10,
+      "symbol": "-",
+      "day": "2020-11-10",
+      "by": "ghaith",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/775705151512117248",
+      "where": "eBay"
+    },
+    {
+      "number": 375,
+      "place": 51,
+      "symbol": "-",
+      "day": "2020-11-26",
+      "by": "bleh",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/781381975201939488",
+      "where": "Discord"
+    },
+    {
+      "number": 469,
+      "place": 37,
+      "symbol": "-",
+      "day": "2021-01-11",
+      "by": "thescentofpaper",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/798310995226656829",
+      "where": "Discord"
+    },
+    {
+      "number": 475,
+      "place": 43,
+      "symbol": "/",
+      "day": "2021-01-30",
+      "by": "GreatWhiteHeist",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/804970613650751509",
+      "where": "Discord"
+    },
+    {
+      "number": 97,
+      "place": 97,
+      "symbol": ".",
+      "day": "2021-03-22",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/823581676960612442",
+      "where": "Discord"
+    },
+    {
+      "number": 402,
+      "place": 78,
+      "symbol": "/",
+      "day": "2021-07-23",
+      "by": "otanim",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/868163548537323530",
+      "where": "Discord"
+    },
+    {
+      "number": 333,
+      "place": 9,
+      "symbol": "/",
+      "day": "2021-09-01",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/882677684994453546",
+      "where": "eBay"
+    },
+    {
+      "number": 413,
+      "place": 89,
+      "symbol": ".",
+      "day": "2021-12-10",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/919000830261227631",
+      "where": "Discord"
+    },
+    {
+      "number": 178,
+      "place": 70,
+      "symbol": "-",
+      "day": "2022-01-25",
+      "by": "Deleted User",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/935650914109382676",
+      "where": "eBay"
+    },
+    {
+      "number": 179,
+      "place": 71,
+      "symbol": "-",
+      "day": "2022-01-29",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/937015406382710784",
+      "where": "eBay"
+    },
+    {
+      "number": 450,
+      "place": 18,
+      "symbol": "-",
+      "day": "2022-04-21",
+      "by": "Kshpoople",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/966742302229930034",
+      "where": "Discord"
+    },
+    {
+      "number": 478,
+      "place": 46,
+      "symbol": "/",
+      "day": "2023-06-12",
+      "by": "Nintendo James",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1117836169456136373",
+      "where": "Discord"
+    },
+    {
+      "number": 393,
+      "place": 69,
+      "symbol": "/",
+      "day": "2024-01-05",
+      "by": "Heresyourfries",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1192946282612920371",
+      "where": "Discord"
+    },
+    {
+      "number": 436,
+      "place": 4,
+      "symbol": "-",
+      "day": "2024-06-23",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1254231720748777563",
+      "where": "Discord"
+    },
+    {
+      "number": 449,
+      "place": 17,
+      "symbol": "/",
+      "day": "2024-08-02",
+      "by": "Telemon",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1268980720316055562",
+      "where": "Discord"
+    },
+    {
+      "number": 444,
+      "place": 12,
+      "symbol": "-",
+      "day": "2025-03-23",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1353359354346209311",
+      "where": "eBay"
+    },
+    {
+      "number": 470,
+      "place": 38,
+      "symbol": "/",
+      "day": "2025-06-13",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1383088180504432803",
+      "where": "eBay"
+    },
+    {
+      "number": 223,
+      "place": 7,
+      "symbol": "/",
+      "day": "2025-10-14",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1427667223874371695",
+      "where": "eBay"
+    },
+    {
+      "number": 72,
+      "place": 72,
+      "symbol": "-",
+      "day": "2025-12-23",
+      "by": "ColinFrick",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1452937605753606295",
+      "where": "Discord"
+    },
+    {
+      "number": 476,
+      "place": 44,
+      "symbol": "-",
+      "day": "2025-12-23",
+      "by": "TheNinjaDefuse",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1452914360019189912",
+      "where": "Discord"
+    },
+    {
+      "number": 317,
+      "place": 101,
+      "symbol": "/",
+      "day": "2025-12-24",
+      "by": "ColinFrick",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1453340240344387636",
+      "where": "Willhaben"
+    },
+    {
+      "number": 445,
+      "place": 13,
+      "symbol": "/",
+      "day": "2026-03-09",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1480543043462365254",
+      "where": "eBay"
+    },
+    {
+      "number": 63,
+      "place": 63,
+      "symbol": "/",
+      "day": "2026-08-21",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1540407665853726840",
+      "where": "Reddit"
+    },
+    {
+      "number": 43,
+      "place": 43,
+      "symbol": "/",
+      "day": "2026-10-04",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1556284006679580814",
+      "where": "eBay"
+    },
+    {
+      "number": 300,
+      "place": 84,
+      "symbol": ".",
+      "day": "2026-12-25",
+      "by": "Raezores",
+      "dated": true,
+      "link": "https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984",
+      "where": "eBay"
+    }
+  ],
+  "reported": [
+    {
+      "id": "369",
+      "number": 369,
+      "kind": "reported",
+      "day": "2026-09-27",
+      "title": {
+        "en": "A report of a dot on 369",
+        "ru": "Сообщение о точке на стикере 369",
+        "da": "En melding om en prik på mærke 369"
+      },
+      "text": {
+        "en": "All eight dots in the photos fall between places 84 and 98. The dot reported on sticker 369 would go at 45, so that place stays empty until a photo arrives.",
+        "ru": "Все восемь точек на фото попали на места с 84 по 98. Точка со стикера 369 попала бы на место 45. Поэтому до появления снимка это место на стене пустует.",
+        "da": "Alle otte prikker på billederne ligger på plads 84 til 98. Prikken på mærke 369 ville få plads 45. Derfor står pladsen tom, indtil der kommer et foto."
+      },
+      "symbol": ".",
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "427",
+      "number": 427,
+      "kind": "reported",
+      "day": "2026-09-27",
+      "title": {
+        "en": "A report of a dot on 427",
+        "ru": "Сообщение о точке на стикере 427",
+        "da": "En melding om en prik på mærke 427"
+      },
+      "text": {
+        "en": "A viewer reported a dot on sticker 427. Stripes mark place 103 on the wall. That place will count once a photo confirms the dot.",
+        "ru": "Зритель сообщил о точке на стикере 427. На стене место 103 отмечено полосками. Место засчитают, когда точку подтвердят по фото.",
+        "da": "En seer nævnte en prik på mærke 427. Striber markerer plads 103 på væggen. Først når et foto bekræfter prikken, tæller pladsen med."
+      },
+      "symbol": ".",
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797",
+      "status": "not_confirmed"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "first",
+      "from": "2019-12-14",
+      "to": "2019-12-15",
+      "title": {
+        "en": "Two bags, two numbers",
+        "ru": "Два пакета, два номера",
+        "da": "To poser, to numre"
+      },
+      "text": {
+        "en": "Dareitus opened the Collector’s Edition on Twitch. kobutsu passed on a report from Reddit: a slash and the number 171. Phoenix posted the first sticker photo in the Discord chat. The black paper bag also had a slash, but the number was 059.",
+        "ru": "На Twitch прошла распаковка коллекционного издания (Dareitus). По сообщению с Reddit, у Dareitus на стикере были косая черта и номер 171 (kobutsu). В Discord появилось первое фото стикера (Phoenix). На чёрном бумажном пакете тоже была косая черта, но номер был 059.",
+        "da": "Dareitus pakkede samlerudgaven ud på Twitch. Ifølge et opslag på Reddit, som kobutsu fandt, havde Dareitus en skråstreg og nummeret 171. Phoenix delte det første foto af et klistermærke på Discord. På den sorte papirpose var der også en skråstreg, men nummeret var 059."
+      },
+      "who": [
+        "Dareitus",
+        "kobutsu",
+        "Phoenix"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759",
+      "stickers": [
+        171,
+        59
+      ]
+    },
+    {
+      "id": "dot",
+      "from": "2020-01-04",
+      "to": "2020-01-05",
+      "title": {
+        "en": "A dot on sticker 095",
+        "ru": "Точка на стикере 095",
+        "da": "En prik på klistermærke 095"
+      },
+      "text": {
+        "en": "DAD3ANK spotted a dot in a video of Zet opening the box. The number was hard to read. The next day Zet gave the number, 095, pointed to 4:14 in the video and posted photos.",
+        "ru": "На видео с распаковкой издания Zet удалось разглядеть точку (DAD3ANK). Номер читался с трудом. На следующий день от Zet пришли номер 095, отметка 4:14 в ролике и фотографии.",
+        "da": "DAD3ANK så en prik i videoen, hvor Zet pakkede æsken ud. Nummeret var svært at læse. Dagen efter oplyste Zet nummeret 095, henviste til 4:14 i videoen og delte billeder."
+      },
+      "who": [
+        "DAD3ANK",
+        "Zet"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/663347109587582997",
+      "stickers": [
+        95
+      ]
+    },
+    {
+      "id": "list",
+      "from": "2020-01-07",
+      "to": "2020-01-09",
+      "title": {
+        "en": "Four stickers in one eBay photo",
+        "ru": "Четыре стикера на одном снимке с eBay",
+        "da": "Fire klistermærker på ét foto fra eBay"
+      },
+      "text": {
+        "en": "Pitch Bright asked players to add numbers to a shared list. After a request from dragonslayer875, an eBay seller sent a photo of four bags. Stickers 038, 194 and 252 had slashes. Sticker 193 had a dot.",
+        "ru": "По предложению Pitch Bright игроки пополняли общий список номеров. В ответ на просьбу dragonslayer875 продавец с eBay прислал фото четырёх пакетов. На стикерах 038, 194 и 252 стояли косые черты. На стикере 193 была точка.",
+        "da": "Pitch Bright bad spillerne føje numre til en fælles liste. På opfordring fra dragonslayer875 sendte en sælger på eBay et foto af fire poser. På 038, 194 og 252 var der en skråstreg. På 193 var der en prik."
+      },
+      "who": [
+        "Pitch Bright",
+        "dragonslayer875"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/664655999860473929",
+      "stickers": [
+        38,
+        193,
+        194,
+        252
+      ]
+    },
+    {
+      "id": "print",
+      "from": "2020-01-26",
+      "to": "2020-03-20",
+      "title": {
+        "en": "Nine sticker backgrounds made one picture",
+        "ru": "Рисунок из девяти фонов стикеров",
+        "da": "Ni baggrunde dannede ét billede"
+      },
+      "text": {
+        "en": "On 26 January dragonslayer875 shared photos of 328 and Athelas matched 059 to 248. From eight pieces gsBASE recognised the printer. On the night of 19 to 20 March 2020, aperson1 confirmed the ninth piece on Boognish’s 066. On 21 April twinysam recognised the address Panda found.",
+        "ru": "26 января пришли фото 328 (dragonslayer875) и совпали фоны 059 и 248 (Athelas). По восьми частям узнали принтер (gsBASE). В ночь на 20 марта 2020 года все девять частей сошлись по фото 066 от Boognish (aperson1). 21 апреля в адресе из сообщения Panda удалось узнать надпись на рисунке (twinysam).",
+        "da": "Den 26. januar delte dragonslayer875 fotos af 328, og Athelas så samme mønster på 059 og 248. Med otte brikker genkendte gsBASE printeren. Natten til 20. marts 2020 bekræftede aperson1 den niende brik på Boognishs foto af 066. Den 21. april genkendte twinysam adressen, som Panda fandt."
+      },
+      "who": [
+        "dragonslayer875",
+        "Athelas",
+        "gsBASE",
+        "Boognish",
+        "aperson1",
+        "Panda",
+        "twinysam (Santi)"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724",
+      "stickers": [
+        328,
+        59,
+        248,
+        66
+      ]
+    },
+    {
+      "id": "spring",
+      "from": "2020-03-22",
+      "to": "2020-06-19",
+      "title": {
+        "en": "26 new places from March to June",
+        "ru": "26 новых мест с марта по июнь",
+        "da": "26 nye pladser fra marts til juni"
+      },
+      "text": {
+        "en": "From January until Oddheader’s video on 20 April, players found 39 numbers, nine from 18 to 25 March. Players searched eBay, Reddit and Facebook and wrote to owners. March added 8 places, April 11, May 4 and June 3. Raezores shared more first photos than anyone (13 of 31) and saw no single cause.",
+        "ru": "С января до выхода ролика Oddheader 20 апреля нашли 39 номеров, из них девять с 18 по 25 марта. Искали на eBay, Reddit и Facebook, писали владельцам. В марте прибавилось 8 мест, в апреле 11, в мае 4, в июне 3. По словам Raezores (13 первых фото из 31, больше всех), одной причины у наплыва не было.",
+        "da": "Fra januar til Oddheaders video 20. april fandt spillerne 39 numre, heraf ni fra 18. til 25. marts. De søgte på eBay, Reddit og Facebook og skrev til ejere. Marts gav 8 nye pladser, april 11, maj 4 og juni 3. Raezores delte flest af de første fotos (13 af 31) og så ingen enkelt årsag til stigningen."
+      },
+      "who": [
+        "Raezores"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/696440104364802048",
+      "stickers": [
+        65,
+        37,
+        324,
+        338,
+        364
+      ]
+    },
+    {
+      "id": "summer",
+      "from": "2020-07-04",
+      "to": "2021-01-30",
+      "title": {
+        "en": "Sticker 002 and a five-month wait",
+        "ru": "Стикер 002 и пять месяцев ожидания",
+        "da": "Klistermærke 002 og fem måneders ventetid"
+      },
+      "text": {
+        "en": "In July Raezores shared a photo from a Facebook group. Sticker 002 still has the lowest number among the 84 photographed stickers. July and August added two places each. After 19 August the next new place came on 30 January 2021.",
+        "ru": "В июле от Raezores пришло фото из группы в Facebook. Номер 002 по-прежнему самый маленький среди 84 стикеров с фото. В июле и августе прибавилось по два места. После 19 августа следующее место удалось заполнить только 30 января 2021 года.",
+        "da": "I juli delte Raezores et foto fra en gruppe på Facebook. Nummer 002 er stadig det laveste blandt de 84 klistermærker med foto. Juli og august gav to nye pladser hver. Efter 19. august kom den næste nye plads først den 30. januar 2021."
+      },
+      "who": [
+        "Raezores"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566",
+      "stickers": [
+        2,
+        164,
+        296,
+        183,
+        475
+      ]
+    },
+    {
+      "id": "repeat",
+      "from": "2021-03-26",
+      "to": "2021-12-11",
+      "title": {
+        "en": "Why a row of 108 places?",
+        "ru": "Почему в ряду 108 мест?",
+        "da": "Hvorfor en række med 108 pladser?"
+      },
+      "text": {
+        "en": "In March a player reported that the shortest possible row had 108 signs. In December DarkMatter showed why. If two different signs landed in the same place, that row length failed. A row of 108 was the shortest that fit, though some longer rows fit too.",
+        "ru": "В марте один из игроков заметил, что для повтора знаков нужно хотя бы 108 мест. В декабре появился расчёт DarkMatter. Если на одно место попадали разные знаки, такая длина ряда не годилась. Подошли ряды из 108 мест и некоторые более длинные.",
+        "da": "I marts nævnte en spiller 108 som den korteste mulige gentagelse. I december viste DarkMatter hvorfor. Hvis to forskellige tegn endte på samme plads, var rækken udelukket. Den korteste række, der passede, havde 108 pladser, men længere rækker passede også."
+      },
+      "who": [
+        "DarkMatter"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056",
+      "stickers": [
+        413
+      ]
+    },
+    {
+      "id": "count",
+      "from": "2022-01-25",
+      "to": "2022-01-29",
+      "title": {
+        "en": "Why ask for a photo?",
+        "ru": "Зачем просить фото стикера?",
+        "da": "Hvorfor bede om et foto?"
+      },
+      "text": {
+        "en": "A photo shows the sign and the number together. Divide the number by 108 to find the place. The remainder gives the place, and zero means place 108. The dashes on stickers 178 and 179 fill places 70 and 71.",
+        "ru": "На фото видны и знак, и номер. Чтобы найти место знака, разделите номер на 108 и возьмите остаток. Нулю соответствует место 108. Так тире со стикеров 178 и 179 заняли места 70 и 71.",
+        "da": "Et foto viser både tegnet og nummeret. Del nummeret med 108 for at finde tegnets plads. Resten giver pladsen, og nul betyder plads 108. Stregerne på mærke 178 og 179 fik plads 70 og 71."
+      },
+      "who": [
+        "Raezores",
+        "DarkMatter"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330",
+      "stickers": [
+        178,
+        179
+      ]
+    },
+    {
+      "id": "quiet",
+      "from": "2023-06-12",
+      "to": "2024-08-02",
+      "title": {
+        "en": "New numbers, familiar places",
+        "ru": "Новые номера на знакомых местах",
+        "da": "Nye numre på kendte pladser"
+      },
+      "text": {
+        "en": "In 2023 the count of filled places stayed the same. Nintendo James showed sticker 478, but its slash landed at place 46, just like 154. In 2024 aperson1 spotted another match. Stickers 449 and 125 both had a slash at place 17.",
+        "ru": "В 2023 году не прибавилось ни одного места. На фото от Nintendo James у стикера 478 была косая черта на месте 46, как и у 154. В 2024 году нашлось ещё одно совпадение (aperson1). У 449 и 125 на месте 17 стояла косая черта.",
+        "da": "I 2023 blev ingen nye pladser fyldt. Nintendo James viste 478, men skråstregen havnede på plads 46 ligesom på 154. I 2024 fandt aperson1 endnu et sammenfald. Både 449 og 125 havde en skråstreg på plads 17."
+      },
+      "who": [
+        "Nintendo James",
+        "DarkMatter",
+        "aperson1"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1117863980757700618",
+      "stickers": [
+        478,
+        154,
+        449,
+        125
+      ]
+    },
+    {
+      "id": "return",
+      "from": "2025-03-23",
+      "to": "2025-03-23",
+      "title": {
+        "en": "Did the eBay photo show 444 or 446?",
+        "ru": "На снимке с eBay было 444 или 446?",
+        "da": "Stod der 444 eller 446 på billedet fra eBay?"
+      },
+      "text": {
+        "en": "Raezores found a dash in an eBay photo. The last digit looked like a four or a six. The member Man read 444, and Raezores agreed. BHKR found that sticker 336 already had a dash at place 12.",
+        "ru": "На фото с eBay нашёлся стикер с тире (Raezores). Последняя цифра походила на четвёрку или шестёрку. На номере 444 сошлись Man и Raezores. Проверка BHKR показала, что на месте 12 уже было тире со стикера 336.",
+        "da": "Raezores fandt et klistermærke med en streg på et foto fra eBay. Det sidste ciffer lignede et firetal eller et sekstal. Medlemmet Man læste 444, og Raezores var enig. BHKR så, at klistermærke 336 allerede havde en streg på plads 12."
+      },
+      "who": [
+        "Raezores",
+        "Man",
+        "BHKR"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1353387421953425493",
+      "stickers": [
+        444,
+        336
+      ]
+    },
+    {
+      "id": "video",
+      "from": "2025-12-23",
+      "to": "2025-12-24",
+      "title": {
+        "en": "Two viewers checked their boxes",
+        "ru": "Два зрителя проверили свои коробки",
+        "da": "To seere tjekkede deres æsker"
+      },
+      "text": {
+        "en": "After watching Oddheader’s video, TheNinjaDefuse and ColinFrick shared photos of 476 and 072. Both stickers had dashes. The next day a seller on Willhaben sent ColinFrick a photo of 317 with a slash.",
+        "ru": "После ролика Oddheader в чате появились снимки стикеров 476 и 072 от TheNinjaDefuse и ColinFrick. На обоих было тире. На следующий день продавец с Willhaben прислал ColinFrick снимок стикера 317 с косой чертой.",
+        "da": "Efter at have set Oddheaders video delte TheNinjaDefuse og ColinFrick fotos af 476 og 072. Begge havde en streg. Dagen efter sendte en sælger på Willhaben et foto af 317 med en skråstreg til ColinFrick."
+      },
+      "who": [
+        "TheNinjaDefuse",
+        "ColinFrick"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1452937605753606295",
+      "stickers": [
+        476,
+        72,
+        317
+      ]
+    },
+    {
+      "id": "grid",
+      "from": "2026-09-25",
+      "to": "2026-10-14",
+      "title": {
+        "en": "Did the signs form a picture?",
+        "ru": "Складывались ли знаки в рисунок?",
+        "da": "Dannede tegnene et billede?"
+      },
+      "text": {
+        "en": "Kappa checked the signs in a grid of 9 by 12. Sticker 324 went at the end, in place 108. At Wakerra’s suggestion, Ian tried different orders of the rows in both orientations. No picture stood out when Ian compared the results with random grids.",
+        "ru": "Kappa сверил знаки в сетке 9 на 12. Стикер 324 попал на последнее, 108-е место. По предложению Wakerra программа Ian меняла порядок строк в двух положениях сетки. При сравнении со случайными сетками рисунок не выделялся.",
+        "da": "Kappa tjekkede tegnene i et gitter på 9 gange 12. Klistermærke 324 kom sidst, på plads 108. På Wakerras forslag byttede Ian rundt på rækkerne med gitteret vendt begge veje. Sammenligningen med tilfældige gitre viste ikke noget tydeligt billede."
+      },
+      "who": [
+        "Kappa",
+        "Wakerra",
+        "Ian"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/1552077397493424272/1560012109432102975",
+      "stickers": [
+        324
+      ]
+    },
+    {
+      "id": "raezores",
+      "from": "2026-11-24",
+      "to": "2026-12-02",
+      "title": {
+        "en": "Sticker 154 went to Playdead",
+        "ru": "Стикер 154 в Playdead",
+        "da": "Klistermærke 154 hos Playdead"
+      },
+      "text": {
+        "en": "Sticker 154 came from Raezores’s Collector’s Edition. Raezores sent it to Playdead, and Andreas sent back a photo with almost everything else covered by squares. Raezores posted it in the Discord chat on 2 December 2026.",
+        "ru": "Стикер 154 был в коллекционном издании Raezores. В Playdead он пришёл от Raezores. В ответ Андреас прислал фото, где квадраты закрывали почти всё, кроме стикера. 2 декабря 2026 года в чате Discord появился снимок от Raezores.",
+        "da": "Klistermærke 154 fulgte med Raezores’ samlerudgave. Raezores sendte det til Playdead, og Andreas sendte et foto tilbage, hvor firkanter dækkede næsten alt andet. Den 2. december 2026 delte Raezores fotoet i chatten på Discord."
+      },
+      "who": [
+        "Raezores",
+        "Andreas"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275526716194818/1577613754013847613",
+      "stickers": [
+        154
+      ]
+    },
+    {
+      "id": "place84",
+      "from": "2026-12-25",
+      "to": "2026-12-25",
+      "title": {
+        "en": "Sticker 300 filled place 84",
+        "ru": "Стикер 300 занял место 84",
+        "da": "Klistermærke 300 udfyldte plads 84"
+      },
+      "text": {
+        "en": "An eBay alert led Raezores to a photo of sticker 300 on the paper bag. The dot filled place 84. That brought the total to 66 of 108 places, with 42 still empty.",
+        "ru": "По уведомлению eBay нашлось фото бумажного пакета со стикером 300 (Raezores). Точка заняла место 84. Теперь заполнены 66 мест из 108. Осталось 42 пустых места.",
+        "da": "En besked fra eBay førte Raezores til et foto af papirposen med klistermærke 300. Prikken udfyldte plads 84. Nu er 66 af 108 pladser fyldt, og 42 er tomme."
+      },
+      "who": [
+        "Raezores"
+      ],
+      "link": "https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984",
+      "stickers": [
+        300
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "L07",
+      "kind": "lost",
+      "day": "2019-12-17",
+      "title": {
+        "en": "An early loss on Discord",
+        "ru": "Пропажа в декабре 2019 года",
+        "da": "Et tidligt tab på Discord"
+      },
+      "text": {
+        "en": "The team traced this copy through Discord and Twitter. The owner confirmed the sticker was gone.",
+        "ru": "Следы одного издания нашлись в Discord и Twitter. Владелец подтвердил, что стикер не сохранился.",
+        "da": "Holdet fandt samme eksemplar på Discord og Twitter. Ejeren bekræftede, at mærket var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L126",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L01",
+      "kind": "lost",
+      "day": "2020-01-09",
+      "title": {
+        "en": "The fifth bag",
+        "ru": "Пятый пакет",
+        "da": "Den femte pose"
+      },
+      "text": {
+        "en": "An eBay seller had five copies. Four bags appeared in one photo. The fifth sticker was missing from the shot.",
+        "ru": "У продавца с eBay было пять изданий. На одном снимке видны четыре пакета. Пятый стикер в кадр не попал.",
+        "da": "En sælger på eBay havde fem eksemplarer. Fire poser var med på ét foto. Det femte klistermærke kom ikke med."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L120",
+      "status": "probably_lost"
+    },
+    {
+      "id": "L06",
+      "kind": "lost",
+      "day": "2020-01-11",
+      "title": {
+        "en": "A slash without a number",
+        "ru": "Косая черта без номера",
+        "da": "En skråstreg uden nummer"
+      },
+      "text": {
+        "en": "The photo shows a slash. After losing the sticker, the owner asked if the number appeared anywhere else on the box.",
+        "ru": "На снимке видна косая черта. После потери стикера владелец спросил, есть ли номер где-нибудь ещё на коробке.",
+        "da": "På fotoet ses en skråstreg. Ejeren mistede mærket og spurgte, om nummeret også stod et andet sted på æsken."
+      },
+      "symbol": "/",
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L125",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L12",
+      "kind": "lost",
+      "day": "2020-01-14",
+      "title": {
+        "en": "A dash in a YouTube video",
+        "ru": "Тире в ролике на YouTube",
+        "da": "En streg i en YouTube-video"
+      },
+      "text": {
+        "en": "The video shows a dash. The owner thought the sticker might have gone in the bin.",
+        "ru": "В ролике видно тире. По словам владельца, стикер мог попасть в мусорное ведро.",
+        "da": "På videoen ses en streg. Ejeren mente, at mærket måske var røget i skraldespanden."
+      },
+      "symbol": "-",
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L131",
+      "status": "probably_lost"
+    },
+    {
+      "id": "L13",
+      "kind": "lost",
+      "day": "2020-01-21",
+      "title": {
+        "en": "A dash in the original footage",
+        "ru": "Тире в исходной записи",
+        "da": "En streg i den oprindelige optagelse"
+      },
+      "text": {
+        "en": "The video shows a dash. Even the person who filmed the sticker could not read its number in the original footage.",
+        "ru": "На видео видно тире. Даже автору ролика не удалось прочесть номер стикера на исходной записи.",
+        "da": "På videoen ses en streg. Selv den, der filmede mærket, kunne ikke læse nummeret på den oprindelige optagelse."
+      },
+      "symbol": "-",
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L132",
+      "status": "probably_lost"
+    },
+    {
+      "id": "L08",
+      "kind": "lost",
+      "day": "2020-01-28",
+      "title": {
+        "en": "A January lead on Reddit",
+        "ru": "Январская находка на Reddit",
+        "da": "Et spor fra Reddit i januar"
+      },
+      "text": {
+        "en": "Players found the owner on Reddit in January. A later check on Discord confirmed the loss for L08.",
+        "ru": "В январе на Reddit нашёлся владелец издания. Позже в Discord подтвердили потерю стикера L08.",
+        "da": "Spillerne fandt ejeren på Reddit i januar. Senere fik de bekræftet på Discord, at mærket i L08 var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L127",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L14",
+      "kind": "lost",
+      "day": "2020-02-06",
+      "title": {
+        "en": "A slash in the Inside Gaming video",
+        "ru": "Косая черта в ролике Inside Gaming",
+        "da": "En skråstreg i videoen fra Inside Gaming"
+      },
+      "text": {
+        "en": "The video shows a slash on the sticker. TranceFormation found the footage. The team thinks the sticker is probably lost.",
+        "ru": "В ролике Inside Gaming видна косая черта на стикере (TranceFormation). По оценке команды, стикер, скорее всего, потерян.",
+        "da": "TranceFormation fandt en skråstreg på mærket i videoen fra Inside Gaming. Holdet mener, at mærket sandsynligvis er gået tabt."
+      },
+      "symbol": "/",
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L133",
+      "status": "probably_lost"
+    },
+    {
+      "id": "L09",
+      "kind": "lost",
+      "day": "2020-02-10",
+      "title": {
+        "en": "A second loss on Reddit",
+        "ru": "Ещё одна потеря на Reddit",
+        "da": "Endnu et tab på Reddit"
+      },
+      "text": {
+        "en": "A second Reddit owner appeared in February. In July the team confirmed that both this sticker and L08 were lost.",
+        "ru": "В феврале на Reddit нашёлся ещё один владелец. В июле команда подтвердила потерю и этого стикера, и L08.",
+        "da": "I februar fandt holdet endnu en ejer på Reddit. I juli fik de bekræftet, at både dette mærke og L08 var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L128",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L15",
+      "kind": "lost",
+      "day": "2020-03-16",
+      "title": {
+        "en": "A search by hashtag",
+        "ru": "Поиск по хештегам",
+        "da": "En søgning på hashtags"
+      },
+      "text": {
+        "en": "Hashtags for INSIDE and Playdead led to an Instagram post. The owner replied that the sticker was lost.",
+        "ru": "По хештегам INSIDE и Playdead нашлась запись в Instagram. Владелец сообщил, что стикер потерян.",
+        "da": "Hashtags for INSIDE og Playdead førte til et opslag på Instagram. Ejeren svarede, at mærket var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L134",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L04",
+      "kind": "lost",
+      "day": "2020-03-17",
+      "title": {
+        "en": "A sticker in the bin",
+        "ru": "Стикер выбросили",
+        "da": "Klistermærket blev smidt ud"
+      },
+      "text": {
+        "en": "When players showed where to look, the owner realised the sticker had gone in the bin.",
+        "ru": "Игроки показали, где искать стикер. Выяснилось, что владелец его выбросил.",
+        "da": "Spillerne viste, hvor mærket sad. Så kom ejeren i tanke om at have smidt det ud."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L123",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L17",
+      "kind": "lost",
+      "day": "2020-03-17",
+      "title": {
+        "en": "Two copies in one purchase",
+        "ru": "Два издания в одной покупке",
+        "da": "To eksemplarer i ét køb"
+      },
+      "text": {
+        "en": "The buyer of two copies confirmed losing the sticker from the one they kept. The other copy was a gift.",
+        "ru": "Покупатель оставил себе одну из двух коробок и подтвердил потерю её стикера. Вторую коробку он подарил.",
+        "da": "Køberen af to eksemplarer mistede mærket på det ene. Det andet eksemplar var en gave."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L136",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L02",
+      "kind": "lost",
+      "day": "2020-03-19",
+      "title": {
+        "en": "A copy sold on eBay",
+        "ru": "Продажа на eBay",
+        "da": "Solgt på eBay"
+      },
+      "text": {
+        "en": "A player found the owner on Twitter. The box had already gone to a buyer on eBay without a photo of the sticker.",
+        "ru": "Поиск в Twitter привёл к прежнему владельцу. Коробка уже ушла покупателю на eBay. Фото стикера получить не удалось.",
+        "da": "En spiller fandt ejeren på Twitter. Æsken var allerede solgt på eBay, og spillerne fik ikke et foto af klistermærket."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L121",
+      "status": "probably_lost"
+    },
+    {
+      "id": "L18",
+      "kind": "lost",
+      "day": "2020-03-20",
+      "title": {
+        "en": "The copy given away",
+        "ru": "Издание в подарок",
+        "da": "Gaven til en ven"
+      },
+      "text": {
+        "en": "This was the second copy from the purchase in L17. The buyer also reported the loss of the sticker on the gift.",
+        "ru": "Это второе издание из покупки L17. По словам покупателя, на подаренной коробке стикер тоже не сохранился.",
+        "da": "Det var det andet eksemplar fra købet i L17. Ifølge køberen var mærket på gaven også væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L137",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L19",
+      "kind": "lost",
+      "day": "2020-03-21",
+      "title": {
+        "en": "Even the delivery note survived",
+        "ru": "Сохранилась даже накладная",
+        "da": "Selv følgesedlen var der"
+      },
+      "text": {
+        "en": "The owner checked the box. The art cards, bags and even the delivery note were there, but the sticker was gone.",
+        "ru": "Владелец проверил коробку. В ней остались открытки, пакеты и даже накладная. Стикера не было.",
+        "da": "Ejeren fandt kortene, poserne og selv følgesedlen i æsken. Klistermærket manglede."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L138",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L03",
+      "kind": "lost",
+      "day": "2020-03-26",
+      "title": {
+        "en": "A dash survived in a photo",
+        "ru": "Тире на старом снимке",
+        "da": "En streg på et gammelt foto"
+      },
+      "text": {
+        "en": "The owner threw the sticker away. An old photo shows a dash, but the digits are illegible.",
+        "ru": "Стикер выбросили. На старом фото видно тире, но цифры не разобрать.",
+        "da": "Ejeren smed klistermærket ud. På et gammelt foto ses en streg, men cifrene kan ikke læses."
+      },
+      "symbol": "-",
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L122",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L20",
+      "kind": "lost",
+      "day": "2020-03-27",
+      "title": {
+        "en": "A reply on Twitter",
+        "ru": "Ответ в Twitter",
+        "da": "Et svar på Twitter"
+      },
+      "text": {
+        "en": "Two players asked about the same copy on Twitter. A reply confirmed that the owner had lost the sticker.",
+        "ru": "Два игрока по очереди спросили в Twitter об одном издании. В ответе владелец подтвердил потерю стикера.",
+        "da": "To spillere spurgte på Twitter om samme eksemplar. Ejeren bekræftede i et svar, at mærket var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L139",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "U59",
+      "kind": "unknown",
+      "day": "2020-04-05",
+      "title": {
+        "en": "A Facebook comment from around 2018",
+        "ru": "Предзаказ в комментарии на Facebook",
+        "da": "En kommentar på Facebook fra omkring 2018"
+      },
+      "text": {
+        "en": "A Facebook user mentioned a preorder around 2018. In 2020 Raezores asked about the edition. Did the box arrive?",
+        "ru": "Примерно в 2018 году в Facebook появился комментарий о предзаказе. В 2020 году от Raezores пришёл вопрос об издании. Дошла ли коробка?",
+        "da": "Omkring 2018 nævnte en bruger på Facebook en forudbestilling. I 2020 spurgte Raezores til udgaven. Nåede æsken frem?"
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L235",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "L21",
+      "kind": "lost",
+      "day": "2020-04-11",
+      "title": {
+        "en": "Found under #insidegame",
+        "ru": "Находка по тегу #insidegame",
+        "da": "Et spor under #insidegame"
+      },
+      "text": {
+        "en": "An Instagram search for #insidegame led to an owner who confirmed the loss that day.",
+        "ru": "По тегу #insidegame нашлась запись в Instagram. В тот же день владелец подтвердил потерю стикера.",
+        "da": "En søgning på #insidegame på Instagram førte til en ejer, som bekræftede tabet samme dag."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L140",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L22",
+      "kind": "lost",
+      "day": "2020-04-15",
+      "title": {
+        "en": "A reply to iam8bit",
+        "ru": "Ответ на запись iam8bit",
+        "da": "Et svar til iam8bit"
+      },
+      "text": {
+        "en": "A comment on iam8bit’s March 2018 announcement led to the owner. The sticker had gone missing.",
+        "ru": "Владельца нашли по комментарию к объявлению iam8bit от марта 2018 года. К моменту поиска стикер уже пропал.",
+        "da": "En kommentar til en besked fra iam8bit i marts 2018 førte til ejeren. Mærket var forsvundet."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L141",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L23",
+      "kind": "lost",
+      "day": "2020-04-16",
+      "title": {
+        "en": "A search for the publisher",
+        "ru": "Поиск по имени издателя",
+        "da": "En søgning på udgiveren"
+      },
+      "text": {
+        "en": "A player searched Twitter for INSIDE, iam8bit and Playdead together. An owner replied that the sticker was lost.",
+        "ru": "Поиск в Twitter по словам INSIDE, iam8bit и Playdead вывел на владельца издания. В ответе он подтвердил потерю стикера.",
+        "da": "En spiller søgte på INSIDE, iam8bit og Playdead på Twitter. En ejer svarede, at mærket var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L142",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L24",
+      "kind": "lost",
+      "day": "2020-04-17",
+      "title": {
+        "en": "A friend’s reply",
+        "ru": "Ответ друга",
+        "da": "Et svar fra en ven"
+      },
+      "text": {
+        "en": "A Twitter reply led players to a friend who also owned a copy. The friend confirmed losing the sticker.",
+        "ru": "По ответу в Twitter игроки вышли на друга участника обсуждения. У друга было издание, но стикер не сохранился.",
+        "da": "Et svar på Twitter førte til en ven, som også havde et eksemplar. Vennen bekræftede, at mærket var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L143",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L25",
+      "kind": "lost",
+      "day": "2020-04-26",
+      "title": {
+        "en": "Another copy from the announcement",
+        "ru": "Ещё одна коробка из обсуждения",
+        "da": "Endnu et spor fra annonceringen"
+      },
+      "text": {
+        "en": "The March 2018 post from iam8bit led to another owner. This sticker was also lost.",
+        "ru": "По мартовской записи iam8bit за 2018 год нашёлся ещё один владелец. Этот стикер тоже оказался потерян.",
+        "da": "Opslaget fra iam8bit i marts 2018 førte til endnu en ejer. Også dette mærke var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L144",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L26",
+      "kind": "lost",
+      "day": "2020-06-05",
+      "title": {
+        "en": "An old post from June 2018",
+        "ru": "Запись от июня 2018 года",
+        "da": "Et opslag fra juni 2018"
+      },
+      "text": {
+        "en": "Players went back through iam8bit’s Twitter posts. A June post led to an owner who had thrown the sticker away.",
+        "ru": "Игроки просматривали старые записи iam8bit в Twitter. Через июньскую запись нашли владельца, который выбросил стикер.",
+        "da": "Spillerne læste gamle opslag fra iam8bit på Twitter. Et opslag fra juni førte til en ejer, der havde smidt mærket ud."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L145",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L27",
+      "kind": "lost",
+      "day": "2020-07-12",
+      "title": {
+        "en": "A slash from memory",
+        "ru": "Косая черта по памяти",
+        "da": "En skråstreg fra hukommelsen"
+      },
+      "text": {
+        "en": "An owner in a Facebook group remembered a slash. The sticker itself was lost, so the team could not check the sign.",
+        "ru": "Владелец из группы в Facebook помнил косую черту. Сам стикер потерялся. Проверить знак не удалось.",
+        "da": "En ejer i en gruppe på Facebook huskede en skråstreg. Mærket var væk, så holdet kunne ikke tjekke tegnet."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L146",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L28",
+      "kind": "lost",
+      "day": "2020-07-12",
+      "title": {
+        "en": "A group for record collectors",
+        "ru": "Группа коллекционеров винила",
+        "da": "En gruppe for pladesamlere"
+      },
+      "text": {
+        "en": "A group for collectors of game music on vinyl led to another owner. The owner confirmed losing the sticker.",
+        "ru": "В группе коллекционеров игровой музыки на виниле нашёлся ещё один владелец. Он подтвердил потерю стикера.",
+        "da": "En gruppe for samlere af spilmusik på vinyl førte til endnu en ejer. Ejeren bekræftede tabet."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L147",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L10",
+      "kind": "lost",
+      "day": "2020-07-13",
+      "title": {
+        "en": "Two searches, one box",
+        "ru": "Два поиска, одна коробка",
+        "da": "To spor til samme æske"
+      },
+      "text": {
+        "en": "A Facebook group helped players trace a copy they had seen on Twitter. The owner confirmed the loss.",
+        "ru": "Через группу в Facebook удалось найти издание, которое уже видели в Twitter. Владелец подтвердил потерю стикера.",
+        "da": "En gruppe på Facebook førte spillerne til et eksemplar fra Twitter. Ejeren bekræftede, at mærket var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L129",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L29",
+      "kind": "lost",
+      "day": "2020-09-06",
+      "title": {
+        "en": "A dash from memory",
+        "ru": "Тире по памяти",
+        "da": "En streg fra hukommelsen"
+      },
+      "text": {
+        "en": "An eBay seller remembered a horizontal line but could not find the sticker. The team moved U18 to L29.",
+        "ru": "Продавец с eBay помнил горизонтальную черту, но найти стикер не смог. Запись U18 перешла в L29.",
+        "da": "En sælger på eBay huskede en vandret streg, men kunne ikke finde mærket. Holdet flyttede U18 til L29."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L148",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L30",
+      "kind": "lost",
+      "day": "2021-03-23",
+      "title": {
+        "en": "A figure in a video",
+        "ru": "Фигурка в ролике",
+        "da": "En figur i en video"
+      },
+      "text": {
+        "en": "A viewer spotted the figure from INSIDE in a video. The owner confirmed the loss on Discord and thought the sign was a slash.",
+        "ru": "Зритель заметил в ролике фигурку из INSIDE. Владелец подтвердил в Discord потерю стикера. По памяти там была косая черта.",
+        "da": "En seer så figuren fra INSIDE i en video. Ejeren bekræftede tabet på Discord og mente, at tegnet var en skråstreg."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L149",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L31",
+      "kind": "lost",
+      "day": "2022-04-03",
+      "title": {
+        "en": "A second owner on Twitter",
+        "ru": "Ещё один владелец из Twitter",
+        "da": "Endnu en ejer fra Twitter"
+      },
+      "text": {
+        "en": "A friend of a Twitter user also had a copy and confirmed the loss of its sticker.",
+        "ru": "Через участника Twitter удалось найти ещё одно издание. Владелец подтвердил потерю стикера.",
+        "da": "En ven af en bruger på Twitter havde også et eksemplar og bekræftede tabet af mærket."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L150",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L32",
+      "kind": "lost",
+      "day": "2022-04-10",
+      "title": {
+        "en": "A photo of the figure",
+        "ru": "Фотография фигурки",
+        "da": "Et foto af figuren"
+      },
+      "text": {
+        "en": "An Instagram photo showed the figure from the box. The owner had already thrown away the sticker.",
+        "ru": "На снимке в Instagram была фигурка из коробки. К тому времени владелец уже выбросил стикер.",
+        "da": "Et foto på Instagram viste figuren fra æsken. Ejeren havde allerede smidt mærket ud."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L151",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L33",
+      "kind": "lost",
+      "day": "2022-05-05",
+      "title": {
+        "en": "A box that resurfaced",
+        "ru": "Коробка снова нашлась",
+        "da": "Æsken dukkede op igen"
+      },
+      "text": {
+        "en": "An eBay seller confirmed the loss. Four years later the buyer identified the same copy on Discord. The old entry was U25.",
+        "ru": "Продавец с eBay подтвердил потерю. Через четыре года покупатель опознал ту же коробку в Discord. Прежняя запись об этом издании была под номером U25.",
+        "da": "En sælger på eBay bekræftede tabet. Fire år senere genkendte køberen samme æske på Discord. Den gamle post var U25."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L152",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L34",
+      "kind": "lost",
+      "day": "2022-12-14",
+      "title": {
+        "en": "A Christmas gift from Playdead",
+        "ru": "Рождественский подарок Playdead",
+        "da": "En julegave fra Playdead"
+      },
+      "text": {
+        "en": "Playdead donated a copy for a Christmas gathering. The recipients confirmed that the sticker was lost.",
+        "ru": "Playdead подарила издание к рождественской встрече. Получатели подтвердили потерю стикера.",
+        "da": "Playdead gav et eksemplar til et julearrangement. Modtagerne bekræftede, at mærket var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L153",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "U27",
+      "kind": "unknown",
+      "day": "2022-12-14",
+      "title": {
+        "en": "A prize on a charity stream",
+        "ru": "Приз на благотворительной трансляции",
+        "da": "En præmie på en velgørenhedsstream"
+      },
+      "text": {
+        "en": "MinnMax gave away a box during a charity stream. The organisers passed the question to the winner. The number never reached the team.",
+        "ru": "На благотворительной трансляции MinnMax разыграли коробку. Организаторы передали вопрос победителю. Номер узнать не удалось.",
+        "da": "MinnMax udloddede en æske under en velgørenhedsstream. Arrangørerne spurgte vinderen, men holdet fik ikke nummeret."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L203",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U16",
+      "kind": "unknown",
+      "day": "2022-12-24",
+      "title": {
+        "en": "A figurine at Playdead",
+        "ru": "Фигурка в студии Playdead",
+        "da": "En figur hos Playdead"
+      },
+      "text": {
+        "en": "An Instagram photo showed the Huddle at Playdead. Andreas could not find a sticker then. The figurine alone does not prove the studio had the edition.",
+        "ru": "На фото в Instagram видна фигурка в студии Playdead. Тогда Андреас не смог найти стикер. Одна фигурка ещё не доказывает, что у студии было всё издание.",
+        "da": "Et foto på Instagram viste figuren hos Playdead. Andreas kunne dengang ikke finde et mærke. Figuren alene viser ikke, om studiet havde hele udgaven."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L192",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U11",
+      "kind": "unknown",
+      "day": "2023-02-16",
+      "title": {
+        "en": "The box was abroad",
+        "ru": "Коробка в другой стране",
+        "da": "Æsken var i udlandet"
+      },
+      "text": {
+        "en": "The edition had arrived in the US. Its owner was in another country and could not check the sticker.",
+        "ru": "Издание доставили в США. Владелец находился в другой стране и не мог проверить стикер.",
+        "da": "Udgaven var leveret i USA. Ejeren var i et andet land og kunne ikke tjekke klistermærket."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L187",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U29",
+      "kind": "unknown",
+      "day": "2023-02-20",
+      "title": {
+        "en": "A February 2023 sale listing",
+        "ru": "Объявление от февраля 2023 года",
+        "da": "En annonce fra februar 2023"
+      },
+      "text": {
+        "en": "Players asked an eBay seller about this sticker. The seller did not reply.",
+        "ru": "Игроки спросили продавца с eBay об этом стикере. Ответа не поступило.",
+        "da": "Spillerne spurgte en sælger på eBay om mærket. De fik ikke svar."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L205",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "L35",
+      "kind": "lost",
+      "day": "2023-02-22",
+      "title": {
+        "en": "A dash in Giant Bomb’s video",
+        "ru": "Тире в ролике Giant Bomb",
+        "da": "En streg i Giant Bombs video"
+      },
+      "text": {
+        "en": "The video shows a dash. After a question from DarkMatter, the team learnt that Giant Bomb had probably lost the sticker.",
+        "ru": "На видео видно тире. В ответ на вопрос DarkMatter из Giant Bomb сообщили, что стикер, скорее всего, потерян.",
+        "da": "Videoen viser en streg. Da DarkMatter spurgte, svarede Giant Bomb, at mærket sandsynligvis var væk."
+      },
+      "symbol": "-",
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L154",
+      "status": "probably_lost"
+    },
+    {
+      "id": "U05",
+      "kind": "unknown",
+      "day": "2023-02-23",
+      "title": {
+        "en": "An eBay listing from February 2020",
+        "ru": "Объявление на eBay в феврале 2020 года",
+        "da": "En eBay-annonce fra februar 2020"
+      },
+      "text": {
+        "en": "Players asked the seller twice, three years apart. Neither request brought a sticker number.",
+        "ru": "Игроки дважды спросили продавца о стикере с перерывом в три года. Номер получить не удалось.",
+        "da": "Spillerne spurgte sælgeren to gange med tre års mellemrum. De fik ikke nummeret."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L181",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U06",
+      "kind": "unknown",
+      "day": "2023-02-23",
+      "title": {
+        "en": "A seller who was hard to find",
+        "ru": "Поиски продавца на eBay",
+        "da": "En sælger var svær at finde"
+      },
+      "text": {
+        "en": "An eBay listing led to an unanswered question. By 2023 the seller appeared to have changed names.",
+        "ru": "Вопрос по объявлению на eBay остался без ответа. К 2023 году продавец, похоже, сменил имя на сайте.",
+        "da": "En sælger på eBay svarede ikke på spørgsmålet. I 2023 så det ud til, at sælgeren havde skiftet navn på siden."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L182",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U26",
+      "kind": "unknown",
+      "day": "2023-02-23",
+      "title": {
+        "en": "An eBay offer from December 2022",
+        "ru": "Издание на eBay в декабре 2022 года",
+        "da": "Til salg på eBay i december 2022"
+      },
+      "text": {
+        "en": "A December 2022 listing led to a second request in February 2023. The eBay seller gave no reply.",
+        "ru": "После объявления в декабре 2022 года вопрос о стикере задали ещё раз в феврале 2023 года. Продавец не ответил.",
+        "da": "Efter en annonce i december 2022 spurgte holdet igen i februar 2023. Sælgeren på eBay svarede ikke."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L202",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U07",
+      "kind": "unknown",
+      "day": "2023-02-24",
+      "title": {
+        "en": "An eBay search in March 2020",
+        "ru": "Поиск на eBay в марте 2020 года",
+        "da": "En søgning på eBay i marts 2020"
+      },
+      "text": {
+        "en": "The team asked an eBay seller about this copy in March 2020. A second request in February 2023 also went unanswered.",
+        "ru": "Игроки написали продавцу с eBay в марте 2020 года. В феврале 2023 года они спросили ещё раз. Ответа не получили.",
+        "da": "I marts 2020 skrev holdet til en sælger på eBay. I februar 2023 spurgte spillerne igen uden at få svar."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L183",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "L36",
+      "kind": "lost",
+      "day": "2023-02-25",
+      "title": {
+        "en": "The opened copy",
+        "ru": "Вскрытая коробка",
+        "da": "Den åbnede æske"
+      },
+      "text": {
+        "en": "An eBay seller had two copies. The sticker from the open one was missing. The sealed copy went to a shop and appears as U31.",
+        "ru": "У продавца с eBay было два издания. Стикер от вскрытой коробки пропал. Запечатанная попала в магазин и числится под номером U31.",
+        "da": "En sælger på eBay havde to eksemplarer. Mærket fra den åbne æske var væk. Den uåbnede æske kom til en butik og står som U31."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L155",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "U10",
+      "kind": "unknown",
+      "day": "2023-02-25",
+      "title": {
+        "en": "An April listing on eBay",
+        "ru": "Апрельское объявление на eBay",
+        "da": "En annonce på eBay i april"
+      },
+      "text": {
+        "en": "The first question about this sticker dates to April 2020. The team tried again in 2023, but the seller did not reply.",
+        "ru": "Впервые об этом стикере спросили в апреле 2020 года. В 2023 году игроки снова написали продавцу. Он не ответил.",
+        "da": "Spillerne spurgte om mærket i april 2020 og igen i 2023. Sælgeren svarede ikke."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L186",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U13",
+      "kind": "unknown",
+      "day": "2023-02-26",
+      "title": {
+        "en": "A copy offered in May 2020",
+        "ru": "Продажа в мае 2020 года",
+        "da": "Et eksemplar til salg i maj 2020"
+      },
+      "text": {
+        "en": "Players asked about the sticker in an eBay listing in May 2020. The seller gave no number, even after a second question in 2023.",
+        "ru": "В мае 2020 года игроки спросили о стикере по объявлению на eBay. В 2023 году вопрос повторили. Продавец номер не сообщил.",
+        "da": "Spillerne spurgte en sælger på eBay om mærket i maj 2020. De spurgte igen i 2023, men fik ikke nummeret."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L189",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U31",
+      "kind": "unknown",
+      "day": "2023-02-26",
+      "title": {
+        "en": "The sealed copy went to a shop",
+        "ru": "Запечатанная коробка в магазине",
+        "da": "Den uåbnede æske kom til en butik"
+      },
+      "text": {
+        "en": "The seller from L36 sold a second, sealed copy to a shop. The shop resold it and could not reach the buyer.",
+        "ru": "Продавец из записи L36 продал вторую коробку магазину. Она была запечатана. Магазин перепродал её и не смог связаться с покупателем.",
+        "da": "Sælgeren fra L36 solgte sin anden æske til en butik. Den var uåbnet. Butikken solgte den videre og kunne ikke få fat i køberen."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L207",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U19",
+      "kind": "unknown",
+      "day": "2023-02-27",
+      "title": {
+        "en": "An eBay listing from December 2020",
+        "ru": "Издание на eBay в декабре 2020 года",
+        "da": "En eBay-annonce fra december 2020"
+      },
+      "text": {
+        "en": "An eBay seller received two requests about the sticker, one in 2020 and one in 2023. Both went unanswered.",
+        "ru": "В декабре 2020 года игроки написали продавцу с eBay о стикере. В феврале 2023 года спросили ещё раз. Оба вопроса остались без ответа.",
+        "da": "Spillerne skrev til en sælger på eBay i december 2020 og i februar 2023. De fik ikke svar."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L195",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U21",
+      "kind": "unknown",
+      "day": "2023-02-28",
+      "title": {
+        "en": "An eBay offer from April 2021",
+        "ru": "Издание на eBay в апреле 2021 года",
+        "da": "Et tilbud på eBay i april 2021"
+      },
+      "text": {
+        "en": "Players went back to an April 2021 listing. The seller did not reply to their second question about the number.",
+        "ru": "Игроки вернулись к объявлению за апрель 2021 года. На повторный вопрос о номере стикера продавец не ответил.",
+        "da": "Spillerne fandt igen en annonce fra april 2021. Sælgeren svarede heller ikke anden gang, de spurgte om nummeret."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L197",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U23",
+      "kind": "unknown",
+      "day": "2023-03-01",
+      "title": {
+        "en": "An October 2021 listing",
+        "ru": "Объявление от октября 2021 года",
+        "da": "En annonce fra oktober 2021"
+      },
+      "text": {
+        "en": "The eBay listing led to questions in October 2021 and March 2023. Neither brought a reply.",
+        "ru": "По этому объявлению на eBay продавцу писали в октябре 2021 года и марте 2023 года. Ответа не получили.",
+        "da": "Spillerne skrev til sælgeren på eBay i oktober 2021 og marts 2023. Ingen af spørgsmålene fik svar."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L199",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U24",
+      "kind": "unknown",
+      "day": "2023-03-02",
+      "title": {
+        "en": "An eBay offer from January 2022",
+        "ru": "Издание на eBay в январе 2022 года",
+        "da": "Til salg på eBay i januar 2022"
+      },
+      "text": {
+        "en": "The team asked the seller for a number in January 2022 and again in March 2023. The sticker remains unidentified.",
+        "ru": "Игроки спросили продавца о номере в январе 2022 года и в марте 2023 года. Номер стикера в список не попал.",
+        "da": "Spillerne spurgte sælgeren om nummeret i januar 2022 og igen i marts 2023. De fik ikke nummeret."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L200",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U04",
+      "kind": "unknown",
+      "day": "2023-08-10",
+      "title": {
+        "en": "A question for the buyer",
+        "ru": "Вопрос покупателю",
+        "da": "Et spørgsmål til køberen"
+      },
+      "text": {
+        "en": "An eBay seller sold the box and passed the team’s question about the sticker to the buyer. The number never reached the list.",
+        "ru": "После продажи на eBay продавец передал покупателю вопрос о стикере. Номер в список не попал.",
+        "da": "Efter salget på eBay gav sælgeren køberen holdets spørgsmål om klistermærket. Nummeret kom ikke på listen."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L180",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "L37",
+      "kind": "lost",
+      "day": "2023-10-27",
+      "title": {
+        "en": "The seller checked again",
+        "ru": "Повторная проверка продавца",
+        "da": "Sælgeren tjekkede igen"
+      },
+      "text": {
+        "en": "At first an eBay seller thought the sticker was missing. A second reply that day confirmed the loss.",
+        "ru": "Сначала продавец с eBay только предположил, что стикер потерялся. В тот же день пришло подтверждение.",
+        "da": "En sælger på eBay troede først, at mærket var væk. Senere samme dag bekræftede sælgeren tabet."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L156",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L38",
+      "kind": "lost",
+      "day": "2023-12-27",
+      "title": {
+        "en": "The sticker missed the camera",
+        "ru": "Стикер не попал в кадр",
+        "da": "Mærket kom ikke med på billedet"
+      },
+      "text": {
+        "en": "The owner had lost the sticker but kept photos and video of the unboxing. A second look showed that the sticker never appeared.",
+        "ru": "Стикер потерялся, но у владельца остались фото и видео распаковки. При повторном просмотре выяснилось, что стикер в кадр не попал.",
+        "da": "Ejeren havde mistet mærket, men gemt fotos og video af udpakningen. Ved et nyt gennemsyn viste det sig, at mærket aldrig kom med i billedet."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L157",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "U64",
+      "kind": "unknown",
+      "day": "2025-08-12",
+      "title": {
+        "en": "A box in a Las Vegas shop",
+        "ru": "Коробка в магазине Лас-Вегаса",
+        "da": "En æske i en butik i Las Vegas"
+      },
+      "text": {
+        "en": "A shop advertised the edition on Facebook in 2025. Players asked about it in 2026 but got no sticker number.",
+        "ru": "В 2025 году магазин выставил издание на продажу в Facebook. В 2026 году игроки спросили о стикере. Номера они не получили.",
+        "da": "En butik satte udgaven til salg på Facebook i 2025. Spillerne spurgte i 2026, men fik ikke nummeret på mærket."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L240",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "L39",
+      "kind": "lost",
+      "day": "2025-08-13",
+      "title": {
+        "en": "A second box in the family",
+        "ru": "Вторая коробка в семье",
+        "da": "Endnu en æske i familien"
+      },
+      "text": {
+        "en": "A collector on Discord knew of another copy in the family. Its sticker was gone.",
+        "ru": "У родственника участника Discord тоже было коллекционное издание. Стикер на нём не сохранился.",
+        "da": "En samler på Discord kendte til endnu et eksemplar i familien. Klistermærket var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L158",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L40",
+      "kind": "lost",
+      "day": "2026-05-04",
+      "title": {
+        "en": "An answer two years after a photo",
+        "ru": "Ответ через два года после фото",
+        "da": "Et svar to år efter et foto"
+      },
+      "text": {
+        "en": "An Instagram post from 2024 showed the edition. In 2026 the owner confirmed on VK that the sticker was lost.",
+        "ru": "В 2024 году в Instagram появилось фото издания. В 2026 году владелец подтвердил во ВКонтакте потерю стикера.",
+        "da": "Et opslag på Instagram fra 2024 viste udgaven. I 2026 bekræftede ejeren på VK, at mærket var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L159",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "U36",
+      "kind": "unknown",
+      "day": "2026-08-16",
+      "title": {
+        "en": "Which edition was it?",
+        "ru": "Какое издание купили?",
+        "da": "Hvilken udgave var det?"
+      },
+      "text": {
+        "en": "The Reddit post called it a special edition. The replies confirmed it was the Collector’s Edition but gave no sticker number.",
+        "ru": "На Reddit издание назвали специальным. По ответам стало понятно, что речь о коллекционном издании. Номер стикера не указали.",
+        "da": "Et opslag på Reddit nævnte en særudgave. Svarene viste, at det var samlerudgaven, men gav ikke nummeret på mærket."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L212",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U58",
+      "kind": "unknown",
+      "day": "2026-08-16",
+      "title": {
+        "en": "A figure on Bluesky",
+        "ru": "Фигурка на фото в Bluesky",
+        "da": "En figur på Bluesky"
+      },
+      "text": {
+        "en": "The owner posted a photo of the figure from the Collector’s Edition on Bluesky. A reply asked about the sticker. Its number is still missing.",
+        "ru": "Владелец показал в Bluesky фигурку из коллекционного издания. Под снимком спросили о стикере. Номер пока неизвестен.",
+        "da": "Ejeren viste figuren fra samlerudgaven på Bluesky. En bruger spurgte til klistermærket under billedet. Nummeret mangler stadig."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L234",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U32",
+      "kind": "unknown",
+      "day": "2026-08-17",
+      "title": {
+        "en": "From Reddit to eBay",
+        "ru": "С Reddit на eBay",
+        "da": "Fra Reddit til eBay"
+      },
+      "text": {
+        "en": "A Reddit owner offered to check the sticker. A later post led the team to a buyer on eBay. The number is still missing.",
+        "ru": "Владелец с Reddit собирался проверить стикер. Позже по другой записи удалось найти покупателя на eBay. Номер остался неизвестен.",
+        "da": "En ejer på Reddit ville undersøge mærket. Et senere opslag førte holdet til en køber på eBay. Nummeret mangler stadig."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L208",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U35",
+      "kind": "unknown",
+      "day": "2026-08-17",
+      "title": {
+        "en": "A preorder on PSNProfiles",
+        "ru": "Предзаказ на форуме PSNProfiles",
+        "da": "En forudbestilling på PSNProfiles"
+      },
+      "text": {
+        "en": "A forum post confirmed a preorder. Raezores asked on the forum and on Twitter. Did the box ever arrive?",
+        "ru": "Старая запись на форуме подтверждает предзаказ. От Raezores пришёл вопрос на форум и в Twitter. Дошла ли коробка до покупателя?",
+        "da": "Et indlæg bekræftede en forudbestilling. Raezores spurgte på forummet og på Twitter. Nåede æsken frem?"
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L211",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U56",
+      "kind": "unknown",
+      "day": "2026-08-17",
+      "title": {
+        "en": "The art cards were a gift",
+        "ru": "Открытки оказались подарком",
+        "da": "Kortene var en gave"
+      },
+      "text": {
+        "en": "The person who posted the art cards on Instagram had received them as a gift. The box belonged to the person who gave the cards.",
+        "ru": "На фото в Instagram были открытки из коробки. Автору снимков их подарили. Само издание осталось у дарителя.",
+        "da": "Personen bag billederne på Instagram havde fået kortene i gave. Æsken tilhørte den person, der gav kortene."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L232",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "L41",
+      "kind": "lost",
+      "day": "2026-08-21",
+      "title": {
+        "en": "Six years after the first question",
+        "ru": "Через шесть лет после первого вопроса",
+        "da": "Seks år efter det første spørgsmål"
+      },
+      "text": {
+        "en": "In 2020 the box was at work and the owner could not check it. In 2026 an Instagram reply confirmed the loss.",
+        "ru": "В 2020 году коробка осталась на работе. Тогда владелец не мог проверить стикер. В 2026 году в Instagram пришло подтверждение потери.",
+        "da": "I 2020 stod æsken på arbejdet, og ejeren kunne ikke tjekke den. I 2026 bekræftede et svar på Instagram tabet."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L160",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L50",
+      "kind": "lost",
+      "day": "2026-08-21",
+      "title": {
+        "en": "A photo of the wrapping",
+        "ru": "Стикер на образце упаковки",
+        "da": "Et eksempel på indpakningen"
+      },
+      "text": {
+        "en": "Raezores showed the owner how the game came wrapped. The owner thought the sticker had gone in the bin years earlier.",
+        "ru": "На снимке от Raezores владелец увидел, как выглядели стикер и обёртка игры. По его словам, он мог выбросить стикер несколько лет назад.",
+        "da": "Raezores viste ejeren, hvordan spillet var pakket ind. Ejeren mente, at mærket nok var røget i skraldespanden flere år før."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L169",
+      "status": "probably_lost"
+    },
+    {
+      "id": "U03",
+      "kind": "unknown",
+      "day": "2026-08-21",
+      "title": {
+        "en": "A copy on Reddit",
+        "ru": "Издание с Reddit",
+        "da": "Et eksemplar på Reddit"
+      },
+      "text": {
+        "en": "An owner on Reddit confirmed having the edition but declined to join the search. The number remains unknown.",
+        "ru": "На Reddit владелец подтвердил покупку издания, но участвовать в поиске не захотел. Номер стикера остался неизвестен.",
+        "da": "En ejer på Reddit bekræftede at have udgaven, men ville ikke deltage i jagten. Nummeret er stadig ukendt."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L179",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U09",
+      "kind": "unknown",
+      "day": "2026-08-21",
+      "title": {
+        "en": "Two leads on ResetEra",
+        "ru": "Два участника форума ResetEra",
+        "da": "To spor på ResetEra"
+      },
+      "text": {
+        "en": "A member of ResetEra tried to contact two other members for Raezores. The team still needs a photo of the sticker.",
+        "ru": "По просьбе Raezores участник ResetEra попытался связаться ещё с двумя людьми на форуме. Сведений о стикере пока нет.",
+        "da": "Et medlem af ResetEra forsøgte at kontakte to andre på forummet for Raezores. Holdet mangler stadig oplysninger om mærket."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L185",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U12",
+      "kind": "unknown",
+      "day": "2026-08-21",
+      "title": {
+        "en": "A present for a friend",
+        "ru": "Подарок другу",
+        "da": "En gave til en ven"
+      },
+      "text": {
+        "en": "An Instagram comment led to someone who had given the box to a friend. The team never received a number for the gift.",
+        "ru": "По комментарию в Instagram удалось узнать, что коробку подарили другу. Номер стикера в список не попал.",
+        "da": "En kommentar på Instagram førte til en person, der havde givet æsken til en ven. Holdet fik ikke nummeret."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L188",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U14",
+      "kind": "unknown",
+      "day": "2026-08-21",
+      "title": {
+        "en": "A collection on Reddit",
+        "ru": "Коллекция на Reddit",
+        "da": "En samling på Reddit"
+      },
+      "text": {
+        "en": "A collector on Reddit knew a friend with a copy. The team followed the lead but never got the number.",
+        "ru": "Коллекционер с Reddit рассказал об издании у друга. Узнать номер стикера так и не удалось.",
+        "da": "En samler på Reddit havde en ven med et eksemplar. Spillerne fik ikke nummeret på mærket."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L190",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U37",
+      "kind": "unknown",
+      "day": "2026-08-21",
+      "title": {
+        "en": "A shipping label on Reddit",
+        "ru": "Покупатель с Reddit ждёт посылку",
+        "da": "Et fragtmærke på Reddit"
+      },
+      "text": {
+        "en": "A buyer on Reddit was waiting for the box. The tracking page showed that the sender had created a shipping label. The sticker number is still missing.",
+        "ru": "Покупатель на Reddit ждал посылку. По данным отслеживания, отправитель оформил почтовый ярлык. Номер стикера пока неизвестен.",
+        "da": "En køber på Reddit ventede på pakken. Sporingen viste, at afsenderen havde oprettet et fragtmærke. Holdet mangler stadig nummeret på klistermærket."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L213",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U38",
+      "kind": "unknown",
+      "day": "2026-08-21",
+      "title": {
+        "en": "A Reddit preorder from 2018",
+        "ru": "Предзаказ на Reddit в 2018 году",
+        "da": "En forudbestilling på Reddit i 2018"
+      },
+      "text": {
+        "en": "A comment on a 2018 post by twinysam mentions a preorder. The comment does not say whether the box arrived.",
+        "ru": "В комментарии к записи twinysam на Reddit за 2018 год упомянут предзаказ. Получил ли покупатель коробку?",
+        "da": "En kommentar til et opslag fra twinysam på Reddit i 2018 nævner en forudbestilling. Fik køberen æsken?"
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L214",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "L42",
+      "kind": "lost",
+      "day": "2026-08-22",
+      "title": {
+        "en": "A reply below the video",
+        "ru": "Ответ под видео",
+        "da": "Et svar under videoen"
+      },
+      "text": {
+        "en": "A player asked about the sticker under a YouTube video. The owner replied that day that it had gone in the bin.",
+        "ru": "Вопрос о стикере появился под роликом на YouTube. В тот же день владелец ответил, что выбросил его.",
+        "da": "En spiller spurgte om mærket under en video på YouTube. Samme dag svarede ejeren, at det var smidt ud."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L161",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "U40",
+      "kind": "unknown",
+      "day": "2026-08-23",
+      "title": {
+        "en": "A PlayStation photo on Instagram",
+        "ru": "Снимок издания в Instagram PlayStation",
+        "da": "Et foto fra PlayStation på Instagram"
+      },
+      "text": {
+        "en": "PlayStation posted a photo of the edition on Instagram. The photo does not establish who owned the box.",
+        "ru": "В аккаунте PlayStation в Instagram появился снимок издания. По нему нельзя определить, кому принадлежала коробка.",
+        "da": "PlayStation viste et foto af udgaven på Instagram. Billedet fortæller ikke, hvem der ejede æsken."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L216",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U41",
+      "kind": "unknown",
+      "day": "2026-08-23",
+      "title": {
+        "en": "A search through price records",
+        "ru": "Поиск по истории цен",
+        "da": "En søgning i gamle priser"
+      },
+      "text": {
+        "en": "A price search led to an owner’s post on PriceCharting. Players asked the site to pass on a question about the sticker.",
+        "ru": "Поиск по истории цен привёл к записи владельца на PriceCharting. Через администратора сайта ему передали вопрос о стикере.",
+        "da": "En søgning i gamle priser førte til en ejers opslag på PriceCharting. Spillerne bad siden give ejeren spørgsmålet om mærket."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L217",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U42",
+      "kind": "unknown",
+      "day": "2026-08-23",
+      "title": {
+        "en": "A second copy on PriceCharting",
+        "ru": "Второе издание на PriceCharting",
+        "da": "Endnu et eksemplar på PriceCharting"
+      },
+      "text": {
+        "en": "A second owner had posted on PriceCharting. The site helped the team ask about the sticker, but the number is still missing.",
+        "ru": "На PriceCharting нашлась запись ещё одного владельца. Вопрос о стикере передали через сайт. Номер пока неизвестен.",
+        "da": "Endnu en ejer havde skrevet på PriceCharting. Spørgsmålet om mærket gik gennem siden. Nummeret mangler stadig."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L218",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U43",
+      "kind": "unknown",
+      "day": "2026-08-23",
+      "title": {
+        "en": "A third owner on PriceCharting",
+        "ru": "Третий владелец на PriceCharting",
+        "da": "En tredje ejer på PriceCharting"
+      },
+      "text": {
+        "en": "The team reached a third owner through the price site and Twitter. Neither route yielded a sticker number.",
+        "ru": "Третьему владельцу с PriceCharting написали через сайт и в Twitter. Узнать номер стикера не удалось.",
+        "da": "Holdet skrev til en tredje ejer gennem PriceCharting og på Twitter. Ingen af delene gav et nummer."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L219",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U44",
+      "kind": "unknown",
+      "day": "2026-08-23",
+      "title": {
+        "en": "A forum thread about luxuries",
+        "ru": "Разговор о дорогих покупках",
+        "da": "En tråd om luksuskøb"
+      },
+      "text": {
+        "en": "A search for the link to the edition found a forum post about buying it. The buyer did not reply to the question about the sticker.",
+        "ru": "По ссылке на издание нашлось сообщение о покупке на форуме. На вопрос о стикере покупатель не ответил.",
+        "da": "En søgning på linket til udgaven førte til et indlæg om købet. Køberen svarede ikke på spørgsmålet om mærket."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L220",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "L46",
+      "kind": "lost",
+      "day": "2026-09-22",
+      "title": {
+        "en": "A second question on Reddit",
+        "ru": "Второй вопрос на Reddit",
+        "da": "Et nyt spørgsmål på Reddit"
+      },
+      "text": {
+        "en": "The first question in May went unanswered. In September the owner replied on Reddit that the sticker was lost.",
+        "ru": "Майский вопрос остался без ответа. В сентябре на Reddit владелец подтвердил потерю стикера.",
+        "da": "Spørgsmålet i maj fik intet svar. I september bekræftede ejeren på Reddit, at mærket var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L165",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L11",
+      "kind": "lost",
+      "day": "2026-09-25",
+      "title": {
+        "en": "One copy under two names",
+        "ru": "Одна коробка под двумя именами",
+        "da": "Ét eksemplar under to navne"
+      },
+      "text": {
+        "en": "A video and a Twitter reply led to the same owner. The team counted the lost sticker once, under L11, and linked L16 to it.",
+        "ru": "У автора видео и ответа в Twitter оказалось одно и то же издание. Потерю учли один раз под номером L11. Запись L16 ведёт сюда.",
+        "da": "En video og et svar på Twitter kom fra samme ejer. Holdet talte det mistede mærke én gang som L11 og lod L16 henvise til L11."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L130",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L43",
+      "kind": "lost",
+      "day": "2026-09-26",
+      "title": {
+        "en": "A dot between fingers",
+        "ru": "Точка между пальцами",
+        "da": "En prik mellem fingrene"
+      },
+      "text": {
+        "en": "The owner kept one unboxing photo. A dot is visible, but fingers hide the number. The sticker is lost.",
+        "ru": "У владельца остался один снимок стикера при распаковке. Точку видно, а номер закрывают пальцы. Сам стикер потерян.",
+        "da": "Ejeren havde ét foto af mærket fra udpakningen. Prikken er synlig, men fingrene skjuler nummeret. Mærket er væk."
+      },
+      "symbol": ".",
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L162",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "U47",
+      "kind": "unknown",
+      "day": "2026-09-26",
+      "title": {
+        "en": "Two sealed boxes on Reddit",
+        "ru": "Две запечатанные коробки на Reddit",
+        "da": "To uåbnede æsker på Reddit"
+      },
+      "text": {
+        "en": "One person on Reddit reported having two sealed copies. The team listed them together as U47. Neither number is known.",
+        "ru": "У одного участника Reddit оказались две запечатанные коробки. В списке это одна запись U47. Оба номера пока неизвестны.",
+        "da": "En bruger på Reddit havde to uåbnede æsker. Holdet samlede dem i én post, U47. Begge numre mangler."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L223",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "L44",
+      "kind": "lost",
+      "day": "2026-09-27",
+      "title": {
+        "en": "A box mentioned on YouTube",
+        "ru": "Издание из комментария на YouTube",
+        "da": "En æske nævnt på YouTube"
+      },
+      "text": {
+        "en": "A viewer reported losing the sticker. The team could not tie the copy to an earlier sale.",
+        "ru": "Зритель сообщил о потере стикера. Связать коробку с одной из прежних продаж не удалось.",
+        "da": "En seer fortalte, at mærket var væk. Holdet kunne ikke knytte æsken til et tidligere salg."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L163",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "U48",
+      "kind": "unknown",
+      "day": "2026-09-27",
+      "title": {
+        "en": "Hesitation after a video",
+        "ru": "Вскрывать ли коробку после ролика?",
+        "da": "Skulle æsken åbnes efter videoen?"
+      },
+      "text": {
+        "en": "Under Oddheader’s video the team found an owner reluctant to open the box. The sticker number is still missing.",
+        "ru": "В комментариях под видео Oddheader нашёлся владелец, который не решался вскрыть коробку. Номер стикера остался неизвестен.",
+        "da": "Under Oddheaders video fandt holdet en ejer, som tøvede med at åbne æsken. Nummeret mangler stadig."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L224",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U49",
+      "kind": "unknown",
+      "day": "2026-09-27",
+      "title": {
+        "en": "A question under Oddheader’s video",
+        "ru": "Вопрос под роликом Oddheader",
+        "da": "Et spørgsmål under Oddheaders video"
+      },
+      "text": {
+        "en": "Raezores and Ceelker replied to a YouTube comment. The team still needs to confirm whether the viewer had a copy.",
+        "ru": "Под комментарием к ролику Oddheader появились ответы Raezores и Ceelker. Было ли у зрителя коллекционное издание?",
+        "da": "Raezores og Ceelker svarede på en kommentar på YouTube. Havde seeren selv et eksemplar?"
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L225",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U50",
+      "kind": "unknown",
+      "day": "2026-09-27",
+      "title": {
+        "en": "A friend’s sealed copy",
+        "ru": "Запечатанная коробка у друга",
+        "da": "En vens uåbnede æske"
+      },
+      "text": {
+        "en": "A YouTube viewer mentioned a friend with a sealed copy. The friend hesitated to open it to check the sticker.",
+        "ru": "Зритель YouTube рассказал о друге с запечатанной коробкой. Друг не решался вскрыть её ради проверки стикера.",
+        "da": "En seer på YouTube fortalte om en vens uåbnede æske. Vennen tøvede med at åbne den for at tjekke mærket."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L226",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U51",
+      "kind": "unknown",
+      "day": "2026-09-27",
+      "title": {
+        "en": "A collector kept the box closed",
+        "ru": "Коллекционер не открыл коробку",
+        "da": "Samleren lod æsken være lukket"
+      },
+      "text": {
+        "en": "Another owner on YouTube was worried about opening the edition. The team could not get a number for this copy.",
+        "ru": "Ещё один владелец на YouTube опасался открывать коробку. Узнать номер стикера не удалось.",
+        "da": "Endnu en ejer på YouTube var betænkelig ved at åbne æsken. Holdet fik ikke nummeret på mærket."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L227",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U52",
+      "kind": "unknown",
+      "day": "2026-09-27",
+      "title": {
+        "en": "An unopened copy on YouTube",
+        "ru": "Нераспечатанное издание на YouTube",
+        "da": "Et uåbnet eksemplar på YouTube"
+      },
+      "text": {
+        "en": "A viewer still had a sealed edition. Players asked about the sticker, but no number followed.",
+        "ru": "У зрителя сохранилось запечатанное издание. Игроки спросили о стикере, но номер узнать не удалось.",
+        "da": "En seer havde stadig et uåbnet eksemplar. Spillerne spurgte om mærket, men fik ikke nummeret."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L228",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U53",
+      "kind": "unknown",
+      "day": "2026-09-27",
+      "title": {
+        "en": "Two possible owners on YouTube",
+        "ru": "Один комментарий о двух каналах",
+        "da": "To mulige ejere på YouTube"
+      },
+      "text": {
+        "en": "A viewer mentioned two YouTube channels. Raezores asked both creators. The comment did not say which one had the edition.",
+        "ru": "Зритель упомянул два канала на YouTube. Оба автора получили вопрос от Raezores. У кого из них могло быть издание?",
+        "da": "En seer nævnte to kanaler på YouTube. Raezores spurgte begge skabere. Kommentaren sagde ikke, hvem af dem der havde udgaven."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L229",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U54",
+      "kind": "unknown",
+      "day": "2026-09-27",
+      "title": {
+        "en": "A copy with a card",
+        "ru": "Издание с карточкой",
+        "da": "Et eksemplar med et kort"
+      },
+      "text": {
+        "en": "A viewer mentioned a copy with a card. Raezores and NeoRadiation replied. The exchange did not establish which edition the viewer had.",
+        "ru": "Зритель упомянул издание с карточкой. На комментарий ответили Raezores и NeoRadiation. Какое именно издание было у зрителя?",
+        "da": "En seer nævnte et eksemplar med et kort. Raezores og NeoRadiation svarede. Hvilken udgave havde seeren?"
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L230",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U01",
+      "kind": "unknown",
+      "day": "2026-09-28",
+      "title": {
+        "en": "A slash in the IGN video",
+        "ru": "Косая черта в ролике IGN",
+        "da": "En skråstreg hos IGN"
+      },
+      "text": {
+        "en": "A slash is visible in IGN’s video. The number is hard to read, and the team could not confirm whether the sticker survived.",
+        "ru": "В видео IGN видна косая черта. Номер разобрать не удалось. Сохранился ли стикер, редакция не подтвердила.",
+        "da": "I videoen fra IGN kan man se en skråstreg. Nummeret er svært at læse. Holdet fik ikke bekræftet, om klistermærket stadig findes."
+      },
+      "symbol": "/",
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L177",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U55",
+      "kind": "unknown",
+      "day": "2026-09-28",
+      "title": {
+        "en": "A figurine in a YouTube video",
+        "ru": "Фигурка на видео с YouTube",
+        "da": "En figur i en YouTube-video"
+      },
+      "text": {
+        "en": "A video that pex found showed the figurine. Neo asked about the sticker. The figurine alone cannot establish who owned the box.",
+        "ru": "В ролике на YouTube видна фигурка (pex). От Neo пришёл вопрос о стикере. По одной фигурке нельзя установить, кому принадлежала коробка.",
+        "da": "En video, som pex fandt, viste figuren. Neo spurgte til mærket. Figuren alene fortæller ikke, hvem der ejede æsken."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L231",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "L05",
+      "kind": "lost",
+      "day": "2026-10-05",
+      "title": {
+        "en": "The same copy on Reddit",
+        "ru": "То же издание на Reddit",
+        "da": "Samme eksemplar på Reddit"
+      },
+      "text": {
+        "en": "A Reddit comment led back to an owner from Discord. The owner confirmed the loss six years after the first report.",
+        "ru": "Через шесть лет после первого сообщения в Discord нашёлся комментарий того же владельца на Reddit. Владелец подтвердил потерю.",
+        "da": "En kommentar på Reddit førte tilbage til en ejer fra Discord. Seks år efter den første besked bekræftede ejeren tabet."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L124",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L47",
+      "kind": "lost",
+      "day": "2026-10-09",
+      "title": {
+        "en": "Sold without the sticker",
+        "ru": "Продажа без стикера",
+        "da": "Solgt uden klistermærket"
+      },
+      "text": {
+        "en": "A seller on Facebook Marketplace confirmed the loss. A player bought the copy that same day.",
+        "ru": "Продавец на Facebook Marketplace подтвердил потерю стикера. В тот же день игрок купил это издание.",
+        "da": "En sælger på Facebook Marketplace bekræftede tabet. En spiller købte eksemplaret samme dag."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L166",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "L45",
+      "kind": "lost",
+      "day": "2026-10-10",
+      "title": {
+        "en": "An edited comment",
+        "ru": "Поправка в комментарии",
+        "da": "En rettet kommentar"
+      },
+      "text": {
+        "en": "A viewer mentioned the edition under one Oddheader video. An edit under an older video confirmed the sticker was gone.",
+        "ru": "Зритель упомянул издание под роликом Oddheader. В исправленном комментарии под более старым видео он подтвердил потерю стикера.",
+        "da": "En seer omtalte udgaven under en video fra Oddheader. En rettet kommentar under en ældre video bekræftede, at mærket var væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L164",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "U17",
+      "kind": "unknown",
+      "day": "2026-10-13",
+      "title": {
+        "en": "A sealed box changed hands",
+        "ru": "Запечатанная коробка сменила владельца",
+        "da": "En lukket æske skiftede ejer"
+      },
+      "text": {
+        "en": "A collector bought a sealed copy from a friend. Players explained which wrapping to check but received no number.",
+        "ru": "Коллекционер купил у друга запечатанное издание. Игроки объяснили, на какой упаковке искать стикер, но номер не получили.",
+        "da": "En samler købte en uåbnet æske af en ven. Spillerne forklarede, hvor mærket sad, men fik ikke nummeret."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L193",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "L48",
+      "kind": "lost",
+      "day": "2026-10-20",
+      "title": {
+        "en": "An answer from VGMvinyl",
+        "ru": "Ответ из VGMvinyl",
+        "da": "Et svar fra VGMvinyl"
+      },
+      "text": {
+        "en": "In the VGMvinyl group on Discord an owner answered the call for photos. The sticker was already missing.",
+        "ru": "В группе VGMvinyl в Discord на просьбу о фото откликнулся владелец издания. Стикер к тому времени пропал.",
+        "da": "En ejer svarede på en efterlysning af fotos i gruppen VGMvinyl på Discord. Mærket var allerede væk."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L167",
+      "status": "confirmed_lost"
+    },
+    {
+      "id": "U61",
+      "kind": "unknown",
+      "day": "2026-10-22",
+      "title": {
+        "en": "A possible order on CheapAssGamer",
+        "ru": "Возможный заказ на CheapAssGamer",
+        "da": "En mulig bestilling på CheapAssGamer"
+      },
+      "text": {
+        "en": "A forum comment from March 2018 sounded like an order. The team asked about it. Did the writer actually buy the edition?",
+        "ru": "В марте 2018 года участник форума намекнул на заказ. Игроки переспросили, купил ли он издание.",
+        "da": "En kommentar på forummet fra marts 2018 lød som en bestilling. Holdet spurgte, om skribenten faktisk købte udgaven."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L237",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U57",
+      "kind": "unknown",
+      "day": "2026-10-24",
+      "title": {
+        "en": "A preorder in a YouTube comment",
+        "ru": "Предзаказ в комментарии на YouTube",
+        "da": "En forudbestilling nævnt på YouTube"
+      },
+      "text": {
+        "en": "An old comment mentioned a preorder. Raezores and Neo asked about it. Did the viewer receive the box and keep the sticker?",
+        "ru": "В старом комментарии зритель упомянул предзаказ. В ответ на комментарий пришли вопросы от Raezores и Neo. Получил ли зритель коробку и сохранил ли стикер?",
+        "da": "En gammel kommentar nævnte en forudbestilling. Raezores og Neo spurgte til den. Fik seeren æsken, og gemte seeren mærket?"
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L233",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U46",
+      "kind": "unknown",
+      "day": "2026-10-25",
+      "title": {
+        "en": "A figure mentioned on YouTube",
+        "ru": "Упоминание фигурки на YouTube",
+        "da": "En figur nævnt på YouTube"
+      },
+      "text": {
+        "en": "A viewer wrote about owning the figure from the box. Players asked about the sticker, but they still lack its number.",
+        "ru": "Зритель написал, что у него есть фигурка из коробки. Игроки спросили о стикере, но номер пока не получили.",
+        "da": "En seer skrev om sin figur fra æsken. Spillerne spurgte om mærket, men mangler stadig nummeret."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L222",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U60",
+      "kind": "unknown",
+      "day": "2026-10-25",
+      "title": {
+        "en": "A purchase mentioned under an article",
+        "ru": "Покупка в комментарии к статье",
+        "da": "Et køb omtalt under en artikel"
+      },
+      "text": {
+        "en": "A reader mentioned buying the edition in a comment around 2018. A later question about the sticker went unanswered.",
+        "ru": "Примерно в 2018 году читатель упомянул покупку в комментарии к статье. Позже ему задали вопрос о стикере. Ответа не было.",
+        "da": "Omkring 2018 nævnte en læser købet i en kommentar til en artikel. Et senere spørgsmål om mærket fik intet svar."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L236",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U62",
+      "kind": "unknown",
+      "day": "2026-10-25",
+      "title": {
+        "en": "Two preorders in one Discord message",
+        "ru": "Два предзаказа в одном сообщении Discord",
+        "da": "To forudbestillinger i én Discord-besked"
+      },
+      "text": {
+        "en": "A member of a collectors’ server mentioned two preorders. The account is now gone. The team counts one lead until it can confirm delivery.",
+        "ru": "Участник сервера коллекционеров упомянул два предзаказа. Теперь учётная запись удалена. В списке одна строка. Дошли ли коробки?",
+        "da": "En bruger på en server for samlere nævnte to forudbestillinger. Kontoen er siden slettet. Holdet har én post og mangler bekræftelse på leveringen."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L238",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "U63",
+      "kind": "unknown",
+      "day": "2026-11-23",
+      "title": {
+        "en": "The separately packed PS4 game",
+        "ru": "Отдельная упаковка игры для PS4",
+        "da": "PS4-spillet lå for sig"
+      },
+      "text": {
+        "en": "The owner planned to give the box to a museum but could not locate the separately packed PS4 game. That is where the sticker belongs.",
+        "ru": "Владелец собирался подарить коробку музею. Он не помнил, где лежит отдельно упакованная игра для PS4. Стикер нужно искать на её пакете.",
+        "da": "Ejeren ville give æsken til et museum, men vidste ikke, hvor det særskilt pakkede PS4-spil var. Mærket sidder på spillets pose."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L239",
+      "status": "owner_confirmed"
+    },
+    {
+      "id": "U65",
+      "kind": "unknown",
+      "day": "2026-11-23",
+      "title": {
+        "en": "A listing on Xianyu",
+        "ru": "Объявление на Xianyu",
+        "da": "En annonce på Xianyu"
+      },
+      "text": {
+        "en": "A seller listed an opened copy in its original packaging. The photos on Xianyu do not show a legible sticker number.",
+        "ru": "На Xianyu выставили вскрытую коробку в заводской упаковке. На снимках в объявлении номер стикера не прочитать.",
+        "da": "En sælger satte en åbnet æske i original emballage til salg på Xianyu. Nummeret kan ikke læses på billederne i annoncen."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L241",
+      "status": "not_confirmed"
+    },
+    {
+      "id": "L49",
+      "kind": "lost",
+      "day": "2026-12-14",
+      "title": {
+        "en": "A seven-year-old comment",
+        "ru": "Комментарий семилетней давности",
+        "da": "En syv år gammel kommentar"
+      },
+      "text": {
+        "en": "A comment under a 2019 Facebook post from iam8bit led to an owner. Two days after the question, the owner confirmed the loss.",
+        "ru": "Под записью iam8bit за 2019 год в Facebook нашёлся комментарий владельца. Через два дня после вопроса он подтвердил потерю стикера.",
+        "da": "En kommentar til et opslag fra iam8bit på Facebook i 2019 førte til en ejer. To dage efter spørgsmålet bekræftede ejeren tabet."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L168",
+      "status": "confirmed_lost"
+    }
+  ],
+  "status_labels": {
+    "confirmed_lost": {
+      "en": "Confirmed lost",
+      "ru": "Потеря подтверждена",
+      "da": "Bekræftet tabt"
+    },
+    "probably_lost": {
+      "en": "Probably lost",
+      "ru": "Вероятно, потерян",
+      "da": "Sandsynligvis tabt"
+    },
+    "owner_confirmed": {
+      "en": "Owner confirmed",
+      "ru": "Владелец подтверждён",
+      "da": "Ejer bekræftet"
+    },
+    "not_confirmed": {
+      "en": "Not confirmed",
+      "ru": "Нет подтверждения",
+      "da": "Ikke bekræftet"
+    }
+  },
+  "search": [
+    {
+      "id": "platforms",
+      "kind": "search",
+      "day": "2026-12-22",
+      "title": {
+        "en": "Where players found leads",
+        "ru": "Где искали стикеры",
+        "da": "Hvor spillerne fandt spor"
+      },
+      "text": {
+        "en": "The team mentions Raezores for 50 stickers with photos, sometimes in a later update. Each bar counts where the team first found a lead.",
+        "ru": "В списке команды у 50 стикеров с фото есть имя Raezores, иногда в поздних дополнениях. Столбики показывают, где команда впервые узнала о каждой коробке.",
+        "da": "Holdet nævner Raezores ved 50 mærker med foto, nogle gange i en senere tilføjelse. Søjlerne viser, hvor holdet fandt det første spor af hvert eksemplar."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96",
+      "stickers": [],
+      "bars": [
+        {
+          "label": "Twitter",
+          "count": 21
+        },
+        {
+          "label": "eBay",
+          "count": 13
+        },
+        {
+          "label": "Facebook",
+          "count": 4
+        },
+        {
+          "label": "Reddit",
+          "count": 4
+        },
+        {
+          "label": "Instagram",
+          "count": 3
+        },
+        {
+          "label": "Discord",
+          "count": 2
+        },
+        {
+          "label": "Google Images",
+          "count": 2
+        },
+        {
+          "label": "YouTube",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "letters",
+      "kind": "search",
+      "day": null,
+      "title": {
+        "en": "How players found owners",
+        "ru": "Как находили владельцев",
+        "da": "Sådan fandt spillerne ejerne"
+      },
+      "text": {
+        "en": "Raezores wrote to owners after searching Twitter, Reddit, forums and comments on news stories as far back as the March 2018 announcement.",
+        "ru": "По словам Raezores, игроки искали владельцев в Twitter, на Reddit и на форумах и писали им. Читали и комментарии к новостям вплоть до анонса в марте 2018 года.",
+        "da": "Raezores ledte på Twitter, Reddit og fora og læste kommentarer til nyheder helt tilbage til annonceringen i marts 2018. Så skrev Raezores til ejerne."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96",
+      "stickers": []
+    },
+    {
+      "id": "wait296",
+      "kind": "search",
+      "day": "2020-08-16",
+      "title": {
+        "en": "Almost five months for one photo",
+        "ru": "Почти пять месяцев в ожидании фото",
+        "da": "Næsten fem måneders ventetid på ét foto"
+      },
+      "text": {
+        "en": "Raezores first wrote to the owner in March. The box was at the office. In August, almost five months later, Raezores shared the photo of sticker 296.",
+        "ru": "В марте владельцу ушло первое письмо от Raezores. Коробка лежала в офисе. Почти через пять месяцев, в августе, от Raezores пришло фото стикера 296.",
+        "da": "Raezores skrev til ejeren i marts. Æsken stod på kontoret. I august, næsten fem måneder senere, delte Raezores et foto af mærke 296."
+      },
+      "symbol": null,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/744629490113708203",
+      "stickers": [
+        296
+      ]
+    },
+    {
+      "id": "pair178",
+      "kind": "search",
+      "day": "2022-01-29",
+      "title": {
+        "en": "One request, two stickers",
+        "ru": "Одна просьба, два стикера",
+        "da": "Én forespørgsel, to mærker"
+      },
+      "text": {
+        "en": "Raezores asked an eBay seller for a clearer photo of sticker 178. The seller had a second copy and sent photos of both stickers, 178 and 179.",
+        "ru": "В письме от Raezores была просьба снять стикер 178 почётче. У продавца с eBay оказалось два издания. Он прислал фото обоих стикеров, 178 и 179.",
+        "da": "Raezores bad en sælger på eBay om et tydeligere foto af mærke 178. Sælgeren havde to eksemplarer og sendte fotos af begge mærker, 178 og 179."
+      },
+      "symbol": null,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/937015367539228752",
+      "stickers": [
+        178,
+        179
+      ]
+    },
+    {
+      "id": "box223",
+      "kind": "search",
+      "day": "2026-01-04",
+      "title": {
+        "en": "The same collector five years later",
+        "ru": "Пять лет спустя у того же коллекционера",
+        "da": "Den samme samler fem år senere"
+      },
+      "text": {
+        "en": "In 2020 a collector told Raezores he had no copy. Five years later he bought the box with sticker 223 that Raezores had spotted on eBay.",
+        "ru": "В 2020 году коллекционер ответил Raezores, что издания у него нет. Через пять лет он купил именно ту коробку со стикером 223, что нашлась на eBay.",
+        "da": "I 2020 svarede en samler Raezores, at han ikke havde udgaven. Fem år senere købte han netop den æske med mærke 223, som Raezores havde set på eBay."
+      },
+      "symbol": null,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1457499817524723828",
+      "stickers": [
+        223
+      ]
+    },
+    {
+      "id": "again",
+      "kind": "search",
+      "day": null,
+      "title": {
+        "en": "A familiar box",
+        "ru": "Знакомая коробка",
+        "da": "En velkendt æske"
+      },
+      "text": {
+        "en": "Raezores often spent hours searching for an owner. The photo would show a familiar number. Sometimes the same box had changed hands.",
+        "ru": "По словам Raezores, на поиск владельца часто уходили часы. А на фото оказывался знакомый номер. Коробка могла сменить владельца.",
+        "da": "Raezores brugte ofte timer på at finde en ejer. Så viste billedet et nummer, der allerede var på listen. Æsken kunne have skiftet ejer."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L66",
+      "stickers": []
+    },
+    {
+      "id": "missing",
+      "kind": "search",
+      "day": null,
+      "title": {
+        "en": "Why keep searching?",
+        "ru": "Зачем продолжать поиски?",
+        "da": "Hvorfor lede videre?"
+      },
+      "text": {
+        "en": "Photos fill 66 of 108 places. The team lists 49 confirmed or likely losses and 52 cases where the sticker number or fate is still unknown.",
+        "ru": "По фото заполнили 66 из 108 мест. В списке 49 подтверждённых или вероятных потерь. Ещё в 52 случаях неизвестен номер стикера или его судьба.",
+        "da": "Fotos dækker 66 af 108 pladser. Holdet har registreret 49 sikre eller sandsynlige tab. I 52 andre tilfælde mangler nummeret eller oplysninger om mærkets skæbne."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L114-L242",
+      "stickers": []
+    },
+    {
+      "id": "help",
+      "kind": "search",
+      "day": "2026-09-07",
+      "title": {
+        "en": "How to help",
+        "ru": "Как помочь",
+        "da": "Sådan kan du hjælpe"
+      },
+      "text": {
+        "en": "Open the box. A white sticker holds the black paper closed beside the disc. Leave the paper sealed. Send one photo of the sign and number. Old photos help too.",
+        "ru": "Откройте коробку. Рядом с диском белый стикер скрепляет чёрную бумагу. Не разворачивайте её. Пришлите знак и номер на одном фото. Подойдёт и старый снимок.",
+        "da": "Åbn æsken. Ved siden af disken holder et hvidt mærke det sorte papir lukket. Lad papiret være lukket. Send ét foto af tegn og nummer. Gamle fotos kan også bruges."
+      },
+      "symbol": null,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1546422203526938664",
+      "stickers": []
+    },
+    {
+      "id": "frame436",
+      "kind": "search",
+      "day": "2024-06-23",
+      "title": {
+        "en": "From Twitter to sticker 436",
+        "ru": "От записи в Twitter до стикера 436",
+        "da": "Fra Twitter til mærke 436"
+      },
+      "text": {
+        "en": "Raezores followed posts on Twitter to an unboxing video on YouTube. A single frame showed a dash and the number 436.",
+        "ru": "По записям в Twitter нашёлся ролик с распаковкой на YouTube (Raezores). На одном кадре удалось разглядеть тире и номер 436.",
+        "da": "Opslag på Twitter førte Raezores til en video på YouTube, hvor en samler åbnede æsken. På et enkelt billede kunne man se en streg og nummeret 436."
+      },
+      "symbol": "-",
+      "stickers": [
+        436
+      ],
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1254231720748777563"
+    },
+    {
+      "id": "copies",
+      "kind": "search",
+      "day": "2026-08-22",
+      "title": {
+        "en": "How many copies were there?",
+        "ru": "Сколько коробок выпустили?",
+        "da": "Hvor mange eksemplarer blev der lavet?"
+      },
+      "text": {
+        "en": "Players estimated a run of 500 to 600 copies (Raezores). The highest number in a photo is 597. The actual size of the run remains unknown.",
+        "ru": "По оценке игроков, вышло от 500 до 600 коробок (Raezores). На фото нет номера выше 597. Точный тираж по этому номеру не определить.",
+        "da": "Spillerne gættede på et oplag mellem 500 og 600 (Raezores). Det højeste nummer på et foto er 597. Det afslører ikke det præcise oplag."
+      },
+      "symbol": null,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971",
+      "stickers": [
+        597
+      ],
+      "links": [
+        {
+          "label": {
+            "en": "Sticker 597",
+            "ru": "Стикер 597",
+            "da": "Klistermærke 597"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L97"
+        },
+        {
+          "label": {
+            "en": "Earlier estimates",
+            "ru": "Ранние оценки",
+            "da": "Tidligere skøn"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275526716194818/1162038607444463616"
+        },
+        {
+          "label": {
+            "en": "Reading the number",
+            "ru": "Как прочитали номер",
+            "da": "Sådan blev nummeret læst"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/667503754265886740"
+        }
+      ]
+    },
+    {
+      "id": "odd2020",
+      "kind": "search",
+      "day": "2020-04-21",
+      "title": {
+        "en": "Oddheader’s video of 20 April 2020",
+        "ru": "Ролик Oddheader от 20 апреля 2020 года",
+        "da": "Oddheaders video fra 20. april 2020"
+      },
+      "text": {
+        "en": "Oddheader’s video brought Panda to the hunt. On 21 April Panda found an address in an index. Santi recognised it from the sticker backgrounds.",
+        "ru": "Ролик Oddheader привёл Panda к поискам. 21 апреля от Panda пришёл адрес из указателя. На рисунке из фонов стикеров был тот же адрес (Santi).",
+        "da": "Oddheaders video fik Panda med i jagten. Den 21. april fandt Panda en adresse i et indeks. Santi genkendte den fra mærkernes baggrunde."
+      },
+      "symbol": null,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451",
+      "stickers": [],
+      "links": [
+        {
+          "label": {
+            "en": "Video from 2020",
+            "ru": "Ролик 2020 года",
+            "da": "Video fra 2020"
+          },
+          "url": "https://www.youtube.com/watch?v=ec_8HLCboDI"
+        },
+        {
+          "label": {
+            "en": "Panda joined the search",
+            "ru": "Сообщение Panda",
+            "da": "Panda kom med i jagten"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275526716194818/702000204542640158"
+        },
+        {
+          "label": {
+            "en": "The address",
+            "ru": "Адрес",
+            "da": "Adressen"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"
+        }
+      ]
+    },
+    {
+      "id": "odd2026",
+      "kind": "search",
+      "day": "2026-09-27",
+      "title": {
+        "en": "Two more videos by Oddheader",
+        "ru": "Ещё два ролика Oddheader",
+        "da": "To nye videoer fra Oddheader"
+      },
+      "text": {
+        "en": "After the second video came 476 from TheNinjaDefuse, 072 from ColinFrick and 317 via ColinFrick. After the third came reports of dots on 369 and 427 without photos.\n\nThe September video brought pex to the hunt. New sources for 021, 223 and 324 came from pex. A Reddit reply led to U47, two sealed copies.",
+        "ru": "После второго ролика пришли фото 476 от TheNinjaDefuse, 072 от ColinFrick и 317 через ColinFrick. После третьего зрители сообщили о точках на 369 и 427 без фото.\n\nПосле сентябрьского ролика от pex пришли новые источники по 021, 223 и 324. Ответ на Reddit дал запись U47 о двух запечатанных изданиях.",
+        "da": "Efter video to kom 476 fra TheNinjaDefuse, 072 fra ColinFrick og 317 via ColinFrick. Efter video tre kom meldinger om prikker på 369 og 427 uden fotos.\n\nVideoen i september fik pex med i jagten. Fra pex kom nye kilder til 021, 223 og 324. Et svar på Reddit gav post U47 om to forseglede eksemplarer."
+      },
+      "symbol": null,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388",
+      "stickers": [
+        476,
+        72,
+        317
+      ],
+      "links": [
+        {
+          "label": {
+            "en": "December 2025",
+            "ru": "Декабрь 2025 года",
+            "da": "December 2025"
+          },
+          "url": "https://www.youtube.com/watch?v=eXxklNxsVWw"
+        },
+        {
+          "label": {
+            "en": "Photo of 476",
+            "ru": "Снимок 476",
+            "da": "Foto af 476"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/1452914360019189912"
+        },
+        {
+          "label": {
+            "en": "Photo of 072",
+            "ru": "Снимок 072",
+            "da": "Foto af 072"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/1452937605753606295"
+        },
+        {
+          "label": {
+            "en": "September 2026",
+            "ru": "Сентябрь 2026 года",
+            "da": "September 2026"
+          },
+          "url": "https://www.youtube.com/watch?v=ZqYhhptmhmo"
+        },
+        {
+          "label": {
+            "en": "Report of 427",
+            "ru": "Сообщение о 427",
+            "da": "Melding om 427"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"
+        },
+        {
+          "label": {
+            "en": "Photo of 317 from a seller",
+            "ru": "Фото 317 от продавца",
+            "da": "Sælgerens foto af 317"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/1453340240344387636"
+        },
+        {
+          "label": {
+            "en": "Sticker 021",
+            "ru": "Стикер 021",
+            "da": "Klistermærke 021"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L18"
+        },
+        {
+          "label": {
+            "en": "Sticker 223",
+            "ru": "Стикер 223",
+            "da": "Klistermærke 223"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L53"
+        },
+        {
+          "label": {
+            "en": "Sticker 324",
+            "ru": "Стикер 324",
+            "da": "Klistermærke 324"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L68"
+        },
+        {
+          "label": {
+            "en": "Two sealed copies (U47)",
+            "ru": "Два запечатанных издания (U47)",
+            "da": "To forseglede eksemplarer (U47)"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L223"
+        }
+      ]
+    },
+    {
+      "id": "identified",
+      "kind": "search",
+      "day": "2026-10-14",
+      "title": {
+        "en": "Three entries that gained numbers",
+        "ru": "Как у трёх записей появились номера",
+        "da": "Tre poster fik numre"
+      },
+      "text": {
+        "en": "U08 led to 296 in almost five months. In 2026 players matched U39 to 597 in three days and U45 to 475 in just over three weeks. Both photos were years old.",
+        "ru": "У U08 номер 296 появился почти через пять месяцев. В 2026 году U39 связали с 597 за три дня, а U45 с 475 за три с лишним недели. Обоим фото было уже несколько лет.",
+        "da": "Efter knap fem måneder fik U08 nummer 296. I 2026 knyttede spillerne U39 til 597 på tre dage og U45 til 475 på godt tre uger. Begge fotos var flere år gamle."
+      },
+      "symbol": null,
+      "link": "https://discord.com/channels/460626942190813184/1552078195631726612/1559995618980667403",
+      "stickers": [
+        296,
+        597,
+        475
+      ],
+      "links": [
+        {
+          "label": {
+            "en": "Entry U08",
+            "ru": "Запись U08",
+            "da": "Post U08"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L184"
+        },
+        {
+          "label": {
+            "en": "Sticker 296",
+            "ru": "Стикер 296",
+            "da": "Klistermærke 296"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L64"
+        },
+        {
+          "label": {
+            "en": "Entry U39",
+            "ru": "Запись U39",
+            "da": "Post U39"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L215"
+        },
+        {
+          "label": {
+            "en": "Sticker 597",
+            "ru": "Стикер 597",
+            "da": "Klistermærke 597"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L97"
+        },
+        {
+          "label": {
+            "en": "Entry U45",
+            "ru": "Запись U45",
+            "da": "Post U45"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L221"
+        },
+        {
+          "label": {
+            "en": "Sticker 475",
+            "ru": "Стикер 475",
+            "da": "Klistermærke 475"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L94"
+        }
+      ]
+    },
+    {
+      "id": "abroad",
+      "kind": "search",
+      "day": "2026-11-23",
+      "title": {
+        "en": "Looking for owners across borders",
+        "ru": "Поиски владельцев в разных странах",
+        "da": "Jagten på ejere i flere lande"
+      },
+      "text": {
+        "en": "One box reached the US while its owner was abroad. In other searches, Man helped on VK in Russian and heritage wrote to a seller on Xianyu in Chinese.",
+        "ru": "Коробка пришла в США, а владелец был в другой стране. В других случаях помогла переписка на русском в VK (Man) и на китайском на Xianyu (heritage).",
+        "da": "Én æske kom til USA, mens ejeren var i et andet land. I andre sager hjalp Man på russisk på VK, og heritage skrev til en sælger på kinesisk på Xianyu."
+      },
+      "symbol": null,
+      "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L241",
+      "stickers": [],
+      "links": [
+        {
+          "label": {
+            "en": "Entry U11",
+            "ru": "Запись U11",
+            "da": "Post U11"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L187"
+        },
+        {
+          "label": {
+            "en": "Entry L40",
+            "ru": "Запись L40",
+            "da": "Post L40"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L159"
+        },
+        {
+          "label": {
+            "en": "Entry U65",
+            "ru": "Запись U65",
+            "da": "Post U65"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L241"
+        }
+      ]
+    },
+    {
+      "id": "fewer",
+      "kind": "search",
+      "day": "2026-12-25",
+      "title": {
+        "en": "Why are new numbers harder to find?",
+        "ru": "Почему новые номера встречаются всё реже?",
+        "da": "Hvorfor er nye numre sværere at finde?"
+      },
+      "text": {
+        "en": "In 2020 photos revealed 58 new numbers. From 2021 to 2026 only one to six appeared each year. A new listing often shows a box the team already knows.",
+        "ru": "В 2020 году на фото нашли 58 новых номеров. С 2021 по 2026 год прибавлялось от одного до шести в год. В новых объявлениях часто попадаются знакомые коробки.",
+        "da": "I 2020 viste fotos 58 nye numre. Fra 2021 til 2026 kom der kun ét til seks nye om året. Nye annoncer viser ofte æsker, som holdet allerede kender."
+      },
+      "symbol": null,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971",
+      "stickers": [
+        47
+      ],
+      "links": [
+        {
+          "label": {
+            "en": "The same sticker 047",
+            "ru": "Тот же стикер 047",
+            "da": "Det samme mærke 047"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/1550833131404398595"
+        },
+        {
+          "label": {
+            "en": "Search time",
+            "ru": "Время на поиски",
+            "da": "Tid brugt på søgningen"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md#time-spent-on-the-searches"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "kind": "search",
+      "day": "2026-12-25",
+      "title": {
+        "en": "What can a photo prove?",
+        "ru": "Что доказывает снимок?",
+        "da": "Hvad beviser et foto?"
+      },
+      "text": {
+        "en": "A photo can confirm a number and a sign. A repeat every 108 stickers fits the photos so far. A longer pattern could also fit.",
+        "ru": "По фото можно проверить номер и знак. Повтор через 108 стикеров пока подходит ко всем снимкам. Более длинный ряд тоже возможен.",
+        "da": "Et foto kan bekræfte et nummer og et tegn. Et mønster på 108 tegn passer med alle fotos indtil nu. Længere mønstre passer også."
+      },
+      "symbol": null,
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056",
+      "stickers": [
+        444,
+        336
+      ],
+      "links": [
+        {
+          "label": {
+            "en": "Dashes on 336 and 444",
+            "ru": "Тире на 336 и 444",
+            "da": "Streger på 336 og 444"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/1353387421953425493"
+        },
+        {
+          "label": {
+            "en": "Testing 108 places",
+            "ru": "Проверка 108 мест",
+            "da": "Prøven med 108 pladser"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "docs2018",
+      "title": {
+        "en": "2018. From Discord to Google Docs",
+        "ru": "2018. Из Discord в Google Docs",
+        "da": "2018. Fra Discord til Google Docs"
+      },
+      "text": {
+        "en": "On 25 June a player suggested a shared record of each find and how to repeat it. Pitch Bright kept the printer notes. On 30 June the group shared a Google Docs link.",
+        "ru": "25 июня в Discord предложили записывать находки и способы их повторить. Список распечаток вёл Pitch Bright. 30 июня появилась ссылка на общий документ Google Docs.",
+        "da": "Den 25. juni foreslog en spiller at samle fund og fremgangsmåder i ét dokument. Pitch Bright samlede udskrifterne. Den 30. juni delte gruppen linket til Google Docs."
+      },
+      "link": "https://discord.com/channels/460626942190813184/460626942190813186/460643186331615232",
+      "links": [
+        {
+          "label": {
+            "en": "Pitch Bright’s notes",
+            "ru": "Записи Pitch Bright",
+            "da": "Pitch Brights noter"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/461450111843696651"
+        },
+        {
+          "label": {
+            "en": "The shared document",
+            "ru": "Общий документ",
+            "da": "Det fælles dokument"
+          },
+          "url": "https://discord.com/channels/460626942190813184/462637922944811028/462686163736461312"
+        }
+      ]
+    },
+    {
+      "id": "table2020",
+      "title": {
+        "en": "2020. A table of sticker owners",
+        "ru": "2020. Таблица владельцев стикеров",
+        "da": "2020. En tabel over ejere"
+      },
+      "text": {
+        "en": "Raezores and other players recorded the source, who had the box, who wrote to the owner and when. They added replies, even when the sticker was lost.",
+        "ru": "В таблице Raezores и другие игроки указывали источник и владельца. Рядом отмечали, кто и когда ему написал. Сохраняли и ответы о потерях.",
+        "da": "Raezores og andre spillere skrev kilden, ejeren og datoen i en tabel. De noterede, hvem der skrev til ejeren, og gemte også svar om mistede mærker."
+      },
+      "link": "https://discord.com/channels/460626942190813184/461275526716194818/689150938384039977",
+      "links": [
+        {
+          "label": {
+            "en": "A note about an owner",
+            "ru": "Запись о владельце",
+            "da": "En note om en ejer"
+          },
+          "url": "https://discord.com/channels/460626942190813184/461275582970462209/690178214978519151"
+        },
+        {
+          "label": {
+            "en": "How Raezores kept the list",
+            "ru": "Записи Raezores",
+            "da": "Sådan førte Raezores listen"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md"
+        }
+      ]
+    },
+    {
+      "id": "github2020",
+      "title": {
+        "en": "2020. The public archive on GitHub",
+        "ru": "2020. Открытый архив на GitHub",
+        "da": "2020. Det åbne arkiv på GitHub"
+      },
+      "text": {
+        "en": "On 21 April twinysam opened the archive to everyone. Players can trace a find from the puzzle page to a photo, saved file or the original message.",
+        "ru": "21 апреля архив twinysam стал доступен всем. Из разбора загадки можно перейти к фотографии, сохранённому файлу или первому сообщению о находке.",
+        "da": "Den 21. april åbnede twinysam arkivet for alle. Fra en gåde kan man følge sporene til et foto, en gemt fil eller den oprindelige besked."
+      },
+      "link": "https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503",
+      "links": [
+        {
+          "label": {
+            "en": "The archive",
+            "ru": "Архив",
+            "da": "Arkivet"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG"
+        },
+        {
+          "label": {
+            "en": "Sticker list",
+            "ru": "Список стикеров",
+            "da": "Listen over mærker"
+          },
+          "url": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"
+        }
+      ]
+    },
+    {
+      "id": "site2026",
+      "title": {
+        "en": "2026. The map and the book",
+        "ru": "2026. Карта и книга",
+        "da": "2026. Kortet og bogen"
+      },
+      "text": {
+        "en": "Kappa brought the finds together on the map and in a book. The site reads the team list from GitHub. Each lost or unknown sticker links to its entry.",
+        "ru": "Kappa собрал находки на карте и в книге. Сайт берёт список команды с GitHub. В каждой карточке потери или неизвестного стикера есть ссылка на запись из списка.",
+        "da": "Kappa samlede fundene på kortet og i en bog. Siden henter holdets liste fra GitHub. Hvert kort om et mistet eller ukendt mærke har et link til posten."
+      },
+      "link": "https://sashaok123.github.io/INSIDE-ARG-Map/",
+      "links": [
+        {
+          "label": {
+            "en": "Map of finds",
+            "ru": "Карта находок",
+            "da": "Kort over fund"
+          },
+          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/#view=flow"
+        },
+        {
+          "label": {
+            "en": "Project on GitHub",
+            "ru": "Проект на GitHub",
+            "da": "Projekt på GitHub"
+          },
+          "url": "https://github.com/sashaok123/INSIDE-ARG-Map"
+        },
+        {
+          "label": {
+            "en": "List used by the site",
+            "ru": "Список для сайта",
+            "da": "Sidens liste"
+          },
+          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/live/twinysam.json"
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "title": {
+      "en": "Who to credit in a video",
+      "ru": "Кого упомянуть в ролике",
+      "da": "Hvem kan du takke i videoen?"
+    },
+    "short": {
+      "en": "Video credits",
+      "ru": "Для авторов роликов",
+      "da": "Til videoskabere"
+    },
+    "intro": {
+      "en": "If you tell this story, please name the players whose work you show. The links lead to their posts. You can copy this line into your video description.",
+      "ru": "Если рассказываете об этих находках, упомяните тех, чью работу показываете. По ссылкам можно прочитать их сообщения. Строку ниже можно добавить в описание ролика.",
+      "da": "Fortæller du historien, så nævn gerne de spillere, hvis arbejde du viser. Linkene fører til deres indlæg. Du kan kopiere denne linje til videobeskrivelsen."
+    },
+    "items": [
+      {
+        "id": "printer",
+        "title": {
+          "en": "The PC printer and the acorn",
+          "ru": "Принтер на ПК и жёлудь",
+          "da": "Printeren på pc og agernet"
+        },
+        "text": {
+          "en": "AsinoEsel listed the printer lines. Neuralzen shared the first picture. LukeFZ completed the acorn, and ftsh read the number 41.",
+          "ru": "Список строк принтера составил AsinoEsel. Первый рисунок пришёл от Neuralzen. На полном рисунке жёлудя от LukeFZ удалось прочитать число 41 (ftsh).",
+          "da": "AsinoEsel samlede printerens linjer. Neuralzen delte det første billede. LukeFZ gjorde agernet færdigt, og ftsh læste tallet 41."
+        },
+        "link": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=19#c135509412989370116",
+        "links": [
+          {
+            "label": {
+              "en": "First picture by Neuralzen",
+              "ru": "Первый рисунок Neuralzen",
+              "da": "Det første billede fra Neuralzen"
+            },
+            "url": "https://discord.com/channels/460626942190813184/461275582970462209/465922901372043297"
+          },
+          {
+            "label": {
+              "en": "Acorn by LukeFZ",
+              "ru": "Жёлудь от LukeFZ",
+              "da": "Agernet fra LukeFZ"
+            },
+            "url": "https://discord.com/channels/460626942190813184/461275582970462209/465941425566253076"
+          },
+          {
+            "label": {
+              "en": "How ftsh read 41",
+              "ru": "Число 41 в сообщении ftsh",
+              "da": "Tallet 41 i beskeden fra ftsh"
+            },
+            "url": "https://discord.com/channels/460626942190813184/461275582970462209/465941575164493824"
+          }
+        ]
+      },
+      {
+        "id": "terminal",
+        "title": {
+          "en": "The trail to terminal41.link",
+          "ru": "Как нашли terminal41.link",
+          "da": "Sporet til terminal41.link"
+        },
+        "text": {
+          "en": "Sean found a YouTube stream and then terminal41.link through its title. Replies by khbat and gsBASE preserve both posts on Steam.",
+          "ru": "Поиски Sean привели к трансляции на YouTube, а её название подсказало адрес terminal41.link. Оба сообщения Sean сохранились в ответах khbat и gsBASE в Steam.",
+          "da": "Sean fandt en udsendelse på YouTube. Titlen førte til terminal41.link. De to indlæg fra Sean er bevaret i svar fra khbat og gsBASE på Steam."
+        },
+        "link": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=59#c1727575977535325829",
+        "links": [
+          {
+            "label": {
+              "en": "Sean’s second post in the reply from gsBASE",
+              "ru": "Второе сообщение Sean в ответе gsBASE",
+              "da": "Seans andet indlæg i svaret fra gsBASE"
+            },
+            "url": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=59#c1727575977535686933"
+          },
+          {
+            "label": {
+              "en": "The stream",
+              "ru": "Трансляция",
+              "da": "Livestreamen"
+            },
+            "url": "https://www.youtube.com/watch?v=dWhmPSjOybI"
+          }
+        ]
+      },
+      {
+        "id": "stickers",
+        "title": {
+          "en": "The picture on the stickers",
+          "ru": "Рисунок на стикерах",
+          "da": "Billedet på mærkerne"
+        },
+        "text": {
+          "en": "Boognish shared sticker 066. It gave aperson1 the ninth piece. Panda found a web address. Santi recognised it from the picture.",
+          "ru": "Фото стикера 066 от Boognish дало девятый фрагмент рисунка (aperson1). Когда от Panda пришёл адрес, в нём узнали надпись с рисунка (Santi).",
+          "da": "Boognish viste mærke 066. Det gav aperson1 den niende brik. Panda fandt en webadresse, som Santi genkendte fra billedet."
+        },
+        "link": "https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739",
+        "links": [
+          {
+            "label": {
+              "en": "Nine pieces together",
+              "ru": "Девять частей вместе",
+              "da": "Ni brikker samlet"
+            },
+            "url": "https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"
+          },
+          {
+            "label": {
+              "en": "Panda’s find",
+              "ru": "Находка Panda",
+              "da": "Pandas fund"
+            },
+            "url": "https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"
+          },
+          {
+            "label": {
+              "en": "The reply from twinysam",
+              "ru": "Ответ twinysam",
+              "da": "Svaret fra twinysam"
+            },
+            "url": "https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"
+          }
+        ]
+      },
+      {
+        "id": "hunt",
+        "title": {
+          "en": "The sticker hunt",
+          "ru": "Охота на стикеры",
+          "da": "Jagten på klistermærkerne"
+        },
+        "text": {
+          "en": "Pitch Bright started a shared list. Raezores searched for owners and recorded their replies. The list on twinysam’s GitHub credits each contributor.",
+          "ru": "Общий список появился по предложению Pitch Bright. В записях Raezores сохранились ответы владельцев. В списке twinysam указано, кто помогал искать стикеры.",
+          "da": "Pitch Bright oprettede en fælles liste. Raezores fandt ejere og gemte deres svar. På twinysams liste kan man se, hvem der hjalp med at finde mærkerne."
+        },
+        "link": "https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1",
+        "links": [
+          {
+            "label": {
+              "en": "The shared list",
+              "ru": "Общий список",
+              "da": "Den fælles liste"
+            },
+            "url": "https://discord.com/channels/460626942190813184/461275582970462209/663425393503764481"
+          },
+          {
+            "label": {
+              "en": "Search methods",
+              "ru": "Способы поиска",
+              "da": "Søgemetoder"
+            },
+            "url": "https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md"
+          },
+          {
+            "label": {
+              "en": "People",
+              "ru": "Люди",
+              "da": "Personer"
+            },
+            "url": "https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt&part=people"
+          }
+        ]
+      },
+      {
+        "id": "files",
+        "title": {
+          "en": "Finds in the game files",
+          "ru": "Находки в файлах игры",
+          "da": "Fund i spillets filer"
+        },
+        "text": {
+          "en": "xzs read GLADBLAD in Morse code. Atøm found the sheet of frames called Secret Screens. Kappa arranged pieces of the frames to read “the end”.",
+          "ru": "В файлах игры нашлись слово GLADBLAD в азбуке Морзе (xzs) и лист с кадрами Secret Screens (Atøm). Из частей кадров удалось сложить слова «the end» (Kappa).",
+          "da": "xzs læste GLADBLAD i morsekode. Atøm fandt arket med billederne fra Secret Screens. Kappa samlede dele af billederne og læste ordene “the end”."
+        },
+        "link": "https://steamcommunity.com/app/304430/discussions/0/365172547941461181/",
+        "links": [
+          {
+            "label": {
+              "en": "The sheet that Atøm found",
+              "ru": "Лист с кадрами от Atøm",
+              "da": "Arket fra Atøm"
+            },
+            "url": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/#c359543951725694342"
+          },
+          {
+            "label": {
+              "en": "How Algorythm isolated the noise",
+              "ru": "Как выделить шум (Algorythm)",
+              "da": "Sådan skilte Algorythm støjen ud"
+            },
+            "url": "https://discord.com/channels/460626942190813184/461275582970462209/549050789205901313"
+          },
+          {
+            "label": {
+              "en": "How Kappa read the words",
+              "ru": "Как Kappa прочитал надпись",
+              "da": "Sådan læste Kappa ordene"
+            },
+            "url": "https://github.com/sashaok123/INSIDE-ARG-Map/tree/main/solutions/20-the-end"
+          }
+        ]
+      }
+    ],
+    "line": "Thanks to the INSIDE ARG community, Raezores for the sticker hunt, twinysam (Santi) for the archive (https://github.com/twinysam/INSIDE-ARG) and Kappa for the map and book (https://sashaok123.github.io/INSIDE-ARG-Map/)."
+  },
+  "people_note": {
+    "en": "The team lists 83 numbers with photos. Raezores helped with 50 of them and later found sticker 300 on eBay. The wall includes all 84 numbers.",
+    "ru": "В списке команды 83 номера с фото. Имя Raezores стоит у 50 из них. Позже к ним добавился стикер 300 с eBay (Raezores). На стене все 84 номера.",
+    "da": "Holdets liste har 83 numre med foto. Raezores bidrog til 50 af dem og fandt senere mærke 300 på eBay. Væggen viser alle 84 numre."
+  },
+  "missing": [
+    1,
+    6,
+    8,
+    11,
+    16,
+    22,
+    25,
+    27,
+    28,
+    33,
+    34,
+    35,
+    41,
+    45,
+    49,
+    50,
+    52,
+    54,
+    55,
+    58,
+    61,
+    62,
+    64,
+    67,
+    68,
+    73,
+    77,
+    82,
+    83,
+    87,
+    88,
+    91,
+    93,
+    94,
+    99,
+    100,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107
+  ],
+  "status_counts": {
+    "confirmed_lost": 42,
+    "probably_lost": 7,
+    "not_confirmed": 31,
+    "owner_confirmed": 21
+  }
+}

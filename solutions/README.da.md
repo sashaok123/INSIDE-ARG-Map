@@ -1,83 +1,50 @@
-<div align="center">
+<a id="top"></a>
 
-# Løs gåderne selv
-
-</div>
+<p align="center"><a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="README.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="README.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a></p>
 
 <div align="center">
 
-[English](README.md) · Dansk · [Русский](README.ru.md)
+# Løs de 20 gåder i INSIDE
 
 </div>
 
-Hver mappe handler om én gåde i INSIDE. Begynd med de oprindelige spor, følg spillernes trin, og sammenlign dit resultat med svaret. Mapperne indeholder kilder, filer og scripts.
+Vælg et billede, og prøv løsningen i hånden eller med Python. Knapperne ved navnene åbner kilderne til de enkelte trin.
 
-<div align="center">
-
-[Forsiden](../README.da.md) · [De løste gåder i kort form](../pages/solved-puzzles.da.md) · [Kortet med alle fund](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da)
-
-</div>
-
-<div align="center">
-
-## Gåderne
-
-</div>
+<a href="#one-folder"><img src="../.github/readme/links/jump-folder-da.avif" width="449" alt="Hent én mappe"></a> <a href="../pages/solved-puzzles.da.md"><img src="../.github/readme/links/jump-answers-da.avif" width="449" alt="Korte svar"></a> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da"><img src="../.github/readme/links/jump-map-da.avif" width="449" alt="Åbn kortet"></a>
 
 <!-- folders -->
 
 <table>
-<tr>
-<td width="280" align="center"><a href="10-pc-acorn-41/README.da.md"><img src="10-pc-acorn-41/result/3_acorn.png" width="260" alt="Et kvadrat med 32 gange 32 felter. Lyse felter tegner et agern og tallet 41, orange felter ligger hen over den nederste del."></a></td>
-<td>
-
-**[Agernet fra printeren på pc](10-pc-acorn-41/README.da.md)**
-
-Læg printerens 32 lange tegnrækker, så de danner et agern. Læg trin 41 af mønsteret Acorn fra Conways Game of Life ovenpå for at læse LIFE DETECTED.
-
-Løst den 10. juni 2021 · Sværhed: middel
-
-</td>
-</tr>
-<tr>
-<td width="280" align="center"><a href="20-the-end/README.da.md"><img src="20-the-end/result/4_wide.png" width="260" alt="Ordene the end i støjen fra arket FX_TheSecretScreens"></a></td>
-<td>
-
-**[Ordene "the end" på et udskåret ark med billeder](20-the-end/README.da.md)**
-
-Sæt 256 stykker støj fra et ark med 128 billeder sammen, så du kan læse "the end". Du skal bruge din egen kopi af INSIDE.
-
-Løst den 24. december 2026 · Sværhed: svær
-
-</td>
-</tr>
+<thead><tr><th>Svar<br>Det skal du bruge</th><th>Gåde<br>Hvem løste den og hvornår</th></tr></thead>
+<tbody>
+<tr><td width="165" align="center"><a href="01-bunker-door-code/README.da.md"><img src="01-bunker-door-code/result/3_tones.png" width="152" alt="01. Koden til bunkerdøren under majsmarken. En bevægelse for hvert bogstav"></a><br>Papir og et håndtag</td><td><strong>01. Koden til bunkerdøren under majsmarken</strong> <sub>let</sub><br>29. juni 2016, ZZZZZZach <a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../.github/readme/links/link-youtube-da.avif" height="28" alt="Kommentar · YouTube, 29. juni 2016, ZZZZZZach"></a></td></tr>
+<tr><td width="165" align="center"><a href="02-gladblad-morse-sign/README.da.md"><img src="02-gladblad-morse-sign/result/2_letters.png" width="152" alt="02. Sådan læser du GLADBLAD på væggen. De otte grupper danner GLADBLAD"></a><br>Morsealfabet</td><td><strong>02. Sådan læser du GLADBLAD på væggen</strong> <sub>let</sub><br>8. juli 2016, xzs <a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 8. juli 2016, xzs"></a></td></tr>
+<tr><td width="165" align="center"><a href="03-window-digits/README.da.md"><img src="03-window-digits/result/2_glass_04.png" width="152" alt="03. Tallene på laboratoriets tre vinduer. På vindue 04 står der BUSY MONSTER"></a><br>Ternet papir</td><td><strong>03. Tallene på laboratoriets tre vinduer</strong> <sub>let</sub><br>11. juli 2016, i&#95;hate&#95;drm <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 11. juli 2016, i_hate_drm"></a></td></tr>
+<tr><td width="165" align="center"><a href="04-binary-emails/README.da.md"><img src="04-binary-emails/result/2_message.png" width="152" alt="04. De to svar i nuller og ettaller. Der står rejected i linje syv"></a><br>ASCII-tabel</td><td><strong>04. De to svar i nuller og ettaller</strong> <sub>let</sub><br>4. juni 2018, MASTAN <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=51#c1696048879956198248"><img src="../.github/readme/links/link-discussion-da.avif" height="28" alt="Debat · Steam, 4. juni 2018, MASTAN"></a></td></tr>
+<tr><td width="165" align="center"><a href="05-terminal41-hidden-text/README.da.md"><img src="05-terminal41-hidden-text/result/2_last_page.png" width="152" alt="05. Hvad gemte sig på indlæsningssiderne på terminal41.link?. De to udgaver af LOAD_COMPLETE"></a><br>Teksteditor</td><td><strong>05. Hvad gemte sig på indlæsningssiderne på terminal41.link?</strong> <sub>let</sub><br>25. juni 2018, TranceFormation <a href="https://discord.com/channels/460626942190813184/460626942190813186/460634999683809282"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2018, TranceFormation"></a><br>25. juni 2018, gsBASE <a href="https://discord.com/channels/460626942190813184/460626942190813186/460635605420998656"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2018, gsBASE"></a></td></tr>
+<tr><td width="165" align="center"><a href="06-ios-printer-letters/README.da.md"><img src="06-ios-printer-letters/result/3_message.png" width="152" alt="06. Sådan danner 25 ark fra printeren på iOS ét bogstav. Alle 24 bogstaver med klokkeslæt"></a><br>Ternet papir</td><td><strong>06. Sådan danner 25 ark fra printeren på iOS ét bogstav</strong> <sub>let</sub><br>1. juli 2018, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/463121027858300938"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 1. juli 2018, Pitch Bright"></a></td></tr>
+<tr><td width="165" align="center"><a href="07-switch-printer/README.da.md"><img src="07-switch-printer/result/4_colours.png" width="152" alt="07. Printeren på Switch og de seks Joy-Con-farver. De seks farver og deres koder"></a><br>Morsealfabet</td><td><strong>07. Printeren på Switch og de seks Joy-Con-farver</strong> <sub>let</sub><br>1. juli 2018, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/462958966092070913"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 1. juli 2018, Sean"></a><br>6. juli 2018, mechler <a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 6. juli 2018, mechler"></a></td></tr>
+<tr><td width="165" align="center"><a href="08-printout-colour-strips/README.da.md"><img src="08-printout-colour-strips/result/3_warning.png" width="152" alt="08. Sådan læser du de farvede striber på to udskrifter. De to parenteser og det manglende bogstav"></a><br>GIMP, ASCII</td><td><strong>08. Sådan læser du de farvede striber på to udskrifter</strong> <sub>middel</sub><br>3. juli 2018, &#95;&#95;&#95;mh&#95;&#95;&#95;. <a href="https://discord.com/channels/460626942190813184/461275582970462209/463685169346510868"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 3. juli 2018, ___mh___."></a><br>7. juli 2018, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/465262816975257614"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 7. juli 2018, Sean"></a></td></tr>
+<tr><td width="165" align="center"><a href="09-xbox-circle/README.da.md"><img src="09-xbox-circle/result/4_circle.png" width="152" alt="09. Sådan gav printeren på Xbox ordene NEW PLANET DISCOVERED. Cirklen efter to ombytninger"></a><br>Punktskrift</td><td><strong>09. Sådan gav printeren på Xbox ordene NEW PLANET DISCOVERED</strong> <sub>middel</sub><br>7. juli 2018, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/465263744650313749"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 7. juli 2018, Sean"></a><br>7. juli 2018, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/465290802654871553"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 7. juli 2018, Pitch Bright"></a></td></tr>
+<tr><td width="165" align="center"><a href="10-pc-acorn-41/README.da.md"><img src="10-pc-acorn-41/result/6_words.png" width="152" alt="10. Agernet fra printeren på pc. Ordene LIFE DETECTED"></a><br>Browser, GIMP</td><td><strong>10. Agernet fra printeren på pc</strong> <sub>middel</sub><br>13. april 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566447964415983616"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, thingy"></a><br>13. april 2019, MKL <a href="https://discord.com/channels/460626942190813184/461275582970462209/566450276345708556"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, MKL"></a><br>10. juni 2021, 4987372 <a href="https://discord.com/channels/460626942190813184/461275582970462209/852615473689657384"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 10. juni 2021, 4987372"></a></td></tr>
+<tr><td width="165" align="center"><a href="11-hidden-voice/README.da.md"><img src="../.github/readme/solutions/answer-11.avif" width="152" alt="11. Stemmen skjult i den tredje udskrift. Strimlen og slutningen i stor størrelse"></a><br>GIMP, Photosounder</td><td><strong>11. Stemmen skjult i den tredje udskrift</strong> <sub>middel</sub><br>13. april 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566617353639559191"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, thingy"></a><br>13. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566645855017369621"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, Rozza"></a><br>13. april 2019, Juicy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566649693267034136"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 13. april 2019, Juicy"></a></td></tr>
+<tr><td width="165" align="center"><a href="12-gate98-six-layers/README.da.md"><img src="12-gate98-six-layers/result/4_planet.png" width="152" alt="12. Seks lag og en sti i billedet fra gate/98. Seks kvadrater samlet"></a><br>Photoshop, GIMP</td><td><strong>12. Seks lag og en sti i billedet fra gate/98</strong> <sub>middel</sub><br>14. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566797180032122883"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a><br>14. april 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/566796690384748554"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Algorythm"></a></td></tr>
+<tr><td width="165" align="center"><a href="13-contributor-hashes/README.da.md"><img src="13-contributor-hashes/result/2_records.png" width="152" alt="13. Navnene på listen over bidragydere. Offentliggjorte par med grønt"></a><br>Regneark</td><td><strong>13. Navnene på listen over bidragydere</strong> <sub>let</sub><br>14. april 2019, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/567045437656268840"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Sean"></a></td></tr>
+<tr><td width="165" align="center"><a href="14-acorn-42/README.da.md"><img src="14-acorn-42/result/4_detail.png" width="152" alt="14. Agernet med tallet 42 i et tekststykke. De to linjer forstørret"></a><br>Hexeditor, GIMP</td><td><strong>14. Agernet med tallet 42 i et tekststykke</strong> <sub>svær</sub><br>15. april 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/567184438535127054"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 15. april 2019, Rozza"></a><br>26. januar 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1067960544943947897"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2023, DarkMatter"></a></td></tr>
+<tr><td width="165" align="center"><a href="15-sticker-backgrounds/README.da.md"><img src="../.github/readme/solutions/answer-15.avif" width="152" alt="15. Klistermærkernes ni baggrunde. Ni baggrunde i en firkant"></a><br>GIMP</td><td><strong>15. Klistermærkernes ni baggrunde</strong> <sub>svær</sub><br>1. februar 2020, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/673186638943485952"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 1. februar 2020, Pitch Bright"></a><br>21. april 2020, Panda/Conor <a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, Panda/Conor"></a></td></tr>
+<tr><td width="165" align="center"><a href="16-macos-poem/README.da.md"><img src="16-macos-poem/result/3_message.png" width="152" alt="16. Printeren på macOS og et digt. Alle 16 par"></a><br>Digt og teksteditor</td><td><strong>16. Printeren på macOS og et digt</strong> <sub>let</sub><br>25. juni 2020, EitherOr <a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, EitherOr"></a><br>25. juni 2020, Mykonos <a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2020, Mykonos"></a></td></tr>
+<tr><td width="165" align="center"><a href="17-image-wav/README.da.md"><img src="../.github/readme/solutions/answer-17.avif" width="152" alt="17. Billedet i image.wav. En person med et reb ved en klippekant"></a><br>WAV, Python</td><td><strong>17. Billedet i image.wav</strong> <sub>let</sub><br>27. marts 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487129873074880613"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 27. marts 2026, DarkMatter"></a></td></tr>
+<tr><td width="165" align="center"><a href="18-gate98-rick-astley/README.da.md"><img src="../.github/readme/solutions/answer-18.avif" width="152" alt="18. Rick Astley i støjen fra gate/98. Beregning fra december ved Kappa"></a><br>GIMP, 12</td><td><strong>18. Rick Astley i støjen fra gate/98</strong> <sub>middel</sub><br>25. april 2026, Kappa <a href="https://discord.com/channels/460626942190813184/461275582970462209/1497696086121250987"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 25. april 2026, Kappa"></a><br>27. april 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498134297209733151"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 27. april 2026, DarkMatter"></a></td></tr>
+<tr><td width="165" align="center"><a href="19-gate98-second-address/README.da.md"><img src="../.github/readme/solutions/answer-19.avif" width="152" alt="19. Den samme sti står to steder i gate/98. Prikker og tekst"></a><br>GIMP, 12</td><td><strong>19. Den samme sti står to steder i gate/98</strong> <sub>middel</sub><br>27. april 2026, ripecentipede <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371498392551487"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 27. april 2026, ripecentipede"></a><br>27. april 2026, EropKol <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498372050409226280"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Besked · Discord, 27. april 2026, EropKol"></a></td></tr>
+<tr><td width="165" align="center"><a href="20-the-end/README.da.md"><img src="../.github/readme/solutions/answer-20.avif" width="152" alt="20. Ordene &quot;the end&quot; på et udskåret ark med billeder. Den samme stribe med billederne i 16:9"></a><br>Pc-spil, UnityPy</td><td><strong>20. Ordene &quot;the end&quot; på et udskåret ark med billeder</strong> <sub>svær</sub><br>24. december 2026, Kappa</td></tr>
+</tbody>
 </table>
 
 <!-- /folders -->
 
-Hver mappe røber svaret, allerede øverst på siden.
-
-<div align="center">
-
-## Det ligger der i en mappe
-
-</div>
-
-- `README.da.md`: trinene i rækkefølge med navne, datoer og links til beskederne. Ved hvert trin står der, hvordan du gør det i hånden og med et script
-- `materials`: det, man havde fra starten, og spillernes arbejdsfiler
-- `scripts`: én kommando til et trin eller to
-- `tools`: små værktøjer til browseren, hvor de er en hjælp
-- `result`: de billeder eller tekster, der skal komme ud af det
-
-Nederst i hver README står der, hvor hver fil kommer fra:
-
-- **Original:** delt af en spiller. Navne på computere, mapper og personer er fjernet fra filerne, resten er, som det var
-- **Genskabt til kortet:** Spilleren beskrev metoden, men delte ingen fil. Scriptet er skrevet efter beskrivelsen, så det er ikke spillerens eget
-- **Lavet til kortet:** et værktøj, en kontrol eller et fund fra kortet
-
-Har en spiller sin egen hjemmeside, sit eget repository eller en gist, så er der et link i listen og ingen kopi her. Spillets filer ligger her heller ikke. Hvor de er nødvendige, henter scriptet dem fra din egen kopi.
-
 <a id="one-folder"></a>
+
+<img src="../.github/readme/links/divider-solutions-1.svg" width="100%" alt="">
 
 <div align="center">
 
@@ -85,23 +52,29 @@ Har en spiller sin egen hjemmeside, sit eget repository eller en gist, så er de
 
 </div>
 
-Med Git, for eksempel til agernet:
+Åbn mappe 10 som eksempel. Hvis du har Git, så åbn en terminal og indsæt begge linjer. Vælg en anden gåde ved at erstatte `10-pc-acorn-41` med mappens navn fra tabellen.<br><a href="10-pc-acorn-41"><img src="../.github/readme/links/jump-folder-10-da.avif" width="449" alt="Mappe 10"></a>
 
 ```sh
 git clone --depth 1 --filter=blob:none --sparse https://github.com/sashaok123/INSIDE-ARG-Map.git
-cd INSIDE-ARG-Map
-git sparse-checkout set solutions/10-pc-acorn-41
-cd solutions/10-pc-acorn-41
+git -C INSIDE-ARG-Map sparse-checkout set solutions/10-pc-acorn-41
 ```
 
-Uden Git: Åbn en fil her på GitHub, og tryk på knappen "Download raw file". Behold mappernes navne: Et script leder efter `materials` og `result` ved siden af sin egen mappe `scripts`.
+Uden Git kan du vælge **Download raw file** for hver fil på GitHub. Bevar mappenavnene.
 
-Scriptene kræver [Python 3](https://www.python.org/downloads/). Kør dem fra gådens mappe. På macOS og Linux kan kommandoen hedde `python3` i stedet for `python`.
+Hent også <code>gate98.png</code> fra mappe 12 til gåde 18 og 19. Brug filer fra dit eget spil til hele løsningen af 17 og 20.<br>13. april 2019, SSSZmeY · <code>gate98.png</code> <a href="12-gate98-six-layers/materials/gate98.png"><img src="../.github/readme/links/link-image-da.avif" height="28" alt="Billede · gate98.png · 12-gate98-six-layers/materials/gate98.png"></a>
+
+Åbn vejledningen i den valgte mappe. Kør kommandoerne med Python 3. På macOS og Linux kan kommandoen hedde `python3`. Sammenlign `out` med `result`.<br><a href="https://www.python.org/downloads/"><img src="../.github/readme/links/jump-python-da.avif" width="449" alt="Hent Python 3"></a>
+
+<img src="../.github/readme/links/divider-solutions-2.svg" width="100%" alt="">
 
 <div align="center">
 
-## Mangler der noget, eller er noget forkert?
+## Hvor filerne kommer fra
 
 </div>
 
-Har du stadig et gammelt script, eller kan du huske, hvordan et trin blev gjort? [Så opret gerne et issue](https://github.com/sashaok123/INSIDE-ARG-Map/issues). En original er altid bedre end en genskabt fil.
+Du finder udgangspunktet i `materials` og programmerne i `scripts`. Nogle mapper har også `tools`. Fillisterne skelner mellem originale bidrag, filer genskabt efter indlæg og kontroller til kortet. De henviser til deltagernes egne sider. Vi har fjernet private oplysninger fra filerne.
+
+Har du et originalt program eller en rettelse, kan du oprette en sag.<br><a href="https://github.com/sashaok123/INSIDE-ARG-Map/issues"><img src="../.github/readme/links/jump-issue-da.avif" width="449" alt="Foreslå en rettelse"></a>
+
+<p align="center"><a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="README.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="README.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a></p>

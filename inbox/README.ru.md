@@ -1,0 +1,22 @@
+<a id="top"></a>
+
+<p align="center">
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="README.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский">
+</p>
+
+# Входящие
+
+Новые находки больше не попадают в эту папку.<br>
+С 23 декабря 2026 года форма на карте отправляет их в закрытую папку входящих.
+
+<img src="../.github/readme/links/divider-inbox-1.svg" width="100%" alt="">
+
+Владелец карты проверяет каждую находку перед публикацией на карте.
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru"><img src="../.github/readme/links/jump-map-ru.avif" width="449" alt="Открыть карту"></a>
+</p>
+
+<p align="center">
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="README.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+</p>

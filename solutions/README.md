@@ -1,83 +1,50 @@
-<div align="center">
+<a id="top"></a>
 
-# Solve the puzzles yourself
-
-</div>
+<p align="center"><a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="README.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a></p>
 
 <div align="center">
 
-English · [Dansk](README.da.md) · [Русский](README.ru.md)
+# Solve the 20 INSIDE puzzles
 
 </div>
 
-Each folder covers one INSIDE puzzle. Start with the original clues, follow the players’ steps and compare your result with the answer. The folders include sources, files and scripts.
+Choose a picture to repeat the solution by hand or with Python. The badges beside the names open the sources for each step.
 
-<div align="center">
-
-[Front page](../README.md) · [Solved puzzles in short](../pages/solved-puzzles.md) · [The map with all finds](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en)
-
-</div>
-
-<div align="center">
-
-## The puzzles
-
-</div>
+<a href="#one-folder"><img src="../.github/readme/links/jump-folder-en.avif" width="449" alt="Download one folder"></a> <a href="../pages/solved-puzzles.md"><img src="../.github/readme/links/jump-answers-en.avif" width="449" alt="Short answers"></a> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en"><img src="../.github/readme/links/jump-map-en.avif" width="449" alt="Open the map"></a>
 
 <!-- folders -->
 
 <table>
-<tr>
-<td width="280" align="center"><a href="10-pc-acorn-41/README.md"><img src="10-pc-acorn-41/result/3_acorn.png" width="260" alt="A square of 32 by 32 cells. Light cells draw an acorn and the number 41, orange cells lie across its lower part."></a></td>
-<td>
-
-**[The acorn from the PC printer](10-pc-acorn-41/README.md)**
-
-Arrange 32 long printer strings to draw an acorn. Overlay step 41 of the Acorn pattern in Conway’s Game of Life to read LIFE DETECTED.
-
-Solved on 10 June 2021 · Level: medium
-
-</td>
-</tr>
-<tr>
-<td width="280" align="center"><a href="20-the-end/README.md"><img src="20-the-end/result/4_wide.png" width="260" alt="The words the end in the noise from FX_TheSecretScreens"></a></td>
-<td>
-
-**[The words "the end" on a cut sheet of frames](20-the-end/README.md)**
-
-Join 256 pieces of noise from a sheet of 128 frames to read "the end". Use your own copy of INSIDE.
-
-Solved on 24 December 2026 · Level: hard
-
-</td>
-</tr>
+<thead><tr><th>Answer<br>What to use</th><th>Puzzle<br>Who solved it and when</th></tr></thead>
+<tbody>
+<tr><td width="165" align="center"><a href="01-bunker-door-code/README.md"><img src="01-bunker-door-code/result/3_tones.png" width="152" alt="01. The lever code for the bunker door. One lever move for each letter"></a><br>Paper and a lever</td><td><strong>01. The lever code for the bunker door</strong> <sub>easy</sub><br>29 June 2016, ZZZZZZach <a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../.github/readme/links/link-youtube-en.avif" height="28" alt="Comment · YouTube, 29 June 2016, ZZZZZZach"></a></td></tr>
+<tr><td width="165" align="center"><a href="02-gladblad-morse-sign/README.md"><img src="02-gladblad-morse-sign/result/2_letters.png" width="152" alt="02. How to read GLADBLAD on the wall. The eight groups spell GLADBLAD"></a><br>Morse code</td><td><strong>02. How to read GLADBLAD on the wall</strong> <sub>easy</sub><br>8 July 2016, xzs <a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../.github/readme/links/link-discussion-en.avif" height="28" alt="Discussion · Steam, 8 July 2016, xzs"></a></td></tr>
+<tr><td width="165" align="center"><a href="03-window-digits/README.md"><img src="03-window-digits/result/2_glass_04.png" width="152" alt="03. The numbers on three laboratory windows. Window 04 reads BUSY MONSTER"></a><br>Squared paper</td><td><strong>03. The numbers on three laboratory windows</strong> <sub>easy</sub><br>11 July 2016, i&#95;hate&#95;drm <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../.github/readme/links/link-discussion-en.avif" height="28" alt="Discussion · Steam, 11 July 2016, i_hate_drm"></a></td></tr>
+<tr><td width="165" align="center"><a href="04-binary-emails/README.md"><img src="04-binary-emails/result/2_message.png" width="152" alt="04. The two replies in zeros and ones. The report says rejected on line seven"></a><br>ASCII table</td><td><strong>04. The two replies in zeros and ones</strong> <sub>easy</sub><br>4 June 2018, MASTAN <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=51#c1696048879956198248"><img src="../.github/readme/links/link-discussion-en.avif" height="28" alt="Discussion · Steam, 4 June 2018, MASTAN"></a></td></tr>
+<tr><td width="165" align="center"><a href="05-terminal41-hidden-text/README.md"><img src="05-terminal41-hidden-text/result/2_last_page.png" width="152" alt="05. What the loading pages of terminal41.link hid. The two versions of LOAD_COMPLETE"></a><br>Text editor</td><td><strong>05. What the loading pages of terminal41.link hid</strong> <sub>easy</sub><br>25 June 2018, TranceFormation <a href="https://discord.com/channels/460626942190813184/460626942190813186/460634999683809282"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 25 June 2018, TranceFormation"></a><br>25 June 2018, gsBASE <a href="https://discord.com/channels/460626942190813184/460626942190813186/460635605420998656"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 25 June 2018, gsBASE"></a></td></tr>
+<tr><td width="165" align="center"><a href="06-ios-printer-letters/README.md"><img src="06-ios-printer-letters/result/3_message.png" width="152" alt="06. How 25 sheets from the iOS printer make one letter. All 24 letters with their hours"></a><br>Squared paper</td><td><strong>06. How 25 sheets from the iOS printer make one letter</strong> <sub>easy</sub><br>1 July 2018, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/463121027858300938"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, Pitch Bright"></a></td></tr>
+<tr><td width="165" align="center"><a href="07-switch-printer/README.md"><img src="07-switch-printer/result/4_colours.png" width="152" alt="07. The Switch printer and the six Joy-Con colours. The six colours and their codes"></a><br>Morse code</td><td><strong>07. The Switch printer and the six Joy-Con colours</strong> <sub>easy</sub><br>1 July 2018, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/462958966092070913"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 July 2018, Sean"></a><br>6 July 2018, mechler <a href="https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 6 July 2018, mechler"></a></td></tr>
+<tr><td width="165" align="center"><a href="08-printout-colour-strips/README.md"><img src="08-printout-colour-strips/result/3_warning.png" width="152" alt="08. How to read the coloured strips on two printouts. The two brackets and the missing letter"></a><br>GIMP, ASCII</td><td><strong>08. How to read the coloured strips on two printouts</strong> <sub>medium</sub><br>3 July 2018, &#95;&#95;&#95;mh&#95;&#95;&#95;. <a href="https://discord.com/channels/460626942190813184/461275582970462209/463685169346510868"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 3 July 2018, ___mh___."></a><br>7 July 2018, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/465262816975257614"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 7 July 2018, Sean"></a></td></tr>
+<tr><td width="165" align="center"><a href="09-xbox-circle/README.md"><img src="09-xbox-circle/result/4_circle.png" width="152" alt="09. How the Xbox printer spelled NEW PLANET DISCOVERED. The circle after two swaps"></a><br>Braille table</td><td><strong>09. How the Xbox printer spelled NEW PLANET DISCOVERED</strong> <sub>medium</sub><br>7 July 2018, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/465263744650313749"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 7 July 2018, Sean"></a><br>7 July 2018, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/465290802654871553"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 7 July 2018, Pitch Bright"></a></td></tr>
+<tr><td width="165" align="center"><a href="10-pc-acorn-41/README.md"><img src="10-pc-acorn-41/result/6_words.png" width="152" alt="10. The acorn from the PC printer. The words LIFE DETECTED"></a><br>Browser, GIMP</td><td><strong>10. The acorn from the PC printer</strong> <sub>medium</sub><br>13 April 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566447964415983616"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a><br>13 April 2019, MKL <a href="https://discord.com/channels/460626942190813184/461275582970462209/566450276345708556"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, MKL"></a><br>10 June 2021, 4987372 <a href="https://discord.com/channels/460626942190813184/461275582970462209/852615473689657384"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 10 June 2021, 4987372"></a></td></tr>
+<tr><td width="165" align="center"><a href="11-hidden-voice/README.md"><img src="../.github/readme/solutions/answer-11.avif" width="152" alt="11. The voice hidden in the third printout. Strip and enlarged end"></a><br>GIMP, Photosounder</td><td><strong>11. The voice hidden in the third printout</strong> <sub>medium</sub><br>13 April 2019, thingy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566617353639559191"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, thingy"></a><br>13 April 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566645855017369621"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Rozza"></a><br>13 April 2019, Juicy <a href="https://discord.com/channels/460626942190813184/461275582970462209/566649693267034136"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 13 April 2019, Juicy"></a></td></tr>
+<tr><td width="165" align="center"><a href="12-gate98-six-layers/README.md"><img src="12-gate98-six-layers/result/4_planet.png" width="152" alt="12. Six layers and a path in the gate/98 picture. Six squares together"></a><br>Photoshop, GIMP</td><td><strong>12. Six layers and a path in the gate/98 picture</strong> <sub>medium</sub><br>14 April 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/566797180032122883"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 14 April 2019, Rozza"></a><br>14 April 2019, Algorythm <a href="https://discord.com/channels/460626942190813184/461275582970462209/566796690384748554"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 14 April 2019, Algorythm"></a></td></tr>
+<tr><td width="165" align="center"><a href="13-contributor-hashes/README.md"><img src="13-contributor-hashes/result/2_records.png" width="152" alt="13. Names in the list of contributors. Published pairs in green"></a><br>Spreadsheet</td><td><strong>13. Names in the list of contributors</strong> <sub>easy</sub><br>14 April 2019, Sean <a href="https://discord.com/channels/460626942190813184/461275582970462209/567045437656268840"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 14 April 2019, Sean"></a></td></tr>
+<tr><td width="165" align="center"><a href="14-acorn-42/README.md"><img src="14-acorn-42/result/4_detail.png" width="152" alt="14. The acorn with the number 42 in a text fragment. The two lines enlarged"></a><br>Hex editor, GIMP</td><td><strong>14. The acorn with the number 42 in a text fragment</strong> <sub>hard</sub><br>15 April 2019, Rozza <a href="https://discord.com/channels/460626942190813184/461275582970462209/567184438535127054"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 15 April 2019, Rozza"></a><br>26 January 2023, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1067960544943947897"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 26 January 2023, DarkMatter"></a></td></tr>
+<tr><td width="165" align="center"><a href="15-sticker-backgrounds/README.md"><img src="../.github/readme/solutions/answer-15.avif" width="152" alt="15. The nine backgrounds of the stickers. Nine backgrounds in a square"></a><br>GIMP</td><td><strong>15. The nine backgrounds of the stickers</strong> <sub>hard</sub><br>1 February 2020, Pitch Bright <a href="https://discord.com/channels/460626942190813184/461275582970462209/673186638943485952"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 1 February 2020, Pitch Bright"></a><br>21 April 2020, Panda/Conor <a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, Panda/Conor"></a></td></tr>
+<tr><td width="165" align="center"><a href="16-macos-poem/README.md"><img src="16-macos-poem/result/3_message.png" width="152" alt="16. The macOS printer and a poem. All 16 pairs"></a><br>Poem and text editor</td><td><strong>16. The macOS printer and a poem</strong> <sub>easy</sub><br>25 June 2020, EitherOr <a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, EitherOr"></a><br>25 June 2020, Mykonos <a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Mykonos"></a></td></tr>
+<tr><td width="165" align="center"><a href="17-image-wav/README.md"><img src="../.github/readme/solutions/answer-17.avif" width="152" alt="17. The picture in image.wav. A person with a rope at the edge of a cliff"></a><br>WAV, Python</td><td><strong>17. The picture in image.wav</strong> <sub>easy</sub><br>27 March 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/463106924708233216/1487129873074880613"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a></td></tr>
+<tr><td width="165" align="center"><a href="18-gate98-rick-astley/README.md"><img src="../.github/readme/solutions/answer-18.avif" width="152" alt="18. Rick Astley in the noise from gate/98. December estimate by Kappa"></a><br>GIMP, 12</td><td><strong>18. Rick Astley in the noise from gate/98</strong> <sub>medium</sub><br>25 April 2026, Kappa <a href="https://discord.com/channels/460626942190813184/461275582970462209/1497696086121250987"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 25 April 2026, Kappa"></a><br>27 April 2026, DarkMatter <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498134297209733151"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td></tr>
+<tr><td width="165" align="center"><a href="19-gate98-second-address/README.md"><img src="../.github/readme/solutions/answer-19.avif" width="152" alt="19. The same path appears twice in gate/98. Dots and text"></a><br>GIMP, 12</td><td><strong>19. The same path appears twice in gate/98</strong> <sub>medium</sub><br>27 April 2026, ripecentipede <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498371498392551487"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, ripecentipede"></a><br>27 April 2026, EropKol <a href="https://discord.com/channels/460626942190813184/461275582970462209/1498372050409226280"><img src="../.github/readme/links/link-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, EropKol"></a></td></tr>
+<tr><td width="165" align="center"><a href="20-the-end/README.md"><img src="../.github/readme/solutions/answer-20.avif" width="152" alt="20. The words &quot;the end&quot; on a cut sheet of frames. The same strip with the frames at 16:9"></a><br>PC game, UnityPy</td><td><strong>20. The words &quot;the end&quot; on a cut sheet of frames</strong> <sub>hard</sub><br>24 December 2026, Kappa</td></tr>
+</tbody>
 </table>
 
 <!-- /folders -->
 
-Each folder gives the answer away, right from the top.
-
-<div align="center">
-
-## What a folder holds
-
-</div>
-
-- `README.md`: the steps in order, with names, days and links to the messages. Each step says how to do it by hand and with a script
-- `materials`: what was given at the start, and the working files of the players
-- `scripts`: one command for each step or two
-- `tools`: small tools for the browser, where they help
-- `result`: the pictures or texts that must come out
-
-At the end of each README a list says where every file comes from:
-
-- **Original:** posted by a player. Names of computers, folders and people were taken out of the files, everything else is as it was
-- **Rebuilt for this map:** the player described the way but did not post a file. The script was written from the description, so it is not the player's own
-- **Made for this map:** a tool, a check or a find of the map
-
-If a player has a page, a repository or a gist of their own, the list links to it, and there is no copy here. Files of the game are not here either. Where they are needed, the script takes them from your own copy.
-
 <a id="one-folder"></a>
+
+<img src="../.github/readme/links/divider-solutions-1.svg" width="100%" alt="">
 
 <div align="center">
 
@@ -85,23 +52,29 @@ If a player has a page, a repository or a gist of their own, the list links to i
 
 </div>
 
-With Git, for example for the acorn:
+Open folder 10 for an example. With Git installed, open a terminal and paste both lines below. To get another puzzle, replace `10-pc-acorn-41` with its folder name from the table.<br><a href="10-pc-acorn-41"><img src="../.github/readme/links/jump-folder-10-en.avif" width="449" alt="Folder 10"></a>
 
 ```sh
 git clone --depth 1 --filter=blob:none --sparse https://github.com/sashaok123/INSIDE-ARG-Map.git
-cd INSIDE-ARG-Map
-git sparse-checkout set solutions/10-pc-acorn-41
-cd solutions/10-pc-acorn-41
+git -C INSIDE-ARG-Map sparse-checkout set solutions/10-pc-acorn-41
 ```
 
-Without Git, open a file here on GitHub and press the button "Download raw file". Keep the names of the folders: a script looks for `materials` and `result` next to its own folder `scripts`.
+Without Git, select **Download raw file** for each file on GitHub. Keep the folder names.
 
-The scripts need [Python 3](https://www.python.org/downloads/). Run them from the folder of the puzzle. On macOS and Linux the command may be `python3` instead of `python`.
+For puzzles 18 and 19, also get <code>gate98.png</code> from folder 12. For the full solution to 17 and 20, use your own game files.<br>13 April 2019, SSSZmeY · <code>gate98.png</code> <a href="12-gate98-six-layers/materials/gate98.png"><img src="../.github/readme/links/link-image-en.avif" height="28" alt="Image · gate98.png · 12-gate98-six-layers/materials/gate98.png"></a>
+
+Open the README in the chosen folder. Use the commands there with Python 3. On macOS or Linux the command can be `python3`. Compare `out` with `result`.<br><a href="https://www.python.org/downloads/"><img src="../.github/readme/links/jump-python-en.avif" width="449" alt="Download Python 3"></a>
+
+<img src="../.github/readme/links/divider-solutions-2.svg" width="100%" alt="">
 
 <div align="center">
 
-## Something is missing or wrong?
+## Where the files come from
 
 </div>
 
-Do you still have an old script, or do you remember how a step was done? [Please open an issue](https://github.com/sashaok123/INSIDE-ARG-Map/issues). An original is always better than a rebuilt file.
+The inputs are in `materials`. Run the programs in `scripts`. Some folders also have `tools`. The file lists distinguish original contributions, reconstructions from messages and checks for this map. They link to the authors' own pages. We removed private details from the files.
+
+If you have an original script or a correction, open an issue.<br><a href="https://github.com/sashaok123/INSIDE-ARG-Map/issues"><img src="../.github/readme/links/jump-issue-en.avif" width="449" alt="Report a correction"></a>
+
+<p align="center"><a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="README.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a></p>

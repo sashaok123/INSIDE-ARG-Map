@@ -1,106 +1,120 @@
+<a id="top"></a>
+
 <p align="center">
-<a href="stickers.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-en-light.avif"><img src="../.github/readme/lang-en-dark.avif" height="39" alt="English"></picture></a>
-<a href="stickers.da.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-da-now-light.avif"><img src="../.github/readme/lang-da-now-dark.avif" height="39" alt="Dansk"></picture></a>
-<a href="stickers.ru.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-ru-light.avif"><img src="../.github/readme/lang-ru-dark.avif" height="39" alt="Русский"></picture></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="stickers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="stickers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
 <h1><img src="../.github/readme/banner-stickers-da.avif" width="100%" alt="Klistermærkerne. 42 pladser mangler et foto"></h1>
 
+Åbn æsken med samlerudgaven.<br>
+Inde i æsken holder et hvidt klistermærke det sorte papir lukket ved siden af PS4-spillet.<br>
+Lad papiret være lukket.<br>
+Send ét foto, der viser tegnet og nummeret.<br>
+Har du ikke længere papiret, så se efter gamle fotos eller en video fra udpakningen.
+
+Er æsken stadig forseglet, kan du lade den være lukket.<br>
+Skriv gerne til os om det.
+
+Vælg, hvor du vil sende billedet.
+
 <p align="center">
-<a href="../README.da.md">Forsiden</a> |
-<a href="solved-puzzles.da.md">Løste gåder</a> |
-<a href="still-open.da.md">Ikke løst endnu</a> |
-<b>Klistermærkerne</b> |
-<a href="cut-from-the-game.da.md">Klippet ud af spillet</a> |
-<a href="thanks.da.md">Tak og kilder</a> |
-<a href="your-own-copy.da.md">Kør din egen kopi</a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src="../.github/readme/links/card-website-da.avif" width="32%" alt="Hjemmeside uden login"></a>
+<a href="https://discord.gg/dS7uYDNzrw"><img src="../.github/readme/links/card-discord-ru.avif" width="32%" alt="Playdead Unofficial på Discord"></a>
+<a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src="../.github/readme/links/card-github-ru.avif" width="32%" alt="GitHub (alle kan se de vedhæftede filer)"></a>
 </p>
 
-Samlerudgaven af INSIDE fra butikken iam8bit nåede frem til køberne i december 2019. Spillet i den ligger i en sort papirspose, der er lukket med et hvidt klistermærke. På klistermærket er der et nummer, et tegn og et blegt stykke af et billede.
+Du kan bruge hjemmesiden uden login.<br>
+Alle kan se vedhæftede filer på GitHub.
+
+Linket på GitHub fører til arkivet hos twinysam (Santi) og Raezores.<br>
+Sørg for, at billedet ikke viser adresser eller personlige oplysninger.
+
+Hvis du vil, nævner vi dig i jagtens historie på hjemmesiden, i bøgerne og på GitHub.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=collectors-edition-2019-stickers"><img src="../media/flow/collectors_edition-large.avif" width="729" alt="Klistermærke 154 på den sorte papirspose fra samlerudgaven: en skråstreg, nummeret og et blegt stykke af baggrunden."></a><br>
-<sub>Klistermærke 154 på den sorte papirspose fra samlerudgaven: en skråstreg, nummeret og et blegt stykke af baggrunden.<br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/675407645871439922">Foto: Raezores, Discord, 7. februar 2020</a></sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=collectors-edition-2019-stickers"><img src="../.github/readme/small/collectors_edition-large.avif" width="729" alt="Klistermærke 059 med en skråstreg på den sorte papirpose fra samlerudgaven."></a><br>
+<sub>Klistermærke 059 med en skråstreg på den sorte papirpose fra samlerudgaven.<br>
+Foto af Phoenix, Discord, 15. december 2019<br>
+<a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Discord · Foto af Phoenix, Discord, 15. december 2019"></a></sub>
 </p>
 
-De ni forskellige stykker er løst: Tilsammen gav de en adresse. Tegnene er ikke løst.
+Spillerne samlede de ni brikker og læste en adresse.<br>
+De ved endnu ikke, hvad tegnene betyder.
 
 <a id="contents"></a>
 
-<div align="center">
-
-**På denne side**
-
-[De 108 pladser](#places) · [De numre, der mangler](#missing) · [Sådan hjælper du](#help) · [Det er prøvet](#tried)
-
-</div>
-
-<div align="center">
-
-**Læs mere:** [Billeder på klistermærkerne](solved-puzzles.da.md#stickers)
-
-</div>
+<p align="center">
+<a href="sticker-hunt.da.md"><img src="../.github/readme/links/jump-hunt-da.avif" width="449" alt="Jagten på klistermærker"></a>
+<a href="#missing"><img src="../.github/readme/links/jump-numbers-da.avif" width="449" alt="De numre, der mangler"></a>
+<a href="#tried"><img src="../.github/readme/links/jump-attempts-da.avif" width="449" alt="Det er prøvet"></a>
+<a href="solved-puzzles.da.md#stickers"><img src="../.github/readme/links/jump-pieces-da.avif" width="449" alt="Billeder på klistermærkerne"></a>
+</p>
 
 <a id="places"></a>
 
-<div align="center">
-
 ## De 108 pladser
 
-</div>
+I marts nævnte en spiller 108 som den korteste mulige gentagelse.<br>
+I december viste DarkMatter hvorfor.<br>
+Hvis to forskellige tegn endte på samme plads, var rækken udelukket.<br>
+Den korteste række, der passede, havde 108 pladser, men længere rækker passede også.
 
-Så vidt man kan se på de kendte klistermærker, begynder tegnene forfra efter 108 numre. Klistermærke 154 hører til samme plads som klistermærke 046, for 154 er 46 plus 108. Derfor er der 108 pladser.
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Discord · I marts nævnte en spiller 108 som den korteste mulige gentagelse."></a>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers"><img src="../.github/readme/places.avif" width="100%" alt="De 108 pladser: 66 med et kendt tegn, 40 tomme og plads 45 og 103, der kun kendes fra kommentarer på YouTube"></a>
+Et foto viser både tegnet og nummeret.<br>
+Del nummeret med 108 for at finde tegnets plads.<br>
+Resten giver pladsen, og nul betyder plads 108.<br>
+Stregerne på mærke 178 og 179 fik plads 70 og 71.
 
-Den 25. december 2026 var der fotos fra 66 pladser: 36 med en skråstreg, 22 med en streg og 8 med en prik. Man kender kun streger op til plads 75 og kun prikker fra plads 84. Om plads 45 og 103 er der kun kommentarer på YouTube, så de mangler stadig et foto.
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Discord · Et foto viser både tegnet og nummeret."></a>
+
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-field-da-light.avif"><img src="../.github/readme/hunt-field-da-dark.avif" width="100%" alt="Fotos af 84 klistermærker dækker 66 af 108 pladser. Der mangler fotos til 42 pladser."></picture></a>
+
+Fotos af 84 klistermærker dækker 66 af 108 pladser.<br>
+Der mangler fotos til 42 pladser.
+
+Skråstreg (36) · Streg (22) · Prik (8)
+
+Et spørgsmålstegn viser et tegn, som nogen har beskrevet uden et foto.<br>
+En understregning viser en plads uden en melding.
+
+369 → 45<br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Discord · 369 → 45"></a><br>
+427 → 103<br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Discord · 427 → 103"></a>
 
 <details>
-<summary><b>Vis pladserne som tekst til at kopiere</b></summary>
+<summary><b>Kopiér tegnene</b></summary>
 
-```text
-_ / - - / _ / _ /
-- _ - / - / _ / -
-- / - _ - - _ - _
-_ / / - / _ _ _ /
-- / / / _ / / - ?
-/ / / _ _ - _ - _
-_ / - _ / / _ _ /
-_ / / _ _ / - - -
-_ - - / _ / / / /
-_ _ . . / _ _ . .
-_ . _ _ . / . . _
-_ / _ ? _ _ _ _ /
-```
+    _ / - - / _ / _ /
+    - _ - / - / _ / -
+    - / - _ - - _ - _
+    _ / / - / _ _ _ /
+    - / / / _ / / - ?
+    / / / _ _ - _ - _
+    _ / - _ / / _ _ /
+    _ / / _ _ / - - -
+    _ - - / _ / / / /
+    _ _ . . / _ _ . .
+    _ . _ _ . / . . _
+    _ / _ ? _ _ _ _ /
 
 </details>
 
-<div align="center">
-
-[Til listen](#contents)
-
-</div>
-
----
-
 <a id="missing"></a>
-
-<div align="center">
 
 ## De numre, der mangler
 
-</div>
+Der mangler fotos til 42 pladser.<br>
+Ét foto fra hver række er nok.<br>
+Tabellen slutter ved 597, det højeste tal på et foto.
 
-42 af de 108 pladser mangler et foto. Ét klistermærke fra en række er nok til at fylde pladsen. Tabellen går til 597, det højeste nummer, man kender indtil nu. Ingen ved, hvor mange klistermærker der findes, for det siger iam8bit ikke.
+Oplaget er stadig ukendt.
 
-<details>
-<summary><b>Vis de 42 pladser og deres klistermærker</b></summary>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Discord · Oplaget er stadig ukendt."></a>
 
-<div align="center">
-
-| Plads | Klistermærker, der passer |
-| :--- | :--- |
+| Plads | Numre, der passer |
+| ---: | --- |
 | 1 | 001, 109, 217, 325, 433, 541 |
 | 6 | 006, 114, 222, 330, 438, 546 |
 | 8 | 008, 116, 224, 332, 440, 548 |
@@ -144,71 +158,66 @@ _ / _ ? _ _ _ _ /
 | 106 | 106, 214, 322, 430, 538 |
 | 107 | 107, 215, 323, 431, 539 |
 
-</div>
+<p align="center">
+<a href="sticker-hunt.da.md#send"><img src="../.github/readme/links/jump-send-da.avif" width="449" alt="Jeg har et klistermærke"></a>
+</p>
 
-</details>
-
-<div align="center">
-
-[Til listen](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-stickers-1.svg" width="100%" alt="">
 
 <a id="help"></a>
 
-<div align="center">
-
 ## Sådan hjælper du
 
-</div>
+<p align="center">
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/1556284006679580814"><img src="../.github/readme/photo-sticker-043-open-box.avif" width="480" alt="Klistermærke 043 på det sorte papir ved siden af PS4-spillet i den åbne æske"></a><br>
+<sub>Klistermærke 043 på det sorte papir ved siden af PS4-spillet i den åbne æske · latcholia · 4. oktober 2026</sub>
+</p>
 
-1. Find nummeret under tegnet. Du skal kun åbne forsendelseskassen, selve udgaven kan blive i sin forsegling.
-2. Tag et foto, hvor man kan se både nummeret og tegnet.
-3. [Send det](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=add). Du behøver ikke at have en konto, og kun kortets ejer kan se det.
+Tjek et nummer for at se dets plads i rækken.
 
-Taster du nummeret ind på siden [Klistermærker](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers), kan du se, hvilken plads det hører til, og hvad man ved om det. Listen med fotos ligger i [twinysam/INSIDE-ARG](https://github.com/twinysam/INSIDE-ARG). <img src="../media/faces/873834502e184dbb.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Raezores** har ledt efter ejere siden 2020.
+Spillerne fører en liste med fotos i arkivet hos twinysam.
 
-<div align="center">
+<a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-archive-da.avif" height="28" alt="GitHub · Spillerne fører en liste med fotos i arkivet hos twinysam."></a>
 
-[Til listen](#contents)
+Raezores begyndte at lede efter ejere i 2020.
 
-</div>
+<a href="https://discord.com/channels/460626942190813184/461275526716194818/689150938384039977"><img src="../.github/readme/links/link-message-da.avif" height="28" alt="Discord · Raezores begyndte at lede efter ejere i 2020."></a>
 
----
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&amp;at=hunt"><img src="../.github/readme/links/jump-check-da.avif" width="449" alt="Tjek et nummer for at se dets plads i rækken."></a>
+<a href="sticker-hunt.da.md#records"><img src="../.github/readme/links/jump-story-da.avif" width="449" alt="Sådan gemte spillerne historien"></a>
+<a href="sticker-hunters.da.md"><img src="../.github/readme/links/jump-hunters-da.avif" width="449" alt="Bidrag til klistermærkejagten"></a>
+<a href="sticker-hunt.da.md#credits"><img src="../.github/readme/links/jump-credits-da.avif" width="449" alt="Til videoskabere"></a>
+</p>
 
 <a id="tried"></a>
 
-<div align="center">
-
 ## Det er prøvet
 
-</div>
+De her idéer holdt ikke.<br>
+Bag hvert link står der hvorfor.
 
-De her idéer holdt ikke. Bag hvert link står der hvorfor.
+### Tegn og bevægelser
 
-- [Morsekode](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=stickers-morse-code)
-- [Tre tegn som ét bogstav](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=sticker-symbols-read-threes)
-- [Bevægelser med håndtaget i bunkeren](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=sticker-symbols-lever-moves)
-- [En QR-kode eller Data Matrix](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=stickers-matrix-code-data-matrix-qr)
-- [En stregkode af typen Code 128](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=symbols-code-128-barcode)
+Morsekode<br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=stickers-morse-code"><img src="../.github/readme/links/link-find-da.avif" height="28" alt="INSIDE ARG Map · Morsekode"></a><br>
+Tre tegn som ét bogstav<br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=sticker-symbols-read-threes"><img src="../.github/readme/links/link-find-da.avif" height="28" alt="INSIDE ARG Map · Tre tegn som ét bogstav"></a><br>
+Bevægelser med håndtaget i bunkeren<br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=sticker-symbols-lever-moves"><img src="../.github/readme/links/link-find-da.avif" height="28" alt="INSIDE ARG Map · Bevægelser med håndtaget i bunkeren"></a>
+
+### Stregkoder
+
+En QR-kode eller Data Matrix<br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=stickers-matrix-code-data-matrix-qr"><img src="../.github/readme/links/link-find-da.avif" height="28" alt="INSIDE ARG Map · En QR-kode eller Data Matrix"></a><br>
+En stregkode af typen Code 128<br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=symbols-code-128-barcode"><img src="../.github/readme/links/link-find-da.avif" height="28" alt="INSIDE ARG Map · En stregkode af typen Code 128"></a>
 
 En computer kan ikke prøve alle varianter, så længe så mange pladser er tomme.
 
-<div align="center">
-
-**På kortet:** [At lade en computer prøve alle varianter af gitteret med klistermærker](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=all-variants-sticker-grid-tried-computer)
-
-[Til listen](#contents)
-
-</div>
+At lade en computer prøve alle varianter af gitteret med klistermærker<br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=all-variants-sticker-grid-tried-computer"><img src="../.github/readme/links/link-find-da.avif" height="28" alt="INSIDE ARG Map · At lade en computer prøve alle varianter af gitteret med klistermærker"></a>
 
 <p align="center">
-<a href="../README.da.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/button-front-da-light.avif"><img src="../.github/readme/button-front-da-dark.avif" height="44" alt="Forsiden"></picture></a>
-</p>
-
-<p align="center">
-Forrige side: <a href="still-open.da.md">Ikke løst endnu</a> |
-Næste side: <a href="cut-from-the-game.da.md">Klippet ud af spillet</a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="stickers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"> <a href="stickers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
 </p>

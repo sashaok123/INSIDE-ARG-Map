@@ -1,34 +1,31 @@
+<a id="top"></a>
+
 <p align="center">
-<a href="cut-from-the-game.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-en-light.avif"><img src="../.github/readme/lang-en-dark.avif" height="39" alt="English"></picture></a>
-<a href="cut-from-the-game.da.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-da-light.avif"><img src="../.github/readme/lang-da-dark.avif" height="39" alt="Dansk"></picture></a>
-<a href="cut-from-the-game.ru.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-ru-now-light.avif"><img src="../.github/readme/lang-ru-now-dark.avif" height="39" alt="Русский"></picture></a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="cut-from-the-game.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="cut-from-the-game.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский">
 </p>
 
 <h1><img src="../.github/readme/banner-cut-ru.avif" width="100%" alt="Вырезано из игры. Сцены и места, которых не видно в игре"></h1>
 
-<p align="center">
-<a href="../README.ru.md">Главная</a> |
-<a href="solved-puzzles.ru.md">Решённые загадки</a> |
-<a href="still-open.ru.md">Ещё не решено</a> |
-<a href="stickers.ru.md">Стикеры</a> |
-<b>Вырезано из игры</b> |
-<a href="thanks.ru.md">Благодарности</a> |
-<a href="your-own-copy.ru.md">Запустить у себя</a>
-</p>
+В файлах INSIDE лежит то, чего игрок никогда не увидит: лифт вниз из тайного бункера, светящиеся часы для мальчика, другая концовка на берегу.<br>
+Игроки достают всё это из файлов и возвращают в игру с помощью модов.
 
-В файлах INSIDE лежит то, чего игрок никогда не увидит: лифт вниз из тайного бункера, светящиеся часы для мальчика, другая концовка на берегу. Игроки достают всё это из файлов и возвращают в игру с помощью модов.
-
-**В самой загадке ничего с этой страницы не используется.** Ни кодов, ни адресов, ни ответов здесь нет.
+**Подписи поясняют, где игроки изменили игру, а где воссоздали сцену отдельно.**<br>
+Связь этих сцен с решениями загадок пока не подтверждена.
 
 <a id="contents"></a>
 
-<div align="center">
+<p align="center">
+<b>На этой странице</b>
+</p>
 
-**На этой странице**
+<b>Бункер и сферы</b><br>
+<a href="#the-end"><img src="../.github/readme/links/link-toc-cut-the-end-ru.avif" height="28" alt="Слова «the end»"></a> <a href="#floor"><img src="../.github/readme/links/link-toc-cut-floor-ru.avif" height="28" alt="Этаж под бункером"></a> <a href="#console"><img src="../.github/readme/links/link-toc-cut-console-ru.avif" height="28" alt="Пульт и часы"></a> <a href="#orb"><img src="../.github/readme/links/link-toc-cut-orb-ru.avif" height="28" alt="Внутри гигантской сферы"></a>
 
-[Слова «the end»](#the-end) · [Этаж под бункером](#floor) · [Пульт и часы](#console) · [Внутри гигантской сферы](#orb) · [Huddle рождает мальчика](#birth) · [Ранний способ попасть в Huddle](#early) · [Кабинет и столовая](#office) · [Пациент у стекла](#patient) · [Звери на последнем берегу](#animals) · [Что ещё вырезали](#more)
+<b>Huddle</b><br>
+<a href="#birth"><img src="../.github/readme/links/link-toc-cut-birth-ru.avif" height="28" alt="Huddle рождает мальчика"></a> <a href="#early"><img src="../.github/readme/links/link-toc-cut-early-ru.avif" height="28" alt="Ранний способ попасть в Huddle"></a>
 
-</div>
+<b>Люди и места</b><br>
+<a href="#office"><img src="../.github/readme/links/link-toc-cut-office-ru.avif" height="28" alt="Кабинет и столовая"></a> <a href="#patient"><img src="../.github/readme/links/link-toc-cut-patient-ru.avif" height="28" alt="Пациент у стекла"></a> <a href="#animals"><img src="../.github/readme/links/link-toc-cut-animals-ru.avif" height="28" alt="Звери на последнем берегу"></a> <a href="#more"><img src="../.github/readme/links/link-toc-cut-more-ru.avif" height="28" alt="Что ещё вырезали"></a>
 
 <a id="the-end"></a>
 
@@ -40,25 +37,37 @@
 
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=the_end"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../.github/readme/end-still.avif"><img src="../.github/readme/end.avif" width="100%" alt="Кадры из четырёх столбцов вырезанного листа в файлах игры. Картинка исчезает, остаются тёмные куски, и ниже из них складываются слова the end, буквы очень широкие. Потом кадры растягиваются до 16:9, и буквы становятся нормальными"></picture></a>
 
-В файлах игры лежит картинка FX_TheSecretScreens. Это вырезанный лист, на нём 128 маленьких кадров. Люди на кадрах встают, а поверх идёт шум. В готовой игре этот лист нигде не показан. На него ссылается только выключенный этаж под бункером.
+В файлах игры лежит картинка FX_TheSecretScreens.<br>
+Это вырезанный лист, на нём 128 маленьких кадров.<br>
+Лист читают от последнего ряда вверх.<br>
+Люди на кадрах обмякают и падают.<br>
+Поверх изображения виден шум.<br>
+В готовой игре этот лист нигде не показан.<br>
+На него ссылается только выключенный этаж под бункером.
 
-24 декабря 2026 года <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** прочитал в шуме два слова: **the end**, «конец». В каждом кадре лежат два куска разрезанных букв. Если поставить их по порядку, получится полоса со словами. В ней ничего не дорисовано. Буквы похожи на шрифт Arial.
+24 декабря 2026 года <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa** прочитал в помехах слова **the end**, «конец».<br>
+Буквы складываются из фрагментов четырёх столбцов с кадрами.<br>
+В букве d не хватает одной полоски.<br>
+При соотношении сторон 16:9 буквы похожи на шрифт Arial.
 
-К этой находке вели догадки с 2016 года. Их высказывали **Atøm**, **i_hate_drm**, <img src="../media/faces/e7d9d524bf7ba965.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Algorythm**, <img src="../media/faces/7e4edb681efa71bd.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Pickles**, <img src="../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Pitch Bright**, <img src="../media/faces/529fe4662915aaec.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**HurgBurg** и **pingwheel**.
+К этой находке вели догадки с 2016 года.<br>
+Их высказывали **Atøm**, **i_hate_drm**, <img src="../media/faces/e7d9d524bf7ba965.avif" width="20" height="20" align="absmiddle" alt="Algorythm">&nbsp;**Algorythm**, <img src="../media/faces/7e4edb681efa71bd.avif" width="20" height="20" align="absmiddle" alt="Pickles">&nbsp;**Pickles**, <img src="../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="Pitch Bright">&nbsp;**Pitch Bright**, <img src="../media/faces/529fe4662915aaec.avif" width="20" height="20" align="absmiddle" alt="HurgBurg">&nbsp;**HurgBurg** и **pingwheel**.
 
-Зачем там эти слова, неизвестно. Может быть, это титр вырезанной концовки. А может, для шума взяли титр из старого фильма.
+Зачем там эти слова, неизвестно.<br>
+Может быть, это титр вырезанной концовки.<br>
+А может, для шума взяли титр из старого фильма.
 
-**[Повторить самому](../solutions/20-the-end/README.ru.md)**: там описан каждый шаг, вручную и скриптом.
+**Повторить самому**: там описан каждый шаг, вручную и скриптом.
 
-<div align="center">
+<p align="center">
+<a href="../solutions/20-the-end/README.ru.md"><img src="../.github/readme/links/jump-solutions-ru.avif" width="449" alt="Повторить самому"></a>
+</p>
 
-**Подробнее:** [Этаж под бункером](#floor)
+<p align="center">
+<sub>Этаж под бункером</sub> <a href="#floor"><img src="../.github/readme/links/link-web-ru.avif" height="28" alt="Этаж под бункером"></a>
+</p>
 
-[К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
 
 <a id="floor"></a>
 
@@ -69,27 +78,32 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=bunker_mod"><img src="../media/gamefiles/bunker_mod-1.avif" width="838" alt="Мод Kappa: нижний этаж, экраны и кукла"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=bunker_mod"><img src="../.github/readme/small/bunker_mod-1.avif" width="838" alt="Мод Kappa: нижний этаж, экраны и кукла"></a><br>
 <sub>Мод Kappa: нижний этаж, экраны и кукла</sub>
 </p>
 
-Под туннелем тайного бункера в шахте стоит узкий лифт. В игре он отключён. Если верить меткам в файлах, ехать на нём метров 25 вниз, а внизу стоят четыре экрана для вырезанного листа с кадрами. Ни стен, ни пола для комнаты в файлах нет. Комната на картинке взята из мода <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa**.
+Под туннелем тайного бункера в шахте стоит узкий лифт.<br>
+В игре он отключён.<br>
+Если верить меткам в файлах, ехать на нём метров 25 вниз, а внизу стоят четыре экрана для вырезанного листа с кадрами.<br>
+Ни стен, ни пола для комнаты в файлах нет.<br>
+Комната на картинке взята из мода <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa**.
 
-Под потолком висит кукла, которая ходит, прыгает и останавливается вместе с мальчиком. В вышедшей игре в последней комнате вместо неё висит связка трубок.
+Под потолком висит кукла, которая ходит, прыгает и останавливается вместе с мальчиком.<br>
+В вышедшей игре в последней комнате вместо неё висит связка трубок.
 
-Кабина лифта появилась в игре ещё в ноябре 2020 года, а кукла задвигалась в апреле 2026-го (<img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**ghaith**). Экраны с кадрами заработали прямо в игре 30 июля 2026 года (<img src="../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**EropKol**).
+7 ноября 2020 года в игру вернули кабину лифта.<br>
+3 апреля 2026 года появилась запись с движущейся куклой.<br>
+Обе работы принадлежат <img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="ghaith">&nbsp;**ghaith**.<br>
+30 июля 2026 года кадры появились на экранах в игре (<img src="../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="EropKol">&nbsp;**EropKol**).
 
-<div align="center">
+<p align="center">
+<sub>Лифт под кукурузным полем</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&amp;item=bunker_lift"><img src="../.github/readme/links/link-item-ru.avif" height="28" alt="Лифт под кукурузным полем"></a><br>
+<sub>Четыре экрана глубоко под бункером</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&amp;item=bunker_screens"><img src="../.github/readme/links/link-item-ru.avif" height="28" alt="Четыре экрана глубоко под бункером"></a><br>
+<sub>Кукла, которая повторяет движения мальчика</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&amp;item=puppet"><img src="../.github/readme/links/link-item-ru.avif" height="28" alt="Кукла, которая повторяет движения мальчика"></a><br>
+<sub>Слова «the end»</sub> <a href="#the-end"><img src="../.github/readme/links/link-web-ru.avif" height="28" alt="Слова «the end»"></a>
+</p>
 
-**На карте:** [Лифт под кукурузным полем](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=bunker_lift) · [Четыре экрана глубоко под бункером](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=bunker_screens) · [Кукла, которая повторяет движения мальчика](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=puppet)
-
-**Подробнее:** [Слова «the end»](#the-end)
-
-[К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt="">
 
 <a id="console"></a>
 
@@ -100,28 +114,27 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=console"><img src="../media/gamefiles/console-4.avif" width="838" alt="Мод Kappa: экран пульта показывает движение рычага, вид глазами мальчика. Кадр осветлён"></a><br>
-<sub>Мод Kappa: экран пульта показывает движение рычага, вид глазами мальчика. Кадр осветлён</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=console"><img src="../.github/readme/small/console-4.avif" width="838" alt="Мод Kappa: экран пульта показывает движение рычага, вид глазами мальчика. Кадр осветлён"></a><br>
+<sub>Мод Kappa: экран пульта показывает движение рычага, вид глазами мальчика.<br>
+Кадр осветлён</sub>
 </p>
 
-В вышедшей игре круглую дверь бункера открывает рычаг на небольшой стойке. А в файлах для этого места есть высокий пульт с экраном. Он поднимается из пола, когда подходит мальчик со светящимися часами, и на каждое движение рычага показывает знак. Экран удалось увидеть в игре 31 марта 2026 года (<img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**ghaith**).
+В вышедшей игре круглую дверь бункера открывает рычаг на небольшой стойке.<br>
+А в файлах для этого места есть высокий пульт с экраном.<br>
+Он поднимается из пола, когда подходит мальчик со светящимися часами, и на каждое движение рычага показывает знак.<br>
+Экран удалось увидеть в игре 31 марта 2026 года (<img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="ghaith">&nbsp;**ghaith**).
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=watch"><img src="../media/gamefiles/watch-1.avif" width="838" alt="Мод Kappa, 2026 год: часы светятся на запястье мальчика"></a><br>
 <sub>Мод Kappa, 2026 год: часы светятся на запястье мальчика</sub>
 </p>
 
-Часов в вышедшей игре нет, от них осталась только невидимая метка на запястье мальчика. Без неё рычаг не принимает код. Метку заметили в июне 2018 года (<img src="../media/faces/7a4ddd7d25c89c81.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Jojokesuke**), сами часы вернули в игру в ноябре 2020-го (ghaith), а светиться они начали в апреле 2026-го (<img src="../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**EropKol**).
+26 июня 2018 года появилось сообщение <img src="../media/faces/7a4ddd7d25c89c81.avif" width="20" height="20" align="absmiddle" alt="Jojokesuke">&nbsp;**Jojokesuke** о невидимом объекте WristSecret на запястье мальчика.<br>
+Без него рычаг не принимает код.<br>
+7 ноября 2020 года часы вернулись в игру благодаря <img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="ghaith">&nbsp;**ghaith**.<br>
+12 апреля 2026 года удалось включить подсветку экрана (<img src="../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="EropKol">&nbsp;**EropKol**).
 
-<div align="center">
-
-**На карте:** [Тайный пульт с экраном](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=console) · [Наручные часы](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=watch)
-
-[К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
 
 <a id="orb"></a>
 
@@ -132,23 +145,20 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=orb_room"><img src="../media/gamefiles/orb_room-5.avif" width="838" alt="Мод Kappa: мальчик тянет сердцевину внутри сферы"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=orb_room"><img src="../.github/readme/small/orb_room-5.avif" width="838" alt="Мод Kappa: мальчик тянет сердцевину внутри сферы"></a><br>
 <sub>Мод Kappa: мальчик тянет сердцевину внутри сферы</sub>
 </p>
 
-В игре спрятано 14 сфер. Когда на щите горят все 13 ламп, открывается последняя, гигантская. Комната внутри неё в игре есть, но в файлах для неё припасено больше: четыре анимации мальчика у люка, перила, которые может сорвать ударной волной, и таймер. Если время вышло, а штекер не выдернут, голова мальчика взрывается.
+В игре спрятано 14 сфер.<br>
+Когда на щите горят все 13 ламп, открывается последняя, гигантская.<br>
+Комната внутри неё в игре есть, но в файлах для неё припасено больше: четыре анимации мальчика у люка, перила, которые может сорвать ударной волной, и таймер.<br>
+Если время вышло, а штекер не выдернут, голова мальчика взрывается.
 
-<img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** собрал эти части в мод. Люк в нём вышибает взрывом, на всё есть 12 секунд, а уходит мальчик с часами. Эти три вещи Kappa придумал сам.
+<img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa** собрал эти части в мод.<br>
+Люк в нём вышибает взрывом, на всё есть 12 секунд, а уходит мальчик с часами.<br>
+Эти три вещи Kappa придумал сам.
 
-<div align="center">
-
-**На карте:** [Внутри гигантской сферы](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=orb_room)
-
-[К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt="">
 
 <a id="birth"></a>
 
@@ -159,23 +169,19 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=birth"><img src="../media/gamefiles/birth-3.avif" width="838" alt="Мод Kappa: мальчик лежит на песке рядом с Huddle"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=birth"><img src="../.github/readme/small/birth-3.avif" width="838" alt="Мод Kappa: мальчик лежит на песке рядом с Huddle"></a><br>
 <sub>Мод Kappa: мальчик лежит на песке рядом с Huddle</sub>
 </p>
 
-Huddle называют ком из тел, частью которого мальчик становится ближе к концу игры. Для последнего берега в файлах есть другая концовка: игрок держит стик в пяти направлениях, и мальчик выходит из Huddle и остаётся лежать на песке. То, что должно запускать эту сцену, отключено.
+Huddle называют ком из тел, частью которого мальчик становится ближе к концу игры.<br>
+Для последнего берега в файлах есть другая концовка: игрок держит стик в пяти направлениях, и мальчик выходит из Huddle и остаётся лежать на песке.<br>
+То, что должно запускать эту сцену, отключено.
 
-Видео с рождением появилось в чате в октябре 2025 года, а 29 марта 2026-го там описали и спрятанную головоломку со стиком (<img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**ghaith**). В тот же вечер сцена заработала в самой игре: нашлись два байта, которые надо было поменять (**ripecentipede**). 29 сентября её снова показали <img src="../media/faces/b32f118c90b5696e.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Meower** и <img src="../media/faces/a5a0da51fbc8b950.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Cr4nkSt4r**.
+Видео с рождением появилось в чате в октябре 2025 года, а 29 марта 2026-го там описали и спрятанную головоломку со стиком (<img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="ghaith">&nbsp;**ghaith**).<br>
+В тот же вечер сцена заработала в самой игре: нашлись два байта, которые надо было поменять (**ripecentipede**).<br>
+29 сентября её снова показали <img src="../media/faces/b32f118c90b5696e.avif" width="20" height="20" align="absmiddle" alt="Meower">&nbsp;**Meower** и <img src="../media/faces/a5a0da51fbc8b950.avif" width="20" height="20" align="absmiddle" alt="Cr4nkSt4r">&nbsp;**Cr4nkSt4r**.
 
-<div align="center">
-
-**На карте:** [Huddle рождает мальчика](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=birth)
-
-[К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
 
 <a id="early"></a>
 
@@ -186,21 +192,16 @@ Huddle называют ком из тел, частью которого мал
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=early_merge"><img src="../media/gamefiles/early_merge-1.avif" width="838" alt="Рендер Kappa: мальчик плывёт к Huddle"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=early_merge"><img src="../.github/readme/small/early_merge-1.avif" width="838" alt="Рендер Kappa: мальчик плывёт к Huddle"></a><br>
 <sub>Рендер Kappa: мальчик плывёт к Huddle</sub>
 </p>
 
-Частью Huddle мальчик становится в большом баке с водой. Ранняя версия этого момента так и осталась на уровне, только отключена: когда мальчик подплывает, к нему тянутся ещё семь рук, а камера переходит к Huddle. Анимации самого мальчика не хватает, от неё осталось одно название: HuddleEnter_Symbiotically. На рендере <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** вместо неё стоит другая.
+Частью Huddle мальчик становится в большом баке с водой.<br>
+Ранняя версия этого момента так и осталась на уровне, только отключена: когда мальчик подплывает, к нему тянутся ещё семь рук, а камера переходит к Huddle.<br>
+Анимации самого мальчика не хватает, от неё осталось одно название: HuddleEnter_Symbiotically.<br>
+На рендере <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa** вместо неё стоит другая.
 
-<div align="center">
-
-**На карте:** [Ранний способ попасть в Huddle](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=early_merge)
-
-[К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt="">
 
 <a id="office"></a>
 
@@ -211,28 +212,26 @@ Huddle называют ком из тел, частью которого мал
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=ceo_head"><img src="../media/gamefiles/ceo_head-1.avif" width="838" alt="Мод Kappa: Huddle врывается в кабинет директора"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=ceo_head"><img src="../.github/readme/small/ceo_head-1.avif" width="838" alt="Мод Kappa: Huddle врывается в кабинет директора"></a><br>
 <sub>Мод Kappa: Huddle врывается в кабинет директора</sub>
 </p>
 
-В вышедшей игре Huddle вылетает в окно вместе с директором, хозяином большого кабинета. В файлах есть и другой конец: директор закрывает голову руками, и она взрывается. <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** запустил эту сцену в игре в апреле 2026 года. В какой момент взорвётся голова, он выбрал сам.
+В вышедшей игре Huddle вылетает в окно вместе с директором.<br>
+В файлах есть другой вариант.<br>
+Директор закрывает голову руками, и она взрывается.<br>
+24 апреля 2026 года <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa** запустил эту сцену в игре.<br>
+В тот же день анимация заработала благодаря отдельному скрипту (<img src="../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="EropKol">&nbsp;**EropKol**).<br>
+Момент взрыва в моде Kappa выбрал сам.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=cafeteria"><img src="../media/gamefiles/cafeteria-1.avif" width="838" alt="Мод Kappa: Huddle среди работников в столовой"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=cafeteria"><img src="../.github/readme/small/cafeteria-1.avif" width="838" alt="Мод Kappa: Huddle среди работников в столовой"></a><br>
 <sub>Мод Kappa: Huddle среди работников в столовой</sub>
 </p>
 
-Для столовой в файлах есть похожее правило, которое нигде не используется: голова взрывается и у работников, оказавшихся рядом с Huddle. В запущенной игре Kappa показал это в октябре 2026 года.
+В вырезанной сцене в столовой у работников рядом с Huddle взрываются головы.<br>
+29 сентября 2026 года Kappa воссоздал сцену отдельно, а 27 октября показал её в игре.
 
-<div align="center">
-
-**На карте:** [Вырезанная сцена: у директора взрывается голова](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=ceo_head) · [Паника в столовой](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=cafeteria)
-
-[К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
 
 <a id="patient"></a>
 
@@ -243,21 +242,17 @@ Huddle называют ком из тел, частью которого мал
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=patient_window"><img src="../media/gamefiles/patient_window-3.avif" width="838" alt="Meower, 30 сентября 2026 года: пациент у стекла в запущенной игре"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=patient_window"><img src="../.github/readme/small/patient_window-3.avif" width="838" alt="Meower, 30 сентября 2026 года: пациент у стекла в запущенной игре"></a><br>
 <sub>Meower, 30 сентября 2026 года: пациент у стекла в запущенной игре</sub>
 </p>
 
-В лаборатории за стеклом кабины внезапно появляется раненый пациент. В файлах лежит весь его путь, 19 секунд: он падает, встаёт, подходит к стеклу и касается его. В запущенной игре это показали 30 сентября 2026 года (<img src="../media/faces/b32f118c90b5696e.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Meower**).
+В игре раненый пациент внезапно появляется у стекла.<br>
+В файлах сохранилась анимация длиной 19 секунд.<br>
+Пациент падает, встаёт, подходит к стеклу и касается его.<br>
+30 сентября 2026 года <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa** воссоздал сцену отдельно.<br>
+В тот же день появилась запись сцены в игре (<img src="../media/faces/b32f118c90b5696e.avif" width="20" height="20" align="absmiddle" alt="Meower">&nbsp;**Meower**).
 
-<div align="center">
-
-**На карте:** [Долгий путь пациента к стеклу](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=patient_window)
-
-[К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt="">
 
 <a id="animals"></a>
 
@@ -268,21 +263,18 @@ Huddle называют ком из тел, частью которого мал
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=deer"><img src="../media/gamefiles/deer-3.avif" width="838" alt="Олень бежит по траве, позади лежит Huddle. В вышедшей игре олень отключён, для кадра его запустили. Кадр снят в игре на ПК в 4K для этой карты по записи Kappa"></a><br>
-<sub>Олень бежит по траве, позади лежит Huddle. В вышедшей игре олень отключён, для кадра его запустили. Кадр снят в игре на ПК в 4K для этой карты по записи Kappa</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=deer"><img src="../.github/readme/small/deer-3.avif" width="838" alt="Олень бежит по траве, позади лежит Huddle. В вышедшей игре олень отключён, для кадра его запустили. Кадр снят в игре на ПК в 4K для этой карты по записи Kappa"></a><br>
+<sub>Олень бежит по траве, позади лежит Huddle.<br>
+В вышедшей игре олень отключён, для кадра его запустили.<br>
+Кадр снят в игре на ПК в 4K для этой карты по записи Kappa</sub>
 </p>
 
-В файлах последнего берега есть олени, рыбы и птицы, но в вышедшей игре их не видно. Олень вернулся в игру в апреле 2026 года, птицы в августе (<img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**ghaith**).
+В файлах последнего берега есть олени, рыбы и птицы.<br>
+В вышедшей игре их не видно.<br>
+1 апреля 2026 года в игру вернулся олень, а 5 августа появились птицы.<br>
+В обоих случаях животных удалось включить благодаря <img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="ghaith">&nbsp;**ghaith**.
 
-<div align="center">
-
-**На карте:** [Олени, рыбы и птицы на последнем берегу](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=deer)
-
-[К списку](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
 
 <a id="more"></a>
 
@@ -292,64 +284,43 @@ Huddle называют ком из тел, частью которого мал
 
 </div>
 
-<div align="center">
-<table>
-<tr>
-<td width="280" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=shoelace"><img src="../media/gamefiles/shoelace-1.avif" width="258" alt="Мальчик завязывает шнурок"></a></td>
-<td align="left">
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=shoelace"><img src="../.github/readme/small/shoelace-1.avif" width="258" alt="Мальчик завязывает шнурок"></a>
+</p>
 
-**[Мальчик завязывает шнурок](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=shoelace)**
-
-</td>
-</tr>
-<tr>
-<td width="280" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=pig_moments"><img src="../media/gamefiles/pig_moments-1.avif" width="260" alt="Две неиспользуемые сцены со свиньёй на ферме"></a></td>
-<td align="left">
-
-**[Две сцены со свиньёй на ферме](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=pig_moments)**
-
-</td>
-</tr>
-<tr>
-<td width="280" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=club_car"><img src="../media/gamefiles/club_car-1.avif" width="260" alt="Гольф-кар, за руль которого мог бы сесть мальчик"></a></td>
-<td align="left">
-
-**[Гольф-кар, за руль которого мог бы сесть мальчик](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=club_car)**
-
-</td>
-</tr>
-<tr>
-<td width="280" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=globe"><img src="../media/gamefiles/globe-1.avif" width="153" alt="Глобус с маленьким Huddle внутри"></a></td>
-<td align="left">
-
-**[Глобус с маленьким Huddle внутри](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=globe)**
-
-</td>
-</tr>
-<tr>
-<td width="280" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=boy_344"><img src="../media/gamefiles/boy_344-1.avif" width="260" alt="343 движения, которых мальчик никогда не делает"></a></td>
-<td align="left">
-
-**[343 движения, которых мальчик никогда не делает](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=boy_344)**
-
-</td>
-</tr>
-</table>
-</div>
-
-Всё это есть на странице карты [Вырезано из игры](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files). Каждая вещь там показана во весь экран, чаще всего в своей сцене и с видео.
-
-<div align="center">
-
-[К списку](#contents)
-
-</div>
+**Мальчик завязывает шнурок**
 
 <p align="center">
-<a href="../README.ru.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/button-front-ru-light.avif"><img src="../.github/readme/button-front-ru-dark.avif" height="44" alt="На главную"></picture></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=pig_moments"><img src="../.github/readme/small/pig_moments-1.avif" width="260" alt="Две неиспользуемые сцены со свиньёй на ферме"></a>
+</p>
+
+**Две сцены со свиньёй на ферме**
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=club_car"><img src="../.github/readme/small/club_car-1.avif" width="260" alt="Гольф-кар, за руль которого мог бы сесть мальчик"></a>
+</p>
+
+**Гольф-кар, за руль которого мог бы сесть мальчик**
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=globe"><img src="../media/gamefiles/globe-1.avif" width="153" alt="Глобус с маленьким Huddle внутри"></a>
+</p>
+
+**Глобус с маленьким Huddle внутри**
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=boy_344"><img src="../.github/readme/small/boy_344-1.avif" width="260" alt="343 движения, которых мальчик никогда не делает"></a>
+</p>
+
+**343 движения, которых мальчик никогда не делает**
+
+Всё это есть на странице карты Вырезано из игры.<br>
+Каждая вещь там показана во весь экран, чаще всего в своей сцене и с видео.
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files"><img src="../.github/readme/links/jump-files-ru.avif" width="449" alt="Вырезано из игры"></a>
 </p>
 
 <p align="center">
-Предыдущая страница: <a href="stickers.ru.md">Стикеры</a> |
-Следующая страница: <a href="thanks.ru.md">Благодарности</a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="cut-from-the-game.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="cut-from-the-game.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
 </p>

@@ -1,34 +1,31 @@
+<a id="top"></a>
+
 <p align="center">
-<a href="cut-from-the-game.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-en-now-light.avif"><img src="../.github/readme/lang-en-now-dark.avif" height="39" alt="English"></picture></a>
-<a href="cut-from-the-game.da.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-da-light.avif"><img src="../.github/readme/lang-da-dark.avif" height="39" alt="Dansk"></picture></a>
-<a href="cut-from-the-game.ru.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/lang-ru-light.avif"><img src="../.github/readme/lang-ru-dark.avif" height="39" alt="Русский"></picture></a>
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="cut-from-the-game.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="cut-from-the-game.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
 <h1><img src="../.github/readme/banner-cut-en.avif" width="100%" alt="Cut from the game. Scenes and rooms no player sees"></h1>
 
-<p align="center">
-<a href="../README.md">Front page</a> |
-<a href="solved-puzzles.md">Solved puzzles</a> |
-<a href="still-open.md">Not solved yet</a> |
-<a href="stickers.md">The stickers</a> |
-<b>Cut from the game</b> |
-<a href="thanks.md">Thanks and sources</a> |
-<a href="your-own-copy.md">Run your own copy</a>
-</p>
+The files of INSIDE hold things that a player never sees: a lift that goes down from the secret bunker, a glowing watch for the boy, another ending on the beach.<br>
+Players take them out of the files and bring them back in changed versions of the game, called mods.
 
-The files of INSIDE hold things that a player never sees: a lift that goes down from the secret bunker, a glowing watch for the boy, another ending on the beach. Players take them out of the files and bring them back in changed versions of the game, called mods.
-
-**Nothing on this page is used in the puzzle.** No code, no address and no answer comes from here.
+**The captions identify mods and renders.**<br>
+Players have yet to confirm a link between these scenes and a puzzle solution.
 
 <a id="contents"></a>
 
-<div align="center">
+<p align="center">
+<b>On this page</b>
+</p>
 
-**On this page**
+<b>The bunker and the orbs</b><br>
+<a href="#the-end"><img src="../.github/readme/links/link-toc-cut-the-end-en.avif" height="28" alt="The words &quot;the end&quot;"></a> <a href="#floor"><img src="../.github/readme/links/link-toc-cut-floor-en.avif" height="28" alt="The floor below the bunker"></a> <a href="#console"><img src="../.github/readme/links/link-toc-cut-console-en.avif" height="28" alt="The console and the watch"></a> <a href="#orb"><img src="../.github/readme/links/link-toc-cut-orb-en.avif" height="28" alt="Inside the giant orb"></a>
 
-[The words "the end"](#the-end) · [The floor below the bunker](#floor) · [The console and the watch](#console) · [Inside the giant orb](#orb) · [The Huddle gives birth to the boy](#birth) · [An early way into the Huddle](#early) · [The office and the cafeteria](#office) · [The patient at the glass](#patient) · [Animals on the last beach](#animals) · [More cut things](#more)
+<b>Huddle</b><br>
+<a href="#birth"><img src="../.github/readme/links/link-toc-cut-birth-en.avif" height="28" alt="The Huddle gives birth to the boy"></a> <a href="#early"><img src="../.github/readme/links/link-toc-cut-early-en.avif" height="28" alt="An early way into the Huddle"></a>
 
-</div>
+<b>People and places</b><br>
+<a href="#office"><img src="../.github/readme/links/link-toc-cut-office-en.avif" height="28" alt="The office and the cafeteria"></a> <a href="#patient"><img src="../.github/readme/links/link-toc-cut-patient-en.avif" height="28" alt="The patient at the glass"></a> <a href="#animals"><img src="../.github/readme/links/link-toc-cut-animals-en.avif" height="28" alt="Animals on the last beach"></a> <a href="#more"><img src="../.github/readme/links/link-toc-cut-more-en.avif" height="28" alt="More cut things"></a>
 
 <a id="the-end"></a>
 
@@ -40,25 +37,35 @@ The files of INSIDE hold things that a player never sees: a lift that goes down 
 
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=the_end"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../.github/readme/end-still.avif"><img src="../.github/readme/end.avif" width="100%" alt="Frames from the four columns of a cut sheet in the game files. The picture goes away, dark pieces stay behind and join up below to the words the end in very wide letters. Then the frames are stretched to 16:9 and the letters look normal"></picture></a>
 
-The game files hold a picture named FX_TheSecretScreens, a cut sheet of 128 small frames. People stand up on them, and noise lies over the picture. The finished game never shows this sheet. Only the switched-off floor below the bunker refers to it.
+The game files hold a picture named FX_TheSecretScreens, a cut sheet of 128 small frames.<br>
+Read the sheet from the bottom row upwards.<br>
+The people go limp and fall.<br>
+Noise covers the frames.<br>
+The finished game never shows this sheet.<br>
+Only the switched-off floor below the bunker refers to it.
 
-On 24 December 2026 <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** read two words in the noise: **the end**. Each frame holds two cut up pieces of the letters. In the right order they make a strip, and nothing in it is drawn in. The letters look like Arial.
+On 24 December 2026 <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa** read **the end** in the noise.<br>
+The letters appear when the pieces from four columns of frames line up.<br>
+A strip of the letter d is missing.<br>
+At a screen ratio of 16:9 the letters resemble Arial.
 
-The ideas that led here go back to 2016. They came from **Atøm**, **i_hate_drm**, <img src="../media/faces/e7d9d524bf7ba965.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Algorythm**, <img src="../media/faces/7e4edb681efa71bd.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Pickles**, <img src="../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Pitch Bright**, <img src="../media/faces/529fe4662915aaec.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**HurgBurg** and **pingwheel**.
+The ideas that led here go back to 2016.<br>
+They came from **Atøm**, **i_hate_drm**, <img src="../media/faces/e7d9d524bf7ba965.avif" width="20" height="20" align="absmiddle" alt="Algorythm">&nbsp;**Algorythm**, <img src="../media/faces/7e4edb681efa71bd.avif" width="20" height="20" align="absmiddle" alt="Pickles">&nbsp;**Pickles**, <img src="../media/faces/29114da1bc81723e.avif" width="20" height="20" align="absmiddle" alt="Pitch Bright">&nbsp;**Pitch Bright**, <img src="../media/faces/529fe4662915aaec.avif" width="20" height="20" align="absmiddle" alt="HurgBurg">&nbsp;**HurgBurg** and **pingwheel**.
 
-What the words are for is unknown. They may be the title of a cut ending, or the end title of an old film that was used as noise.
+What the words are for is unknown.<br>
+They may be the title of a cut ending, or the end title of an old film that was used as noise.
 
-**[Repeat it yourself](../solutions/20-the-end/README.md)**, with every step, by hand or with a script.
+**Repeat it yourself**, with every step, by hand or with a script.
 
-<div align="center">
+<p align="center">
+<a href="../solutions/20-the-end/README.md"><img src="../.github/readme/links/jump-solutions-en.avif" width="449" alt="Repeat it yourself"></a>
+</p>
 
-**Read more:** [The floor below the bunker](#floor)
+<p align="center">
+<sub>The floor below the bunker</sub> <a href="#floor"><img src="../.github/readme/links/link-web-en.avif" height="28" alt="The floor below the bunker"></a>
+</p>
 
-[To the list](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
 
 <a id="floor"></a>
 
@@ -69,27 +76,30 @@ What the words are for is unknown. They may be the title of a cut ending, or the
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=bunker_mod"><img src="../media/gamefiles/bunker_mod-1.avif" width="838" alt="Kappa's mod: the lower floor with the screens and the puppet"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=bunker_mod"><img src="../.github/readme/small/bunker_mod-1.avif" width="838" alt="Kappa's mod: the lower floor with the screens and the puppet"></a><br>
 <sub>Kappa's mod: the lower floor with the screens and the puppet</sub>
 </p>
 
-Under the tunnel of the secret bunker a narrow lift stands in a pit, switched off. Its markers lead about 25 metres down. At the lower end stand four screens for the cut sheet of frames. The files have no walls and no floor for a room there. The room in the picture comes from <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa**'s mod.
+Under the tunnel of the secret bunker a narrow lift stands in a pit, switched off.<br>
+Its markers lead about 25 metres down.<br>
+At the lower end stand four screens for the cut sheet of frames.<br>
+The files have no walls and no floor for a room there.<br>
+The room in the picture comes from <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa**'s mod.
 
-The figure under the ceiling is a puppet that walks, jumps and stops together with the boy. In the released game a bundle of tubes hangs in the final room instead.
+The figure under the ceiling is a puppet that walks, jumps and stops together with the boy.<br>
+In the released game a bundle of tubes hangs in the final room instead.
 
-<img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**ghaith** put the lift cabin into the game in November 2020 and showed the puppet moving in April 2026. <img src="../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**EropKol** got the frames to run on the screens in the game on 30 July 2026.
+<img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="ghaith">&nbsp;**ghaith** put the elevator cabin in the game on 7 November 2020 and showed the puppet in motion on 3 April 2026.<br>
+On 30 July 2026 <img src="../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="EropKol">&nbsp;**EropKol** played the frames on the screens in the game.
 
-<div align="center">
+<p align="center">
+<sub>The elevator under the cornfield</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=bunker_lift"><img src="../.github/readme/links/link-item-en.avif" height="28" alt="The elevator under the cornfield"></a><br>
+<sub>Four screens deep under the bunker</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=bunker_screens"><img src="../.github/readme/links/link-item-en.avif" height="28" alt="Four screens deep under the bunker"></a><br>
+<sub>The puppet that copies the boy</sub> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=puppet"><img src="../.github/readme/links/link-item-en.avif" height="28" alt="The puppet that copies the boy"></a><br>
+<sub>The words &quot;the end&quot;</sub> <a href="#the-end"><img src="../.github/readme/links/link-web-en.avif" height="28" alt="The words &quot;the end&quot;"></a>
+</p>
 
-**On the map:** [The elevator under the cornfield](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=bunker_lift) · [Four screens deep under the bunker](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=bunker_screens) · [The puppet that copies the boy](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=puppet)
-
-**Read more:** [The words "the end"](#the-end)
-
-[To the list](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt="">
 
 <a id="console"></a>
 
@@ -100,28 +110,27 @@ The figure under the ceiling is a puppet that walks, jumps and stops together wi
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=console"><img src="../media/gamefiles/console-4.avif" width="838" alt="Kappa's mod: the screen of the console shows a move of the lever, seen through the eyes of the boy. Brightened"></a><br>
-<sub>Kappa's mod: the screen of the console shows a move of the lever, seen through the eyes of the boy. Brightened</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=console"><img src="../.github/readme/small/console-4.avif" width="838" alt="Kappa's mod: the screen of the console shows a move of the lever, seen through the eyes of the boy. Brightened"></a><br>
+<sub>Kappa's mod: the screen of the console shows a move of the lever, seen through the eyes of the boy.<br>
+Brightened</sub>
 </p>
 
-In the released game a small stand with a lever opens the round door of the bunker. The files hold a tall console with a screen for this place. It rises from the floor when the boy comes near with a glowing watch, and the screen shows a sign for each move of the lever. <img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**ghaith** showed the screen in the game on 31 March 2026.
+In the released game a small stand with a lever opens the round door of the bunker.<br>
+The files hold a tall console with a screen for this place.<br>
+It rises from the floor when the boy comes near with a glowing watch, and the screen shows a sign for each move of the lever.<br>
+<img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="ghaith">&nbsp;**ghaith** showed the screen in the game on 31 March 2026.
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=watch"><img src="../media/gamefiles/watch-1.avif" width="838" alt="Kappa's mod, 2026: the watch glows on the boy's wrist"></a><br>
 <sub>Kappa's mod, 2026: the watch glows on the boy's wrist</sub>
 </p>
 
-The watch is gone from the released game except for an invisible mark on the boy's wrist. Without this mark the lever takes no code. <img src="../media/faces/7a4ddd7d25c89c81.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Jojokesuke** noticed the mark in June 2018, ghaith put the watch into the game in November 2020, and <img src="../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**EropKol** switched on its display in April 2026.
+On 26 June 2018 <img src="../media/faces/7a4ddd7d25c89c81.avif" width="20" height="20" align="absmiddle" alt="Jojokesuke">&nbsp;**Jojokesuke** noticed an invisible object called WristSecret on the boy’s wrist.<br>
+The lever needs this object to accept a code.<br>
+On 7 November 2020 <img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="ghaith">&nbsp;**ghaith** restored the watch in the game.<br>
+On 12 April 2026 <img src="../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="EropKol">&nbsp;**EropKol** activated the glowing display.
 
-<div align="center">
-
-**On the map:** [The secret console with a screen](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=console) · [The wrist watch](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=watch)
-
-[To the list](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
 
 <a id="orb"></a>
 
@@ -132,23 +141,20 @@ The watch is gone from the released game except for an invisible mark on the boy
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=orb_room"><img src="../media/gamefiles/orb_room-5.avif" width="838" alt="Kappa's mod: the boy pulls the core inside the orb"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=orb_room"><img src="../.github/readme/small/orb_room-5.avif" width="838" alt="Kappa's mod: the boy pulls the core inside the orb"></a><br>
 <sub>Kappa's mod: the boy pulls the core inside the orb</sub>
 </p>
 
-The game hides 14 orbs. When the 13 lamps on the board are lit, the last one opens, the giant orb. The room inside it is in the released game, but the files hold more for it: four animations of the boy at the hatch, railings that a shockwave could tear off, and a timer. When it runs out, the boy's head bursts, unless he pulls the plug in time.
+The game hides 14 orbs.<br>
+When the 13 lamps on the board are lit, the last one opens, the giant orb.<br>
+The room inside it is in the released game, but the files hold more for it: four animations of the boy at the hatch, railings that a shockwave could tear off, and a timer.<br>
+When it runs out, the boy's head bursts, unless he pulls the plug in time.
 
-<img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** put the parts together in a mod. In it the hatch blows open, the boy has 12 seconds, and he leaves with the watch. These three things are Kappa's own idea.
+<img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa** put the parts together in a mod.<br>
+In it the hatch blows open, the boy has 12 seconds, and he leaves with the watch.<br>
+These three things are Kappa's own idea.
 
-<div align="center">
-
-**On the map:** [Inside the giant orb](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=orb_room)
-
-[To the list](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt="">
 
 <a id="birth"></a>
 
@@ -159,23 +165,19 @@ The game hides 14 orbs. When the 13 lamps on the board are lit, the last one ope
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=birth"><img src="../media/gamefiles/birth-3.avif" width="838" alt="Kappa's mod: the boy lies on the sand beside the Huddle"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=birth"><img src="../.github/readme/small/birth-3.avif" width="838" alt="Kappa's mod: the boy lies on the sand beside the Huddle"></a><br>
 <sub>Kappa's mod: the boy lies on the sand beside the Huddle</sub>
 </p>
 
-The Huddle is the lump of bodies that the boy becomes part of near the end of the game. The files hold another ending for the last beach: the player holds the stick in five directions, and the boy comes out of the Huddle and lies on the sand. The trigger that starts this part is switched off.
+The Huddle is the lump of bodies that the boy becomes part of near the end of the game.<br>
+The files hold another ending for the last beach: the player holds the stick in five directions, and the boy comes out of the Huddle and lies on the sand.<br>
+The trigger that starts this part is switched off.
 
-<img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**ghaith** posted a film of the birth in October 2025 and described the hidden stick puzzle on 29 March 2026. The same evening the scene ran in the game, after **ripecentipede** named two bytes to change. <img src="../media/faces/b32f118c90b5696e.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Meower** and <img src="../media/faces/a5a0da51fbc8b950.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Cr4nkSt4r** showed it again on 29 September 2026.
+<img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="ghaith">&nbsp;**ghaith** posted a film of the birth in October 2025 and described the hidden stick puzzle on 29 March 2026.<br>
+The same evening the scene ran in the game, after **ripecentipede** named two bytes to change.<br>
+<img src="../media/faces/b32f118c90b5696e.avif" width="20" height="20" align="absmiddle" alt="Meower">&nbsp;**Meower** and <img src="../media/faces/a5a0da51fbc8b950.avif" width="20" height="20" align="absmiddle" alt="Cr4nkSt4r">&nbsp;**Cr4nkSt4r** showed it again on 29 September 2026.
 
-<div align="center">
-
-**On the map:** [The Huddle gives birth to the boy](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=birth)
-
-[To the list](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
 
 <a id="early"></a>
 
@@ -186,21 +188,17 @@ The Huddle is the lump of bodies that the boy becomes part of near the end of th
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=early_merge"><img src="../media/gamefiles/early_merge-1.avif" width="838" alt="Kappa's render: the boy swims to the Huddle"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=early_merge"><img src="../.github/readme/small/early_merge-1.avif" width="838" alt="Kappa's render: the boy swims to the Huddle"></a><br>
 <sub>Kappa's render: the boy swims to the Huddle</sub>
 </p>
 
-In the big water tank the boy becomes part of the Huddle. An early version of this moment is still in the level, switched off: seven more arms reach out when he swims near, and the camera moves over to the Huddle. The boy's own animation is missing. Only its name is left, HuddleEnter_Symbiotically. In <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa**'s render another animation takes its place.
+In the big water tank the boy becomes part of the Huddle.<br>
+An early version of this moment is still in the level, switched off: seven more arms reach out when he swims near, and the camera moves over to the Huddle.<br>
+The boy's own animation is missing.<br>
+Only its name is left, HuddleEnter_Symbiotically.<br>
+In <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa**'s render another animation takes its place.
 
-<div align="center">
-
-**On the map:** [An early way into the Huddle](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=early_merge)
-
-[To the list](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt="">
 
 <a id="office"></a>
 
@@ -211,28 +209,25 @@ In the big water tank the boy becomes part of the Huddle. An early version of th
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=ceo_head"><img src="../media/gamefiles/ceo_head-1.avif" width="838" alt="Kappa's mod: the Huddle reaches the office of the CEO"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=ceo_head"><img src="../.github/readme/small/ceo_head-1.avif" width="838" alt="Kappa's mod: the Huddle reaches the office of the CEO"></a><br>
 <sub>Kappa's mod: the Huddle reaches the office of the CEO</sub>
 </p>
 
-In the released game the Huddle carries the CEO, the boss in the big office, through the window. The files also hold another end for him: he covers his head, and it bursts. <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Kappa** got the scene to run in the game in April 2026. When exactly the head bursts is Kappa's choice.
+In the released game the Huddle takes the CEO through the window.<br>
+In a different ending in the files, the CEO covers his head and it bursts.<br>
+On 24 April 2026 <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa** ran the scene in the game.<br>
+<img src="../media/faces/4d9bb52582b5b43a.avif" width="20" height="20" align="absmiddle" alt="EropKol">&nbsp;**EropKol** used a separate script to start the animation that day.<br>
+Kappa chose the timing for the mod.
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=cafeteria"><img src="../media/gamefiles/cafeteria-1.avif" width="838" alt="Kappa's mod: the Huddle among the workers in the cafeteria"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=cafeteria"><img src="../.github/readme/small/cafeteria-1.avif" width="838" alt="Kappa's mod: the Huddle among the workers in the cafeteria"></a><br>
 <sub>Kappa's mod: the Huddle among the workers in the cafeteria</sub>
 </p>
 
-The cafeteria has a similar rule that is never used: the heads of workers who are close to the Huddle burst too. Kappa showed it in the running game in October 2026.
+In an unused scene the heads of workers near the Huddle burst in the cafeteria.<br>
+Kappa rendered the scene on 29 September 2026 and showed it in the game on 27 October.
 
-<div align="center">
-
-**On the map:** [Cut scene: the head of the CEO bursts](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=ceo_head) · [Panic in the cafeteria](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=cafeteria)
-
-[To the list](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
 
 <a id="patient"></a>
 
@@ -243,21 +238,16 @@ The cafeteria has a similar rule that is never used: the heads of workers who ar
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=patient_window"><img src="../media/gamefiles/patient_window-3.avif" width="838" alt="Meower, 30 September 2026: the patient at the glass in the running game"></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=patient_window"><img src="../.github/readme/small/patient_window-3.avif" width="838" alt="Meower, 30 September 2026: the patient at the glass in the running game"></a><br>
 <sub>Meower, 30 September 2026: the patient at the glass in the running game</sub>
 </p>
 
-In the laboratory a wounded patient suddenly stands at the window of a glass cabin. The files hold his whole walk, 19 seconds long: he falls, gets up, goes to the glass and touches it. <img src="../media/faces/b32f118c90b5696e.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**Meower** showed it in the running game on 30 September 2026.
+In the game a wounded patient suddenly appears at the glass.<br>
+The files contain a 19-second animation.<br>
+The patient falls, stands, walks to the glass and touches it.<br>
+On 30 September 2026 <img src="../media/faces/5fc54e409c5e9f18.avif" width="20" height="20" align="absmiddle" alt="Kappa">&nbsp;**Kappa** rendered the full scene and <img src="../media/faces/b32f118c90b5696e.avif" width="20" height="20" align="absmiddle" alt="Meower">&nbsp;**Meower** showed it in the game.
 
-<div align="center">
-
-**On the map:** [The long walk of the patient to the glass](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=patient_window)
-
-[To the list](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-2.svg" width="100%" alt="">
 
 <a id="animals"></a>
 
@@ -268,21 +258,17 @@ In the laboratory a wounded patient suddenly stands at the window of a glass cab
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=deer"><img src="../media/gamefiles/deer-3.avif" width="838" alt="A deer runs through the grass, the Huddle lies behind it. The deer is off in the released game and was started for this frame. Frame taken in the PC game in 4K for this map after Kappa"></a><br>
-<sub>A deer runs through the grass, the Huddle lies behind it. The deer is off in the released game and was started for this frame. Frame taken in the PC game in 4K for this map after Kappa</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=deer"><img src="../.github/readme/small/deer-3.avif" width="838" alt="A deer runs through the grass, the Huddle lies behind it. The deer is off in the released game and was started for this frame. Frame taken in the PC game in 4K for this map after Kappa"></a><br>
+<sub>A deer runs through the grass, the Huddle lies behind it.<br>
+The deer is off in the released game and was started for this frame.<br>
+Frame taken in the PC game in 4K for this map after Kappa</sub>
 </p>
 
-Deer, fish and birds stand in the files of the last beach, but the released game hides them. <img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="">&nbsp;**ghaith** brought a deer into the game in April 2026 and switched on the birds in August.
+The files for the last beach include deer, fish and birds.<br>
+The released game hides them.<br>
+On 1 April 2026 <img src="../media/faces/7cfdef2424adc3f2.avif" width="20" height="20" align="absmiddle" alt="ghaith">&nbsp;**ghaith** restored a deer and on 5 August the birds.
 
-<div align="center">
-
-**On the map:** [Deer, fish and birds on the last beach](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=deer)
-
-[To the list](#contents)
-
-</div>
-
----
+<img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt="">
 
 <a id="more"></a>
 
@@ -292,64 +278,43 @@ Deer, fish and birds stand in the files of the last beach, but the released game
 
 </div>
 
-<div align="center">
-<table>
-<tr>
-<td width="280" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=shoelace"><img src="../media/gamefiles/shoelace-1.avif" width="258" alt="The boy ties his shoelace"></a></td>
-<td align="left">
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=shoelace"><img src="../.github/readme/small/shoelace-1.avif" width="258" alt="The boy ties his shoelace"></a>
+</p>
 
-**[The boy ties his shoelace](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=shoelace)**
-
-</td>
-</tr>
-<tr>
-<td width="280" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=pig_moments"><img src="../media/gamefiles/pig_moments-1.avif" width="260" alt="Two unused scenes with the pig on the farm"></a></td>
-<td align="left">
-
-**[Two scenes with the pig on the farm](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=pig_moments)**
-
-</td>
-</tr>
-<tr>
-<td width="280" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=club_car"><img src="../media/gamefiles/club_car-1.avif" width="260" alt="A golf cart that the boy could have driven"></a></td>
-<td align="left">
-
-**[A golf cart that the boy could have driven](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=club_car)**
-
-</td>
-</tr>
-<tr>
-<td width="280" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=globe"><img src="../media/gamefiles/globe-1.avif" width="153" alt="A globe with a small Huddle inside"></a></td>
-<td align="left">
-
-**[A globe with a small Huddle inside](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=globe)**
-
-</td>
-</tr>
-<tr>
-<td width="280" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=boy_344"><img src="../media/gamefiles/boy_344-1.avif" width="260" alt="343 movements the boy never makes"></a></td>
-<td align="left">
-
-**[343 movements the boy never makes](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=boy_344)**
-
-</td>
-</tr>
-</table>
-</div>
-
-The page [Cut from the game](https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files) on the map has all of them. Each one fills the screen, most in a scene of their own, and most have a film.
-
-<div align="center">
-
-[To the list](#contents)
-
-</div>
+**The boy ties his shoelace**
 
 <p align="center">
-<a href="../README.md"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/button-front-en-light.avif"><img src="../.github/readme/button-front-en-dark.avif" height="44" alt="Front page"></picture></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=pig_moments"><img src="../.github/readme/small/pig_moments-1.avif" width="260" alt="Two unused scenes with the pig on the farm"></a>
+</p>
+
+**Two scenes with the pig on the farm**
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=club_car"><img src="../.github/readme/small/club_car-1.avif" width="260" alt="A golf cart that the boy could have driven"></a>
+</p>
+
+**A golf cart that the boy could have driven**
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=globe"><img src="../media/gamefiles/globe-1.avif" width="153" alt="A globe with a small Huddle inside"></a>
+</p>
+
+**A globe with a small Huddle inside**
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=boy_344"><img src="../.github/readme/small/boy_344-1.avif" width="260" alt="343 movements the boy never makes"></a>
+</p>
+
+**343 movements the boy never makes**
+
+The page Cut from the game on the map has all of them.<br>
+Each one fills the screen, most in a scene of their own, and most have a film.
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files"><img src="../.github/readme/links/jump-files-en.avif" width="449" alt="Cut from the game"></a>
 </p>
 
 <p align="center">
-Previous page: <a href="stickers.md">The stickers</a> |
-Next page: <a href="thanks.md">Thanks and sources</a>
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="cut-from-the-game.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="cut-from-the-game.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
 </p>
