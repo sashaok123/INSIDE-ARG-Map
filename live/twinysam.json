@@ -1,7 +1,7 @@
 {
  "source": "https://github.com/twinysam/INSIDE-ARG",
- "commit": "5519a3029e38d9cf5e1f43648909099d51d50ccd",
- "day": "2026-12-22",
+ "commit": "a4bbc83841a2efd5e421737ac87f4aee426d4952",
+ "day": "2026-12-27",
  "list": {
   "118": {
    "state": "found",
@@ -219,6 +219,13 @@
    "piece": "H",
    "picture": "images/stickers/296.jpg",
    "text": "[Resetera](https://www.resetera.com/threads/remember-that-expensive-mysterious-inside-collectors-edition-heres-whats-inside-it.158896/page-2) + Instagram [@metsallica](https://www.instagram.com/p/B6MBw1Ph6Xy/) ([profile](https://www.instagram.com/metsallica/)) via Raezores - the Resetera forum post itself was found by browsing through Google images in the search for Collector's Editions on forums when I eventually came across the Resetera post. Since I couldn't send messages on Resetera, Discord user TranceFormation (resilience) made an account on the forum. Before that happened I found Metsallica on Twitter and Instagram by searching the same user name and tried reaching out. After some time I got a reply on Instagram from him that it is at work, and he won't be back there for a long time. Metsallica and the forum was found through Google image search \"playdead inside collector's edition\" and the unknown sticker status confirmed (U08) 17.03.2020. Fast forward to august, I got a status update from Metsallica where he visitted the office where his CE was and got us the image of the sticker. 16.08.2020. **Update:** Also known as Walt | Stumpy Frog Records on Discord, found in the VGM Vinyl Discord server. ([Discord link](https://discord.com/channels/460626942190813184/1552078195631726612/1562163887334494329)). Via Raezores. 20.10.2026."
+  },
+  "300": {
+   "state": "found",
+   "symbol": "•",
+   "piece": "C",
+   "picture": "images/stickers/300.jpg",
+   "text": "[eBay seller noir.sol](https://ebay.io/m/v8wlxV) via Raezores - was found via an eBay saved search notification for the INSIDE Collector's Edition, with the sticker image already provided in the listing. 25.12.2026. **Update:** The seller joined the Playdead Unofficial Discord server under the name moiennoir and informed us that they had put their CE up for sale on eBay ([Discord link](https://discord.com/channels/460626942190813184/461275526716194818/1586358757271670867)). 26.12.2026."
   },
   "306": {
    "state": "found",
@@ -529,7 +536,7 @@
    "symbol": "/",
    "piece": "B",
    "picture": "images/stickers/047.jpg",
-   "text": "[@Fokfes](https://twitter.com/Fokfes/status/1220198551172440069) (Tricky on Discord) via Raezores - was found via Twitter search: \"inside collector's edition\". 19.03.2020. **Update:** During a new search, Raezores came upon a new comment in an already existing thread, where user [Uglord said he is selling his CE](https://www.reddit.com/r/PlaydeadsInside/comments/1l5x8rb/comment/paa5k2v/?context=3&share_id=-Y6NbJwa4KEztncqXQxBO&utm_content=1&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1). After he sent me the sticker image, I got confirmation that it is sticker /047. ~~Which means that Uglord bought this CE from Fokfes/Tricky~~. 19.09.2026. One day Later, he uploaded [this Ebay listing](https://www.ebay.com/itm/257753799919), where we can see Uglord is the seller and confirm that this also is /047 sticker. Later the same day, I got confirmation from Reddit user Uglord that he is the same person as Tricky/Fokfes. 20.09.2026. **Update:** Raezores found [this eBay listing from trevorbarten](https://www.ebay.com/itm/336884103363) on eBay's homepage and contacted the seller. They confirmed that they had bought this CE from Uglord (eBay user uglord64), without the PS4 game, and provided the original listing. 07.11.2026."
+   "text": "[@Fokfes](https://twitter.com/Fokfes/status/1220198551172440069) (Tricky on Discord) via Raezores - was found via Twitter search: \"inside collector's edition\". 19.03.2020. **Update:** During a new search, Raezores came upon a new comment in an already existing thread, where user [Uglord said he is selling his CE](https://www.reddit.com/r/PlaydeadsInside/comments/1l5x8rb/comment/paa5k2v/?context=3&share_id=-Y6NbJwa4KEztncqXQxBO&utm_content=1&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1). After he sent me the sticker image, I got confirmation that it is sticker /047. 19.09.2026. One day Later, he uploaded [this Ebay listing](https://www.ebay.com/itm/257753799919), where we can see Uglord is the seller and confirm that this also is /047 sticker. Later the same day, I got confirmation from Reddit user Uglord that he is the same person as Tricky/Fokfes. 20.09.2026. **Update:** Raezores found [this eBay listing from trevorbarten/TrevorCollect](https://www.ebay.com/itm/336884103363) on eBay's homepage and contacted the seller. They confirmed that they had bought this CE from Uglord (eBay user uglord64), without the PS4 game, and provided the original listing. 07.11.2026. **Update:** Discord user Playdead (a community member, not the official Playdead account) posted a photo of his newly acquired CE in the Playdead Unofficial Discord server ([Discord link](https://discord.com/channels/460626942190813184/461275526716194818/1586709779508764753)). Raezores asked him about the seller and got confirmation that he bought the CE from trevorbarten/TrevorCollect via [this eBay listing](https://ebay.io/m/s8lVtR). This is the same CE originally containing sticker /047. 27.12.2026."
   },
   "053": {
    "state": "found",
@@ -1070,6 +1077,29 @@
   }
  },
  "news": [
+  {
+   "day": "2026-12-27",
+   "commit": "a4bbc83841a2efd5e421737ac87f4aee426d4952",
+   "from": "5519a3029e38d9cf5e1f43648909099d51d50ccd",
+   "by": [
+    "Raezores",
+    "twinysam"
+   ],
+   "items": [
+    {
+     "kind": "new",
+     "id": "300",
+     "state": "found",
+     "part": "[eBay seller noir.sol](https://ebay.io/m/v8wlxV) via Raezores - was found via an eBay saved search notification for the INSIDE Collector's Edition, with the sticker image already provided in the listing. 25.12.2026. **Update:** The seller joined the Playdead Unofficial Discord server under the name moiennoir and informed us that they had put their CE up for sale on eBay ([Discord link](https://discord.com/channels/460626942190813184/461275526716194818/1586358757271670867)). 26.12.2026."
+    },
+    {
+     "kind": "update",
+     "id": "047",
+     "state": "found",
+     "part": "After he sent me the sticker image, I got confirmation that it is sticker /047. 19.09.2026. **Update:** Raezores found [this eBay listing from trevorbarten/TrevorCollect](https://www.ebay.com/itm/336884103363) on eBay's homepage and contacted the seller. **Update:** Discord user Playdead (a community member, not the official Playdead account) posted a photo of his newly acquired CE in the Playdead Unofficial Discord server ([Discord link](https://discord.com/channels/460626942190813184/461275526716194818/1586709779508764753)). Raezores asked him about the seller and got confirmation that he bought the CE from trevorbarten/TrevorCollect via [this eBay listing](https://ebay.io/m/s8lVtR). This is the same CE originally containing sticker /047. 27.12.2026."
+    }
+   ]
+  },
   {
    "day": "2026-12-22",
    "commit": "5519a3029e38d9cf5e1f43648909099d51d50ccd",
