@@ -318,31 +318,31 @@ Den 1. april 2026 satte <picture><img src="../media/faces/7cfdef2424adc3f2.avif"
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=shoelace"><img src="../.github/readme/small/shoelace-1.avif" width="258" alt="Drengen binder sit snørebånd"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=shoelace"><img src="../.github/readme/small/shoelace-1.avif" width="380" alt="Drengen binder sit snørebånd"></a>
 </p>
 
 <p align="center"><b>Drengen binder sit snørebånd</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=pig_moments"><img src="../.github/readme/small/pig_moments-1.avif" width="260" alt="To ubrugte scener med grisen på gården"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=pig_moments"><img src="../.github/readme/small/pig_moments-1.avif" width="380" alt="To ubrugte scener med grisen på gården"></a>
 </p>
 
 <p align="center"><b>To scener med grisen på gården</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=club_car"><img src="../.github/readme/small/club_car-1.avif" width="260" alt="En golfbil, som drengen kunne have kørt i"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=club_car"><img src="../.github/readme/small/club_car-1.avif" width="380" alt="En golfbil, som drengen kunne have kørt i"></a>
 </p>
 
 <p align="center"><b>En golfvogn, som drengen kunne have kørt i</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=globe"><img src="../media/gamefiles/globe-1.avif" width="153" alt="En glaskugle med en lille Huddle i"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=globe"><img src="../media/gamefiles/globe-1.avif" width="430" alt="En glaskugle med en lille Huddle i"></a>
 </p>
 
 <p align="center"><b>En glaskugle med en lille Huddle i</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=boy_344"><img src="../.github/readme/small/boy_344-1.avif" width="260" alt="Kappa fandt ingen direkte henvisninger til 344 af drengens 1.730 animationer."></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=boy_344"><img src="../.github/readme/small/boy_344-1.avif" width="380" alt="Kappa fandt ingen direkte henvisninger til 344 af drengens 1.730 animationer."></a>
 </p>
 
 <p align="center"><b>Kappa fandt ingen direkte henvisninger til 344 af drengens 1.730 animationer.</b></p>

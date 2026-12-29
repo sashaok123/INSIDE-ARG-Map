@@ -39,7 +39,7 @@ python -m http.server --bind 127.0.0.1
 <h2 align="center">Что лежит в папках</h2>
 
 <table>
-<tr><td width="132" align="center"><code>data/</code></td><td width="880" colspan="2">находки, сообщения и связи в JSON, сжатом gzip</td></tr>
+<tr><td width="160" align="center"><code>data/</code></td><td width="852" colspan="2">находки, сообщения и связи в JSON, сжатом gzip</td></tr>
 <tr><td align="center"><code>data/files/</code></td><td colspan="2">файлы для скачивания, о них ниже</td></tr>
 <tr><td align="center"><code>find/</code><br>
 <code>sticker/</code></td><td colspan="2">по маленькой странице на каждую находку и каждый стикер</td></tr>

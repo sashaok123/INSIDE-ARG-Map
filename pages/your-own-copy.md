@@ -39,7 +39,7 @@ On macOS and Linux, use <code>cd INSIDE-ARG-Map</code> and <code>python3 -m http
 <h2 align="center">What the folders hold</h2>
 
 <table>
-<tr><td width="132" align="center"><code>data/</code></td><td width="880" colspan="2">finds, messages and connections as gzipped JSON</td></tr>
+<tr><td width="160" align="center"><code>data/</code></td><td width="852" colspan="2">finds, messages and connections as gzipped JSON</td></tr>
 <tr><td align="center"><code>data/files/</code></td><td colspan="2">the files to download, see below</td></tr>
 <tr><td align="center"><code>find/</code><br>
 <code>sticker/</code></td><td colspan="2">one small page for each find and each sticker</td></tr>

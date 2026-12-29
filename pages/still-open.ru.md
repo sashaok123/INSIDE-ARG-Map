@@ -195,13 +195,14 @@
 
 <div align="center">
 
-## Fordsjh Gjfhdfdjfhd Ujhdfr B02
+## Надпись на щите и окне 7
 
 </div>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=fordsjh-gjfhdfdjfhd-ujhdfr-b02-ford"><img src="../.github/readme/small/ford_text-large.avif" width="838" alt="Сверху текст из файлов игры. Снизу он же на щите и, зеркально, на окне 7."></a><br>
-<sub>Сверху текст из файлов игры.<br>
+<sub><code>Fordsjh Gjfhdfdjfhd Ujhdfr B02</code><br>
+Сверху текст из файлов игры.<br>
 Снизу он же на щите и, зеркально, на окне 7.<br>
 Буквы: файлы игры.<br>
 Щит: Atøm, Discord, 3 июня 2020 года.<br>
@@ -499,7 +500,7 @@
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=hidden-text-hi-page-done-html"><img src="../media/flow/aux_hi.avif" width="260" alt="Скрытый текст с HI_ на странице DONE.html"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=hidden-text-hi-page-done-html"><img src="../media/flow/aux_hi.avif" width="600" alt="Скрытый текст с HI_ на странице DONE.html"></a>
 </p>
 
 <table>

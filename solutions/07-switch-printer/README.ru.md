@@ -99,7 +99,7 @@ python scripts/sheets_to_morse.py
 <tr><td align="center" valign="middle"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td colspan="2" valign="middle"><b>Разделите <code>110101101</code> по одиночным нулям на <code>11 1 11 1</code>.</b><br>
 Получится <code>-.-.</code>.<br>
 Следующая буква состоит из группы <code>11</code>, одного тире.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Сценарий <code>sheets_to_morse.py</code> насчитывает в первой строке 56 листов с чёрным квадратом и 51 пустой лист.</b></td></tr>
+<tr><td align="center" valign="middle"><picture><img src="../../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>В первой строке <code>sheets_to_morse.py</code> насчитал 56 листов с чёрным квадратом и 51 пустой.</b></td></tr>
 </table>
 
 <p align="center">

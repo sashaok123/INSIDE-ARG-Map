@@ -4888,7 +4888,9 @@ Men der er to agern: et oven på printeren og et under den.
 <td colspan=2><a id="steam-channel_talhante_plays"></a><b>Talhante Plays</b> <sub>27. juli 2016</sub><br>Talhante angav, hvornår man kan se teksten på glasset i traileren.
 </table>
 
-<a id="puzzle-multipleprobesdispatched"></a><h4>MULTIPLEPROBESDISPATCHED</h4>
+<a id="puzzle-multipleprobesdispatched"></a><h4>Flere sonder er sendt af sted</h4>
+
+<code>MULTIPLEPROBESDISPATCHED</code>
 <table>
 <tr><td width=132 align=center>
 
@@ -5139,7 +5141,9 @@ ftsh så på omkring tusind rækkefølger, og kun denne gav en hel figur.
 Rækker af bogstaver uden mening, for eksempel O O M M T T M.
 </table>
 
-<a id="puzzle-lifedetected"></a><h4>LIFEDETECTED</h4>
+<a id="puzzle-lifedetected"></a><h4>Der er fundet liv</h4>
+
+<code>LIFEDETECTED</code>
 <table>
 <tr><td width=132 align=center>
 
@@ -5877,7 +5881,9 @@ Serveren meldte fejl 500.
 <td colspan=2><a id="glenn_gregory"></a><a id="xbox-glenn_gregory"></a><b>Glenn Gregory</b> <sub>3. januar 2019</sub><br>I Xbox Wire beskrev Glenn Gregory Playdeads arbejde uden at citere en medarbejder direkte.
 </table>
 
-<a id="puzzle-hibernation"></a><h4>HIBERNATIONINPROGRESSREBOOTPENDING</h4>
+<a id="puzzle-hibernation"></a><h4>Systemet er i dvale og venter på genstart</h4>
+
+<code>HIBERNATIONINPROGRESSREBOOTPENDING</code>
 <table>
 <tr><td width=132 align=center>
 
@@ -6148,7 +6154,7 @@ Panda havde fundet hele adressen i en filliste.
 Beskeden giver intet eksempel på en forbindelse mellem de to adresser.
 </table>
 
-<a id="puzzle-braille_typo"></a><h4>Tegnet !<br>i stedet for S i ordet DISCOVERED</h4>
+<a id="puzzle-braille_typo"></a><h4>Tegnet ! i stedet for S i ordet DISCOVERED</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -6353,7 +6359,9 @@ Linjerne passede stadig ikke sammen.
 <td colspan=2><a id="redclover"></a><a id="discord-redclover"></a><b>redclover</b> <sub>9. juli 2018</sub><br>redclover pegede på en enkelt skråstreg til højre, der ikke hænger sammen med agernet.
 </table>
 
-<a id="puzzle-newplanetdiscovered"></a><h4>NEWPLANETDISCOVERED</h4>
+<a id="puzzle-newplanetdiscovered"></a><h4>En ny planet er opdaget</h4>
+
+<code>NEWPLANETDISCOVERED</code>
 <table>
 <tr><td width=132 align=center>
 
@@ -6801,7 +6809,7 @@ De rigtige ord var mildere.
 </table>
 
 <details>
-<summary><b>Flere bidrag (89)</b></summary>
+<summary><b>Flere bidrag (90)</b></summary>
 
 <a id="puzzle-z812"></a><h4>Ansigt med maske på bagsiden af iam8bits pins</h4>
 <table>
@@ -10163,7 +10171,7 @@ Begge bruger modellen Acorn43.
 <td colspan=2><b>iV</b> <sub>24. september 2026</sub><br>Ifølge beskeden genkendte zlib 12 DEFLATE-headere, men det beviste ikke, at der var en hel datastrøm.
 </table>
 
-<a id="puzzle-saf_gvylm"></a><h4>Linjen gvylmveqwr...<br>med plustegn på siden saf_dat_col</h4>
+<a id="puzzle-saf_gvylm"></a><h4>Linjen gvylmveqwr... med plustegn på siden saf_dat_col</h4>
 <table>
 <tr><td width=132 align=center>
 
