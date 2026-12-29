@@ -11,7 +11,7 @@
 <p align="center"><b>The printer in INSIDE for macOS gives dots and dashes.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/book.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The spaces show where each line fits in a poem by <b>E. E. Cummings</b>.</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../../.github/readme/icons/book.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The spaces show where each line fits in a poem by <b>E. E. Cummings</b>.</b><br>
 The dots mark a message.</td></tr>
 </table>
 
@@ -26,12 +26,12 @@ The dots mark a message.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · the poem"></a></td><td width="880" colspan="2"><b>By hand.</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · the poem"></a></td><td width="880" colspan="2" valign="middle"><b>By hand.</b><br>
 Open the poem beside <code>materials/masks.txt</code>.<br>
 Use a fixed-width font.<br>
 Save only the 16 lines as <code>poem.txt</code> in UTF-8.<br>
 Keep punctuation and spaces.</td></tr>
-<tr><td align="center"><picture><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b>With Python 3.</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>With Python 3.</b><br>
 Open PowerShell in <code>16-macos-poem</code> and run these commands.</td></tr>
 </table>
 
@@ -43,7 +43,7 @@ python scripts/poem_overlay.py poem.txt
 ```
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Tip</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Tip</b><br>
 Compare <code>out</code> with the results.<br>
 Without <code>poem.txt</code>, omit the argument.<br>
 This checks the saved positions and the 34 marked letters only.</td></tr>
@@ -60,10 +60,10 @@ This checks the saved positions and the 34 marked letters only.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725178095811821578"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 24 June 2020, kobutsu"></a><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725178095811821578"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 24 June 2020, kobutsu"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725227325750378506"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 24 June 2020, oliver"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725528444762456227"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, shikshake"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725501557579317268"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, aperson1"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/people-discord-kobutsu.avif" width="24" align="absmiddle" alt="kobutsu"></picture>&nbsp;<b>kobutsu</b> &nbsp;<sub>24 June 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725501557579317268"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, aperson1"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../../.github/readme/people-discord-kobutsu.avif" width="24" align="absmiddle" alt="kobutsu"></picture>&nbsp;<b>kobutsu</b> &nbsp;<sub>24 June 2020</sub><br>
 <picture><img src="../../.github/readme/people-discord-oliver.avif" width="24" align="absmiddle" alt="oliver"></picture>&nbsp;<b>oliver</b> &nbsp;<sub>24 June 2020</sub><br>
 <picture><img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake"></picture>&nbsp;<b>shikshake</b> &nbsp;<sub>25 June 2020</sub><br>
 <picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>25 June 2020</sub><br>
@@ -81,9 +81,9 @@ Use the order from aperson1.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="880" colspan="2"><b>Restore a space</b></td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725643425138999346"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Bob_blib"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Bob_blib"></a></td><td colspan="2"><picture><img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib"></picture>&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 June 2020</sub><br>
+<tr><td width="132" align="center" valign="middle"><picture><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="880" colspan="2" valign="middle"><b>Restore a space</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725643425138999346"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Bob_blib"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Bob_blib"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib"></picture>&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 June 2020</sub><br>
 On 25 June 2020, Bob_blib noticed a missing space and checked the spreadsheet.<br>
 Split the first group of 12 dashes after dash 4.<br>
 Compare the result with <code>masks.txt</code>.<br>
@@ -95,10 +95,10 @@ The script checks this one change.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td width="880" colspan="2"><b>Match the spaces</b></td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, EitherOr"></a><br>
+<tr><td width="132" align="center" valign="middle"><picture><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td width="880" colspan="2" valign="middle"><b>Match the spaces</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, EitherOr"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725846244966137926"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Mykonos"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725847045314707517"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Mykonos"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr"></picture>&nbsp;<b>EitherOr</b> &nbsp;<sub>25 June 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725847045314707517"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Mykonos"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr"></picture>&nbsp;<b>EitherOr</b> &nbsp;<sub>25 June 2020</sub><br>
 <picture><img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25 June 2020</sub><br>
 On 25 June 2020, <b>EitherOr</b> suggested placing the dots over text.<br>
 Mykonos chose the poem from the windows in folder 03.<br>
@@ -114,10 +114,10 @@ The script matches group lengths for every line.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td width="880" colspan="2"><b>Read in the order of the poem</b></td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725846904172314716"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Mykonos"></a><br>
+<tr><td width="132" align="center" valign="middle"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td width="880" colspan="2" valign="middle"><b>Read in the order of the poem</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725846904172314716"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Mykonos"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725847363868033115"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, shikshake"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Mykonos"></a></td><td colspan="2"><picture><img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25 June 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Mykonos"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25 June 2020</sub><br>
 <picture><img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake"></picture>&nbsp;<b>shikshake</b> &nbsp;<sub>25 June 2020</sub><br>
 Mykonos matched all 16 lines on 25 June 2020. shikshake shared the table.<br>
 Read each row from left to right.<br>
@@ -140,9 +140,9 @@ The script checks the joined letters against that answer.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725653427564052530"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, aperson1"></a><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725653427564052530"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, aperson1"></a><br>
 <a href="https://discord.com/channels/460626942190813184/462637922944811028/725815907951050852"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Santi"></a><br>
-<a href="materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · the corrected file by Bob_blib · materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>25 June 2020</sub><br>
+<a href="materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · the corrected file by Bob_blib · materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>25 June 2020</sub><br>
 <picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>25 June 2020</sub><br>
 <picture><img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib"></picture>&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 June 2020</sub><br>
 On 25 June 2020, aperson1 doubted that spaces would help.<br>
@@ -162,9 +162,9 @@ The copy matches the corrected file by Bob_blib.<br>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725653736130740294"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, thingy"></a><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/725653736130740294"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, thingy"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725653767571374203"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, aperson1"></a><br>
-<a href="https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 26 June 2020, Santi"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy"></picture>&nbsp;<b>thingy</b> &nbsp;<sub>25 June 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 26 June 2020, Santi"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../../.github/readme/people-discord-thingy.avif" width="24" align="absmiddle" alt="thingy"></picture>&nbsp;<b>thingy</b> &nbsp;<sub>25 June 2020</sub><br>
 <picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>25 June 2020</sub><br>
 <picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>26 June 2020</sub><br>
 Did the printer itself include the spaces?<br>
@@ -186,49 +186,49 @@ On 26 June, Santi showed the overlap.</td></tr>
 <summary><b>Show all 11 files</b></summary>
 
 <table>
-<thead><tr><th>File</th><th colspan="2">What it is · Where it comes from</th></tr></thead>
-<tr><td width="132" align="center"><a href="materials/members/2020-06-25_aperson1_order.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/members/2020-06-25_aperson1_order.txt"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725501557579317268"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, aperson1"></a></td><td width="880" colspan="2"><b><code>materials/members/​2020-06-25_​aperson1_order.txt</code></b><br>
+<thead><tr><th valign="middle">File</th><th colspan="2" valign="middle">What it is · Where it comes from</th></tr></thead>
+<tr><td width="132" align="center" valign="middle"><a href="materials/members/2020-06-25_aperson1_order.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/members/2020-06-25_aperson1_order.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725501557579317268"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, aperson1"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/members/​2020-06-25_​aperson1_order.txt</code></b><br>
 Order of discovery<br>
 Original · <picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>25 June 2020</sub></td></tr>
-<tr><td align="center"><a href="materials/members/2020-06-25_shikshake_codes.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/members/2020-06-25_shikshake_codes.txt"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725532913600561162"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, shikshake"></a></td><td colspan="2"><b><code>materials/members/​2020-06-25_​shikshake_codes.txt</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/members/2020-06-25_shikshake_codes.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/members/2020-06-25_shikshake_codes.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725532913600561162"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, shikshake"></a></td><td colspan="2" valign="middle"><b><code>materials/members/​2020-06-25_​shikshake_codes.txt</code></b><br>
 First list<br>
 Original · <picture><img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake"></picture>&nbsp;<b>shikshake</b> &nbsp;<sub>25 June 2020</sub></td></tr>
-<tr><td align="center"><a href="materials/members/2020-06-25_Twinysam_bits.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/members/2020-06-25_Twinysam_bits.txt"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725545548081528862"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, twinysam"></a></td><td colspan="2"><b><code>materials/members/​2020-06-25_​Twinysam_bits.txt</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/members/2020-06-25_Twinysam_bits.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/members/2020-06-25_Twinysam_bits.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725545548081528862"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, twinysam"></a></td><td colspan="2" valign="middle"><b><code>materials/members/​2020-06-25_​Twinysam_bits.txt</code></b><br>
 Zeros and ones<br>
 Original by Twinysam<br>
 <picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>25 June 2020</sub></td></tr>
-<tr><td align="center"><a href="materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Bob_blib"></a></td><td colspan="2"><b><code>materials/members/​2020-06-25_Bob_​blib_macos_​printer_codes_​corrected.txt</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Bob_blib"></a></td><td colspan="2" valign="middle"><b><code>materials/members/​2020-06-25_Bob_​blib_macos_​printer_codes_​corrected.txt</code></b><br>
 Corrected list<br>
 Original · <picture><img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib"></picture>&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 June 2020</sub></td></tr>
-<tr><td align="center"><a href="materials/masks.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/masks.txt"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Bob_blib"></a></td><td colspan="2"><b><code>materials/masks.txt</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/masks.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/masks.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Bob_blib"></a></td><td colspan="2" valign="middle"><b><code>materials/masks.txt</code></b><br>
 Dots and dashes in plain text<br>
 Rebuilt for this map after Bob_blib<br>
 <picture><img src="../../media/faces/14403a659c7cab34.avif" width="24" align="absmiddle" alt="Bob_blib"></picture>&nbsp;<b>Bob&#95;blib</b> &nbsp;<sub>25 June 2020</sub></td></tr>
-<tr><td align="center"><a href="materials/positions.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/positions.txt"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Mykonos"></a></td><td colspan="2"><b><code>materials/​positions.txt</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/positions.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/positions.txt"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Mykonos"></a></td><td colspan="2" valign="middle"><b><code>materials/​positions.txt</code></b><br>
 Only the marked letters<br>
 Rebuilt for this map after Mykonos<br>
 <picture><img src="../../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25 June 2020</sub></td></tr>
-<tr><td align="center"><a href="scripts/poem_overlay.py"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · scripts/poem_overlay.py"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, EitherOr"></a></td><td colspan="2"><b><code>scripts/poem_​overlay.py</code></b><br>
+<tr><td align="center" valign="middle"><a href="scripts/poem_overlay.py"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · scripts/poem_overlay.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, EitherOr"></a></td><td colspan="2" valign="middle"><b><code>scripts/poem_​overlay.py</code></b><br>
 Match the spaces<br>
 Rebuilt for this map after EitherOr, Mykonos and shikshake<br>
 <picture><img src="../../.github/readme/people-discord-eitheror.avif" width="24" align="absmiddle" alt="EitherOr"></picture>&nbsp;<b>EitherOr</b> &nbsp;<sub>25 June 2020</sub></td></tr>
-<tr><td align="center"><a href="result/1_space.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/1_space.png"></a></td><td colspan="2"><b><code>result/1_space.png</code></b><br>
+<tr><td align="center" valign="middle"><a href="result/1_space.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/1_space.png"></a></td><td colspan="2" valign="middle"><b><code>result/1_space.png</code></b><br>
 The missing space<br>
 Comes out of <code>scripts/poem_​overlay.py</code></td></tr>
-<tr><td align="center"><a href="result/2_overlay.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/2_overlay.png"></a></td><td colspan="2"><b><code>result/2_overlay.​png</code></b><br>
+<tr><td align="center" valign="middle"><a href="result/2_overlay.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/2_overlay.png"></a></td><td colspan="2" valign="middle"><b><code>result/2_overlay.​png</code></b><br>
 Mask 11 gives HIBERN<br>
 Comes out of <code>scripts/poem_​overlay.py</code></td></tr>
-<tr><td align="center"><a href="result/3_message.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/3_message.png"></a></td><td colspan="2"><b><code>result/3_message.​png</code></b><br>
+<tr><td align="center" valign="middle"><a href="result/3_message.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/3_message.png"></a></td><td colspan="2" valign="middle"><b><code>result/3_message.​png</code></b><br>
 All 16 pairs<br>
 Comes out of <code>scripts/poem_​overlay.py</code></td></tr>
-<tr><td align="center"><a href="result/letters.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · result/letters.txt"></a></td><td colspan="2"><b><code>result/letters.txt</code></b><br>
+<tr><td align="center" valign="middle"><a href="result/letters.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · result/letters.txt"></a></td><td colspan="2" valign="middle"><b><code>result/letters.txt</code></b><br>
 The 34 letters<br>
 Comes out of <code>scripts/poem_​overlay.py</code></td></tr>
 </table>
@@ -248,8 +248,8 @@ Comes out of <code>scripts/poem_​overlay.py</code></td></tr>
 <!-- links -->
 
 <table>
-<thead><tr><th>Link</th><th colspan="2">By · What it is</th></tr></thead>
-<tr><td width="132" align="center"><a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · pity this busy monster, manunkind"></a></td><td width="880" colspan="2"><b>pity this busy monster, manunkind</b><br>
+<thead><tr><th valign="middle">Link</th><th colspan="2" valign="middle">By · What it is</th></tr></thead>
+<tr><td width="132" align="center" valign="middle"><a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · pity this busy monster, manunkind"></a></td><td width="880" colspan="2" valign="middle"><b>pity this busy monster, manunkind</b><br>
 <picture><img src="../../.github/readme/initials/45.svg" width="24" align="absmiddle" alt="E. E. Cummings"></picture>&nbsp;<b>E. E. Cummings</b><br>
 Mykonos used the poem.</td></tr>
 </table>

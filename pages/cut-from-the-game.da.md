@@ -9,9 +9,9 @@
 <p align="center"><b>I filerne til INSIDE ligger der ting, som en spiller aldrig får at se: en elevator ned fra den hemmelige bunker, et lysende ur til drengen og en anden slutning på stranden.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Mods</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Mods</b><br>
 Spillerne henter dem frem igen i ændrede udgaver af spillet, de såkaldte mods.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Gennemgang</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Gennemgang</b><br>
 Billedteksterne angiver, hvor spillerne har brugt mods eller genskabt en scene uden for spillet.<br>
 En forbindelse mellem scenerne og løsningerne på gåderne er endnu ikke bekræftet.</td></tr>
 </table>
@@ -42,29 +42,29 @@ En forbindelse mellem scenerne og løsningerne på gåderne er endnu ikke bekræ
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=the_end"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../.github/readme/end-still.avif"><img src="../.github/readme/end.avif" width="100%" alt="Billeder fra de fire kolonner på et udskåret ark i spillets filer. Motivet forsvinder, mørke stykker bliver tilbage og samler sig nedenunder til ordene the end med meget brede bogstaver. Så bliver billederne strakt til 16:9, og bogstaverne ser normale ud"></picture></a>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>Filerne</b><br>
+<tr><td width="132" align="center" valign="middle"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td width="880" colspan="2" valign="middle"><b>Filerne</b><br>
 I spillets filer ligger et billede, der hedder <code>FX_​TheSecretScreens</code>.<br>
 Det er et udskåret ark med 128 små billeder.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td colspan="2"><b>Animationen</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Animationen</b><br>
 Læs arket fra nederste række og op.<br>
 Personerne på billederne bliver slappe og falder om.<br>
 Der er støj på billederne.</td></tr>
-<tr><td align="center"><a href="#floor"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Etagen under bunkeren"></a></td><td colspan="2"><b>Etagen under bunkeren</b><br>
+<tr><td align="center" valign="middle"><a href="#floor"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Etagen under bunkeren"></a></td><td colspan="2" valign="middle"><b>Etagen under bunkeren</b><br>
 Det færdige spil viser aldrig arket.<br>
 Kun etagen under bunkeren, som er slået fra, henviser til det.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Bogstaverne</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Bogstaverne</b><br>
 Den 24. december 2026 læste <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> ordene <b>the end</b> i støjen.<br>
 Bogstaverne viser sig, når man samler stykkerne fra de fire kolonner med billeder.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/eye.svg" width="44" alt=""></picture></td><td colspan="2"><b>Billedet</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/eye.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Billedet</b><br>
 Der mangler en strimmel af bogstavet d.<br>
 I formatet 16:9 ligner bogstaverne Arial.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/idea.svg" width="44" alt=""></picture></td><td colspan="2"><b>Idéerne</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/idea.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Idéerne</b><br>
 Idéerne bag fundet går tilbage til 2016.<br>
 De kom fra <picture><img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b>, <picture><img src="../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i_hate_drm</b>, <picture><img src="../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm"></picture>&nbsp;<b>Algorythm</b>, <picture><img src="../media/faces/7e4edb681efa71bd.avif" width="24" align="absmiddle" alt="Pickles"></picture>&nbsp;<b>Pickles</b>, <picture><img src="../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b>, <picture><img src="../media/faces/529fe4662915aaec.avif" width="24" align="absmiddle" alt="HurgBurg"></picture>&nbsp;<b>HurgBurg</b> og <picture><img src="../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="pingwheel"></picture>&nbsp;<b>pingwheel</b>.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Spørgsmålet</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Spørgsmålet</b><br>
 Det er uvist, hvorfor ordene står der.<br>
 Måske er de titlen på en slutning, der blev klippet ud, eller slutteksten i en gammel film, der blev brugt som støj.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b>Prøv det selv</b> med alle trin, i hånden eller med et script.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Prøv det selv</b> med alle trin, i hånden eller med et script.</td></tr>
 </table>
 
 <p align="center">
@@ -87,22 +87,22 @@ Måske er de titlen på en slutning, der blev klippet ud, eller slutteksten i en
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&amp;item=bunker_lift"><img src="../.github/readme/links/link-inline-item-da.avif" height="28" alt="Elevatoren under majsmarken"></a></td><td width="880" colspan="2"><b>Elevatoren under majsmarken</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&amp;item=bunker_lift"><img src="../.github/readme/links/link-inline-item-da.avif" height="28" alt="Elevatoren under majsmarken"></a></td><td width="880" colspan="2" valign="middle"><b>Elevatoren under majsmarken</b><br>
 I bunkeren er der en skjult elevator og fire skærme. Både elevatoren og skærmene er slået fra.<br>
 Elevatoren står i en skakt under tunnelen.</td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&amp;item=bunker_screens"><img src="../.github/readme/links/link-inline-item-da.avif" height="28" alt="Fire skærme dybt under bunkeren"></a><br>
-<a href="#the-end"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Ordene &quot;the end&quot;"></a></td><td colspan="2"><b>Fire skærme dybt under bunkeren</b><br>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&amp;item=bunker_screens"><img src="../.github/readme/links/link-inline-item-da.avif" height="28" alt="Fire skærme dybt under bunkeren"></a><br>
+<a href="#the-end"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Ordene &quot;the end&quot;"></a></td><td colspan="2" valign="middle"><b>Fire skærme dybt under bunkeren</b><br>
 <b>Ordene &quot;the end&quot;</b><br>
 Dens markeringer fører cirka 25 meter ned, og dernede står fire skærme til det udskårne ark med billeder.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/location.svg" width="44" alt=""></picture></td><td colspan="2"><b>Rummet</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/location.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Rummet</b><br>
 Filerne har hverken vægge eller gulv til et rum på det sted.<br>
 Rummet på billedet kommer fra <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappas</b> mod.</td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&amp;item=puppet"><img src="../.github/readme/links/link-inline-item-da.avif" height="28" alt="Dukken, der efterligner drengen"></a></td><td colspan="2"><b>Dukken, der efterligner drengen</b><br>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&amp;item=puppet"><img src="../.github/readme/links/link-inline-item-da.avif" height="28" alt="Dukken, der efterligner drengen"></a></td><td colspan="2" valign="middle"><b>Dukken, der efterligner drengen</b><br>
 Bag tunnelvæggen er der to skjulte modeller. En menneskefigur hænger i en stang. Ved siden af den er der et bundt slanger. Figuren har animationer, hvor den trykker på uret. I Kappas rekonstruktion følger den drengens bevægelser.<br>
 I det udgivne spil hænger der i stedet et bundt slanger i det sidste rum.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mods</b><br>
 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> satte elevatorkabinen ind i spillet den 7. november 2020 og viste dukken i bevægelse den 3. april 2026.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Skærmene</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Skærmene</b><br>
 Den 30. juli 2026 fik <picture><img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> billederne til at køre på skærmene i spillet.</td></tr>
 </table>
 
@@ -123,16 +123,16 @@ Gjort lysere</sub>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Spillet</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Spillet</b><br>
 I det udgivne spil åbner et lille stativ med et håndtag den runde dør i bunkeren.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Skærmene</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Skærmene</b><br>
 I filerne ligger der en høj konsol med en skærm til samme sted.<br>
 I Kappas rekonstruktion kommer drengen med uret hen til stativet, og en konsol med skærm hæver sig fra gulvet.<br>
 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> viste skærmen i spillet den 31. marts 2026.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/time.svg" width="44" alt=""></picture></td><td colspan="2"><b>Uret</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/time.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Uret</b><br>
 Den 26. juni 2018 opdagede <picture><img src="../media/faces/7a4ddd7d25c89c81.avif" width="24" align="absmiddle" alt="Jojokesuke"></picture>&nbsp;<b>Jojokesuke</b> et usynligt objekt ved navn WristSecret på drengens håndled.<br>
 Uden det tager håndtaget ikke imod koden.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mods</b><br>
 Den 7. november 2020 satte <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> uret ind i spillet.<br>
 Den 12. april 2026 fik <picture><img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> displayet til at lyse.</td></tr>
 </table>
@@ -158,13 +158,13 @@ Den 12. april 2026 fik <picture><img src="../media/faces/4d9bb52582b5b43a.avif" 
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Spillet</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Spillet</b><br>
 Spillet gemmer på 14 kugler.<br>
 Når de 13 lamper på tavlen lyser, åbner den sidste sig, kæmpekuglen.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2"><b>Filerne</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Filerne</b><br>
 Rummet i den findes i det udgivne spil, men filerne rummer mere til det: fire animationer af drengen ved lugen, et gelænder, som en chokbølge kan rive af, og en nedtælling.<br>
 I Kappas rekonstruktion eksploderer drengens hoved, hvis han ikke trækker stikket ud i tide.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mods</b><br>
 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> satte delene sammen i et mod.<br>
 Her bliver lugen sprængt op, drengen har 12 sekunder, og han går derfra med uret.<br>
 De tre ting er Kappas egen idé.</td></tr>
@@ -186,11 +186,11 @@ De tre ting er Kappas egen idé.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/book.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Slutningen</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/book.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Slutningen</b><br>
 Huddle er den klump af kroppe, som drengen bliver en del af sidst i spillet.<br>
 I filerne ligger der en anden slutning til den sidste strand: Spilleren holder styrepinden i fem retninger, og så kommer drengen ud af Huddle og ligger på sandet.<br>
 Det, der skulle sætte scenen i gang, er slået fra.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2"><b>Scenen</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Scenen</b><br>
 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> lagde en video af fødslen op i oktober 2025 og beskrev den skjulte opgave med styrepinden den 29. marts 2026.<br>
 Samme aften fik ghaith scenen til at køre, efter at <picture><img src="../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede"></picture>&nbsp;<b>ripecentipede</b> havde angivet to bytes, der skulle ændres.<br>
 Den 29. september 2026 viste <picture><img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower"></picture>&nbsp;<b>Meower</b> drengen komme ud af klumpen. <picture><img src="../media/faces/a5a0da51fbc8b950.avif" width="24" align="absmiddle" alt="Cr4nkSt4r"></picture>&nbsp;<b>Cr4nkSt4r</b> viste scenen med dyrene slået til.</td></tr>
@@ -212,10 +212,10 @@ Den 29. september 2026 viste <picture><img src="../media/faces/b32f118c90b5696e.
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Spillet</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Spillet</b><br>
 I den store vandtank bliver drengen en del af Huddle.<br>
 En tidlig udgave af det øjeblik findes stadig i banen, men den er slået fra: Syv ekstra arme rækker ud, når drengen svømmer tæt på, og kameraet flytter sig over til Huddle.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td colspan="2"><b>Animationen</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Animationen</b><br>
 Drengens egen animation mangler.<br>
 Kun navnet er tilbage, <code>HuddleEnter_​Symbiotically</code>.<br>
 I <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappas</b> rendering er der brugt en anden animation i stedet.</td></tr>
@@ -237,14 +237,14 @@ I <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="abs
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/computer.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Kontoret</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/computer.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Kontoret</b><br>
 I det udgivne spil tager Huddle direktøren med ud ad vinduet.<br>
 I en anden version i filerne holder direktøren sig for hovedet, og det eksploderer.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mods</b><br>
 Den 24. april 2026 fik <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> scenen til at køre i spillet.<br>
 Samme dag startede <picture><img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> animationen med et særskilt script.<br>
 Kappa valgte selv tidspunktet for eksplosionen i sit mod.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2"><b>Kantinen</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Kantinen</b><br>
 I en ubrugt scene i kantinen eksploderer hovederne på de ansatte tæt på Huddle.<br>
 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> genskabte scenen uden for spillet den 29. september 2026 og viste den i spillet den 27. oktober.</td></tr>
 </table>
@@ -270,11 +270,11 @@ I en ubrugt scene i kantinen eksploderer hovederne på de ansatte tæt på Huddl
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Animationen</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Animationen</b><br>
 I spillet dukker en såret patient pludselig op ved ruden.<br>
 I filerne ligger en animation på 19 sekunder.<br>
 Patienten falder, rejser sig, går hen til ruden og rører ved den.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2"><b>Scenen</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Scenen</b><br>
 Den 30. september 2026 genskabte <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> scenen uden for spillet, og <picture><img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower"></picture>&nbsp;<b>Meower</b> viste den i spillet.</td></tr>
 </table>
 
@@ -296,10 +296,10 @@ Billede taget i pc-spillet i 4K til dette kort efter Kappa</sub>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Filerne</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Filerne</b><br>
 Filerne til den sidste strand indeholder hjorte, fisk og fugle.<br>
 De er skjult i det udgivne spil.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mods</b><br>
 Den 1. april 2026 satte <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> en hjort ind i spillet og den 5. august fuglene.</td></tr>
 </table>
 
@@ -344,7 +344,7 @@ Den 1. april 2026 satte <picture><img src="../media/faces/7cfdef2424adc3f2.avif"
 <p align="center"><b>Kappa fandt ingen direkte henvisninger til 344 af drengens 1.730 animationer.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Kortet</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Kortet</b><br>
 På kortet har siden Klippet ud af spillet det hele.<br>
 Hver ting fylder skærmen, de fleste i deres egen scene, og de fleste har en video.</td></tr>
 </table>

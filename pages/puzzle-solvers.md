@@ -6907,7 +6907,7 @@ Pitch Bright also ruled out INSIDE.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1499078147759669399)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>April 29, 2026</sub><br>DarkMatter said it was unclear which puzzles remained open.
+<td colspan=2 align="center"><b>DarkMatter</b> <sub>April 29, 2026</sub><br>DarkMatter said it was unclear which puzzles remained open.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1497630502880940226)</i>
 

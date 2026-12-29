@@ -61,7 +61,7 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Om projektet</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Om projektet</b><br>
 INSIDE og spillets grafik tilhører Playdead.<br>
 Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.</td></tr>
 </table>

@@ -61,7 +61,7 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>О проекте</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>О проекте</b><br>
 INSIDE и её графика принадлежат Playdead.<br>
 Это проект поклонников игры, Playdead и iam8bit к нему отношения не имеют.</td></tr>
 </table>

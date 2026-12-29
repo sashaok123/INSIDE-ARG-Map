@@ -9,14 +9,14 @@
 <p align="center"><b>Откройте коробку коллекционного издания.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Внутри рядом с диском PS4 белый стикер скрепляет чёрную бумагу.</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2" valign="middle"><b>Внутри рядом с диском PS4 белый стикер скрепляет чёрную бумагу.</b><br>
 Бумагу вскрывать не нужно.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Пришлите одно фото, где видны знак и номер.</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2" valign="middle"><b>Пришлите одно фото, где видны знак и номер.</b><br>
 Если бумаги уже нет, поищите старые фото или видео распаковки.</td></tr>
 </table>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Важно</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Важно</b><br>
 Если коробка ещё запечатана, можете оставить её закрытой.<br>
 Сообщите об этом.</td></tr>
 </table>
@@ -30,11 +30,11 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Сайт и GitHub</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Сайт и GitHub</b><br>
 Сайт принимает фото без регистрации.<br>
 Вложения на GitHub видны всем.<br>
 Ссылка на GitHub ведёт в архив поисков twinysam (Santi) и Raezores.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Ваше имя</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Ваше имя</b><br>
 Оставьте адреса и личные данные за кадром.<br>
 Если хотите, ваше имя войдёт в историю поисков на сайте, в книгах и на GitHub.</td></tr>
 </table>
@@ -44,7 +44,7 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Фото Phoenix, Discord, 15 декабря 2019 года"></a></td><td width="880" colspan="2">Фото <picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> <sub>Discord, 15 декабря 2019 года</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Фото Phoenix, Discord, 15 декабря 2019 года"></a></td><td width="880" colspan="2" valign="middle">Фото <picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> <sub>Discord, 15 декабря 2019 года</sub><br>
 Стикер 059 с косой чертой на чёрном бумажном пакете из коллекционного издания.</td></tr>
 </table>
 
@@ -65,11 +65,11 @@
 <h2 align="center">108 мест</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · В марте один из игроков заметил, что для повтора знаков нужно хотя бы 108 мест."></a></td><td width="880" colspan="2"><b>В марте один из игроков заметил, что для повтора знаков нужно хотя бы 108 мест.</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · В марте один из игроков заметил, что для повтора знаков нужно хотя бы 108 мест."></a></td><td width="880" colspan="2" valign="middle"><b>В марте один из игроков заметил, что для повтора знаков нужно хотя бы 108 мест.</b><br>
 В декабре появился расчёт DarkMatter.<br>
 Если на одно место попадали разные знаки, такая длина ряда не годилась.<br>
 Подошли ряды из 108 мест и некоторые более длинные.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · На фото видны и знак, и номер."></a></td><td colspan="2"><b>На фото видны и знак, и номер.</b><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · На фото видны и знак, и номер."></a></td><td colspan="2" valign="middle"><b>На фото видны и знак, и номер.</b><br>
 Чтобы найти место знака, разделите номер на 108 и возьмите остаток.<br>
 Нулю соответствует место 108.<br>
 Так тире со стикеров 178 и 179 заняли места 70 и 71.</td></tr>
@@ -78,18 +78,18 @@
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-field-ru-light.avif"><img src="../.github/readme/hunt-field-ru-dark.avif" width="100%" alt="На снимках игроки различили 84 разных номера. Знаки заполняют 66 мест из 108. Ещё для 42 нужны фото."></picture></a>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Косая черта (36) · Тире (22) · Точка (8)</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Косая черта (36) · Тире (22) · Точка (8)</b><br>
 На снимках игроки различили 84 разных номера.<br>
 Знаки заполняют 66 мест из 108.<br>
 Ещё для 42 нужны фото.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2"><b>Обозначения</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Обозначения</b><br>
 Вопросительный знак означает, что о знаке рассказали, но фото нет.<br>
 Нижнее подчёркивание обозначает место без сообщения.</td></tr>
 </table>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 369 → 45"></a></td><td width="880" colspan="2"><b>369 → 45</b></td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 427 → 103"></a></td><td colspan="2"><b>427 → 103</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 369 → 45"></a></td><td width="880" colspan="2" valign="middle"><b>369 → 45</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 427 → 103"></a></td><td colspan="2" valign="middle"><b>427 → 103</b></td></tr>
 </table>
 
 <details>
@@ -119,10 +119,10 @@ _ / _ ? _ _ _ _ /
 <p align="center"><b>Для 42 мест нет снимков.</b></p>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>Хватит по одному фото из каждой строки.</b><br>
+<tr><td width="132" align="center" valign="middle"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="880" colspan="2" valign="middle"><b>Хватит по одному фото из каждой строки.</b><br>
 Таблица заканчивается номером 597.<br>
 Это наибольший номер на снимках.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Тираж пока неизвестен."></a></td><td colspan="2"><b>Тираж пока неизвестен.</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Тираж пока неизвестен."></a></td><td colspan="2" valign="middle"><b>Тираж пока неизвестен.</b></td></tr>
 </table>
 
 <table>
@@ -190,8 +190,8 @@ _ / _ ? _ _ _ _ /
 <p align="center"><b>Проверьте номер, чтобы узнать место в ряду.</b></p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Игроки ведут список с фотографиями в архиве twinysam."></a></td><td width="880" colspan="2">Игроки ведут список с фотографиями в архиве <b>twinysam</b>.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/689150938384039977"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores ищет владельцев с 2020 года."></a></td><td colspan="2"><b>Raezores</b> ищет владельцев с <sub>2020</sub> года.</td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Игроки ведут список с фотографиями в архиве twinysam."></a></td><td width="880" colspan="2" valign="middle">Игроки ведут список с фотографиями в архиве <b>twinysam</b>.</td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275526716194818/689150938384039977"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores ищет владельцев с 2020 года."></a></td><td colspan="2" valign="middle"><b>Raezores</b> ищет владельцев с <sub>2020</sub> года.</td></tr>
 </table>
 
 <p align="center">
@@ -211,17 +211,17 @@ _ / _ ? _ _ _ _ /
 <h3 align="center">Знаки и движения</h3>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=stickers-morse-code"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · Азбука Морзе"></a></td><td width="880" colspan="2"><b>Азбука Морзе</b></td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=sticker-symbols-read-threes"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · Три знака как одна буква"></a></td><td colspan="2"><b>Три знака как одна буква</b></td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=sticker-symbols-lever-moves"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · Движения рычага в бункере"></a></td><td colspan="2"><b>Движения рычага в бункере</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=stickers-morse-code"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · Азбука Морзе"></a></td><td width="880" colspan="2" valign="middle"><b>Азбука Морзе</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=sticker-symbols-read-threes"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · Три знака как одна буква"></a></td><td colspan="2" valign="middle"><b>Три знака как одна буква</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=sticker-symbols-lever-moves"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · Движения рычага в бункере"></a></td><td colspan="2" valign="middle"><b>Движения рычага в бункере</b></td></tr>
 </table>
 
 <h3 align="center">Штрихкоды</h3>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=stickers-matrix-code-data-matrix-qr"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · QR-код или Data Matrix"></a></td><td width="880" colspan="2"><b>QR-код или Data Matrix</b></td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=symbols-code-128-barcode"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · Штрихкод Code 128"></a></td><td colspan="2"><b>Штрихкод Code 128</b></td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=all-variants-sticker-grid-tried-computer"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · Перебор всех вариантов сетки стикеров на компьютере"></a></td><td colspan="2"><b>Перебор всех вариантов сетки стикеров на компьютере</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=stickers-matrix-code-data-matrix-qr"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · QR-код или Data Matrix"></a></td><td width="880" colspan="2" valign="middle"><b>QR-код или Data Matrix</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=symbols-code-128-barcode"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · Штрихкод Code 128"></a></td><td colspan="2" valign="middle"><b>Штрихкод Code 128</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=all-variants-sticker-grid-tried-computer"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · Перебор всех вариантов сетки стикеров на компьютере"></a></td><td colspan="2" valign="middle"><b>Перебор всех вариантов сетки стикеров на компьютере</b><br>
 В октябре 2026 года BHKR оценивает число вариантов при двух возможных знаках на каждом пустом месте.</td></tr>
 </table>
 

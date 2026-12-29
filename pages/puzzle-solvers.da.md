@@ -6913,7 +6913,7 @@ Pitch Bright udelukkede også INSIDE.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1499078147759669399)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>29. april 2026</sub><br>Ifølge DarkMatter var det uklart, hvilke gåder der stadig var uløste.
+<td colspan=2 align="center"><b>DarkMatter</b> <sub>29. april 2026</sub><br>Ifølge DarkMatter var det uklart, hvilke gåder der stadig var uløste.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1497630502880940226)</i>
 

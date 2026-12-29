@@ -11,9 +11,9 @@
 <picture><img src="../.github/readme/links/divider-inbox-1.svg" width="100%" alt=""></picture>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/mail.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The form</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/mail.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The form</b><br>
 Since December 23, 2026, the map form has sent them to a private inbox.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Review</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Review</b><br>
 The map owner reviews each find before it appears on the map.</td></tr>
 </table>
 

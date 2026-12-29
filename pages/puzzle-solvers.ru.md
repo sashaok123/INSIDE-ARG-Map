@@ -6961,7 +6961,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1499078147759669399)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>29 апреля 2026</sub><br>DarkMatter пишет, что трудно понять, какие загадки ещё открыты.
+<td colspan=2 align="center"><b>DarkMatter</b> <sub>29 апреля 2026</sub><br>DarkMatter пишет, что трудно понять, какие загадки ещё открыты.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1497630502880940226)</i>
 

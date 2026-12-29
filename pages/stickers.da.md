@@ -9,14 +9,14 @@
 <p align="center"><b>Åbn æsken med samlerudgaven.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Inde i æsken holder et hvidt klistermærke det sorte papir lukket ved siden af PS4-spillet.</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2" valign="middle"><b>Inde i æsken holder et hvidt klistermærke det sorte papir lukket ved siden af PS4-spillet.</b><br>
 Lad papiret være lukket.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Send ét foto, der viser tegnet og nummeret.</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2" valign="middle"><b>Send ét foto, der viser tegnet og nummeret.</b><br>
 Har du ikke længere papiret, så se efter gamle fotos eller en video fra udpakningen.</td></tr>
 </table>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vigtigt</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Vigtigt</b><br>
 Er æsken stadig forseglet, kan du lade den være lukket.<br>
 Skriv gerne, hvis æsken er forseglet.</td></tr>
 </table>
@@ -30,11 +30,11 @@ Skriv gerne, hvis æsken er forseglet.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Hjemmesiden og GitHub</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Hjemmesiden og GitHub</b><br>
 Du kan bruge hjemmesiden uden login.<br>
 Alle kan se vedhæftede filer på GitHub.<br>
 Linket på GitHub fører til arkivet hos twinysam (Santi) og Raezores.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Dit navn</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Dit navn</b><br>
 Sørg for, at billedet ikke viser adresser eller personlige oplysninger.<br>
 Hvis du vil, kommer dit navn med i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
 </table>
@@ -44,7 +44,7 @@ Hvis du vil, kommer dit navn med i jagtens historie på hjemmesiden, i bøgerne 
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Foto af Phoenix, Discord, 15. december 2019"></a></td><td width="880" colspan="2">Foto af <picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> <sub>Discord, 15. december 2019</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Foto af Phoenix, Discord, 15. december 2019"></a></td><td width="880" colspan="2" valign="middle">Foto af <picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> <sub>Discord, 15. december 2019</sub><br>
 Klistermærke 059 med en skråstreg på den sorte papirpose fra samlerudgaven.</td></tr>
 </table>
 
@@ -65,11 +65,11 @@ De ved endnu ikke, hvad tegnene betyder.</p>
 <h2 align="center">De 108 pladser</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · I marts nævnte en spiller 108 som den korteste mulige gentagelse."></a></td><td width="880" colspan="2"><b>I marts nævnte en spiller 108 som den korteste mulige gentagelse.</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · I marts nævnte en spiller 108 som den korteste mulige gentagelse."></a></td><td width="880" colspan="2" valign="middle"><b>I marts nævnte en spiller 108 som den korteste mulige gentagelse.</b><br>
 I december viste DarkMatter hvorfor.<br>
 Hvis to forskellige tegn endte på samme plads, var rækken udelukket.<br>
 Den korteste række, der passede, havde 108 pladser, men længere rækker passede også.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Et foto viser både tegnet og nummeret."></a></td><td colspan="2"><b>Et foto viser både tegnet og nummeret.</b><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Et foto viser både tegnet og nummeret."></a></td><td colspan="2" valign="middle"><b>Et foto viser både tegnet og nummeret.</b><br>
 Del nummeret med 108 for at finde tegnets plads.<br>
 Resten giver pladsen, og nul betyder plads 108.<br>
 Stregerne på mærke 178 og 179 fik plads 70 og 71.</td></tr>
@@ -78,17 +78,17 @@ Stregerne på mærke 178 og 179 fik plads 70 og 71.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-field-da-light.avif"><img src="../.github/readme/hunt-field-da-dark.avif" width="100%" alt="Fotos af 84 klistermærker dækker 66 af 108 pladser. Der mangler fotos til 42 pladser."></picture></a>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Skråstreg (36) · Streg (22) · Prik (8)</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Skråstreg (36) · Streg (22) · Prik (8)</b><br>
 Fotos af 84 klistermærker dækker 66 af 108 pladser.<br>
 Der mangler fotos til 42 pladser.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2"><b>Symboler</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Symboler</b><br>
 Et spørgsmålstegn viser et tegn, som nogen har beskrevet uden et foto.<br>
 En understregning viser en plads uden en melding.</td></tr>
 </table>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 369 → 45"></a></td><td width="880" colspan="2"><b>369 → 45</b></td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 427 → 103"></a></td><td colspan="2"><b>427 → 103</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 369 → 45"></a></td><td width="880" colspan="2" valign="middle"><b>369 → 45</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 427 → 103"></a></td><td colspan="2" valign="middle"><b>427 → 103</b></td></tr>
 </table>
 
 <details>
@@ -118,9 +118,9 @@ _ / _ ? _ _ _ _ /
 <p align="center"><b>Der mangler fotos til 42 pladser.</b></p>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>Ét foto fra hver række er nok.</b><br>
+<tr><td width="132" align="center" valign="middle"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="880" colspan="2" valign="middle"><b>Ét foto fra hver række er nok.</b><br>
 Tabellen slutter ved 597, det højeste tal på et foto.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Oplaget er stadig ukendt."></a></td><td colspan="2"><b>Oplaget er stadig ukendt.</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Oplaget er stadig ukendt."></a></td><td colspan="2" valign="middle"><b>Oplaget er stadig ukendt.</b></td></tr>
 </table>
 
 <table>
@@ -188,8 +188,8 @@ Tabellen slutter ved 597, det højeste tal på et foto.</td></tr>
 <p align="center"><b>Tjek et nummer for at se dets plads i rækken.</b></p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Spillerne fører en liste med fotos i arkivet hos twinysam."></a></td><td width="880" colspan="2">Spillerne fører en liste med fotos i arkivet hos <b>twinysam</b>.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/689150938384039977"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores begyndte at lede efter ejere i 2020."></a></td><td colspan="2"><b>Raezores</b> begyndte at lede efter ejere i <sub>2020</sub>.</td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Spillerne fører en liste med fotos i arkivet hos twinysam."></a></td><td width="880" colspan="2" valign="middle">Spillerne fører en liste med fotos i arkivet hos <b>twinysam</b>.</td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275526716194818/689150938384039977"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores begyndte at lede efter ejere i 2020."></a></td><td colspan="2" valign="middle"><b>Raezores</b> begyndte at lede efter ejere i <sub>2020</sub>.</td></tr>
 </table>
 
 <p align="center">
@@ -209,17 +209,17 @@ Bag hvert link står der hvorfor.</p>
 <h3 align="center">Tegn og bevægelser</h3>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=stickers-morse-code"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · Morsekode"></a></td><td width="880" colspan="2"><b>Morsekode</b></td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=sticker-symbols-read-threes"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · Tre tegn som ét bogstav"></a></td><td colspan="2"><b>Tre tegn som ét bogstav</b></td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=sticker-symbols-lever-moves"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · Bevægelser med håndtaget i bunkeren"></a></td><td colspan="2"><b>Bevægelser med håndtaget i bunkeren</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=stickers-morse-code"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · Morsekode"></a></td><td width="880" colspan="2" valign="middle"><b>Morsekode</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=sticker-symbols-read-threes"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · Tre tegn som ét bogstav"></a></td><td colspan="2" valign="middle"><b>Tre tegn som ét bogstav</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=sticker-symbols-lever-moves"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · Bevægelser med håndtaget i bunkeren"></a></td><td colspan="2" valign="middle"><b>Bevægelser med håndtaget i bunkeren</b></td></tr>
 </table>
 
 <h3 align="center">Stregkoder</h3>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=stickers-matrix-code-data-matrix-qr"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · En QR-kode eller Data Matrix"></a></td><td width="880" colspan="2"><b>En QR-kode eller Data Matrix</b></td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=symbols-code-128-barcode"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · En stregkode af typen Code 128"></a></td><td colspan="2"><b>En stregkode af typen Code 128</b></td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=all-variants-sticker-grid-tried-computer"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · At lade en computer prøve alle varianter af gitteret med klistermærker"></a></td><td colspan="2"><b>At lade en computer prøve alle varianter af gitteret med klistermærker</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=stickers-matrix-code-data-matrix-qr"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · En QR-kode eller Data Matrix"></a></td><td width="880" colspan="2" valign="middle"><b>En QR-kode eller Data Matrix</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=symbols-code-128-barcode"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · En stregkode af typen Code 128"></a></td><td colspan="2" valign="middle"><b>En stregkode af typen Code 128</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=all-variants-sticker-grid-tried-computer"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · At lade en computer prøve alle varianter af gitteret med klistermærker"></a></td><td colspan="2" valign="middle"><b>At lade en computer prøve alle varianter af gitteret med klistermærker</b><br>
 I oktober 2026 anslog BHKR antallet af muligheder med to mulige tegn på hver tom plads.</td></tr>
 </table>
 

@@ -9,9 +9,9 @@
 <p align="center"><b>На карте 30 нерешённых загадок.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Загадки</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Загадки</b><br>
 Для каждой здесь есть совет, что проверить дальше.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Вопрос</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Вопрос</b><br>
 В разделе «Не выяснено» есть ещё 72 вопроса.<br>
 В нём собраны детали и догадки, которые ещё нужно проверить.</td></tr>
 </table>
@@ -44,11 +44,11 @@
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=sticker-symbols-9-12-grid"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Знаки стикеров в сетке 9 на 12"></a></td><td width="880" colspan="2"><b>Знаки стикеров в сетке 9 на 12</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=sticker-symbols-9-12-grid"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Знаки стикеров в сетке 9 на 12"></a></td><td width="880" colspan="2" valign="middle"><b>Знаки стикеров в сетке 9 на 12</b><br>
 Что значат точки, тире и косые черты на стикерах?<br>
 На фотографиях видно 84 разных номера.<br>
 По ним удалось заполнить 66 из 108 мест.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Сверьте номер своего стикера со списком по ссылке ниже.<br>
 Для 42 мест ещё нужны фотографии.</td></tr>
 </table>
@@ -87,15 +87,15 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://wiki.gamedetectives.net/w/Inside_ARG"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Game Detectives · INSIDE"></a></td><td width="880" colspan="2"><b>Game Detectives · INSIDE</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://wiki.gamedetectives.net/w/Inside_ARG"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Game Detectives · INSIDE"></a></td><td width="880" colspan="2" valign="middle"><b>Game Detectives · INSIDE</b><br>
 В девяти коротких строках на ПК 73 знака, а в двенадцати на Xbox 227.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/667513771509547028"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. gsBASE · 16 января 2020 года"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-gsbase.avif" width="24" align="absmiddle" alt="gsBASE"></picture>&nbsp;<b>gsBASE</b> &nbsp;<sub>16 января 2020 года</sub><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/667513771509547028"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. gsBASE · 16 января 2020 года"></a></td><td colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-gsbase.avif" width="24" align="absmiddle" alt="gsBASE"></picture>&nbsp;<b>gsBASE</b> &nbsp;<sub>16 января 2020 года</sub><br>
 16 января 2020 года в сообщении gsBASE появилась сумма 300.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/727321205509455892"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Discord · 30 июня 2020 года"></a></td><td colspan="2"><b>Discord</b> &nbsp;<sub>30 июня 2020 года</sub><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/727321205509455892"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Discord · 30 июня 2020 года"></a></td><td colspan="2" valign="middle"><b>Discord</b> &nbsp;<sub>30 июня 2020 года</sub><br>
 В сообщении от 30 июня указаны обе платформы.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/727333077751431239"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Mykonos · 30 июня 2020 года"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-mykonos.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>30 июня 2020 года</sub><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/727333077751431239"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Mykonos · 30 июня 2020 года"></a></td><td colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-mykonos.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>30 июня 2020 года</sub><br>
 В коротких строках на ПК есть косые черты, а на Xbox их нет (Mykonos).</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Найдите одно правило, которое использует все 73 знака строк с ПК и даёт слова.<br>
 Затем проверьте его на строках с Xbox.<br>
 Если оно работает только с одним набором, это, скорее всего, случайность.</td></tr>
@@ -110,7 +110,7 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=twelve-short-xbox-strings"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Двенадцать коротких строк принтера Xbox"></a></td><td width="880" colspan="2"><b>Двенадцать коротких строк принтера Xbox</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=twelve-short-xbox-strings"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Двенадцать коротких строк принтера Xbox"></a></td><td width="880" colspan="2" valign="middle"><b>Двенадцать коротких строк принтера Xbox</b></td></tr>
 </table>
 
 <p align="center">
@@ -134,14 +134,14 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. DarkMatter · 4 октября 2026 года · схема"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-darkmatter.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 октября 2026 года · схема</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. DarkMatter · 4 октября 2026 года · схема"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-darkmatter.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 октября 2026 года · схема</sub><br>
 25 июня 2020 года в строках принтера на Mac удалось прочитать «hibernation in progress reboot pending» (<picture><img src="../.github/readme/people-discord-mykonos.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b>).<br>
 Это значит «идёт гибернация, ожидается перезагрузка».<br>
 К тому времени terminal41.link уже закрылся.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Вопрос</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Вопрос</b><br>
 Сайт playdead.com на фразу не ответил.<br>
 Что может запустить перезагрузку?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Следите за playdead.com и terminal41.link, особенно когда студия покажет новую игру.<br>
 Если появится страница с полем для ввода, попробуйте ввести эту фразу.</td></tr>
 </table>
@@ -167,17 +167,17 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="В версии Android, которую Kappa показывает 24 ноября 2026 года, лента закрывает щель принтера."></a></td><td width="880" colspan="2"><b>В версии Android, которую Kappa показывает 24 ноября 2026 года, лента закрывает щель принтера.</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="В версии Android, которую Kappa показывает 24 ноября 2026 года, лента закрывает щель принтера."></a></td><td width="880" colspan="2" valign="middle"><b>В версии Android, которую Kappa показывает 24 ноября 2026 года, лента закрывает щель принтера.</b><br>
 20 ноября 2026 года INSIDE вышла на Android (ARM64).<br>
 Щель принтера заклеена лентой, бумага из неё не выходит.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1574731239431077888"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Kappa · 24 ноября 2026 года"></a></td><td colspan="2"><picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>24 ноября 2026 года</sub><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1574731239431077888"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Kappa · 24 ноября 2026 года"></a></td><td colspan="2" valign="middle"><picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>24 ноября 2026 года</sub><br>
 24 ноября Kappa показал два жёлудя.<br>
 Один лежит на принтере, другой на полу.<br>
 У них общая модель Acorn43.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Вопрос</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Вопрос</b><br>
 На прежних желудях были числа 41 и 42.<br>
 Что значит 43?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Поищите в обновлениях версии для Android другие новинки с жёлудем или числом 43.</td></tr>
 </table>
 
@@ -205,13 +205,13 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/717724329202417697"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Atøm · 3 июня 2020 года"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>3 июня 2020 года</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/460626942190813186/717724329202417697"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Atøm · 3 июня 2020 года"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>3 июня 2020 года</sub><br>
 Эта надпись есть в пяти местах игры, и три из них игрок может увидеть.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Проверка</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Проверка</b><br>
 Сдвиг букв, словари и азбука Морзе ничего не дали.<br>
 19 букв из 24 стоят на клавиатуре рядом: D, F, G, H и J.<br>
 Так что это может быть и просто случайный набор.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Найдите более чёткую копию трейлера 2014 года.<br>
 Там рядом с числом 02 есть длинная тёмная строка, но её не разобрать.</td></tr>
 </table>
@@ -238,14 +238,14 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=23#c135510393197427454"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · AsinoEsel · 1 марта 2017 года"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-steam-asinoesel.avif" width="24" align="absmiddle" alt="AsinoEsel"></picture>&nbsp;<b>AsinoEsel</b> &nbsp;<sub>1 марта 2017 года · Steam</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=23#c135510393197427454"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · AsinoEsel · 1 марта 2017 года"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-steam-asinoesel.avif" width="24" align="absmiddle" alt="AsinoEsel"></picture>&nbsp;<b>AsinoEsel</b> &nbsp;<sub>1 марта 2017 года · Steam</sub><br>
 Каждой из 13 скрытых сфер соответствует лампа.<br>
 По сравнению AsinoEsel за 2017 год высота ламп примерно соответствует глубине, на которой лежат сферы.<br>
 Идея пришла с Reddit.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Вопрос</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Вопрос</b><br>
 Почему номера есть только у ламп 2, 4, 11 и 12?<br>
 Зачем три пары ламп соединили линиями?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Составьте таблицу всех 13 сфер (место, антенна, провод, мелодия) и посмотрите, что общего у 2, 4, 11 и 12.</td></tr>
 </table>
 
@@ -269,18 +269,18 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/700782524409839687"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. AnnaTheRed · 17 апреля 2020 года"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-annathered.avif" width="24" align="absmiddle" alt="AnnaTheRed"></picture>&nbsp;<b>AnnaTheRed</b> &nbsp;<sub>17 апреля 2020 года</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/700782524409839687"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. AnnaTheRed · 17 апреля 2020 года"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-annathered.avif" width="24" align="absmiddle" alt="AnnaTheRed"></picture>&nbsp;<b>AnnaTheRed</b> &nbsp;<sub>17 апреля 2020 года</sub><br>
 Скан: AnnaTheRed, Discord, 17 апреля 2020 года</td></tr>
-<tr><td align="center"><a href="https://twitter.com/iam8bit/status/1203007268930764800"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="iam8bit · 6 декабря 2019 года"></a></td><td colspan="2"><picture><img src="../.github/readme/people-youtube-channel_iam8bit.avif" width="24" align="absmiddle" alt="iam8bit"></picture>&nbsp;<b>iam8bit</b> &nbsp;<sub>6 декабря 2019 года</sub><br>
+<tr><td align="center" valign="middle"><a href="https://twitter.com/iam8bit/status/1203007268930764800"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="iam8bit · 6 декабря 2019 года"></a></td><td colspan="2" valign="middle"><picture><img src="../.github/readme/people-youtube-channel_iam8bit.avif" width="24" align="absmiddle" alt="iam8bit"></picture>&nbsp;<b>iam8bit</b> &nbsp;<sub>6 декабря 2019 года</sub><br>
 6 декабря 2019 года iam8bit сообщил о скрытой подсказке на двусторонней обложке.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/656258035999703041"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Phoenix · 16 декабря 2019 года"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> &nbsp;<sub>16 декабря 2019 года</sub><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/656258035999703041"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Phoenix · 16 декабря 2019 года"></a></td><td colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> &nbsp;<sub>16 декабря 2019 года</sub><br>
 Четыре экрана отличаются от тех, что видны в игре (Phoenix).<br>
 На трёх видны круг, кривая с тремя точками и маленькое окно с полосой.<br>
 Часы показывают 12:12.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1494060998863097916"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Raezores · 15 апреля 2026 года"></a></td><td colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> &nbsp;<sub>15 апреля 2026 года</sub><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1494060998863097916"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Raezores · 15 апреля 2026 года"></a></td><td colspan="2" valign="middle"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> &nbsp;<sub>15 апреля 2026 года</sub><br>
 В апреле 2026 года появились снимки обеих сторон на просвет (Raezores).<br>
 В какой детали скрыта подсказка?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Снимите один участок с поляризационным фильтром и без него.<br>
 Сохраните положение камеры и света.</td></tr>
 </table>
@@ -294,7 +294,7 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=cover-detail-screen-circle"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Экран с кругом на обложке издания для PS4"></a></td><td width="880" colspan="2"><b>Экран с кругом на обложке издания для PS4</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=cover-detail-screen-circle"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Экран с кругом на обложке издания для PS4"></a></td><td width="880" colspan="2" valign="middle"><b>Экран с кругом на обложке издания для PS4</b></td></tr>
 </table>
 
 <p align="center">
@@ -302,7 +302,7 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Экран с полосой и кривой на обложке издания для PS4"></a></td><td width="880" colspan="2"><b>Экран с полосой и кривой на обложке издания для PS4</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Экран с полосой и кривой на обложке издания для PS4"></a></td><td width="880" colspan="2" valign="middle"><b>Экран с полосой и кривой на обложке издания для PS4</b></td></tr>
 </table>
 
 <p align="center">
@@ -310,7 +310,7 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=cover-detail-screen-small-window"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Экран с маленьким окном на обложке издания для PS4"></a></td><td width="880" colspan="2"><b>Экран с маленьким окном на обложке издания для PS4</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=cover-detail-screen-small-window"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Экран с маленьким окном на обложке издания для PS4"></a></td><td width="880" colspan="2" valign="middle"><b>Экран с маленьким окном на обложке издания для PS4</b></td></tr>
 </table>
 
 <p align="center">
@@ -318,7 +318,7 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=cover-detail-clock"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Часы на обложке издания для PS4: 12:12"></a></td><td width="880" colspan="2"><b>Часы на обложке издания для PS4: 12:12</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=cover-detail-clock"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Часы на обложке издания для PS4: 12:12"></a></td><td width="880" colspan="2" valign="middle"><b>Часы на обложке издания для PS4: 12:12</b></td></tr>
 </table>
 
 <p align="center">
@@ -344,16 +344,16 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567155697431609385"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Discord · 15 апреля 2019 года · обсуждение saf_dat_col"></a></td><td width="880" colspan="2"><b>Discord</b> &nbsp;<sub>15 апреля 2019 года · обсуждение saf_dat_col</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567155697431609385"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Discord · 15 апреля 2019 года · обсуждение saf_dat_col"></a></td><td width="880" colspan="2" valign="middle"><b>Discord</b> &nbsp;<sub>15 апреля 2019 года · обсуждение saf_dat_col</sub><br>
 На странице saf_dat_col было 2 МБ данных.<br>
 Из части этих данных игроки восстановили жёлудь с числом 42.<br>
 Остальное похоже на фрагмент картинки.</td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=damaged-picture-5000-pixels-wide-saf-dat"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Картинка шириной 5000 пикселей"></a></td><td colspan="2"><b>Картинка шириной 5000 пикселей</b><br>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=damaged-picture-5000-pixels-wide-saf-dat"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Картинка шириной 5000 пикселей"></a></td><td colspan="2" valign="middle"><b>Картинка шириной 5000 пикселей</b><br>
 По расчётам <picture><img src="../.github/readme/people-discord-iv.avif" width="24" align="absmiddle" alt="iV"></picture>&nbsp;<b>iV</b> и <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> её ширина составляет 5000 пикселей.<br>
 Что на картинке?</td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=what-damaged-jpeg-shows"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Повреждённый JPEG со страницы 534brn"></a></td><td colspan="2"><b>Повреждённый JPEG со страницы 534brn</b><br>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=what-damaged-jpeg-shows"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Повреждённый JPEG со страницы 534brn"></a></td><td colspan="2" valign="middle"><b>Повреждённый JPEG со страницы 534brn</b><br>
 Адрес со стикеров привёл на страницу 534brn с другой повреждённой картинкой.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Сравните цвета картинки из saf_dat_col с цветами других изображений с terminal41.link.<br>
 На страницу 534brn попал уже повреждённый файл JPEG.<br>
 Поищите копию этой картинки в другом источнике.</td></tr>
@@ -379,13 +379,13 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1502976545747107902"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. EropKol · 10 мая 2026 года · на тот день было пять записей"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-eropkol.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>10 мая 2026 года · на тот день было пять записей</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1502976545747107902"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. EropKol · 10 мая 2026 года · на тот день было пять записей"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-eropkol.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>10 мая 2026 года · на тот день было пять записей</sub><br>
 Рисунок для этой карты, строки сохранённой страницы</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Вопрос</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Вопрос</b><br>
 На странице благодарностей terminal41.link было 118 разных записей.<br>
 Для 114 из них игроки нашли имена.<br>
 Каких четырёх имён не хватает?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Вы помогали в 2018 году или в апреле 2019 года?<br>
 Пришлите ссылку на своё открытое сообщение тех лет.</td></tr>
 </table>
@@ -409,9 +409,9 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Rorschach Desgn, Noah x200564</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Rorschach Desgn, Noah x200564</b><br>
 Надпись на окне 03 в лаборатории.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Отразите другие чёрно-белые картинки загадки по средней линии, как чернильное пятно.</td></tr>
 </table>
 
@@ -424,9 +424,9 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Terminal41 emergency comms transmission</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Terminal41 emergency comms transmission</b><br>
 Зачем была нужна трансляция на YouTube.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Откройте видео на компьютере с подпиской YouTube Premium и проверьте, скачивается ли запись от 6 декабря 2017 года.</td></tr>
 </table>
 
@@ -439,9 +439,9 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Заставка трансляции</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Заставка трансляции</b><br>
 Цвета, знаки и рельеф на заставке трансляции.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Поищите такие же кратеры на снимках Марса с камеры HiRISE.</td></tr>
 </table>
 
@@ -454,9 +454,9 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b><code>qpzympraddjjnymblns</code></b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b><code>qpzympraddjjnymblns</code></b><br>
 Буквы в адресе, с которого приходили письма.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Найдите второй адрес того же отправителя: по нему будет видно, есть ли в буквах правило.</td></tr>
 </table>
 
@@ -469,9 +469,9 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>22 пустых места</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>22 пустых места</b><br>
 Строка ввода на 22 пустых места на главной странице terminal41.link.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Поищите копию этой страницы за декабрь 2017 года.</td></tr>
 </table>
 
@@ -484,9 +484,9 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>HIDDE</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>HIDDE</b><br>
 Точки, тире и косые черты после этого слова на странице __.html.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Найдите прочтение, где участвуют все знаки, а косые черты остаются на местах.</td></tr>
 </table>
 
@@ -499,9 +499,9 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>HI_</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>HI_</b><br>
 Знаки Морзе и столбец точек на странице <code>___________DONE.html</code>.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Проверьте, совпадают ли два тире в столбце с промежутками в строке.</td></tr>
 </table>
 
@@ -514,9 +514,9 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>gvylmveqwr</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>gvylmveqwr</b><br>
 Так начинается строка со знаками плюс в испорченных данных.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Проверьте группы 56, 567, 6 и 41212 как номера мест на других сохранённых страницах.</td></tr>
 </table>
 
@@ -529,9 +529,9 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>fsd5t355gf</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>fsd5t355gf</b><br>
 Строка, которая стоит в испорченных данных на месте адреса.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Поищите правило, которое превращает её в 7hg553 или 89B с чертежа Facility 89B.</td></tr>
 </table>
 
@@ -544,9 +544,9 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>16 декабря 2016 года</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>16 декабря 2016 года</b><br>
 Вторая дата в повреждённой картинке со страницы стикеров.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Сравните картинку с рисунком, который Playdead выложила в тот день.</td></tr>
 </table>
 
@@ -559,9 +559,9 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Прямоугольники в gate/98</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Прямоугольники в gate/98</b><br>
 Чёрные прямоугольники и пунктир над второй копией скрытого адреса.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Наложите две группы прямоугольников друг на друга и выпишите все различия.</td></tr>
 </table>
 
@@ -574,9 +574,9 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>terminateall</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>terminateall</b><br>
 46 знаков x и двенадцать точек, чёрным по чёрному, на последней странице сайта.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Поищите на других сохранённых страницах столбец из 46 знаков или ряд из двенадцати точек.</td></tr>
 </table>
 
@@ -589,10 +589,10 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>FOR_ CIPHER</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>FOR_ CIPHER</b><br>
 На жёлуде с числом 42 не разобрать одну букву.<br>
 Связаны ли эти слова с надписью, которая заканчивается на B02?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Поищите более раннюю копию картинки.<br>
 В известной копии не хватает одного пикселя.</td></tr>
 </table>
@@ -606,10 +606,10 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Ещё 69 знаков Брайля</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Ещё 69 знаков Брайля</b><br>
 В круге Xbox есть ещё 69 знаков помимо слова <code>NEWPLANETDISCOVERED</code>.<br>
 Зачем они нужны?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Поищите таблицу Брайля, которой пользовались разработчики.<br>
 Сравните с ней все 11 сочетаний точек.</td></tr>
 </table>
@@ -623,10 +623,10 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>AnSet</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>AnSet</b><br>
 В сведениях о картинке со страницы 534brn указан автор AnSet.<br>
 Чья это подпись?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Поищите копию картинки, в которой сохранилось исходное имя автора.</td></tr>
 </table>
 
@@ -639,10 +639,10 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Anthony T. Setrinamairé</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Anthony T. Setrinamairé</b><br>
 В декабре 2025 года у <picture><img src="../.github/readme/people-discord-eropkol.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> появилась догадка.<br>
 Возможно, AnSet состоит из первых букв имени и фамилии отправителя писем.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Поищите другой файл, где оба имени встречаются вместе.</td></tr>
 </table>
 
@@ -651,7 +651,7 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Карта</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Карта</b><br>
 На карте все они собраны на одной странице: что известно и что уже пробовали.<br>
 Есть там и отдельный список идей, которые не подтвердились, чтобы не проверять их заново.</td></tr>
 </table>

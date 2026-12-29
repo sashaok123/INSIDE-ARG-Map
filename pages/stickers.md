@@ -9,14 +9,14 @@
 <p align="center"><b>Open the Collector’s Edition box.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Inside, a white sticker holds the black paper closed beside the PS4 disc case.</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2" valign="middle"><b>Inside, a white sticker holds the black paper closed beside the PS4 disc case.</b><br>
 Leave the paper sealed.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Send one photo that shows the sign and number.</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2" valign="middle"><b>Send one photo that shows the sign and number.</b><br>
 If you no longer have the paper, check old photos or unboxing videos.</td></tr>
 </table>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Important</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Important</b><br>
 If the box is still sealed, you can leave it closed.<br>
 Please say if your box is still sealed.</td></tr>
 </table>
@@ -30,11 +30,11 @@ Please say if your box is still sealed.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Website and GitHub</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Website and GitHub</b><br>
 You can use the website without an account.<br>
 Anyone can see attachments on GitHub.<br>
 The GitHub link opens the archive of twinysam (Santi) and Raezores.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Your name</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Your name</b><br>
 Keep addresses and personal details out of the picture.<br>
 With your permission, your name will appear in the history of the hunt on the website, in the books and on GitHub.</td></tr>
 </table>
@@ -44,7 +44,7 @@ With your permission, your name will appear in the history of the hunt on the we
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Photo by Phoenix, Discord, 15 December 2019"></a></td><td width="880" colspan="2">Photo by <picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> <sub>Discord, 15 December 2019</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Photo by Phoenix, Discord, 15 December 2019"></a></td><td width="880" colspan="2" valign="middle">Photo by <picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> <sub>Discord, 15 December 2019</sub><br>
 Sticker 059 with a slash on the black paper bag from the Collector’s Edition.</td></tr>
 </table>
 
@@ -65,11 +65,11 @@ The signs remain a puzzle.</p>
 <h2 align="center">The 108 places</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · In March a player reported that the shortest possible row had 108 signs."></a></td><td width="880" colspan="2"><b>In March a player reported that the shortest possible row had 108 signs.</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · In March a player reported that the shortest possible row had 108 signs."></a></td><td width="880" colspan="2" valign="middle"><b>In March a player reported that the shortest possible row had 108 signs.</b><br>
 In December DarkMatter showed why.<br>
 If two different signs landed in the same place, that row length failed.<br>
 A row of 108 was the shortest that fit, though some longer rows fit too.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · A photo shows the sign and the number together."></a></td><td colspan="2"><b>A photo shows the sign and the number together.</b><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · A photo shows the sign and the number together."></a></td><td colspan="2" valign="middle"><b>A photo shows the sign and the number together.</b><br>
 Divide the number by 108 to find the place.<br>
 The remainder gives the place, and zero means place 108.<br>
 The dashes on stickers 178 and 179 fill places 70 and 71.</td></tr>
@@ -78,17 +78,17 @@ The dashes on stickers 178 and 179 fill places 70 and 71.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=stickers"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-field-en-light.avif"><img src="../.github/readme/hunt-field-en-dark.avif" width="100%" alt="Photos of 84 stickers cover 66 of 108 places. Photos are still missing for 42 places."></picture></a>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Slash (36) · Dash (22) · Dot (8)</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Slash (36) · Dash (22) · Dot (8)</b><br>
 Photos of 84 stickers cover 66 of 108 places.<br>
 Photos are still missing for 42 places.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2"><b>Symbols</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Symbols</b><br>
 A question mark means someone reported a sign without a photo.<br>
 An underscore marks a place without a report.</td></tr>
 </table>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · 369 → 45"></a></td><td width="880" colspan="2"><b>369 → 45</b></td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · 427 → 103"></a></td><td colspan="2"><b>427 → 103</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · 369 → 45"></a></td><td width="880" colspan="2" valign="middle"><b>369 → 45</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · 427 → 103"></a></td><td colspan="2" valign="middle"><b>427 → 103</b></td></tr>
 </table>
 
 <details>
@@ -118,9 +118,9 @@ _ / _ ? _ _ _ _ /
 <p align="center"><b>Photos are missing for 42 places.</b></p>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>One photo from each row is enough.</b><br>
+<tr><td width="132" align="center" valign="middle"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="880" colspan="2" valign="middle"><b>One photo from each row is enough.</b><br>
 The table stops at 597, the highest number in a photo.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The size of the print run is unknown."></a></td><td colspan="2"><b>The size of the print run is unknown.</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1540728556873850971"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The size of the print run is unknown."></a></td><td colspan="2" valign="middle"><b>The size of the print run is unknown.</b></td></tr>
 </table>
 
 <table>
@@ -188,8 +188,8 @@ The table stops at 597, the highest number in a photo.</td></tr>
 <p align="center"><b>Check a number to see its place in the row.</b></p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Players keep the photo list in the archive of twinysam."></a></td><td width="880" colspan="2">Players keep the photo list in the archive of <b>twinysam</b>.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/689150938384039977"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores started searching for owners in 2020."></a></td><td colspan="2"><b>Raezores</b> started searching for owners in <sub>2020</sub>.</td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Players keep the photo list in the archive of twinysam."></a></td><td width="880" colspan="2" valign="middle">Players keep the photo list in the archive of <b>twinysam</b>.</td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275526716194818/689150938384039977"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores started searching for owners in 2020."></a></td><td colspan="2" valign="middle"><b>Raezores</b> started searching for owners in <sub>2020</sub>.</td></tr>
 </table>
 
 <p align="center">
@@ -209,17 +209,17 @@ The links say why.</p>
 <h3 align="center">Signs and movements</h3>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=stickers-morse-code"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · Morse code"></a></td><td width="880" colspan="2"><b>Morse code</b></td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=sticker-symbols-read-threes"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · Three signs as one letter"></a></td><td colspan="2"><b>Three signs as one letter</b></td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=sticker-symbols-lever-moves"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · Moves of the lever in the bunker"></a></td><td colspan="2"><b>Moves of the lever in the bunker</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=stickers-morse-code"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · Morse code"></a></td><td width="880" colspan="2" valign="middle"><b>Morse code</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=sticker-symbols-read-threes"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · Three signs as one letter"></a></td><td colspan="2" valign="middle"><b>Three signs as one letter</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=sticker-symbols-lever-moves"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · Moves of the lever in the bunker"></a></td><td colspan="2" valign="middle"><b>Moves of the lever in the bunker</b></td></tr>
 </table>
 
 <h3 align="center">Barcodes</h3>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=stickers-matrix-code-data-matrix-qr"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · A QR code or Data Matrix"></a></td><td width="880" colspan="2"><b>A QR code or Data Matrix</b></td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=symbols-code-128-barcode"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · A Code 128 barcode"></a></td><td colspan="2"><b>A Code 128 barcode</b></td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=all-variants-sticker-grid-tried-computer"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · Trying all variants of the sticker grid by computer"></a></td><td colspan="2"><b>Trying all variants of the sticker grid by computer</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=stickers-matrix-code-data-matrix-qr"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · A QR code or Data Matrix"></a></td><td width="880" colspan="2" valign="middle"><b>A QR code or Data Matrix</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=symbols-code-128-barcode"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · A Code 128 barcode"></a></td><td colspan="2" valign="middle"><b>A Code 128 barcode</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=all-variants-sticker-grid-tried-computer"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · Trying all variants of the sticker grid by computer"></a></td><td colspan="2" valign="middle"><b>Trying all variants of the sticker grid by computer</b><br>
 BHKR estimated the number of possible arrangements in October 2026, assuming two choices for each empty place.</td></tr>
 </table>
 
