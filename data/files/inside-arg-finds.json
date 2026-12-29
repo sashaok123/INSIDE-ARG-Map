@@ -541,13 +541,13 @@
     "A10N7 и L08 в игре: это коды или обычная маркировка?"
    ],
    "answer": [
-    "A10N7 hangs at the train station, and L08 is written on a wrecked train. A check for this map found one sign A10N7 and 14 places with L08 in the Steam version. Members read A10N7 as ALONE, as ARNT (the name of the studio's head) and as the radio signal \"Wow!\", but no reading fits fully. Nothing links the signs to the ARG. They may simply be track and train numbers.",
-    "A10N7 висит на станции, L08 написано на борту разбитого поезда. Проверка для этой карты: в версии для Steam табличка A10N7 одна, а L08 стоит в 14 местах. В A10N7 видели слово ALONE, имя ARNT (так зовут главу студии) и радиосигнал «Wow!», но до конца ни одна версия не подошла. С ARG эти надписи ничто не связывает. Возможно, это просто номера путей и поездов."
+    "A10N7 appears on a single sign above the tracks. The game files hold 14 L08 signs, and four of them are switched on. One is in view during normal play, barely visible in the dark: the wrecked train in the flooded tunnel. L08 is below the right window. Only the free camera shows the other three markings on two mine carts and a lab lamp. Players compared A10N7 with ALONE, studio head Arnt’s name and the “Wow!” radio signal. No interpretation fits all the characters. A link to the ARG remains unproven.",
+    "Над путями висит одна табличка A10N7. В файлах игры есть 14 надписей L08. Из них включены четыре. При обычной игре в кадр попадает только одна надпись на разбитом поезде в затопленном тоннеле. В темноте она едва видна. Надпись находится под правым окном вагона. Остальные три надписи видны только со свободной камеры на двух вагонетках и лампе в лаборатории. Игроки сравнивали A10N7 со словом ALONE, именем главы студии Арнта и радиосигналом «Wow!». Ни одна версия не объясняет все знаки. Связь с ARG не доказана."
    ],
    "text": "A10N7\nL08",
    "next": [
-    "Look for A10N7 or L08 outside the game, for example among the numbers of real tunnels, tracks and trains. In the Steam version a check for this map found all places.",
-    "Поищите A10N7 и L08 за пределами игры, например среди номеров настоящих тоннелей, путей и поездов. В версии для Steam все места уже нашли при проверке для этой карты."
+    "Compare A10N7 and L08 with markings on real tracks and trains.",
+    "Сравните A10N7 и L08 с обозначениями на настоящих путях и поездах."
    ],
    "first": "2016-07-14",
    "last": "2026-10-09",
@@ -14168,8 +14168,8 @@
     "Что это за комната, где мальчик сидит с кассетой и телефоном, и нет ли в ней послания?"
    ],
    "answer": [
-    "It is a real scene by Playdead. A Mac or iPhone that is too weak shows it instead of INSIDE. The room changes in real time, over days and years: food, drawings of the Huddle, a cabinet with equipment, visitors and ten presents, one a year. A check of the game files for this map: the drawings hold no text, code or number, and below the room stands a printer that no player sees.",
-    "Это настоящая сцена от Playdead, её показывают вместо INSIDE, если Mac или iPhone слишком слабый. Комната живёт в реальном времени и меняется днями и годами: появляются еда, рисунки Huddle, шкаф с техникой, гости и подарки, по одному в год, всего десять. Проверка файлов игры для этой карты: ни текста, ни кода, ни чисел в рисунках нет, а под комнатой стоит принтер, которого игрок не видит."
+    "On a Mac or iPhone that cannot run INSIDE, the game shows the Sorry room. The room changes over time. Food, drawings of the Huddle, a computer cabinet and visitors appear. The boy gets one present a year for ten years. We found no text, code or numbers in the drawings. Another room below the floor contains a printer on a cart. The camera in the Sorry room cannot see it.",
+    "Если Mac или iPhone не может запустить INSIDE, игра показывает комнату Sorry. Со временем в ней появляются еда, рисунки Huddle, шкаф с компьютером и гости. Десять лет подряд мальчик получает по одному подарку в год. На рисунках мы не нашли текста, кода или чисел. Под полом есть ещё одна комната. В ней стоит принтер на тележке. Камера комнаты Sorry его не показывает."
    ],
    "text": "",
    "next": [],
@@ -15724,13 +15724,13 @@
     "Напечатано ли что-нибудь на трёх смятых листах у принтера на Android?"
    ],
    "answer": [
-    "Probably not. A check of the files for this map showed three copies of one crumpled sheet. It is an old prop from the phone and console versions, now with the empty printer paper of iOS on it. The faint mark in the corner is in the iOS and Xbox files too, so it isn't new. That conclusion rests on the file comparison alone.",
-    "Скорее всего, нет. Проверка файлов для этой карты показала, что это три копии одного смятого листа. Он есть и в версиях для телефонов и приставок, а теперь на нём пустая бумага принтера из iOS. Бледная отметка в углу встречается и в файлах iOS и Xbox, так что она не новая. Вывод основан только на сравнении файлов."
+    "The game shows the same model at three different angles. The 16 × 32 pixel texture SECRET_IOS_Blank has a faint mark in the upper left corner. Each sheet uses 45 of the 58 nonwhite pixels. The folds hide most of the mark. No text is legible. The mark does not match the other two printer textures.",
+    "Игра поворачивает одну модель тремя способами. В левом верхнем углу текстуры SECRET_IOS_Blank размером 16 × 32 пикселя есть слабый след. Из 58 небелых пикселей на каждый лист попадают 45. Сгибы скрывают большую часть следа. Читаемого текста нет. След не совпадает с двумя другими текстурами принтера."
    ],
    "text": "",
    "next": [
-    "Open the picture of the papers in the Android files and show it. An independent check is still missing.",
-    "Откройте в файлах версии для Android картинку, наложенную на листы, и покажите её. Другой проверки пока не было."
+    "Where did the mark in the corner of the texture come from?",
+    "Откуда взялся след в углу текстуры?"
    ],
    "first": "2026-11-24",
    "last": "2026-11-25",
@@ -15780,8 +15780,8 @@
      "date": "2026-11-25",
      "role": "answer",
      "who": "",
-     "en": "A check of the files for this map, not from the chat: all three papers are copies of one sheet with blank paper.",
-     "ru": "Проверка файлов для этой карты, не из чата: все три листа оказались копиями одного, с пустой бумагой.",
+     "en": "We checked the game files for this map. The game uses the same model for all three sheets. Each sheet has a faint mark. No text is legible.",
+     "ru": "Мы проверили файлы игры для этой карты. Игра использует одну модель для трёх листов. На каждом листе есть слабый след. Читаемого текста нет.",
      "link": ""
     }
    ]
@@ -25960,8 +25960,8 @@
     "Складываются ли надписи A10, N7, L08 и B02 из разных мест игры в один код?"
    ],
    "answer": [
-    "The marks do not establish a code. Pitch Bright listed the marks A10, N7, L08 and B02 and suggested that they could be parts of one key, but added that locomotive classes are marked in the same way. In the game files, checked for this map, L08 is only on mine carts and locomotives, in 14 places. So it looks like a vehicle number. A10 and N7 stand together on one sign, A10N7.",
-    "Связь надписей с кодом не доказана. По догадке Pitch Bright, A10, N7, L08 и B02 могли бы быть частями одного ключа, хотя так обозначают и классы локомотивов. В файлах игры, которые проверили для этой карты, L08 стоит только на шахтных вагонетках и локомотивах, всего в 14 местах, так что это похоже на бортовой номер. А A10 и N7 написаны вместе, на одной табличке A10N7."
+    "Pitch Bright suggested that these markings might form a key. Locomotives also have similar class codes. A10 and N7 form one sign, A10N7. B02 ends a separate inscription. No one has shown that the markings form a code. The game files hold 14 L08 signs, and four of them are switched on. One is in view during normal play, barely visible in the dark: the wrecked train in the flooded tunnel. Only the free camera shows the other three markings on two mine carts and a lab lamp.",
+    "По версии Pitch Bright, надписи могли составлять ключ. Похожие обозначения есть у разных классов локомотивов. A10 и N7 стоят вместе на одной табличке A10N7. B02 завершает другую надпись. Связь этих знаков с кодом не доказана. В файлах игры есть 14 надписей L08. Из них включены четыре. При обычной игре в кадр попадает только одна надпись на разбитом поезде в затопленном тоннеле. В темноте она едва видна. Остальные три надписи видны только со свободной камеры на двух вагонетках и лампе в лаборатории."
    ],
    "text": "",
    "next": [
