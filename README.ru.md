@@ -162,7 +162,7 @@
 Большая картинка на ней похожа на сплошной шум, но и в нём нашлись планета и ещё один адрес.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Квадрат из девяти фонов стикеров"></a></td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Девять фонов стикеров"></a></td>
 <td width="685" colspan="2" valign="middle">На стикерах из коллекционного издания есть едва заметные фрагменты картинки.<br>
 Разных фрагментов девять, и вместе они сложились в адрес на terminal41.link.<br>
 Он вёл к вопросу: отключить терминал, да или нет?<br>
@@ -176,8 +176,8 @@
 </tr>
 <tr>
 <td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · Сгусток у сейфа"></a></td>
-<td width="685" colspan="2" valign="middle">25 января Raezores замечает на снимке тире. Участник Discord с удалённой учётной записью читает номер 178.<br>
-29 января Raezores публикует снимки продавца со стикерами 178 и 179.<br>
+<td width="685" colspan="2" valign="middle">25 января Raezores публикует в канале Discord #solving-arg две ссылки на eBay. На фото из объявления продавца roma_kreu он замечает тире. Участник с удалённой учётной записью читает номер 178.<br>
+29 января Raezores публикует в том же канале более чёткие снимки от roma_kreu. На стикерах 178 и 179 видно тире.<br>
 30 января ghaith показывает Сгусток у сейфа. Программа ghaith позволяет переключаться между мальчиком и Сгустком.</td>
 </tr>
 <tr>

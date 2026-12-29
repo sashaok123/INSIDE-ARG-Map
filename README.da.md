@@ -160,7 +160,7 @@ Stemmen nævnte siden gate/98 på terminal41.link.<br>
 Her lå et stort billede fuldt af støj, og i støjen gemte der sig en planet og endnu en adresse.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Ni mærkebaggrunde i et kvadrat"></a></td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Ni mærkebaggrunde"></a></td>
 <td width="685" colspan="2" valign="middle">På klistermærkerne fra samlerudgaven er der blege stykker af et billede i baggrunden.<br>
 Der er ni forskellige, og tilsammen viser de en adresse på terminal41.link.<br>
 Den førte til et spørgsmål: Skal terminalen lukkes ned, ja eller nej?<br>
@@ -174,8 +174,8 @@ Lægger man mønsterets 41. trin oven på billedet fra printeren, står der LIFE
 </tr>
 <tr>
 <td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · Huddle ved pengeskabet"></a></td>
-<td width="685" colspan="2" valign="middle">Den 25. januar så Raezores en streg på billedet. En Discord-deltager med en nu slettet konto læste nummeret som 178.<br>
-Den 29. januar delte Raezores sælgerens billeder af mærke 178 og 179.<br>
+<td width="685" colspan="2" valign="middle">Den 25. januar delte Raezores to eBay-links i Discord-kanalen #solving-arg. Raezores så en streg på et foto i sælgeren roma_kreus annonce. En deltager med en nu slettet konto læste nummeret som 178.<br>
+Den 29. januar delte Raezores tydeligere billeder fra roma_kreu i samme kanal. Mærke 178 og 179 har begge en streg.<br>
 Den 30. januar viste ghaith Huddle ved et pengeskab. Med et lille program fra ghaith kan spilleren skifte mellem drengen og Huddle.</td>
 </tr>
 <tr>

@@ -159,7 +159,7 @@ The voice named the page gate/98 on terminal41.link.<br>
 The big picture there looks like noise, but it hid a planet and one more address.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Nine sticker backgrounds in a square"></a></td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Nine sticker backgrounds"></a></td>
 <td width="685" colspan="2" valign="middle">The stickers from the Collector's Edition have faint pieces of a picture in the background.<br>
 There are nine different ones, and together they show an address on terminal41.link.<br>
 It led to a question: shut the terminal down, yes or no?<br>
@@ -173,8 +173,8 @@ Its 41st step, laid over the picture from the printer, spells LIFE DETECTED.</td
 </tr>
 <tr>
 <td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · The Huddle beside the safe"></a></td>
-<td width="685" colspan="2" valign="middle">On 25 January Raezores saw a dash in the photo. A Discord member whose account was later deleted read the number as 178.<br>
-On 29 January Raezores shared the seller’s photos of stickers 178 and 179.<br>
+<td width="685" colspan="2" valign="middle">On 25 January Raezores posted two eBay links in the Discord channel #solving-arg. In a photo from seller roma_kreu’s listing, Raezores spotted a dash. A member whose account was later deleted read the number as 178.<br>
+On 29 January Raezores shared clearer photos from roma_kreu in the same channel. Stickers 178 and 179 both show a dash.<br>
 On 30 January ghaith showed the Huddle beside a safe. A script by ghaith lets the player switch between the boy and the Huddle.</td>
 </tr>
 <tr>
