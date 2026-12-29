@@ -23,7 +23,7 @@
 <p align="center">Der mangler stadig fotos til 42 af de 108 pladser i rækken af tegn.</p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vigtigt</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Vigtigt</b><br>
 Lad det sorte papir være lukket, og tag ét foto, der viser både tegn og nummer.<br>
 Er æsken forseglet, så skriv det blot.</td></tr>
 </table>
@@ -49,15 +49,15 @@ Er æsken forseglet, så skriv det blot.</td></tr>
 <picture><img src=".github/readme/links/divider-readme-1.svg" width="100%" alt=""></picture>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/game.svg" width="44" alt="Spillet"></picture></td><td width="940" colspan="2"><b>Spillet</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/game.svg" width="44" alt="Spillet"></picture></td><td width="940" colspan="2" valign="middle"><b>Spillet</b><br>
 Det danske studie Playdead udgav INSIDE i 2016.<br>
 En dreng løber gennem en skov, en gård og en by til et laboratorium.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/printer.svg" width="44" alt="Gåden"></picture></td><td colspan="2"><b>Gåden</b><br>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/printer.svg" width="44" alt="Gåden"></picture></td><td colspan="2" valign="middle"><b>Gåden</b><br>
 En printer i laboratoriet er begyndelsen på en gåde.<br>
 Den fortsætter på en hemmelig hjemmeside, i en YouTube-stream og på klistermærker fra samlerudgaven.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/arg.svg" width="44" alt="Hvad betyder ARG?"></picture></td><td colspan="2"><b>Hvad betyder ARG?</b><br>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/arg.svg" width="44" alt="Hvad betyder ARG?"></picture></td><td colspan="2" valign="middle"><b>Hvad betyder ARG?</b><br>
 Sådan en gåde kaldes en ARG, et alternate reality game.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/map.svg" width="44" alt="Kortet"></picture></td><td colspan="2"><b>Kortet</b><br>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/map.svg" width="44" alt="Kortet"></picture></td><td colspan="2" valign="middle"><b>Kortet</b><br>
 Kortet viser, hvad spillerne fandt, hvordan fundene hænger sammen, og hvilke spørgsmål der står åbne.</td></tr>
 </table>
 
@@ -78,10 +78,10 @@ Tallene under billedet gælder den aktuelle version.</sub>
 <p align="center"><b>Kortet viser 319 fund i 12 grupper.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Tråde"></picture></td><td width="940" colspan="2"><b>Tråde</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Tråde"></picture></td><td width="940" colspan="2" valign="middle"><b>Tråde</b><br>
 En tyk rød tråd viser, hvordan den ene gruppe førte til den næste.<br>
 Tynde tråde forbinder fundene i hver gruppe.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Gult spørgsmålstegn"></picture></td><td colspan="2"><b>Gult spørgsmålstegn</b><br>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Gult spørgsmålstegn"></picture></td><td colspan="2" valign="middle"><b>Gult spørgsmålstegn</b><br>
 Et gult spørgsmålstegn markerer en uløst gåde.</td></tr>
 </table>
 
@@ -89,12 +89,12 @@ Et gult spørgsmålstegn markerer en uløst gåde.</td></tr>
 <summary><b>Hvad markeringerne på de 319 kort betyder</b></summary>
 
 <table>
-<tr><td><b>Løst · 113</b></td><td>En anden spiller fik samme resultat, en hjemmeside godkendte svaret, eller svaret kan ses i spillet.</td></tr>
-<tr><td><b>Har et svar · 35</b></td><td>En del af svaret mangler stadig bevis.</td></tr>
-<tr><td><b>Uløst · 30</b></td><td>Gåden er stadig uløst.</td></tr>
-<tr><td><b>Uafklaret · 72</b></td><td>En idé eller en detalje er hverken bekræftet eller afkræftet.</td></tr>
-<tr><td><b>Afvist · 30</b></td><td>Der er belæg for, at idéen var forkert.</td></tr>
-<tr><td><b>Lukket · 7</b></td><td>Det er ikke længere muligt at efterprøve idéen.</td></tr>
+<tr><td width="230" valign="middle"><b>Løst · 113</b></td><td width="685" valign="middle">En anden spiller fik samme resultat, en hjemmeside godkendte svaret, eller svaret kan ses i spillet.</td></tr>
+<tr><td width="230" valign="middle"><b>Har et svar · 35</b></td><td width="685" valign="middle">En del af svaret mangler stadig bevis.</td></tr>
+<tr><td width="230" valign="middle"><b>Uløst · 30</b></td><td width="685" valign="middle">Gåden er stadig uløst.</td></tr>
+<tr><td width="230" valign="middle"><b>Uafklaret · 72</b></td><td width="685" valign="middle">En idé eller en detalje er hverken bekræftet eller afkræftet.</td></tr>
+<tr><td width="230" valign="middle"><b>Afvist · 30</b></td><td width="685" valign="middle">Der er belæg for, at idéen var forkert.</td></tr>
+<tr><td width="230" valign="middle"><b>Lukket · 7</b></td><td width="685" valign="middle">Det er ikke længere muligt at efterprøve idéen.</td></tr>
 </table>
 
 <p><sub>De øvrige 32 kort beskriver 28 sider, to kilder og to genstande.</sub></p>
@@ -106,7 +106,7 @@ Et gult spørgsmålstegn markerer en uløst gåde.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/card.svg" width="44" alt="Fundkort"></picture></td><td width="940" colspan="2"><b>Fundkort</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/card.svg" width="44" alt="Fundkort"></picture></td><td width="940" colspan="2" valign="middle"><b>Fundkort</b><br>
 Tryk på et fund for at se, hvad der førte til det.<br>
 På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.</td></tr>
 </table>
@@ -135,70 +135,70 @@ På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.</
 
 <table>
 <tr>
-<td width="132" valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="300" alt="2016 · Digtet på ruderne"></a><br>
+<td width="230" align="center" valign="middle"><p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="204" alt="2016 · Digtet på ruderne"></a></p>
 <a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src=".github/readme/links/link-inline-youtube-da.avif" height="28" alt="ZZZZZZachs kommentar om håndtaget på YouTube"></a></td>
-<td width="880" colspan="2">På udgivelsesdagen beskrev ZZZZZZach i en kommentar på YouTube, hvilke 14 bevægelser med håndtaget der åbner bunkerdøren.<br>
+<td width="685" colspan="2" valign="middle">På udgivelsesdagen beskrev ZZZZZZach i en kommentar på YouTube, hvilke 14 bevægelser med håndtaget der åbner bunkerdøren.<br>
 I juli tydede spillerne tallene på vinduerne i laboratoriet: De står for bogstaver og giver den første linje i et digt af E. E. Cummings.<br>
 Derefter tog spillerne fat på printeren, som udskriver rækker af prikker, streger og skråstreger.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=pc-ps4-printer-41-strings"><img src=".github/readme/year-2017.avif" width="300" alt="2017 · De 41 tegnfølger fra printeren"></a></td>
-<td colspan="2">Den 17. februar viste AsinoEsel en video med 126 udskrifter fra pc-udgaven af INSIDE.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=pc-ps4-printer-41-strings"><img src=".github/readme/year-2017.avif" width="204" alt="2017 · De 41 tegnfølger fra printeren"></a></td>
+<td width="685" colspan="2" valign="middle">Den 17. februar viste AsinoEsel en video med 126 udskrifter fra pc-udgaven af INSIDE.<br>
 Den 18. februar talte i_hate_drm og AsinoEsel 41 forskellige tegnfølger. De så hver af dem mindst to gange.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="300" alt="2018 · Terminalsiden"></a></td>
-<td colspan="2">Titlen på en YouTube-stream førte til terminal41.link, en hjemmeside, der lignede en gammel terminal.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="204" alt="2018 · Terminalsiden"></a></td>
+<td width="685" colspan="2" valign="middle">Titlen på en YouTube-stream førte til terminal41.link, en hjemmeside, der lignede en gammel terminal.<br>
 I juli viste det sig, at de lange tegnrækker fra printeren i pc-versionen danner et billede: et agern med tallet 41.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="300" alt="2019 · Billedet på gate/98"></a></td>
-<td colspan="2">Studiets hjemmeside, playdead.com, havde et felt til kodeord.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="204" alt="2019 · Billedet på gate/98"></a></td>
+<td width="685" colspan="2" valign="middle">Studiets hjemmeside, playdead.com, havde et felt til kodeord.<br>
 I april gættede spillerne et af dem, LIFEDETECTED.<br>
 Sammen med to ord fra printerne gav det et billede med en skjult stemme.<br>
 Stemmen nævnte siden gate/98 på terminal41.link.<br>
 Her lå et stort billede fuldt af støj, og i støjen gemte der sig en planet og endnu en adresse.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="300" alt="2020 · Nedlukningen"></a></td>
-<td colspan="2">På klistermærkerne fra samlerudgaven er der blege stykker af et billede i baggrunden.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Ni mærkebaggrunde i et kvadrat"></a></td>
+<td width="685" colspan="2" valign="middle">På klistermærkerne fra samlerudgaven er der blege stykker af et billede i baggrunden.<br>
 Der er ni forskellige, og tilsammen viser de en adresse på terminal41.link.<br>
 Den førte til et spørgsmål: Skal terminalen lukkes ned, ja eller nej?<br>
 Den 21. april blev svaret ja, og hjemmesiden lukkede.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="300" alt="2021 · Trin 41 i Livets spil"></a></td>
-<td colspan="2">I juni fandt spillerne ud af, hvordan LIFEDETECTED hænger sammen med agernet.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="204" alt="2021 · Trin 41 i Livets spil"></a></td>
+<td width="685" colspan="2" valign="middle">I juni fandt spillerne ud af, hvordan LIFEDETECTED hænger sammen med agernet.<br>
 Acorn, altså agern, er også navnet på et startmønster i Conways Game of Life, hvor celler lever og dør efter enkle regler.<br>
 Lægger man mønsterets 41. trin oven på billedet fra printeren, står der LIFE DETECTED.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="300" alt="2022 · Huddle ved pengeskabet"></a></td>
-<td colspan="2">Den 25. januar så Raezores en streg på billedet. En Discord-deltager med en nu slettet konto læste nummeret som 178.<br>
+<td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · Huddle ved pengeskabet"></a></td>
+<td width="685" colspan="2" valign="middle">Den 25. januar så Raezores en streg på billedet. En Discord-deltager med en nu slettet konto læste nummeret som 178.<br>
 Den 29. januar delte Raezores sælgerens billeder af mærke 178 og 179.<br>
 Den 30. januar viste ghaith Huddle ved et pengeskab. Med et lille program fra ghaith kan spilleren skifte mellem drengen og Huddle.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="300" alt="2023 · Drengen ved håndtaget i bunkeren"></a></td>
-<td colspan="2">Den 25. januar viste DarkMatter en oversigt over gåderne i INSIDE.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="204" alt="2023 · Drengen ved håndtaget i bunkeren"></a></td>
+<td width="685" colspan="2" valign="middle">Den 25. januar viste DarkMatter en oversigt over gåderne i INSIDE.<br>
 Den 21. oktober begyndte Raezores og BigDusty i hver sin ende af en liste med koder til håndtaget i bunkeren.<br>
 Den 12. november var de færdige med alle 20 dele. De fandt ingen anden kode på 14 bevægelser.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="300" alt="2024 · Drengen over en rund maskine"></a></td>
-<td colspan="2">Den 5. januar viste Heresyourfries mærke 393, så spillerne nu kendte 60 af de 108 tegn.<br>
+<td width="230" align="center" valign="middle"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="204" alt="2024 · Drengen over en rund maskine"></a></td>
+<td width="685" colspan="2" valign="middle">Den 5. januar viste Heresyourfries mærke 393, så spillerne nu kendte 60 af de 108 tegn.<br>
 Den 28. februar pegede CRUSADER2 på to tegninger fra INSIDE i en artikel i App Store. Begge manglede på fansenes museum. TenRan432 tilføjede dem. Tegning af Playdead.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="300" alt="2025 · Drengen på stranden i Kappas mod fra 5. november 2026"></a></td>
-<td colspan="2">Den 25. oktober viste ghaith to scener, som ikke kom med i spillet. I den ene slipper Huddle drengen fri på stranden. I den anden eksploderer drengens hoved.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="204" alt="2025 · Drengen på stranden i Kappas mod fra 5. november 2026"></a></td>
+<td width="685" colspan="2" valign="middle">Den 25. oktober viste ghaith to scener, som ikke kom med i spillet. I den ene slipper Huddle drengen fri på stranden. I den anden eksploderer drengens hoved.<br>
 Billedet er fra Kappas mod fra den 5. november 2026.<br>
 Den 23. og 24. december udfyldte Oddheaders seere tre huller i rækken med mærke 476, 072 og 317.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026 · Printeren på Android"></a><br>
+<td width="230" align="center" valign="middle"><p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="204" alt="2026 · Printeren på Android"></a></p>
 <a href="https://www.youtube.com/watch?v=ZqYhhptmhmo"><img src=".github/readme/links/link-inline-video-en.avif" height="28" alt="Oddheaders video om INSIDE fra 2026"></a></td>
-<td colspan="2">I april fandt Kappa et billede fra en musikvideo med Rick Astley i støjen på gate/98.<br>
+<td width="685" colspan="2" valign="middle">I april fandt Kappa et billede fra en musikvideo med Rick Astley i støjen på gate/98.<br>
 I september udgav Oddheader en video om de åbne gåder, og på en uge kom der 329 nye med på Discord-serveren.<br>
 Den 20. november udkom INSIDE til Android.<br>
 Tape dækker printerens åbning, og der kommer intet papir ud.<br>
@@ -215,7 +215,7 @@ Hvorfor ender navnet på deres fælles model, Acorn43, på 43?</td>
 Spillerne har endnu ikke tydet rækken.</p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt="Fotos"></picture></td><td width="940" colspan="2"><b>Fotos</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/photo.svg" width="44" alt="Fotos"></picture></td><td width="940" colspan="2" valign="middle"><b>Fotos</b><br>
 Fotos af 84 klistermærker dækker 66 af 108 pladser.<br>
 Der mangler fotos til 42 pladser.</td></tr>
 </table>
@@ -230,7 +230,7 @@ Der mangler fotos til 42 pladser.</td></tr>
 <h3><picture><img src=".github/readme/head-send-da.avif" width="100%" alt="Send et fund"></picture></h3>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/review.svg" width="44" alt="Gennemgang"></picture></td><td width="940" colspan="2"><b>Gennemgang</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/review.svg" width="44" alt="Gennemgang"></picture></td><td width="940" colspan="2" valign="middle"><b>Gennemgang</b><br>
 Du kan sende en fil, en idé eller en rettelse via kortet uden en konto.<br>
 Kun kortets ejer ser dit fund, indtil det er tjekket.<br>
 Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
@@ -308,7 +308,7 @@ Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
 <a id="playdead"></a>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Om projektet</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Om projektet</b><br>
 Playdead skabte INSIDE og ejer spillet og dets grafik.<br>
 Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.</td></tr>
 </table>

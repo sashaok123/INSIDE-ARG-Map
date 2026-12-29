@@ -23,7 +23,7 @@
 <p align="center">В ряду знаков не хватает фото для 42 из 108 мест.</p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Важно</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Важно</b><br>
 Не разворачивайте чёрную бумагу.<br>
 Снимите знак и номер на одном фото.<br>
 Если коробка запечатана, просто напишите об этом.</td></tr>
@@ -50,15 +50,15 @@
 <picture><img src=".github/readme/links/divider-readme-1.svg" width="100%" alt=""></picture>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/game.svg" width="44" alt="Игра"></picture></td><td width="940" colspan="2"><b>Игра</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/game.svg" width="44" alt="Игра"></picture></td><td width="940" colspan="2" valign="middle"><b>Игра</b><br>
 Датская студия Playdead выпустила INSIDE в 2016 году.<br>
 Мальчик бежит через лес, ферму и город и попадает в лабораторию.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/printer.svg" width="44" alt="Загадка"></picture></td><td colspan="2"><b>Загадка</b><br>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/printer.svg" width="44" alt="Загадка"></picture></td><td colspan="2" valign="middle"><b>Загадка</b><br>
 С принтера в лаборатории начинается загадка.<br>
 Она продолжается на секретном сайте, в трансляции на YouTube и на стикерах из коллекционного издания.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/arg.svg" width="44" alt="Что значит ARG?"></picture></td><td colspan="2"><b>Что значит ARG?</b><br>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/arg.svg" width="44" alt="Что значит ARG?"></picture></td><td colspan="2" valign="middle"><b>Что значит ARG?</b><br>
 Такие загадки называют ARG, играми в альтернативной реальности.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/map.svg" width="44" alt="Карта"></picture></td><td colspan="2"><b>Карта</b><br>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/map.svg" width="44" alt="Карта"></picture></td><td colspan="2" valign="middle"><b>Карта</b><br>
 На карте видно, что нашли игроки, как связаны находки и какие вопросы остались.</td></tr>
 </table>
 
@@ -79,10 +79,10 @@
 <p align="center"><b>На карте 319 находок в 12 группах.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Нити"></picture></td><td width="940" colspan="2"><b>Нити</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Нити"></picture></td><td width="940" colspan="2" valign="middle"><b>Нити</b><br>
 Толстая красная нить показывает, как одна группа привела к другой.<br>
 Тонкие нити соединяют находки внутри группы.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Жёлтый вопросительный знак"></picture></td><td colspan="2"><b>Жёлтый вопросительный знак</b><br>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Жёлтый вопросительный знак"></picture></td><td colspan="2" valign="middle"><b>Жёлтый вопросительный знак</b><br>
 У открытых загадок стоит жёлтый вопросительный знак.</td></tr>
 </table>
 
@@ -90,12 +90,12 @@
 <summary><b>Что означают пометки на 319 карточках</b></summary>
 
 <table>
-<tr><td><b>Решено · 113</b></td><td>Ответ подтвердил другой игрок, его принял сайт или он виден в игре.</td></tr>
-<tr><td><b>Есть ответ · 35</b></td><td>Часть ответа ещё нужно доказать.</td></tr>
-<tr><td><b>Не решено · 30</b></td><td>Игроки ещё ищут ответ.</td></tr>
-<tr><td><b>Не выяснено · 72</b></td><td>Идею или деталь пока не доказали и не опровергли.</td></tr>
-<tr><td><b>Опровергнуто · 30</b></td><td>Известно, почему догадка неверна.</td></tr>
-<tr><td><b>Закрыто · 7</b></td><td>Проверить догадку уже нельзя.</td></tr>
+<tr><td width="230" valign="middle"><b>Решено · 113</b></td><td width="685" valign="middle">Ответ подтвердил другой игрок, его принял сайт или он виден в игре.</td></tr>
+<tr><td width="230" valign="middle"><b>Есть ответ · 35</b></td><td width="685" valign="middle">Часть ответа ещё нужно доказать.</td></tr>
+<tr><td width="230" valign="middle"><b>Не решено · 30</b></td><td width="685" valign="middle">Игроки ещё ищут ответ.</td></tr>
+<tr><td width="230" valign="middle"><b>Не выяснено · 72</b></td><td width="685" valign="middle">Идею или деталь пока не доказали и не опровергли.</td></tr>
+<tr><td width="230" valign="middle"><b>Опровергнуто · 30</b></td><td width="685" valign="middle">Известно, почему догадка неверна.</td></tr>
+<tr><td width="230" valign="middle"><b>Закрыто · 7</b></td><td width="685" valign="middle">Проверить догадку уже нельзя.</td></tr>
 </table>
 
 <p><sub>Ещё 32 карточки описывают 28 страниц, два источника и два предмета.</sub></p>
@@ -107,7 +107,7 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/card.svg" width="44" alt="Карточка находки"></picture></td><td width="940" colspan="2"><b>Карточка находки</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/card.svg" width="44" alt="Карточка находки"></picture></td><td width="940" colspan="2" valign="middle"><b>Карточка находки</b><br>
 Нажмите на находку, чтобы увидеть, что к ней привело.<br>
 На карточке видно, что обнаружили игроки, кто об этом сообщил и откуда это известно.</td></tr>
 </table>
@@ -136,71 +136,71 @@
 
 <table>
 <tr>
-<td width="132" valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="300" alt="2016 · Стихотворение на окнах"></a><br>
+<td width="230" align="center" valign="middle"><p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="204" alt="2016 · Стихотворение на окнах"></a></p>
 <a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src=".github/readme/links/link-inline-youtube-ru.avif" height="28" alt="Комментарий ZZZZZZach о рычаге на YouTube"></a></td>
-<td width="880" colspan="2">В день выхода игры в комментарии на YouTube появился список из 14 движений рычага, которые открывают дверь тайного бункера (ZZZZZZach).<br>
+<td width="685" colspan="2" valign="middle">В день выхода игры в комментарии на YouTube появился список из 14 движений рычага, которые открывают дверь тайного бункера (ZZZZZZach).<br>
 В июле прочитали числа на окнах лаборатории.<br>
 За ними стоят буквы, и вместе это первая строка стихотворения Э. Э. Каммингса.<br>
 Потом взялись за принтер: он печатает строки из точек, тире и косых черт.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=pc-ps4-printer-41-strings"><img src=".github/readme/year-2017.avif" width="300" alt="2017 · 41 строка принтера"></a></td>
-<td colspan="2">17 февраля AsinoEsel показывает на видео 126 распечаток из версии INSIDE для ПК.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=pc-ps4-printer-41-strings"><img src=".github/readme/year-2017.avif" width="204" alt="2017 · 41 строка принтера"></a></td>
+<td width="685" colspan="2" valign="middle">17 февраля AsinoEsel показывает на видео 126 распечаток из версии INSIDE для ПК.<br>
 18 февраля i_hate_drm и AsinoEsel насчитывают 41 разную строку. Каждая встречается хотя бы дважды.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="300" alt="2018 · Страница терминала"></a></td>
-<td colspan="2">Название трансляции на YouTube привело на сайт terminal41.link, похожий на старый терминал.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="204" alt="2018 · Страница терминала"></a></td>
+<td width="685" colspan="2" valign="middle">Название трансляции на YouTube привело на сайт terminal41.link, похожий на старый терминал.<br>
 А в июле из длинных строк, которые принтер печатает на ПК, сложилась картинка: жёлудь и число 41.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="300" alt="2019 · Картинка на gate/98"></a></td>
-<td colspan="2">На сайте студии, playdead.com, было поле для кодовых слов.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="204" alt="2019 · Картинка на gate/98"></a></td>
+<td width="685" colspan="2" valign="middle">На сайте студии, playdead.com, было поле для кодовых слов.<br>
 В апреле одно слово просто угадали, LIFEDETECTED.<br>
 Вместе с двумя словами с принтеров оно открыло картинку, в которой был спрятан голос.<br>
 Этот голос назвал страницу gate/98 на terminal41.link.<br>
 Большая картинка на ней похожа на сплошной шум, но и в нём нашлись планета и ещё один адрес.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="300" alt="2020 · Отключение терминала"></a></td>
-<td colspan="2">На стикерах из коллекционного издания есть едва заметные фрагменты картинки.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Квадрат из девяти фонов стикеров"></a></td>
+<td width="685" colspan="2" valign="middle">На стикерах из коллекционного издания есть едва заметные фрагменты картинки.<br>
 Разных фрагментов девять, и вместе они сложились в адрес на terminal41.link.<br>
 Он вёл к вопросу: отключить терминал, да или нет?<br>
 21 апреля ответили «да», и сайт отключился.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="300" alt="2021 · Шаг 41 в игре «Жизнь»"></a></td>
-<td colspan="2">В июне стало понятно, как из жёлудя получается слово LIFEDETECTED.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="204" alt="2021 · Шаг 41 в игре «Жизнь»"></a></td>
+<td width="685" colspan="2" valign="middle">В июне стало понятно, как из жёлудя получается слово LIFEDETECTED.<br>
 В игре «Жизнь» Конвея, где клетки живут и умирают по простым правилам, есть начальная фигура Acorn, «жёлудь».<br>
 Если сделать 41 шаг и наложить результат на картинку с принтера, получится надпись LIFE DETECTED.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="300" alt="2022 · Сгусток у сейфа"></a></td>
-<td colspan="2">25 января Raezores замечает на снимке тире. Участник Discord с удалённой учётной записью читает номер 178.<br>
+<td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · Сгусток у сейфа"></a></td>
+<td width="685" colspan="2" valign="middle">25 января Raezores замечает на снимке тире. Участник Discord с удалённой учётной записью читает номер 178.<br>
 29 января Raezores публикует снимки продавца со стикерами 178 и 179.<br>
 30 января ghaith показывает Сгусток у сейфа. Программа ghaith позволяет переключаться между мальчиком и Сгустком.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="300" alt="2023 · Мальчик у рычага в бункере"></a></td>
-<td colspan="2">25 января DarkMatter показывает схему загадок INSIDE.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="204" alt="2023 · Мальчик у рычага в бункере"></a></td>
+<td width="685" colspan="2" valign="middle">25 января DarkMatter показывает схему загадок INSIDE.<br>
 21 октября Raezores и BigDusty начинают проверять коды для рычага в бункере с разных концов списка.<br>
 12 ноября они заканчивают последнюю из 20 частей. Найти второй код из 14 движений не удалось.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="300" alt="2024 · Мальчик над круглым аппаратом"></a></td>
-<td colspan="2">5 января Heresyourfries показывает стикер 393, и число известных знаков достигает 60 из 108.<br>
+<td width="230" align="center" valign="middle"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="204" alt="2024 · Мальчик над круглым аппаратом"></a></td>
+<td width="685" colspan="2" valign="middle">5 января Heresyourfries показывает стикер 393, и число известных знаков достигает 60 из 108.<br>
 28 февраля CRUSADER2 показывает две иллюстрации INSIDE из статьи в App Store. В музее поклонников игры их нет. TenRan432 добавляет обе. Рисунок Playdead.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="300" alt="2025 · Мальчик на берегу в моде Kappa от 5 ноября 2026 года"></a></td>
-<td colspan="2">25 октября ghaith показывает две вырезанные сцены. В одной Сгусток выпускает мальчика на берег, в другой у мальчика взрывается голова.<br>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="204" alt="2025 · Мальчик на берегу в моде Kappa от 5 ноября 2026 года"></a></td>
+<td width="685" colspan="2" valign="middle">25 октября ghaith показывает две вырезанные сцены. В одной Сгусток выпускает мальчика на берег, в другой у мальчика взрывается голова.<br>
 На снимке видна сцена из мода Kappa от 5 ноября 2026 года.<br>
 23 и 24 декабря зрители Oddheader показывают стикеры 476, 072 и 317. В ряду знаков заполняются три пропуска.</td>
 </tr>
 <tr>
-<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026 · Принтер на Android"></a><br>
+<td width="230" align="center" valign="middle"><p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="204" alt="2026 · Принтер на Android"></a></p>
 <a href="https://www.youtube.com/watch?v=ZqYhhptmhmo"><img src=".github/readme/links/link-inline-video-ru.avif" height="28" alt="Ролик Oddheader об INSIDE за 2026 год"></a></td>
-<td colspan="2">В апреле Kappa нашёл в шуме gate/98 кадр из клипа Рика Эстли.<br>
+<td width="685" colspan="2" valign="middle">В апреле Kappa нашёл в шуме gate/98 кадр из клипа Рика Эстли.<br>
 В сентябре вышло видео Oddheader о нерешённых загадках, и за неделю на сервер в Discord пришли 329 человек.<br>
 20 ноября INSIDE вышла на Android.<br>
 Щель принтера заклеена лентой, бумага из неё не выходит.<br>
@@ -218,7 +218,7 @@
 Смысл ряда пока неясен.</p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt="Снимки"></picture></td><td width="940" colspan="2"><b>Снимки</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/photo.svg" width="44" alt="Снимки"></picture></td><td width="940" colspan="2" valign="middle"><b>Снимки</b><br>
 На снимках игроки различили 84 разных номера.<br>
 Знаки заполняют 66 мест из 108.<br>
 Ещё для 42 нужны фото.</td></tr>
@@ -234,7 +234,7 @@
 <h3><picture><img src=".github/readme/head-send-ru.avif" width="100%" alt="Прислать находку"></picture></h3>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/review.svg" width="44" alt="Проверка"></picture></td><td width="940" colspan="2"><b>Проверка</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/review.svg" width="44" alt="Проверка"></picture></td><td width="940" colspan="2" valign="middle"><b>Проверка</b><br>
 Чтобы прислать через карту файл, идею или исправление, аккаунт не нужен.<br>
 До конца проверки находку видит только владелец карты.<br>
 Если он примет находку, на карте можно будет указать ваше имя.</td></tr>
@@ -312,7 +312,7 @@
 <a id="playdead"></a>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>О проекте</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>О проекте</b><br>
 Студия Playdead создала INSIDE и владеет правами на игру и её графику.<br>
 Это проект поклонников игры, Playdead и iam8bit к нему отношения не имеют.</td></tr>
 </table>
