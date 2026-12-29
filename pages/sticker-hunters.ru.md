@@ -158,9 +158,9 @@
 <a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Фото стикера •300 с eBay"></a></td><td align="center"><a id="raezores"></a><a id="github-raezores"></a><picture><img src="../.github/readme/people-github-raezores.avif" width="24" alt="Raezores"></picture></td><td colspan="2"><b>Raezores</b></td></tr>
 <tr><td colspan="3">Raezores разыскивает владельцев коллекционного издания и пишет им.<br>
 Raezores заносит их ответы в список.<br>
-Вклад Raezores есть в 51 из 84 записей с фото, в 38 из 49 об утраченных стикерах и в 49 из 52 без номера.<br>
+С участием Raezores составили 51 из 84 записей с фото, 38 из 49 об утраченных стикерах и 49 из 52 без номера.<br>
 Здесь учтены первые сообщения, совместные находки, поздние дополнения и •300 с eBay.<br>
-В архив вошли 54 правки от Raezores.</td></tr>
+В архиве есть 54 принятых запроса Raezores на слияние.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/commits/master"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="Архив · twinysam"></a></td><td align="center"><a id="twinysam"></a><a id="github-twinysam"></a><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" alt="twinysam"></picture></td><td colspan="2"><b>twinysam</b></td></tr>
 <tr><td colspan="3">twinysam создал архив и открыл его для всех.<br>
 Он добавляет в архив новые находки.<br>
@@ -426,7 +426,7 @@ Kappa подтвердил, что теперь ряд начинается с 1
 <tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/692154601209724948"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · triplizard"></a><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L51"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="Архив · triplizard"></a></td><td align="center"><a id="triplizard"></a><a id="discord-triplizard"></a><picture><img src="../.github/readme/people-discord-triplizard.avif" width="24" alt="triplizard"></picture></td><td colspan="2"><b>triplizard</b></td></tr>
 <tr><td colspan="3">От triplizard пришёл снимок стикера 206.<br>
-Позже в Discord появилось подтверждение номера от triplizard.</td></tr>
+В Discord номер подтвердил Glenn Gregory.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/656317009440538658"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Elliott"></a></td><td align="center"><a id="elliott"></a><a id="discord-elliott"></a><picture><img src="../.github/readme/people-discord-elliott.avif" width="24" alt="Elliott"></picture></td><td colspan="2"><b>Elliott</b></td></tr>
 <tr><td colspan="3">В сообщении Elliott о стикере 245 указана косая черта.<br>
 Позже от Elliott пришёл скан обложки.</td></tr>

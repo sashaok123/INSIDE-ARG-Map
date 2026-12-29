@@ -109,7 +109,7 @@ Scriptet tegner en pil for hver bevægelse.</td></tr>
 
 <table>
 <tr><td width="132" align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Steam, 7. juli 2016, fqpl"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/041ef3782e78a499.avif" width="24" align="absmiddle" alt="fqpl"></picture>&nbsp;<b>fqpl</b> &nbsp;<sub>7. juli 2016</sub><br>
-Se efter, om lampen ved døren lyser i spillet.<br>
+Træk stikket ud af den store kugle i spillet.<br>
 Bevæg håndtaget én gang for hver pil.<br>
 Så skulle den runde dør åbne, som fqpl beskrev den 7. juli 2016.</td></tr>
 </table>
@@ -119,7 +119,7 @@ Så skulle den runde dør åbne, som fqpl beskrev den 7. juli 2016.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>Billedet viser lyset fra tiden efter den store kugle. Begge lamper lyser tre gange så kraftigt som normalt.</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>Lys tilføjet.</b></td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Sammenlign to startsteder</b></td></tr>
 <tr><td align="center"><a href="https://www.youtube.com/watch?v=8JrxAhIRM3k&amp;lc=Ugik2DlJB2LzHXgCoAEC.8FlrnzXLDzU8Fo0fkomWu5"><img src="../../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="Kommentar · YouTube, 1. juli 2016, balbright78"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-youtube-balbright78.avif" width="24" align="absmiddle" alt="balbright78"></picture>&nbsp;<b>balbright78</b> &nbsp;<sub>1. juli 2016</sub><br>
 Den 1. juli 2016 opdagede balbright78, at den ene kode begyndte midt i den anden.</td></tr>

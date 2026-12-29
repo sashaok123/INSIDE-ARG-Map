@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><b>Белый стикер скреплял пакет с коллекционным изданием INSIDE.</b></p>
+<p align="center"><b>Внутри коробки коллекционного издания белый стикер скреплял бумажный пакет с футляром игры для PS4.</b></p>
 
 <table>
 <tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>За крупным знаком видны мелкие точки.</b><br>
@@ -160,7 +160,7 @@ python scripts/nine_pieces.py
 21 февраля 2020 года в сообщении gsBASE появилось предположение о принтере.<br>
 18 марта появился рисунок Biscy.<br>
 20 марта в сообщении Boognish появился стикер 066.<br>
-Через 11 минут у aperson1 был готов первый рисунок со всеми девятью частями.<br>
+Через 12 минут aperson1 показывает первый рисунок со всеми девятью частями.<br>
 <code>2020-03-20_​aperson1_unknown.​png</code></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/699065915123433522"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2020, midway23"></a></td><td colspan="2"><picture><img src="../../media/faces/e709c5552b34c24f.avif" width="24" align="absmiddle" alt="midway23"></picture>&nbsp;<b>midway23</b> &nbsp;<sub>13 апреля 2020</sub><br>
 Пример для A появился позже. Это стикер 334 из сообщения midway23 от 13 апреля 2020 года.<br>

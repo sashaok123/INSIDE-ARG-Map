@@ -230,8 +230,8 @@ Copy the description into the alt text field.</td></tr>
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>If you speak one of these languages at home, please identify any words that sound unnatural.</b><br>
 Send the line and your suggestion through any of the three links above.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b><code>build/build.py</code></b><br>
-Rebuild the posts and the gallery from the saved sticker data with <code>python build/build.py</code>.<br>
-Check the files with <code>python build/build.py --check</code>.</td></tr>
+Run <code>python build/build.py --check</code> from share.<br>
+The posts match, but the script reports a difference in the gallery. Rebuilding replaces all three gallery pages.</td></tr>
 </table>
 
 <p align="center">

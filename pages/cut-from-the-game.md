@@ -126,7 +126,7 @@ Brightened</sub>
 In the released game a small stand with a lever opens the round door of the bunker.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2"><b>The screens</b><br>
 The files hold a tall console with a screen for this place.<br>
-It rises from the floor when the boy comes near with a glowing watch, and the screen shows a sign for each move of the lever.<br>
+In Kappa’s reconstruction, a console with a screen rises from the floor as the boy approaches with the watch.<br>
 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> showed the screen in the game on 31 March 2026.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/time.svg" width="44" alt=""></picture></td><td colspan="2"><b>The watch</b><br>
 On 26 June 2018 <picture><img src="../media/faces/7a4ddd7d25c89c81.avif" width="24" align="absmiddle" alt="Jojokesuke"></picture>&nbsp;<b>Jojokesuke</b> noticed an invisible object called WristSecret on the boy’s wrist.<br>
@@ -162,7 +162,7 @@ The game hides 14 orbs.<br>
 When the 13 lamps on the board are lit, the last one opens, the giant orb.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2"><b>The files</b><br>
 The room inside it is in the released game, but the files hold more for it: four animations of the boy at the hatch, railings that a shockwave could tear off, and a timer.<br>
-When it runs out, the boy's head bursts, unless he pulls the plug in time.</td></tr>
+In Kappa’s reconstruction, the boy’s head bursts if he does not pull the plug in time.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> put the parts together in a mod.<br>
 In it the hatch blows open, the boy has 12 seconds, and he leaves with the watch.<br>
@@ -192,7 +192,7 @@ The trigger that starts this part is switched off.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2"><b>The scene</b><br>
 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> posted a film of the birth in October 2025 and described the hidden stick puzzle on 29 March 2026.<br>
 The same evening the scene ran in the game, after <picture><img src="../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede"></picture>&nbsp;<b>ripecentipede</b> named two bytes to change.<br>
-<picture><img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower"></picture>&nbsp;<b>Meower</b> and <picture><img src="../media/faces/a5a0da51fbc8b950.avif" width="24" align="absmiddle" alt="Cr4nkSt4r"></picture>&nbsp;<b>Cr4nkSt4r</b> showed it again on 29 September 2026.</td></tr>
+On 29 September 2026 <picture><img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower"></picture>&nbsp;<b>Meower</b> showed the boy coming out of the Huddle. <picture><img src="../media/faces/a5a0da51fbc8b950.avif" width="24" align="absmiddle" alt="Cr4nkSt4r"></picture>&nbsp;<b>Cr4nkSt4r</b> showed the scene with the animals switched on.</td></tr>
 </table>
 
 <picture><img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt=""></picture>
@@ -337,10 +337,10 @@ On 1 April 2026 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="
 <p align="center"><b>A globe with a small Huddle inside</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=boy_344"><img src="../.github/readme/small/boy_344-1.avif" width="260" alt="343 movements the boy never makes"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=boy_344"><img src="../.github/readme/small/boy_344-1.avif" width="260" alt="Kappa found no direct references to 344 of the boy’s 1,730 animations."></a>
 </p>
 
-<p align="center"><b>343 movements the boy never makes</b></p>
+<p align="center"><b>Kappa found no direct references to 344 of the boy’s 1,730 animations.</b></p>
 
 <table>
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The map</b><br>

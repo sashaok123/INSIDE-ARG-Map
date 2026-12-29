@@ -161,7 +161,7 @@ It contains sticker photos, reports of losses, open leads and puzzle guides.</td
 Raezores records their replies in the list.<br>
 Raezores contributed to 51 of 84 entries with photos, 38 of 49 for lost stickers and 49 of 52 without a number.<br>
 This includes first reports, joint finds, later updates and •300 on eBay.<br>
-The archive includes 54 changes by Raezores.</td></tr>
+The archive includes 54 merged pull requests from Raezores.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/commits/master"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · twinysam"></a></td><td align="center"><a id="twinysam"></a><a id="github-twinysam"></a><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" alt="twinysam"></picture></td><td colspan="2"><b>twinysam</b></td></tr>
 <tr><td colspan="3">twinysam created the archive and opened it to everyone.<br>
 He adds new finds to the archive.<br>
@@ -299,7 +299,7 @@ With sticker 252 excluded, the shortest sequence that fits has 108 places.</td><
 <tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655632724236959759"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Phoenix"></a><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L26"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · Phoenix"></a></td><td align="center"><a id="phoenix"></a><a id="discord-phoenix"></a><picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" alt="Phoenix"></picture></td><td colspan="2"><b>Phoenix</b></td></tr>
 <tr><td colspan="3">Phoenix shared a photo of sticker 059 on 15 December 2019.<br>
-It was the first sticker photo on Discord.<br>
+It was the earliest sticker photo in the Discord archive.<br>
 The archive also uses the name Transplantkid.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · kobutsu"></a><br>
 <a href="https://www.reddit.com/r/PlaydeadsInside/comments/eaol69/live_unboxing_in_30min/"><img src="../.github/readme/links/link-inline-reddit-en.avif" height="28" alt="Reddit · Dareitus · /171"></a></td><td align="center"><a id="kobutsu"></a><a id="discord-kobutsu"></a><picture><img src="../.github/readme/people-discord-kobutsu.avif" width="24" alt="kobutsu"></picture></td><td colspan="2"><b>kobutsu</b></td></tr>
@@ -424,7 +424,7 @@ The archive also uses the name Roulette.</td></tr>
 <tr><td colspan="3">mistergladstone shared two photos of sticker 187.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/692154601209724948"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · triplizard"></a><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L51"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · triplizard"></a></td><td align="center"><a id="triplizard"></a><a id="discord-triplizard"></a><picture><img src="../.github/readme/people-discord-triplizard.avif" width="24" alt="triplizard"></picture></td><td colspan="2"><b>triplizard</b></td></tr>
-<tr><td colspan="3">triplizard provided a photo of sticker 206 and confirmed the number on Discord.</td></tr>
+<tr><td colspan="3">triplizard provided a photo of sticker 206. Glenn Gregory confirmed the number on Discord.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/656317009440538658"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Elliott"></a></td><td align="center"><a id="elliott"></a><a id="discord-elliott"></a><picture><img src="../.github/readme/people-discord-elliott.avif" width="24" alt="Elliott"></picture></td><td colspan="2"><b>Elliott</b></td></tr>
 <tr><td colspan="3">Elliott reported a slash on sticker 245.<br>
 Elliott later shared a scan of the cover.</td></tr>

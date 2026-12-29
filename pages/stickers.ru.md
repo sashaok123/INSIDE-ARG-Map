@@ -222,7 +222,7 @@ _ / _ ? _ _ _ _ /
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=stickers-matrix-code-data-matrix-qr"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · QR-код или Data Matrix"></a></td><td width="880" colspan="2"><b>QR-код или Data Matrix</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=symbols-code-128-barcode"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · Штрихкод Code 128"></a></td><td colspan="2"><b>Штрихкод Code 128</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=all-variants-sticker-grid-tried-computer"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="INSIDE ARG Map · Перебор всех вариантов сетки стикеров на компьютере"></a></td><td colspan="2"><b>Перебор всех вариантов сетки стикеров на компьютере</b><br>
-Перебрать все варианты на компьютере не выйдет, пока пустых мест так много.</td></tr>
+В октябре 2026 года BHKR оценивает число вариантов при двух возможных знаках на каждом пустом месте.</td></tr>
 </table>
 
 <p align="center">

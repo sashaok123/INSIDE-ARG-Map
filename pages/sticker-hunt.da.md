@@ -43,7 +43,7 @@ Den korteste række, der passede, havde 108 pladser, men længere rækker passed
 <picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-repeats-da-light.avif"><img src="../.github/readme/hunt-repeats-da-dark.avif" width="100%" alt="Der er fotos af forskellige mærker til 16 pladser. Tegnene stemmer i alle 18 tilfælde."></picture>
 
 <p align="center"><b>Der er fotos af forskellige mærker til 16 pladser.</b><br>
-Tegnene stemmer i alle 18 tilfælde.</p>
+Tegnene er ens i alle 18 kendte gentagelser.</p>
 
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/123.da.html"><img src="../.github/readme/links/link-inline-photo-da.avif" height="28" alt="Foto af klistermærke 123"></a></td><td width="880" colspan="2"><b>123</b></td></tr>
@@ -57,7 +57,7 @@ Alle otte prikker på billederne ligger på plads 84 til 98.<br>
 Prikken på mærke 369 ville få plads 45.<br>
 Derfor står pladsen tom, indtil der kommer et foto.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 27. september 2026 · En melding om en prik på mærke 427"></a></td><td colspan="2"><sub>27. september 2026</sub> · <b>En melding om en prik på mærke 427</b><br>
-En seer nævnte en prik på mærke 427.<br>
+Den 25. september 2026 nævnte Douleur873 •427 under Oddheaders video. Den 27. september delte Raezores kommentaren på Discord.<br>
 Striber markerer plads 103 på væggen.<br>
 Først når et foto bekræfter prikken, tæller pladsen med.</td></tr>
 </table>
@@ -78,7 +78,7 @@ Først når et foto bekræfter prikken, tæller pladsen med.</td></tr>
 Dareitus pakkede samlerudgaven ud på Twitch.<br>
 Ifølge holdets liste kom den første melding om /171 den 14. december 2019.<br>
 Den 15. december delte kobutsu oplysningen fra Reddit på Discord.<br>
-Samme dag delte Phoenix det første foto af et klistermærke på Discord.<br>
+Samme dag delte Phoenix det tidligste billede af et klistermærke i Discord-arkivet.<br>
 På den sorte papirpose sad /059.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663347109587582997"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 4. januar 2020 til 5. januar 2020 · En prik på klistermærke 095"></a></td><td colspan="2"><sub>4. januar 2020 til 5. januar 2020</sub> · <b>En prik på klistermærke 095</b><br>
 DAD3ANK så en prik i videoen, hvor Zet pakkede æsken ud.<br>
@@ -96,7 +96,7 @@ På 193 var der en prik.</td></tr>
 <details>
 <summary><b>Numre og pladser pr. år</b></summary>
 
-<p align="center"><b>Tabellen viser nye numre på fotos og nye pladser i rækken.</b></p>
+<p align="center"><b>Tabellen viser nye numre på fotos og nye pladser i rækken. I oplysningerne om mærkerne står der også, hvem der først oplyste både nummeret og tegnet, og hvornår, med eller uden foto.</b></p>
 
 <table>
 <tr><th width="132" align="center">År</th><th width="440" align="center">Numre</th><th width="440" align="center">Pladser</th></tr>
@@ -129,7 +129,7 @@ Tabellen tæller •097 med i 2021, fordi den bruger fotoet fra den 22. marts 20
 Fra januar til Oddheaders video 20. april fandt spillerne 39 numre, heraf ni fra 18. til 25. marts.<br>
 De søgte på eBay, Reddit og Facebook og skrev til ejere.<br>
 Marts gav 8 nye pladser, april 11, maj 4 og juni 3.<br>
-Raezores delte flest af de første fotos (13 af 31) og så ingen enkelt årsag til stigningen.</td></tr>
+Fra marts til juni var Raezores den første til at oplyse 13 af de 31 nye numre med deres tegn.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 4. juli 2020 til 30. januar 2021 · Klistermærke 002 og fem måneders ventetid"></a></td><td colspan="2"><sub>4. juli 2020 til 30. januar 2021</sub> · <b>Klistermærke 002 og fem måneders ventetid</b><br>
 I juli delte Raezores et foto fra en gruppe på Facebook.<br>
 Nummer 002 er stadig det laveste blandt de 84 klistermærker med foto.<br>
@@ -153,7 +153,7 @@ Dagen efter sendte en sælger på Willhaben et foto af 317 med en skråstreg til
 Kappa tjekkede tegnene i et gitter på 9 gange 12.<br>
 Klistermærke 324 kom sidst, på plads 108.<br>
 På Wakerras forslag byttede Ian rundt på rækkerne med gitteret vendt begge veje.<br>
-Sammenligningen med tilfældige gitre viste ikke noget tydeligt billede.</td></tr>
+Da Ian sammenlignede resultaterne med tilfældige gitre, var der ikke noget billede, der skilte sig ud.</td></tr>
 </table>
 
 </details>
@@ -183,8 +183,8 @@ Nu er 66 af 108 pladser fyldt, og 42 er tomme.</td></tr>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 27. september 2026 · To nye videoer fra Oddheader"></a></td><td width="880" colspan="2"><sub>27. september 2026</sub> · <b>To nye videoer fra Oddheader</b><br>
 Efter video to kom 476 fra TheNinjaDefuse, 072 fra ColinFrick og 317 via ColinFrick.<br>
 Efter video tre kom meldinger om prikker på 369 og 427 uden fotos.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Videoen i september fik pex med i jagten.</b><br>
-Fra pex kom nye kilder til 021, 223 og 324.<br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Efter videoen i september</b><br>
+pex delte nye kilder til 021, 223 og 324.<br>
 Et svar på Reddit gav post U47 om to forseglede eksemplarer.</td></tr>
 </table>
 
@@ -396,8 +396,8 @@ Sælgeren havde to eksemplarer og sendte fotos af begge mærker, 178 og 179.</td
 <h2 align="center">Tabte mærker og mulige ejere</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Holdets liste omfatter 49 tab og 52 sager med ukendt udfald."></a></td><td width="880" colspan="2"><b>Holdets liste omfatter 49 tab og 52 sager med ukendt udfald.</b><br>
-Tallene gælder æsker.<br>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Listen har 49 poster om bekræftede eller mulige tab og 52 sager med ukendt udfald."></a></td><td width="880" colspan="2"><b>Listen har 49 poster om bekræftede eller mulige tab og 52 sager med ukendt udfald.</b><br>
+Tallene gælder poster.<br>
 Flere numre kan udfylde samme plads.</td></tr>
 </table>
 
@@ -470,8 +470,8 @@ På et enkelt billede kunne man se en streg og nummeret 436.</td></tr>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/460643186331615232"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 2018. Fra Discord til Google Docs"></a></td><td width="880" colspan="2"><b>Fra Discord til Google Docs</b> <sub>2018</sub><br>
-Den 25. juni foreslog en spiller at samle fund og fremgangsmåder i ét dokument.<br>
-Pitch Bright samlede udskrifterne.<br>
+Den 25. juni foreslog hi at samle spillernes fund i et fælles dokument og beskrive, hvordan de gjorde dem.<br>
+Pitch Bright skrev printerens koder ned.<br>
 Den 30. juni delte gruppen linket til Google Docs.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/461450111843696651"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pitch Brights noter"></a></td><td colspan="2"><b>Pitch Brights noter</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/462637922944811028/462686163736461312"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Det fælles dokument"></a></td><td colspan="2"><b>Det fælles dokument</b></td></tr>
@@ -487,7 +487,7 @@ Fra en gåde kan man følge sporene til et foto, en gemt fil eller den oprindeli
 <tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Listen over mærker"></a></td><td colspan="2"><b>Listen over mærker</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="sashaok123.github.io · 2026. Kortet og bogen"></a></td><td colspan="2"><b>Kortet og bogen</b> <sub>2026</sub><br>
 Kappa samlede fundene på kortet og i en bog.<br>
-Siden henter holdets liste fra GitHub.<br>
+Siden bruger en gemt kopi af holdets liste fra GitHub.<br>
 Hvert kort om et mistet eller ukendt mærke har et link til posten.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=flow"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="sashaok123.github.io · Kort over fund"></a></td><td colspan="2"><b>Kort over fund</b></td></tr>
 <tr><td align="center"><a href="https://github.com/sashaok123/INSIDE-ARG-Map"><img src="../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Projekt på GitHub"></a></td><td colspan="2"><b>Projekt på GitHub</b></td></tr>

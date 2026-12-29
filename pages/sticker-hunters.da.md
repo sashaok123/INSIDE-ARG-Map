@@ -160,7 +160,7 @@ Det rummer fotos af mærker, meldinger om tab, åbne spor og vejledninger til g�
 Raezores føjer deres svar til listen.<br>
 Raezores bidrog til 51 af 84 poster med foto, 38 af 49 om mistede klistermærker og 49 af 52 uden nummer.<br>
 Det omfatter de første meldinger, fælles fund, senere oplysninger og •300 fra eBay.<br>
-Arkivet indeholder 54 ændringer fra Raezores.</td></tr>
+Arkivet indeholder 54 flettede pull requests fra Raezores.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/commits/master"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · twinysam"></a></td><td align="center"><a id="twinysam"></a><a id="github-twinysam"></a><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" alt="twinysam"></picture></td><td colspan="2"><b>twinysam</b></td></tr>
 <tr><td colspan="3">twinysam oprettede arkivet og åbnede det for alle.<br>
 Han føjer nye fund til arkivet.<br>
@@ -423,7 +423,7 @@ I arkivet står også navnet Roulette.</td></tr>
 <tr><td colspan="3">mistergladstone delte to fotos af mærke 187.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/692154601209724948"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · triplizard"></a><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L51"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · triplizard"></a></td><td align="center"><a id="triplizard"></a><a id="discord-triplizard"></a><picture><img src="../.github/readme/people-discord-triplizard.avif" width="24" alt="triplizard"></picture></td><td colspan="2"><b>triplizard</b></td></tr>
-<tr><td colspan="3">triplizard sendte et foto af mærke 206 og bekræftede nummeret på Discord.</td></tr>
+<tr><td colspan="3">triplizard sendte et foto af mærke 206. Glenn Gregory bekræftede nummeret på Discord.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/656317009440538658"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Elliott"></a></td><td align="center"><a id="elliott"></a><a id="discord-elliott"></a><picture><img src="../.github/readme/people-discord-elliott.avif" width="24" alt="Elliott"></picture></td><td colspan="2"><b>Elliott</b></td></tr>
 <tr><td colspan="3">Elliott meldte om en skråstreg på mærke 245.<br>
 Senere delte Elliott en scanning af omslaget.</td></tr>

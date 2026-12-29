@@ -197,7 +197,7 @@ The strip is raw, and nothing is drawn in.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td colspan="2"><b>The pictures on the map were made in the same order, but with another way of evening out the light.</b><br>
 So the noise looks a little different there.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/step-5.svg" width="44" alt="5"></picture></td><td colspan="2"><b>Name the font</b></td></tr>
-<tr><td align="center"><picture><img src="../../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Only with letters of normal width could the font be found.</b><br>
+<tr><td align="center"><picture><img src="../../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Kappa compared the lettering with Arial after correcting the width.</b><br>
 It is Arial or a very similar one.<br>
 This picture is not from the game: it shows the same words set in Arial.</td></tr>
 </table>

@@ -220,7 +220,7 @@ Bag hvert link står der hvorfor.</p>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=stickers-matrix-code-data-matrix-qr"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · En QR-kode eller Data Matrix"></a></td><td width="880" colspan="2"><b>En QR-kode eller Data Matrix</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=symbols-code-128-barcode"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · En stregkode af typen Code 128"></a></td><td colspan="2"><b>En stregkode af typen Code 128</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=all-variants-sticker-grid-tried-computer"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="INSIDE ARG Map · At lade en computer prøve alle varianter af gitteret med klistermærker"></a></td><td colspan="2"><b>At lade en computer prøve alle varianter af gitteret med klistermærker</b><br>
-En computer kan ikke prøve alle varianter, så længe så mange pladser er tomme.</td></tr>
+I oktober 2026 anslog BHKR antallet af muligheder med to mulige tegn på hver tom plads.</td></tr>
 </table>
 
 <p align="center">

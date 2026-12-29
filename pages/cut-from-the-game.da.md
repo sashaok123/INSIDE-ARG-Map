@@ -127,7 +127,7 @@ Gjort lysere</sub>
 I det udgivne spil åbner et lille stativ med et håndtag den runde dør i bunkeren.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Skærmene</b><br>
 I filerne ligger der en høj konsol med en skærm til samme sted.<br>
-Den kommer op af gulvet, når drengen nærmer sig med et lysende ur, og skærmen viser et tegn for hver bevægelse med håndtaget.<br>
+I Kappas rekonstruktion kommer drengen med uret hen til stativet, og en konsol med skærm hæver sig fra gulvet.<br>
 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> viste skærmen i spillet den 31. marts 2026.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/time.svg" width="44" alt=""></picture></td><td colspan="2"><b>Uret</b><br>
 Den 26. juni 2018 opdagede <picture><img src="../media/faces/7a4ddd7d25c89c81.avif" width="24" align="absmiddle" alt="Jojokesuke"></picture>&nbsp;<b>Jojokesuke</b> et usynligt objekt ved navn WristSecret på drengens håndled.<br>
@@ -163,7 +163,7 @@ Spillet gemmer på 14 kugler.<br>
 Når de 13 lamper på tavlen lyser, åbner den sidste sig, kæmpekuglen.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2"><b>Filerne</b><br>
 Rummet i den findes i det udgivne spil, men filerne rummer mere til det: fire animationer af drengen ved lugen, et gelænder, som en chokbølge kan rive af, og en nedtælling.<br>
-Når tiden er gået, eksploderer drengens hoved, medmindre han når at trække stikket ud.</td></tr>
+I Kappas rekonstruktion eksploderer drengens hoved, hvis han ikke trækker stikket ud i tide.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> satte delene sammen i et mod.<br>
 Her bliver lugen sprængt op, drengen har 12 sekunder, og han går derfra med uret.<br>
@@ -192,8 +192,8 @@ I filerne ligger der en anden slutning til den sidste strand: Spilleren holder s
 Det, der skulle sætte scenen i gang, er slået fra.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2"><b>Scenen</b><br>
 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> lagde en video af fødslen op i oktober 2025 og beskrev den skjulte opgave med styrepinden den 29. marts 2026.<br>
-Samme aften kørte scenen i spillet, efter at <picture><img src="../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede"></picture>&nbsp;<b>ripecentipede</b> havde nævnt to bytes, der skulle ændres.<br>
-<picture><img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower"></picture>&nbsp;<b>Meower</b> og <picture><img src="../media/faces/a5a0da51fbc8b950.avif" width="24" align="absmiddle" alt="Cr4nkSt4r"></picture>&nbsp;<b>Cr4nkSt4r</b> viste den igen den 29. september 2026.</td></tr>
+Samme aften fik ghaith scenen til at køre, efter at <picture><img src="../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede"></picture>&nbsp;<b>ripecentipede</b> havde angivet to bytes, der skulle ændres.<br>
+Den 29. september 2026 viste <picture><img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower"></picture>&nbsp;<b>Meower</b> drengen komme ud af klumpen. <picture><img src="../media/faces/a5a0da51fbc8b950.avif" width="24" align="absmiddle" alt="Cr4nkSt4r"></picture>&nbsp;<b>Cr4nkSt4r</b> viste scenen med dyrene slået til.</td></tr>
 </table>
 
 <picture><img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt=""></picture>
@@ -338,10 +338,10 @@ Den 1. april 2026 satte <picture><img src="../media/faces/7cfdef2424adc3f2.avif"
 <p align="center"><b>En glaskugle med en lille Huddle i</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=boy_344"><img src="../.github/readme/small/boy_344-1.avif" width="260" alt="343 bevægelser, som drengen aldrig laver"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&item=boy_344"><img src="../.github/readme/small/boy_344-1.avif" width="260" alt="Kappa fandt ingen direkte henvisninger til 344 af drengens 1.730 animationer."></a>
 </p>
 
-<p align="center"><b>343 bevægelser, som drengen aldrig laver</b></p>
+<p align="center"><b>Kappa fandt ingen direkte henvisninger til 344 af drengens 1.730 animationer.</b></p>
 
 <table>
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Kortet</b><br>

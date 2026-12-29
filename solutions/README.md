@@ -177,7 +177,7 @@ Compare <code>out</code> with <code>result</code>.</td></tr>
 </div>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/folder.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The inputs are in <code>materials</code>.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/folder.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Folders 01–19 include a <code>materials</code> folder. For puzzle 20, use your own game files.</b><br>
 Run the programs in <code>scripts</code>.<br>
 Some folders also have <code>tools</code>.<br>
 The file lists distinguish original contributions, reconstructions from messages and checks for this map.<br>

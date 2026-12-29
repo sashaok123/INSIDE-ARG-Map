@@ -109,7 +109,7 @@ The script draws an arrow for each move.</td></tr>
 
 <table>
 <tr><td width="132" align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=719831162"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · Steam, 7 July 2016, fqpl"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/041ef3782e78a499.avif" width="24" align="absmiddle" alt="fqpl"></picture>&nbsp;<b>fqpl</b> &nbsp;<sub>7 July 2016</sub><br>
-In the game, check that the lamp by the door is on.<br>
+In the game, disconnect the plug of the giant orb.<br>
 Move the lever once for each arrow.<br>
 The round door should open, as fqpl described on 7 July 2016.</td></tr>
 </table>
@@ -119,7 +119,7 @@ The round door should open, as fqpl described on 7 July 2016.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>The image shows the lighting that follows the giant orb. Both lamps are three times as bright as usual.</b></td></tr>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>Light added.</b></td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Compare two starting points</b></td></tr>
 <tr><td align="center"><a href="https://www.youtube.com/watch?v=8JrxAhIRM3k&amp;lc=Ugik2DlJB2LzHXgCoAEC.8FlrnzXLDzU8Fo0fkomWu5"><img src="../../.github/readme/links/link-inline-youtube-en.avif" height="28" alt="Comment · YouTube, 1 July 2016, balbright78"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-youtube-balbright78.avif" width="24" align="absmiddle" alt="balbright78"></picture>&nbsp;<b>balbright78</b> &nbsp;<sub>1 July 2016</sub><br>
 On 1 July 2016 balbright78 noticed that one code started halfway through another.</td></tr>
