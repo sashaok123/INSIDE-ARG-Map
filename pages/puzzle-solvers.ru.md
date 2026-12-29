@@ -1,7 +1,11 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="puzzle-solvers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="puzzle-solvers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture>
+<a href="puzzle-solvers.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-en-medium.avif"><img src="../.github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><a href="puzzle-solvers.da.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-da-medium.avif"><img src="../.github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-ru-current-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-ru-current-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-ru-current-medium.avif"><img src="../.github/readme/links/language-ru-current-wide.avif" width="33.33%" alt="Русский"></picture>
+</p>
+
+<p align="center">
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a>
 </p>
 
 <h1><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/banner-arg-ru-light.avif"><img src="../.github/readme/banner-arg-ru-dark.avif" width="100%" alt="Вклад в разгадку ARG"></picture></h1>
@@ -1346,7 +1350,7 @@ twinysam узнал его по рисунку на стикерах.<br>
 </table>
 
 <details>
-<summary><b>Ещё 201 записи</b></summary>
+<summary><b>Ещё 201 запись</b></summary>
 
 <a id="puzzle-z701"></a><h4>Надпись на стекле лаборатории, SIGN_GirlLab_A</h4>
 <table>
@@ -3864,7 +3868,7 @@ Kappa пояснил, что провода не работают.<br>
 </table>
 
 <details>
-<summary><b>Ещё 132 записей</b></summary>
+<summary><b>Ещё 132 записи</b></summary>
 
 <a id="puzzle-z372"></a><h4>Особый порядок отключения тайных сфер</h4>
 <table>
@@ -6845,7 +6849,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 </table>
 
 <details>
-<summary><b>Ещё 89 записи</b></summary>
+<summary><b>Ещё 89 записей</b></summary>
 
 <a id="puzzle-z812"></a><h4>Лицо в маске на обороте значков iam8bit</h4>
 <table>
@@ -6961,7 +6965,8 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1499078147759669399)</i>
 
-<td colspan=2 align="center"><b>DarkMatter</b> <sub>29 апреля 2026</sub><br>DarkMatter пишет, что трудно понять, какие загадки ещё открыты.
+<td colspan=2><b>DarkMatter</b> <sub>29 апреля 2026</sub><br>DarkMatter пишет, что трудно понять, какие загадки ещё открыты.
+<tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1497630502880940226)</i>
 
@@ -9490,7 +9495,7 @@ Playdead нарочно делает их почти случайными, эт�
 </table>
 
 <details>
-<summary><b>Ещё 33 записей</b></summary>
+<summary><b>Ещё 33 записи</b></summary>
 
 <a id="puzzle-new_17"></a><h4>Счётчик Google Analytics на странице terminateall</h4>
 <table>
@@ -12700,7 +12705,7 @@ twinysam включил часть этих сведений в свою пра�
 </table>
 
 <details>
-<summary><b>Ещё 44 записей</b></summary>
+<summary><b>Ещё 44 записи</b></summary>
 
 <a id="puzzle-cover_clock"></a><h4>Часы на обложке издания для PS4: 12:12</h4>
 <table>
@@ -13061,7 +13066,7 @@ twinysam включил часть этих сведений в свою пра�
 </table>
 
 <details>
-<summary><b>Ещё 31 записи</b></summary>
+<summary><b>Ещё 31 запись</b></summary>
 
 <a id="puzzle-new_1"></a><h4>Два жёлудя Acorn43 у принтера в версии для Android</h4>
 <table>
@@ -13271,5 +13276,9 @@ twinysam включил часть этих сведений в свою пра�
 </p>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="puzzle-solvers.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="puzzle-solvers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+</p>
+
+<p align="center">
+<a href="puzzle-solvers.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-en-medium.avif"><img src="../.github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><a href="puzzle-solvers.da.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-da-medium.avif"><img src="../.github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-ru-current-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-ru-current-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-ru-current-medium.avif"><img src="../.github/readme/links/language-ru-current-wide.avif" width="33.33%" alt="Русский"></picture>
 </p>

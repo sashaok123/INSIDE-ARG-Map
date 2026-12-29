@@ -1,7 +1,11 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="how-it-was-made.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="how-it-was-made.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="how-it-was-made.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-en-medium.avif"><img src="../.github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-da-current-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-da-current-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-da-current-medium.avif"><img src="../.github/readme/links/language-da-current-wide.avif" width="33.33%" alt="Dansk"></picture><a href="how-it-was-made.ru.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-ru-medium.avif"><img src="../.github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+</p>
+
+<p align="center">
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a>
 </p>
 
 <h1 align="center"><picture><source media="(max-width: 700px)" srcset="../.github/readme/made/da/topn.avif"><img src="../.github/readme/made/da/top.avif" width="934" alt="Sådan er projektet lavet"></picture></h1>
@@ -67,5 +71,9 @@ Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.</td></tr>
 </table>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="how-it-was-made.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="how-it-was-made.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
+</p>
+
+<p align="center">
+<a href="how-it-was-made.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-en-medium.avif"><img src="../.github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-da-current-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-da-current-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-da-current-medium.avif"><img src="../.github/readme/links/language-da-current-wide.avif" width="33.33%" alt="Dansk"></picture><a href="how-it-was-made.ru.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-ru-medium.avif"><img src="../.github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
 </p>

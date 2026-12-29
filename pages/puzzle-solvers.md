@@ -1,7 +1,11 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="puzzle-solvers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="puzzle-solvers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-en-current-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-en-current-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-en-current-medium.avif"><img src="../.github/readme/links/language-en-current-wide.avif" width="33.33%" alt="English"></picture><a href="puzzle-solvers.da.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-da-medium.avif"><img src="../.github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="puzzle-solvers.ru.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-ru-medium.avif"><img src="../.github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+</p>
+
+<p align="center">
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a>
 </p>
 
 <h1><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/banner-arg-en-light.avif"><img src="../.github/readme/banner-arg-en-dark.avif" width="100%" alt="ARG contributors"></picture></h1>
@@ -6907,7 +6911,8 @@ Pitch Bright also ruled out INSIDE.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1499078147759669399)</i>
 
-<td colspan=2 align="center"><b>DarkMatter</b> <sub>April 29, 2026</sub><br>DarkMatter said it was unclear which puzzles remained open.
+<td colspan=2><b>DarkMatter</b> <sub>April 29, 2026</sub><br>DarkMatter said it was unclear which puzzles remained open.
+<tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1497630502880940226)</i>
 
@@ -13184,5 +13189,9 @@ Max Stirner asked if the update might bring new clues.
 </p>
 
 <p align="center">
-<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="puzzle-solvers.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="puzzle-solvers.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+</p>
+
+<p align="center">
+<picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-en-current-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-en-current-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-en-current-medium.avif"><img src="../.github/readme/links/language-en-current-wide.avif" width="33.33%" alt="English"></picture><a href="puzzle-solvers.da.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-da-medium.avif"><img src="../.github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="puzzle-solvers.ru.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-ru-medium.avif"><img src="../.github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
 </p>
