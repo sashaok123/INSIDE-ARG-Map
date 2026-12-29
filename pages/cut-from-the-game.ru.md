@@ -130,7 +130,7 @@
 В вышедшей игре круглую дверь бункера открывает рычаг на небольшой стойке.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Экраны</b><br>
 А в файлах для этого места есть высокий пульт с экраном.<br>
-Он поднимается из пола, когда подходит мальчик со светящимися часами, и на каждое движение рычага показывает знак.<br>
+В реконструкции Kappa мальчик с часами подходит к стойке, и из пола поднимается пульт с экраном.<br>
 Экран удалось увидеть в игре 31 марта 2026 года (<picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b>).</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/time.svg" width="44" alt=""></picture></td><td colspan="2"><b>Часы</b><br>
 26 июня 2018 года появилось сообщение <picture><img src="../media/faces/7a4ddd7d25c89c81.avif" width="24" align="absmiddle" alt="Jojokesuke"></picture>&nbsp;<b>Jojokesuke</b> о невидимом объекте WristSecret на запястье мальчика.<br>
@@ -166,7 +166,7 @@
 Когда на щите горят все 13 ламп, открывается последняя, гигантская.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2"><b>Файлы</b><br>
 Комната внутри неё в игре есть, но в файлах для неё припасено больше: четыре анимации мальчика у люка, перила, которые может сорвать ударной волной, и таймер.<br>
-Если время вышло, а штекер не выдернут, голова мальчика взрывается.</td></tr>
+В реконструкции Kappa голова мальчика взрывается, если он не успевает выдернуть штекер.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Моды</b><br>
 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> собрал эти части в мод.<br>
 Люк в нём вышибает взрывом, на всё есть 12 секунд, а уходит мальчик с часами.<br>
@@ -196,7 +196,7 @@ Huddle называют ком из тел, частью которого мал
 <tr><td align="center"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2"><b>Сцена</b><br>
 Видео с рождением появилось в чате в октябре 2025 года, а 29 марта 2026-го там описали и спрятанную головоломку со стиком (<picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b>).<br>
 В тот же вечер сцена заработала в самой игре: нашлись два байта, которые надо было поменять (<picture><img src="../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede"></picture>&nbsp;<b>ripecentipede</b>).<br>
-29 сентября её снова показали <picture><img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower"></picture>&nbsp;<b>Meower</b> и <picture><img src="../media/faces/a5a0da51fbc8b950.avif" width="24" align="absmiddle" alt="Cr4nkSt4r"></picture>&nbsp;<b>Cr4nkSt4r</b>.</td></tr>
+29 сентября 2026 года <picture><img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower"></picture>&nbsp;<b>Meower</b> показывает, как мальчик выходит из Сгустка. <picture><img src="../media/faces/a5a0da51fbc8b950.avif" width="24" align="absmiddle" alt="Cr4nkSt4r"></picture>&nbsp;<b>Cr4nkSt4r</b> показывает сцену с включёнными животными.</td></tr>
 </table>
 
 <picture><img src="../.github/readme/links/divider-cut-from-the-game-1.svg" width="100%" alt=""></picture>
@@ -343,10 +343,10 @@ Huddle называют ком из тел, частью которого мал
 <p align="center"><b>Глобус с маленьким Huddle внутри</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=boy_344"><img src="../.github/readme/small/boy_344-1.avif" width="260" alt="343 движения, которых мальчик никогда не делает"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=boy_344"><img src="../.github/readme/small/boy_344-1.avif" width="260" alt="По данным Kappa, для 344 из 1730 анимаций мальчика нет прямых ссылок."></a>
 </p>
 
-<p align="center"><b>343 движения, которых мальчик никогда не делает</b></p>
+<p align="center"><b>По данным Kappa, для 344 из 1730 анимаций мальчика нет прямых ссылок.</b></p>
 
 <table>
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Карта</b><br>

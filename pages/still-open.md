@@ -167,9 +167,9 @@ Two frames of a video by Kappa, Discord, 24 November 2026</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Android: the printer is taped over and prints nothing"></a></td><td width="880" colspan="2"><b>Android: the printer is taped over and prints nothing</b><br>
+<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="In the Android version Kappa showed on 24 November 2026, tape covers the printer slot."></a></td><td width="880" colspan="2"><b>In the Android version Kappa showed on 24 November 2026, tape covers the printer slot.</b><br>
 INSIDE came to Android on 20 November 2026.<br>
-Tape covers the printer, which prints nothing.</td></tr>
+Tape covers the printer slot. PrintingPaper is disabled.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1574731239431077888"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Kappa · 24 November 2026"></a></td><td colspan="2"><picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>24 November 2026</sub><br>
 On 24 November Kappa showed two acorns, one on the printer and one on the floor.<br>
 Both use the same model, Acorn43.</td></tr>
@@ -232,7 +232,7 @@ A long dark line stands there beside the number 02, too blurred to read.</td></t
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=lamp-board-puzzle-own"><img src="../.github/readme/small/lamp_board-large.avif" width="838" alt="The board in the game. Four lamps have numbers, and thin lines join 3-4, 6-7 and 8-9."></a><br>
 <sub>The board in the game.<br>
 Four lamps have numbers, and thin lines join 3-4, 6-7 and 8-9.<br>
-Frame of the game, taken for this project in December 2026, brightened</sub>
+Frame of the game, taken for this project in December 2026</sub>
 </p>
 
 <table>
