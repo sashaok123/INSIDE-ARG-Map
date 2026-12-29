@@ -54,7 +54,7 @@
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src="../.github/readme/links/card-website-ru.avif" width="32%" alt="Сайт без регистрации"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src="../.github/readme/links/card-discord-ru.avif" width="32%" alt="Сервер Playdead Unofficial в Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src="../.github/readme/links/card-github-ru.avif" width="32%" alt="GitHub (вложения видны всем)"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers&amp;at=hunt"><img src="../.github/readme/links/card-website-ru.avif" width="32%" alt="Сайт без регистрации"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src="../.github/readme/links/card-discord-ru.avif" width="32%" alt="Сервер Playdead Unofficial в Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src="../.github/readme/links/card-github-ru.avif" width="32%" alt="GitHub (вложения видны всем)"></a>
 </p>
 
 <p align="center">

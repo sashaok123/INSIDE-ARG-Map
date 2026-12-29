@@ -459,7 +459,7 @@ Kappa разложил знаки в сетке 9 на 12.<br>
 > 
 > Если хотите, ваше имя войдёт в историю поисков на сайте, в книгах и на GitHub.
 > 
-> `https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt`<br>
+> `https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers&at=hunt`<br>
 > `https://discord.gg/dS7uYDNzrw`<br>
 > `https://github.com/twinysam/INSIDE-ARG/issues/new`
 
@@ -491,11 +491,11 @@ Pitch Bright записывает коды принтера.<br>
 Из разбора загадки можно перейти к фотографии, сохранённому файлу или первому сообщению о находке.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Архив"></a></td><td colspan="2" valign="middle"><b>Архив</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Список стикеров"></a></td><td colspan="2" valign="middle"><b>Список стикеров</b></td></tr>
-<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="sashaok123.github.io · 2026. Карта и книга"></a></td><td colspan="2" valign="middle"><b>Карта и книга</b> <sub>2026</sub><br>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="sashaok123.github.io · 2026. Карта и книга"></a></td><td colspan="2" valign="middle"><b>Карта и книга</b> <sub>2026</sub><br>
 Kappa собрал находки на карте и в книге.<br>
 Сайт использует сохранённую копию списка команды с GitHub.<br>
 В каждой карточке потери или неизвестного стикера есть ссылка на запись из списка.</td></tr>
-<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=flow"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="sashaok123.github.io · Карта находок"></a></td><td colspan="2" valign="middle"><b>Карта находок</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="sashaok123.github.io · Карта находок"></a></td><td colspan="2" valign="middle"><b>Карта находок</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/sashaok123/INSIDE-ARG-Map"><img src="../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Проект на GitHub"></a></td><td colspan="2" valign="middle"><b>Проект на GitHub</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/live/twinysam.json"><img src="../.github/readme/links/link-inline-file-ru.avif" height="28" alt="JSON · Список для сайта"></a></td><td colspan="2" valign="middle"><b>Список для сайта</b></td></tr>
 </table>
@@ -522,7 +522,7 @@ Kappa собрал находки на карте и в книге.<br>
 <p align="center"><b>Выберите, куда отправить снимок.</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src="../.github/readme/links/card-website-ru.avif" width="32%" alt="Сайт без регистрации"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers&amp;at=hunt"><img src="../.github/readme/links/card-website-ru.avif" width="32%" alt="Сайт без регистрации"></a>
 <a href="https://discord.gg/dS7uYDNzrw"><img src="../.github/readme/links/card-discord-ru.avif" width="32%" alt="Сервер Playdead Unofficial в Discord"></a>
 <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src="../.github/readme/links/card-github-ru.avif" width="32%" alt="GitHub (вложения видны всем)"></a>
 </p>
@@ -572,7 +572,7 @@ Kappa собрал находки на карте и в книге.<br>
 > 
 > Если хотите, ваше имя войдёт в историю поисков на сайте, в книгах и на GitHub.
 > 
-> `https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt`<br>
+> `https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers&at=hunt`<br>
 > `https://discord.gg/dS7uYDNzrw`<br>
 > `https://github.com/twinysam/INSIDE-ARG/issues/new`
 
@@ -622,7 +622,7 @@ Kappa собрал находки на карте и в книге.<br>
 В списке twinysam указано, кто помогал искать стикеры.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663425393503764481"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Общий список"></a></td><td colspan="2" valign="middle"><b>Общий список</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Способы поиска"></a></td><td colspan="2" valign="middle"><b>Способы поиска</b></td></tr>
-<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt&amp;part=people"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="sashaok123.github.io · Люди"></a></td><td colspan="2" valign="middle"><b>Люди</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers&amp;at=hunt&amp;part=people"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="sashaok123.github.io · Люди"></a></td><td colspan="2" valign="middle"><b>Люди</b></td></tr>
 </table>
 
 <h3 align="center">Находки в файлах игры</h3>
