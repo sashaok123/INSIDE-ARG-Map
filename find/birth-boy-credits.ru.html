@@ -41,7 +41,7 @@
 <p class="soft">Мальчик выходит из Huddle на берегу, кадр из изменённой игры. </p>
 <p class="ask">Может ли Huddle родить мальчика на берегу после титров?</p>
 <h2>Ответ</h2>
-<p>Только в изменённой игре. В файлах лежит полная сцена рождения на берегу: игрок по очереди держит левый стик в пяти направлениях, примерно по 0,7 секунды, и Huddle, ком тел, выпускает мальчика. Студия сцену отключила, но она запускается, если поправить два байта в файле level137. Почему её вырезали, неизвестно.</p>
+<p>Только в изменённой игре. В файлах лежит полная сцена рождения на берегу: игрок по очереди держит левый стик в пяти направлениях, строго дольше 0,7 секунды в каждом направлении, и Huddle, ком тел, выпускает мальчика. Студия сцену отключила, но она запускается, если поправить два байта в файле level137. Почему её вырезали, неизвестно.</p>
 <p class="soft">ghaith и mikefjord внесли правку по подсказке ripecentipede, и оба увидели сцену в своей игре.</p>
 <h2>Откуда это известно</h2>
 <ul>
@@ -59,9 +59,9 @@
 <li><span class="soft">22 окт 2020</span> В файлах нашлось рождение мальчика. Вопрос ghaith: не на берегу ли это происходит? <a class="soft" href="https://discord.com/channels/460626942190813184/460626942190813186/768949984841826324" rel="noopener noreferrer">hacking</a></li>
 <li><span class="soft">26 окт 2020</span> Та же поза со свободной камерой: мнимая голова оказалась рукой (ghaith). <a class="soft" href="https://discord.com/channels/460626942190813184/461275526716194818/770421953429110825" rel="noopener noreferrer">inside</a></li>
 <li><span class="soft">25 окт 2025</span> Видео от ghaith: после концовки Huddle выпускает мальчика. <a class="soft" href="https://discord.com/channels/460626942190813184/461275526716194818/1431754126349439097" rel="noopener noreferrer">inside</a></li>
-<li><span class="soft">29 мар 2026</span> В коде нашлась мини-игра после титров: левый стик надо держать в тайном направлении около 0,7 секунды. <a class="soft" href="https://discord.com/channels/460626942190813184/460626942190813186/1487847304676511824" rel="noopener noreferrer">ghaith, hacking</a></li>
+<li><span class="soft">29 мар 2026</span> В восстановленной сцене игрок по очереди отклоняет левый стик в пяти направлениях примерно на 0,7 секунды каждое. <a class="soft" href="https://discord.com/channels/460626942190813184/460626942190813186/1487847304676511824" rel="noopener noreferrer">ghaith, hacking</a></li>
 <li><span class="soft">29 мар 2026</span> Проверка mikefjord в неизменённой игре: ни вибрации, ни сцены. <a class="soft" href="https://discord.com/channels/460626942190813184/460626942190813186/1487854855346196721" rel="noopener noreferrer">hacking</a></li>
-<li><span class="soft">29 мар 2026</span> Замечание DarkMatter: мини-игра идёт, только если playDeadTime не меньше 0, а по умолчанию там -1. <a class="soft" href="https://discord.com/channels/460626942190813184/460626942190813186/1487859056877240361" rel="noopener noreferrer">hacking</a></li>
+<li><span class="soft">29 мар 2026</span> DarkMatter спрашивает, должно ли playDeadTime быть неотрицательным. По умолчанию оно равно −1. <a class="soft" href="https://discord.com/channels/460626942190813184/460626942190813186/1487859056877240361" rel="noopener noreferrer">hacking</a></li>
 <li><span class="soft">29 мар 2026</span> Объяснение ripecentipede: HuddleEndControl в сцене выключен, и в файле level137 нужно поменять два байта. <a class="soft" href="https://discord.com/channels/460626942190813184/460626942190813186/1487949248329814016" rel="noopener noreferrer">hacking</a></li>
 <li><span class="soft">29 мар 2026</span> Два байта поправили, и у ghaith сцена рождения заработала. <a class="soft" href="https://discord.com/channels/460626942190813184/460626942190813186/1487961561267179550" rel="noopener noreferrer">hacking</a></li>
 <li><span class="soft">30 мар 2026</span> С готовым файлом мальчик родился и у mikefjord. <a class="soft" href="https://discord.com/channels/460626942190813184/460626942190813186/1488073380098871488" rel="noopener noreferrer">hacking</a></li>
