@@ -200,7 +200,7 @@ Den 23. og 24. december udfyldte Oddheaders seere tre huller i rækken med mærk
 <td colspan="2">I april fandt Kappa et billede fra en musikvideo med Rick Astley i støjen på gate/98.<br>
 I september udgav Oddheader en video om de åbne gåder, og på en uge kom der 329 nye med på Discord-serveren.<br>
 Den 20. november udkom INSIDE til Android.<br>
-Der er sat tape over printeren, og den udskriver intet.<br>
+Tape dækker printerens åbning. PrintingPaper er slået fra.<br>
 Den 24. november viste Kappa to agern, ét på printeren og ét under den.<br>
 Hvorfor ender navnet på deres fælles model, Acorn43, på 43?</td>
 </tr>

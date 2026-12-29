@@ -199,7 +199,7 @@ On 23 and 24 December viewers of Oddheader’s video filled three gaps in the pa
 <td colspan="2">In April Kappa found a frame of a Rick Astley music video in the noise of gate/98.<br>
 In September Oddheader published a film about the open mysteries, and in one week 329 people joined the Discord server.<br>
 INSIDE came to Android on 20 November.<br>
-The printer is taped shut and prints nothing.<br>
+Tape covers the printer slot. PrintingPaper is disabled.<br>
 On 24 November Kappa showed two acorns, one on the printer and one under it.<br>
 Both use the same model in the game files.<br>
 Why does its name, Acorn43, end in 43?</td>
