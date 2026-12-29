@@ -10345,7 +10345,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567026944881983499)</i>
 
-<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>TranceFormation замечает на странице saf_dat_col строку о GATE/81.
+<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>Algorythm замечает на странице saf_dat_col строку о GATE/81.
 </table>
 
 <a id="puzzle-saf_line_48"></a><h4>Строка из 48 чёрточек и штрихов на странице saf_dat_col</h4>
