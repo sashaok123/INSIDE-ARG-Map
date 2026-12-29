@@ -141,6 +141,11 @@ In July players read the numbers on the laboratory windows: they stand for lette
 Then attention turned to the printer, which prints strings of dots, dashes and slashes.</td>
 </tr>
 <tr>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=pc-ps4-printer-41-strings"><img src=".github/readme/year-2017.avif" width="300" alt="2017 · The 41 strings from the printer"></a></td>
+<td colspan="2">On 17 February AsinoEsel shared a video of 126 printouts from the PC version of INSIDE.<br>
+On 18 February i_hate_drm and AsinoEsel counted 41 different strings of symbols. Each appeared at least twice.</td>
+</tr>
+<tr>
 <td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="300" alt="2018 · The terminal page"></a></td>
 <td colspan="2">The title of a YouTube stream led to terminal41.link, a website that looked like an old terminal.<br>
 In July the long strings that the printer gives on PC turned out to be a picture: an acorn with the number 41.</td>
@@ -165,6 +170,28 @@ On 21 April the answer was yes, and the site went offline.</td>
 <td colspan="2">In June it became clear how LIFEDETECTED comes from the acorn.<br>
 Acorn is also the name of a start pattern in Conway's Game of Life, where cells live and die by simple rules.<br>
 Its 41st step, laid over the picture from the printer, spells LIFE DETECTED.</td>
+</tr>
+<tr>
+<td valign="top" align="center"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="300" alt="2022 · The Huddle beside the safe"></a></td>
+<td colspan="2">On 30 January ghaith showed the Huddle beside a safe. A script by ghaith lets the player switch between the boy and the Huddle.<br>
+Earlier, on 25 January, a Discord member showed sticker 178, and on 29 January Raezores shared photos of 178 and 179.</td>
+</tr>
+<tr>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="300" alt="2023 · The boy at the bunker lever"></a></td>
+<td colspan="2">On 21 October Raezores and BigDusty started at opposite ends of a list of codes for the bunker lever.<br>
+By 12 November they had tested all 20 parts of the list. They found no second code of 14 moves.<br>
+Earlier, on 25 January, DarkMatter shared a map of the puzzles in INSIDE.</td>
+</tr>
+<tr>
+<td valign="top" align="center"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="300" alt="2024 · The boy above a round machine"></a></td>
+<td colspan="2">On 28 February CRUSADER2 identified two INSIDE illustrations missing from the fan museum. TenRan432 added both from an App Store article. Picture: Playdead.<br>
+Earlier, on 5 January, Heresyourfries showed sticker 393, which brought the count to 60 known symbols out of 108.</td>
+</tr>
+<tr>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="300" alt="2025 · The boy on the beach in Kappa’s mod of 5 November 2026"></a></td>
+<td colspan="2">On 25 October ghaith showed two cut scenes. In one, the Huddle releases the boy on the beach. In the other, the boy’s head explodes.<br>
+The picture comes from Kappa’s mod of 5 November 2026.<br>
+On 23 and 24 December viewers of Oddheader’s video filled three gaps in the pattern with stickers 476, 072 and 317.</td>
 </tr>
 <tr>
 <td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026 · The printer on Android"></a><br>
