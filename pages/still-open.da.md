@@ -33,7 +33,7 @@ Det er detaljer og idéer, som spillerne stadig undersøger.</td></tr>
 <a href="#acorn43"><img src="../.github/readme/links/link-toc-still-acorn43-da.avif" height="28" alt="To agern på Android"></a> <a href="#ford"><img src="../.github/readme/links/link-toc-still-ford-en.avif" height="28" alt="Fordsjh Gjfhdfdjfhd Ujhdfr B02"></a> <a href="#lamps"><img src="../.github/readme/links/link-toc-still-lamps-da.avif" height="28" alt="Tavlen med lamperne"></a> <a href="#cover"><img src="../.github/readme/links/link-toc-still-cover-da.avif" height="28" alt="Coveret til PS4-udgaven"></a></p>
 
 <p align="center"><b>Data, navne og andre gåder</b><br>
-<a href="#data"><img src="../.github/readme/links/link-toc-still-data-da.avif" height="28" alt="De beskadigede data"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-da.avif" height="28" alt="Tre navne"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-da.avif" height="28" alt="De andre gåder"></a></p>
+<a href="#data"><img src="../.github/readme/links/link-toc-still-data-da.avif" height="28" alt="De beskadigede data"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-da.avif" height="28" alt="Fire navne"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-da.avif" height="28" alt="De andre gåder"></a></p>
 
 <a id="stickers"></a>
 
@@ -168,7 +168,7 @@ To billeder fra en video af Kappa, Discord, 24. november 2026</sub>
 
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="I den Android-version, som Kappa viste den 24. november 2026, er printerens åbning dækket med tape."></a></td><td width="880" colspan="2"><b>I den Android-version, som Kappa viste den 24. november 2026, er printerens åbning dækket med tape.</b><br>
-INSIDE udkom til Android den 20. november 2026.<br>
+INSIDE udkom til Android (ARM64) den 20. november 2026.<br>
 Tape dækker printerens åbning, og der kommer intet papir ud.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1574731239431077888"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Kappa · 24. november 2026"></a></td><td colspan="2"><picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>24. november 2026</sub><br>
 Den 24. november viste Kappa to agern.<br>
@@ -367,13 +367,13 @@ Se efter en kopi af det billede et andet sted.</td></tr>
 
 <div align="center">
 
-## Tre navne
+## Fire navne
 
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Tre hashes uden navn."></a><br>
-<sub>Tre hashes uden navn.</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Fire hashes uden navn."></a><br>
+<sub>Fire hashes uden navn.</sub>
 </p>
 
 <table>
@@ -381,15 +381,15 @@ Se efter en kopi af det billede et andet sted.</td></tr>
 Tegning til dette kort, linjer fra den gemte side</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Spørgsmålet</b><br>
 På takkesiden på terminal41.link er der 118 forskellige poster.<br>
-Spillerne har fundet navne til 115 af dem.<br>
-Hvilke tre navne mangler?</td></tr>
+Spillerne har fundet navne til 114 af dem.<br>
+Hvilke fire navne mangler?</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Næste skridt:</b><br>
 Var du med i 2018 eller i april 2019?<br>
 Send et link til dit offentlige opslag fra dengang.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Tre ukendte navne på listen over bidragydere på terminal41.link"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Fire ukendte navne på listen over bidragydere på terminal41.link"></a>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-1.svg" width="100%" alt=""></picture>

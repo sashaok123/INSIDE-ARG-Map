@@ -87,7 +87,7 @@ They may be the title of a cut ending, or the end title of an old film that was 
 
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=bunker_lift"><img src="../.github/readme/links/link-inline-item-en.avif" height="28" alt="The elevator under the cornfield"></a></td><td width="880" colspan="2"><b>The elevator under the cornfield</b><br>
-Under the tunnel of the secret bunker a narrow lift stands in a pit, switched off.<br>
+The bunker contains a hidden elevator and four screens. All five are switched off.<br>
 Its markers lead about 25 metres down.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=bunker_screens"><img src="../.github/readme/links/link-inline-item-en.avif" height="28" alt="Four screens deep under the bunker"></a><br>
 <a href="#the-end"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="The words &quot;the end&quot;"></a></td><td colspan="2"><b>Four screens deep under the bunker</b><br>
@@ -97,7 +97,7 @@ At the lower end stand four screens for the cut sheet of frames.</td></tr>
 The files have no walls and no floor for a room there.<br>
 The room in the picture comes from <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b>'s mod.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=puppet"><img src="../.github/readme/links/link-inline-item-en.avif" height="28" alt="The puppet that copies the boy"></a></td><td colspan="2"><b>The puppet that copies the boy</b><br>
-The figure under the ceiling is a puppet that walks, jumps and stops together with the boy.<br>
+Behind the tunnel wall are two hidden models. One is a human figure hanging from a rod. The other is a bundle of tubes. The figure has animations for pressing the watch. Kappa’s reconstruction shows it moving with the boy.<br>
 In the released game a bundle of tubes hangs in the final room instead.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> put the elevator cabin in the game on 7 November 2020 and showed the puppet in motion on 3 April 2026.</td></tr>
@@ -232,7 +232,7 @@ In <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="ab
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=ceo_head"><img src="../.github/readme/small/ceo_head-1.avif" width="838" alt="Kappa's mod: the Huddle reaches the office of the CEO"></a><br>
-<sub>Kappa's mod: the Huddle reaches the office of the CEO</sub>
+<sub>The CEO at the window in Kappa’s mod.</sub>
 </p>
 
 <table>

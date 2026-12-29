@@ -33,7 +33,7 @@
 <a href="#acorn43"><img src="../.github/readme/links/link-toc-still-acorn43-ru.avif" height="28" alt="Два жёлудя на Android"></a> <a href="#ford"><img src="../.github/readme/links/link-toc-still-ford-en.avif" height="28" alt="Fordsjh Gjfhdfdjfhd Ujhdfr B02"></a> <a href="#lamps"><img src="../.github/readme/links/link-toc-still-lamps-ru.avif" height="28" alt="Щит с лампами"></a> <a href="#cover"><img src="../.github/readme/links/link-toc-still-cover-ru.avif" height="28" alt="Обложка издания для PS4"></a></p>
 
 <p align="center"><b>Данные, имена и другие загадки</b><br>
-<a href="#data"><img src="../.github/readme/links/link-toc-still-data-ru.avif" height="28" alt="Испорченные данные"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-ru.avif" height="28" alt="Три имени"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-ru.avif" height="28" alt="Остальные загадки"></a></p>
+<a href="#data"><img src="../.github/readme/links/link-toc-still-data-ru.avif" height="28" alt="Испорченные данные"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-ru.avif" height="28" alt="Четыре имени"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-ru.avif" height="28" alt="Остальные загадки"></a></p>
 
 <a id="stickers"></a>
 
@@ -168,7 +168,7 @@
 
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="В версии Android, которую Kappa показывает 24 ноября 2026 года, лента закрывает щель принтера."></a></td><td width="880" colspan="2"><b>В версии Android, которую Kappa показывает 24 ноября 2026 года, лента закрывает щель принтера.</b><br>
-INSIDE вышла на Android 20 ноября 2026 года.<br>
+20 ноября 2026 года INSIDE вышла на Android (ARM64).<br>
 Щель принтера заклеена лентой, бумага из неё не выходит.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1574731239431077888"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Kappa · 24 ноября 2026 года"></a></td><td colspan="2"><picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>24 ноября 2026 года</sub><br>
 24 ноября Kappa показал два жёлудя.<br>
@@ -369,13 +369,13 @@ INSIDE вышла на Android 20 ноября 2026 года.<br>
 
 <div align="center">
 
-## Три имени
+## Четыре имени
 
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Три хеша, к которым не нашлось имени."></a><br>
-<sub>Три хеша, к которым не нашлось имени.</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Четыре хеша, к которым не нашлось имени."></a><br>
+<sub>Четыре хеша, к которым не нашлось имени.</sub>
 </p>
 
 <table>
@@ -383,15 +383,15 @@ INSIDE вышла на Android 20 ноября 2026 года.<br>
 Рисунок для этой карты, строки сохранённой страницы</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Вопрос</b><br>
 На странице благодарностей terminal41.link было 118 разных записей.<br>
-Для 115 из них игроки нашли имена.<br>
-Каких трёх имён не хватает?</td></tr>
+Для 114 из них игроки нашли имена.<br>
+Каких четырёх имён не хватает?</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Следующий шаг:</b><br>
 Вы помогали в 2018 году или в апреле 2019 года?<br>
 Пришлите ссылку на своё открытое сообщение тех лет.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. Три неизвестных имени в списке участников на terminal41.link"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. Четыре неизвестных имени в списке участников на terminal41.link"></a>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-1.svg" width="100%" alt=""></picture>

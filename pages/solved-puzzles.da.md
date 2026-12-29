@@ -428,9 +428,9 @@ Den førte til 2 MB beskadigede data.<br>
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Hashes fra siden og navnene bag dem. Nederst står de tre, der stadig ikke har noget navn."></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Hashes fra siden og navnene bag dem. Nederst står de fire, der stadig ikke har noget navn."></a><br>
 <sub>Hashes fra siden og navnene bag dem.<br>
-Nederst står de tre, der stadig ikke har noget navn.<br>
+Nederst står de fire, der stadig ikke har noget navn.<br>
 Tegning til dette kort, hashes fra den gemte side</sub>
 </p>
 
@@ -439,7 +439,7 @@ Tegning til dette kort, hashes fra den gemte side</sub>
 Den 14. april 2019 opdagede Sean, at tegnrækkerne på takkesiden på terminal41.link var hashes af spillernes navne.<br>
 Hver hash er et fingeraftryk af et navn lavet med SHA-256.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>Resultatet</b><br>
-Spillerne har fundet navne til 115 af de 118 forskellige poster.</td></tr>
+Spillerne har fundet navne til 114 af de 118 forskellige poster.</td></tr>
 </table>
 
 <p align="center">

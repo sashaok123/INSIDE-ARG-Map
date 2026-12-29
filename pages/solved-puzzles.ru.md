@@ -429,9 +429,9 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Хеши со страницы и имена, которые за ними стоят. Внизу три хеша, к которым имени пока нет."></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Хеши со страницы и имена, которые за ними стоят. Внизу четыре хеша, к которым имени пока нет."></a><br>
 <sub>Хеши со страницы и имена, которые за ними стоят.<br>
-Внизу три хеша, к которым имени пока нет.<br>
+Внизу четыре хеша, к которым имени пока нет.<br>
 Рисунок для этой карты, хеши с сохранённой страницы</sub>
 </p>
 
@@ -441,7 +441,7 @@
 Каждая строка содержит хеш SHA-256 одного имени, его цифровой отпечаток.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>Результат</b><br>
 В списке 118 разных записей.<br>
-Для 115 из них игроки нашли имена.</td></tr>
+Для 114 из них игроки нашли имена.</td></tr>
 </table>
 
 <p align="center">

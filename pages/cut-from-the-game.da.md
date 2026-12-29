@@ -88,8 +88,8 @@ Måske er de titlen på en slutning, der blev klippet ud, eller slutteksten i en
 
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&amp;item=bunker_lift"><img src="../.github/readme/links/link-inline-item-da.avif" height="28" alt="Elevatoren under majsmarken"></a></td><td width="880" colspan="2"><b>Elevatoren under majsmarken</b><br>
-Under tunnelen i den hemmelige bunker står en smal elevator i en skakt.<br>
-Den er slået fra.</td></tr>
+I bunkeren er der en skjult elevator og fire skærme. Både elevatoren og skærmene er slået fra.<br>
+Elevatoren står i en skakt under tunnelen.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&amp;item=bunker_screens"><img src="../.github/readme/links/link-inline-item-da.avif" height="28" alt="Fire skærme dybt under bunkeren"></a><br>
 <a href="#the-end"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Ordene &quot;the end&quot;"></a></td><td colspan="2"><b>Fire skærme dybt under bunkeren</b><br>
 <b>Ordene &quot;the end&quot;</b><br>
@@ -98,7 +98,7 @@ Dens markeringer fører cirka 25 meter ned, og dernede står fire skærme til de
 Filerne har hverken vægge eller gulv til et rum på det sted.<br>
 Rummet på billedet kommer fra <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappas</b> mod.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&amp;item=puppet"><img src="../.github/readme/links/link-inline-item-da.avif" height="28" alt="Dukken, der efterligner drengen"></a></td><td colspan="2"><b>Dukken, der efterligner drengen</b><br>
-Figuren under loftet er en dukke, der går, hopper og stopper sammen med drengen.<br>
+Bag tunnelvæggen er der to skjulte modeller. En menneskefigur hænger i en stang. Ved siden af den er der et bundt slanger. Figuren har animationer, hvor den trykker på uret. I Kappas rekonstruktion følger den drengens bevægelser.<br>
 I det udgivne spil hænger der i stedet et bundt slanger i det sidste rum.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> satte elevatorkabinen ind i spillet den 7. november 2020 og viste dukken i bevægelse den 3. april 2026.</td></tr>

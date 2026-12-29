@@ -12,8 +12,8 @@
 
 <table>
 <tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Se, hvilke linjer der går igen, og hvornår procenttallene ændrede sig.</b><br>
-Kortet angiver offentlige navne til 115 af 118 forskellige linjer.<br>
-Linje 87, 89 og 102 har endnu ingen offentliggjorte navne.</td></tr>
+Kortet angiver offentlige navne til 114 af 118 forskellige linjer.<br>
+Linje 25, 87, 89 og 102 har endnu ingen offentliggjorte navne.</td></tr>
 </table>
 
 <p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=address-inside-saf-dat-col"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a></p>
@@ -102,8 +102,8 @@ Samme dag meldte <b>thingy</b> om 74 fund.<br>
 Den 15. april genkendte thescentofpaper sit eget navn.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Brug Søg til at finde første felt i hvert offentliggjort par i arket fra den 16. april.</b><br>
 Programmet tjekker kontrolsummen for hvert navn i parrene.<br>
-Grøn viser de 115 bekræftede par.<br>
-Tre linjer har intet par i denne tabel.</td></tr>
+Grøn viser de 114 bekræftede par.<br>
+Fire linjer har intet par i denne tabel.</td></tr>
 </table>
 
 <p align="center">

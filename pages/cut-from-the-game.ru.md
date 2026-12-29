@@ -89,8 +89,8 @@
 
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&amp;item=bunker_lift"><img src="../.github/readme/links/link-inline-item-ru.avif" height="28" alt="Лифт под кукурузным полем"></a></td><td width="880" colspan="2"><b>Лифт под кукурузным полем</b><br>
-Под туннелем тайного бункера в шахте стоит узкий лифт.<br>
-В игре он отключён.</td></tr>
+В бункере есть скрытый лифт и четыре экрана. Лифт и экраны отключены.<br>
+Кабина стоит в шахте под тоннелем.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&amp;item=bunker_screens"><img src="../.github/readme/links/link-inline-item-ru.avif" height="28" alt="Четыре экрана глубоко под бункером"></a><br>
 <a href="#the-end"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Слова «the end»"></a></td><td colspan="2"><b>Четыре экрана глубоко под бункером</b><br>
 <b>Слова «the end»</b><br>
@@ -99,7 +99,7 @@
 Ни стен, ни пола для комнаты в файлах нет.<br>
 Комната на картинке взята из мода <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b>.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&amp;item=puppet"><img src="../.github/readme/links/link-inline-item-ru.avif" height="28" alt="Кукла, которая повторяет движения мальчика"></a></td><td colspan="2"><b>Кукла, которая повторяет движения мальчика</b><br>
-Под потолком висит кукла, которая ходит, прыгает и останавливается вместе с мальчиком.<br>
+За стеной тоннеля скрыты две модели. На стержне висит фигура человека. Рядом находится пучок трубок. У фигуры есть анимации нажатия на часы. В реконструкции Kappa она повторяет движения мальчика.<br>
 В вышедшей игре в последней комнате вместо неё висит связка трубок.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Моды</b><br>
 7 ноября 2020 года в игру вернули кабину лифта.<br>

@@ -12,8 +12,8 @@
 
 <table>
 <tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Проверьте, какие строки повторяются и когда изменились проценты.</b><br>
-На карте есть опубликованные имена для 115 из 118 разных строк.<br>
-Для строк 87, 89 и 102 опубликованных имён нет.</td></tr>
+На карте есть опубликованные имена для 114 из 118 разных строк.<br>
+Для строк 25, 87, 89 и 102 опубликованных имён нет.</td></tr>
 </table>
 
 <p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=address-inside-saf-dat-col"><img src="../../.github/readme/links/jump-puzzle-map-ru.avif" width="449" alt="Эта загадка на карте"></a> <a href="../README.ru.md"><img src="../../.github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a></p>
@@ -102,8 +102,8 @@ python scripts/verify_register.py
 15 апреля thescentofpaper узнал своё имя.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Найдите первое поле каждой опубликованной пары на листе за 16 апреля.</b><br>
 Сценарий сверит контрольную сумму имени в каждой паре.<br>
-Зелёным отмечены 115 подтверждённых пар.<br>
-У трёх строк в этой таблице пары нет.</td></tr>
+Зелёным отмечены 114 подтверждённых пар.<br>
+У четырёх строк в этой таблице пары нет.</td></tr>
 </table>
 
 <p align="center">

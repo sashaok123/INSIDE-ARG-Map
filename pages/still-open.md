@@ -33,7 +33,7 @@ They cover details and ideas that players still need to check.</td></tr>
 <a href="#acorn43"><img src="../.github/readme/links/link-toc-still-acorn43-en.avif" height="28" alt="Two acorns on Android"></a> <a href="#ford"><img src="../.github/readme/links/link-toc-still-ford-en.avif" height="28" alt="Fordsjh Gjfhdfdjfhd Ujhdfr B02"></a> <a href="#lamps"><img src="../.github/readme/links/link-toc-still-lamps-en.avif" height="28" alt="The lamp board"></a> <a href="#cover"><img src="../.github/readme/links/link-toc-still-cover-en.avif" height="28" alt="The cover of the PS4 edition"></a></p>
 
 <p align="center"><b>Data, names and other puzzles</b><br>
-<a href="#data"><img src="../.github/readme/links/link-toc-still-data-en.avif" height="28" alt="The damaged data"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-en.avif" height="28" alt="Three names"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-en.avif" height="28" alt="The other puzzles"></a></p>
+<a href="#data"><img src="../.github/readme/links/link-toc-still-data-en.avif" height="28" alt="The damaged data"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-en.avif" height="28" alt="Four names"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-en.avif" height="28" alt="The other puzzles"></a></p>
 
 <a id="stickers"></a>
 
@@ -168,7 +168,7 @@ Two frames of a video by Kappa, Discord, 24 November 2026</sub>
 
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="In the Android version Kappa showed on 24 November 2026, tape covers the printer slot."></a></td><td width="880" colspan="2"><b>In the Android version Kappa showed on 24 November 2026, tape covers the printer slot.</b><br>
-INSIDE came to Android on 20 November 2026.<br>
+INSIDE came to Android (ARM64) on 20 November 2026.<br>
 Tape covers the printer slot, and no paper comes out.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1574731239431077888"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Kappa · 24 November 2026"></a></td><td colspan="2"><picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>24 November 2026</sub><br>
 On 24 November Kappa showed two acorns, one on the printer and one on the floor.<br>
@@ -366,28 +366,28 @@ Look for an independent copy of that image.</td></tr>
 
 <div align="center">
 
-## Three names
+## Four names
 
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Three hashes without a name."></a><br>
-<sub>Three hashes without a name.</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Four hashes without a name."></a><br>
+<sub>Four hashes without a name.</sub>
 </p>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1502976545747107902"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. EropKol · 10 May 2026 · five entries at the time"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-eropkol.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>10 May 2026 · five entries at the time</sub><br>
 Drawing for this map, lines from the saved page</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>The question</b><br>
-Players have matched names to 115 of the 118 distinct entries on the thank-you page of terminal41.link.<br>
-Which three names are missing?</td></tr>
+Players have matched names to 114 of the 118 distinct entries on the thank-you page of terminal41.link.<br>
+Which four names are missing?</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
 Did you help in 2018 or April 2019?<br>
 Share a link to your public post from that time.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. Three unknown names in the list of contributors on terminal41.link"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. Four unknown names in the list of contributors on terminal41.link"></a>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-1.svg" width="100%" alt=""></picture>

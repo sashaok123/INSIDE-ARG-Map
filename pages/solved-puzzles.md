@@ -428,9 +428,9 @@ It led to 2 MB of damaged data.<br>
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Hashes from the page and the names behind them. Below, the three that still have no name."></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Hashes from the page and the names behind them. Below, the four that still have no name."></a><br>
 <sub>Hashes from the page and the names behind them.<br>
-Below, the three that still have no name.<br>
+Below, the four that still have no name.<br>
 Drawing for this map, hashes from the saved page</sub>
 </p>
 
@@ -439,7 +439,7 @@ Drawing for this map, hashes from the saved page</sub>
 On 14 April 2019 Sean recognized the strings on the thank-you page of terminal41.link as SHA-256 hashes.<br>
 Each hash acts as a fingerprint of a player’s name.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>The result</b><br>
-Players have matched names to 115 of the 118 distinct entries.</td></tr>
+Players have matched names to 114 of the 118 distinct entries.</td></tr>
 </table>
 
 <p align="center">
