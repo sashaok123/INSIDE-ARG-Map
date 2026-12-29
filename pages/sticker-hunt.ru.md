@@ -6,7 +6,7 @@
 
 <h1><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/banner-hunt-ru-light.avif"><img src="../.github/readme/banner-hunt-ru-dark.avif" width="100%" alt="Охота на стикеры"></picture></h1>
 
-<p align="center"><b>В каждой коробке коллекционного издания INSIDE был один стикер с номером и знаком (косой чертой, тире или точкой).</b><br>
+<p align="center"><b>В коробке коллекционного издания INSIDE лежит бумажный пакет. На нём стикер с номером и одним знаком: косой чертой, тире или точкой.</b><br>
 Знаки образуют ряд из 108 мест, но смысл ряда пока неясен, и игроки ищут снимки для 42 пустых мест.</p>
 
 <table>
@@ -53,7 +53,7 @@
 </table>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 27 сентября 2026 · Сообщение о точке на стикере 369"></a></td><td width="880" colspan="2"><sub>27 сентября 2026</sub> · <b>Сообщение о точке на стикере 369</b><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 27 сентября 2026 · 22 сентября 2026 года Byokugen сообщает о •369 под роликом Oddheader. 27 сентября Raezores переносит комментарий в Discord."></a></td><td width="880" colspan="2"><sub>27 сентября 2026</sub> · <b>22 сентября 2026 года Byokugen сообщает о •369 под роликом Oddheader. 27 сентября Raezores переносит комментарий в Discord.</b><br>
 Все восемь точек на фото попали на места с 84 по 98.<br>
 Точка со стикера 369 попала бы на место 45.<br>
 Поэтому до появления снимка это место на стене пустует.</td></tr>
@@ -92,18 +92,18 @@ Pitch Bright предлагает игрокам добавлять номера
 На стикере 193 была точка.</td></tr>
 </table>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-arrivals-ru-light.avif"><img src="../.github/readme/hunt-arrivals-ru-dark.avif" width="100%" alt="Новые номера стикеров на фото по годам"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-arrivals-ru-light.avif"><img src="../.github/readme/hunt-arrivals-ru-dark.avif" width="100%" alt="59 новых номеров в 2020 году. Номера и места на конец года. 2019 3/3 · 2020 62/53 · 2021 67/57 · 2022 70/59 · 2023 71/59 · 2024 74/60 · 2025 80/64 · 2026 84/66."></picture>
 
 <details>
 <summary><b>Номера и места по годам</b></summary>
 
-<p align="center"><b>В таблице указаны новые номера на фото и новые места в ряду. В записях о стикерах также указано, кто и когда впервые сообщил номер и знак стикера, с фотографией или без неё.</b></p>
+<p align="center"><b>В таблице указаны новые номера стикеров и новые места в ряду. Дата относится к первому сообщению с номером и знаком, с фотографией или без неё.</b></p>
 
 <table>
 <tr><th width="132" align="center">Год</th><th width="440" align="center">Номеров</th><th width="440" align="center">Мест</th></tr>
 <tr><td align="center">2019</td><td align="center">3</td><td align="center">3</td></tr>
-<tr><td align="center">2020</td><td align="center">58</td><td align="center">49</td></tr>
-<tr><td align="center">2021</td><td align="center">6</td><td align="center">5</td></tr>
+<tr><td align="center">2020</td><td align="center">59</td><td align="center">50</td></tr>
+<tr><td align="center">2021</td><td align="center">5</td><td align="center">4</td></tr>
 <tr><td align="center">2022</td><td align="center">3</td><td align="center">2</td></tr>
 <tr><td align="center">2023</td><td align="center">1</td><td align="center">0</td></tr>
 <tr><td align="center">2024</td><td align="center">3</td><td align="center">1</td></tr>
@@ -112,12 +112,12 @@ Pitch Bright предлагает игрокам добавлять номера
 </table>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/787431236343431179"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · В сообщении Twinysam от 12 декабря 2020 года речь шла о 62 стикерах."></a></td><td width="880" colspan="2">В сообщении Twinysam от 12 декабря 2020 года речь шла о 62 стикерах.<br>
-Если считать по датам снимков в таблице, к концу 2020 года игроки собрали 61 номер.</td></tr>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/787431236343431179"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · В сообщении Twinysam от 12 декабря 2020 года речь шла о 62 стикерах."></a></td><td width="880" colspan="2">В сообщении Twinysam от 12 декабря 2020 года речь шла о 62 стикерах.<br>
+На шкале к концу 2020 года тоже 62 номера для 53 мест.</td></tr>
 <tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L33"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · В списке команды у стикера •097 стоит январь 2020 года."></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · HTML_Earth · •097 · 2020"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/823581676960612442"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Снимок стикера •097 для таблицы"></a></td><td width="880" colspan="2">В списке команды у стикера •097 стоит январь 2020 года.<br>
-Для таблицы взяли снимок от 22 марта 2021 года, поэтому •097 попал в 2021 год.</td></tr>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/663738149939314698"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 6 января 2020 года Pitch Bright сообщает о •097."></a></td><td width="880" colspan="2">6 января 2020 года Pitch Bright сообщает о •097.<br>
+Фото появилось 26 января.</td></tr>
 </table>
 
 </details>
@@ -126,10 +126,10 @@ Pitch Bright предлагает игрокам добавлять номера
 <summary><b>После первой зимы</b></summary>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/696440104364802048"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 22 марта 2020 по 19 июня 2020 · 26 новых мест с марта по июнь"></a></td><td width="880" colspan="2"><sub>С 22 марта 2020 по 19 июня 2020</sub> · <b>26 новых мест с марта по июнь</b><br>
-С января до выхода ролика Oddheader 20 апреля нашли 39 номеров, из них девять с 18 по 25 марта.<br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/696440104364802048"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 18 марта 2020 по 19 июня 2020 · 26 новых мест с марта по июнь"></a></td><td width="880" colspan="2"><sub>С 18 марта 2020 по 19 июня 2020</sub> · <b>26 новых мест с марта по июнь</b><br>
+С января до выхода ролика Oddheader 20 апреля нашли 40 номеров, из них десять с 18 по 25 марта.<br>
 Искали на eBay, Reddit и Facebook, писали владельцам.<br>
-В марте прибавилось 8 мест, в апреле 11, в мае 4, в июне 3.<br>
+В марте прибавилось 9 мест, в апреле 10, в мае 4, в июне 3.<br>
 С марта по июнь первые сообщения о 13 из 31 нового номера со знаком поступили от Raezores.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 4 июля 2020 по 30 января 2021 · Стикер 002 и пять месяцев ожидания"></a></td><td colspan="2"><sub>С 4 июля 2020 по 30 января 2021</sub> · <b>Стикер 002 и пять месяцев ожидания</b><br>
 В июле от Raezores пришло фото из группы в Facebook.<br>
@@ -164,7 +164,7 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 <h2 align="center">Где начались поиски стикеров</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · 22 декабря 2026 · Список команды до находки •300"></a></td><td width="880" colspan="2"><sub>22 декабря 2026</sub> · <b>Список команды до находки •300</b><br>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · 25 декабря 2026 · Список команды со стикером •300"></a></td><td width="880" colspan="2"><sub>25 декабря 2026</sub> · <b>Список команды со стикером •300</b><br>
 Для диаграммы взяли только записи с фото, в которых есть вклад Raezores.<br>
 В 14 случаях из 51 поиск начался на eBay.<br>
 Среди них и стикер •300, который нашёлся 25 декабря 2026 года.</td></tr>
@@ -176,7 +176,7 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 В трёх других записях есть более поздние дополнения от Raezores.<br>
 Это записи о стикерах 242, 312 и 475.<br>
 Имя Raezores также есть в 38 из 49 записей об утраченных стикерах и в 49 из 52 записей без номера.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · По уведомлению eBay нашлось фото бумажного пакета со стикером 300 (Raezores)."></a></td><td colspan="2"><b>По уведомлению eBay нашлось фото бумажного пакета со стикером 300 (Raezores).</b><br>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 25 декабря 2026 года Raezores сообщает о находке на eBay. На снимке из объявления noir.sol виден стикер 300 на бумажном пакете."></a></td><td colspan="2"><b>25 декабря 2026 года Raezores сообщает о находке на eBay. На снимке из объявления noir.sol виден стикер 300 на бумажном пакете.</b><br>
 Точка заняла место 84.<br>
 Теперь заполнены 66 мест из 108.<br>
 Осталось 42 пустых места.</td></tr>
@@ -341,7 +341,7 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores · 25 декабря 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>25 декабря 2026</sub><br>
-По уведомлению eBay нашлось фото бумажного пакета со стикером 300 (Raezores).<br>
+25 декабря 2026 года Raezores сообщает о находке на eBay. На снимке из объявления noir.sol виден стикер 300 на бумажном пакете.<br>
 Точка заняла место 84.<br>
 Из 108 мест игроки заполнили 66, ещё 42 остались пустыми.</td></tr>
 <tr><td align="center"><a href="https://www.ebay.com/itm/198890038074"><img src="../.github/readme/links/link-inline-image-ru.avif" height="28" alt="eBay · Фото · noir.sol · 25 декабря 2026"></a></td><td colspan="2">Фото · <picture><img src="../.github/readme/initials/4e.svg" width="24" align="absmiddle" alt="noir.sol"></picture>&nbsp;<b>noir.sol</b> <sub>25 декабря 2026</sub></td></tr>
@@ -356,7 +356,7 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552077397493424272/1560012109432102975"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Kappa · 25 сентября 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-kappa.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> <sub>25 сентября 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552077397493424272/1553016082389012502"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Kappa · 25 сентября 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-kappa.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> <sub>25 сентября 2026</sub><br>
 В Discord появилось фото стикера 324 из Twitter от Raezores.<br>
 Kappa разложил знаки в сетке 9 на 12.<br>
 Косая черта заняла последнее место, потому что 324 делится на 108 без остатка.</td></tr>
@@ -401,21 +401,20 @@ Kappa разложил знаки в сетке 9 на 12.<br>
 <h2 align="center">Потерянные стикеры и возможные владельцы</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · В списке команды 49 записей о подтверждённых или возможных потерях."></a></td><td width="880" colspan="2"><b>В списке команды 49 записей о подтверждённых или возможных потерях.</b><br>
-Ещё в 52 случаях судьба стикера или его номер неизвестны.<br>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · В списке команды 49 записей о подтверждённых или возможных потерях и 52 случая с неизвестным исходом."></a></td><td width="880" colspan="2"><b>В списке команды 49 записей о подтверждённых или возможных потерях и 52 случая с неизвестным исходом.</b><br>
 Числа показывают количество записей.<br>
 На одно место могут попасть разные номера.</td></tr>
 </table>
 
 <table>
-<tr><td width="72" align="center"><b>42</b></td><td width="940" colspan="2"><b>Потеря подтверждена</b><br>
+<tr><td width="72" align="center"><b>41</b></td><td width="940" colspan="2"><b>Потеря подтверждена</b><br>
 Команда подтвердила, что стикер не сохранился.</td></tr>
-<tr><td align="center"><b>7</b></td><td colspan="2"><b>Вероятно, потерян</b><br>
+<tr><td align="center"><b>8</b></td><td colspan="2"><b>Вероятно, потерян</b><br>
 Сведения о потере нужно подтвердить.</td></tr>
-<tr><td align="center"><b>21</b></td><td colspan="2"><b>Владелец подтверждён</b><br>
+<tr><td align="center"><b>22</b></td><td colspan="2"><b>Владелец подтверждён</b><br>
 Игроки нашли владельца.<br>
 Номер или судьба стикера пока неизвестны.</td></tr>
-<tr><td align="center"><b>31</b></td><td colspan="2"><b>Нет подтверждения</b><br>
+<tr><td align="center"><b>30</b></td><td colspan="2"><b>Нет подтверждения</b><br>
 У игроков есть только предположение, кому досталась коробка.</td></tr>
 </table>
 

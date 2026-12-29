@@ -6,7 +6,7 @@
 
 <h1><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/banner-hunt-da-light.avif"><img src="../.github/readme/banner-hunt-da-dark.avif" width="100%" alt="Jagten på klistermærker"></picture></h1>
 
-<p align="center"><b>Hver æske med samlerudgaven af INSIDE indeholdt ét klistermærke med et nummer og en skråstreg, en streg eller en prik.</b><br>
+<p align="center"><b>I æsken med samlerudgaven af INSIDE ligger en papirpose. Klistermærket på den har et nummer og ét tegn: en skråstreg, en streg eller en prik.</b><br>
 Tegnene danner en række med 108 pladser, som spillerne endnu ikke kan læse, så de mangler fotos til de sidste 42 pladser.</p>
 
 <table>
@@ -52,7 +52,7 @@ Tegnene er ens i alle 18 kendte gentagelser.</p>
 </table>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 27. september 2026 · En melding om en prik på mærke 369"></a></td><td width="880" colspan="2"><sub>27. september 2026</sub> · <b>En melding om en prik på mærke 369</b><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 27. september 2026 · Den 22. september 2026 nævnte Byokugen •369 under Oddheaders video. Den 27. september delte Raezores kommentaren på Discord."></a></td><td width="880" colspan="2"><sub>27. september 2026</sub> · <b>Den 22. september 2026 nævnte Byokugen •369 under Oddheaders video. Den 27. september delte Raezores kommentaren på Discord.</b><br>
 Alle otte prikker på billederne ligger på plads 84 til 98.<br>
 Prikken på mærke 369 ville få plads 45.<br>
 Derfor står pladsen tom, indtil der kommer et foto.</td></tr>
@@ -91,18 +91,18 @@ På 038, 194 og 252 var der en skråstreg.<br>
 På 193 var der en prik.</td></tr>
 </table>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-arrivals-da-light.avif"><img src="../.github/readme/hunt-arrivals-da-dark.avif" width="100%" alt="Nye numre på fotos pr. år"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-arrivals-da-light.avif"><img src="../.github/readme/hunt-arrivals-da-dark.avif" width="100%" alt="59 nye numre i 2020. Numre og pladser ved årets udgang. 2019 3/3 · 2020 62/53 · 2021 67/57 · 2022 70/59 · 2023 71/59 · 2024 74/60 · 2025 80/64 · 2026 84/66."></picture>
 
 <details>
 <summary><b>Numre og pladser pr. år</b></summary>
 
-<p align="center"><b>Tabellen viser nye numre på fotos og nye pladser i rækken. I oplysningerne om mærkerne står der også, hvem der først oplyste både nummeret og tegnet, og hvornår, med eller uden foto.</b></p>
+<p align="center"><b>Tabellen viser nye numre og nye pladser i rækken. Datoen gælder den første melding med både nummer og tegn, med eller uden foto.</b></p>
 
 <table>
 <tr><th width="132" align="center">År</th><th width="440" align="center">Numre</th><th width="440" align="center">Pladser</th></tr>
 <tr><td align="center">2019</td><td align="center">3</td><td align="center">3</td></tr>
-<tr><td align="center">2020</td><td align="center">58</td><td align="center">49</td></tr>
-<tr><td align="center">2021</td><td align="center">6</td><td align="center">5</td></tr>
+<tr><td align="center">2020</td><td align="center">59</td><td align="center">50</td></tr>
+<tr><td align="center">2021</td><td align="center">5</td><td align="center">4</td></tr>
 <tr><td align="center">2022</td><td align="center">3</td><td align="center">2</td></tr>
 <tr><td align="center">2023</td><td align="center">1</td><td align="center">0</td></tr>
 <tr><td align="center">2024</td><td align="center">3</td><td align="center">1</td></tr>
@@ -111,12 +111,12 @@ På 193 var der en prik.</td></tr>
 </table>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/787431236343431179"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Den 12. december 2020 skrev Twinysam, at spillerne havde fundet 62 klistermærker."></a></td><td width="880" colspan="2">Den 12. december 2020 skrev Twinysam, at spillerne havde fundet 62 klistermærker.<br>
-Tæller man efter datoerne på billederne i tabellen, havde spillerne dokumenteret 61 numre ved udgangen af 2020.</td></tr>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/787431236343431179"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Den 12. december 2020 skrev Twinysam, at spillerne havde fundet 62 klistermærker."></a></td><td width="880" colspan="2">Den 12. december 2020 skrev Twinysam, at spillerne havde fundet 62 klistermærker.<br>
+Tidslinjen viser også 62 numre på 53 pladser ved udgangen af 2020.</td></tr>
 <tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L33"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · På holdets liste står •097 under januar 2020."></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · HTML_Earth · •097 · 2020"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/823581676960612442"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Fotoet af •097, som tabellen bruger"></a></td><td width="880" colspan="2">På holdets liste står •097 under januar 2020.<br>
-Tabellen tæller •097 med i 2021, fordi den bruger fotoet fra den 22. marts 2021.</td></tr>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/663738149939314698"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pitch Bright nævnte •097 den 6. januar 2020."></a></td><td width="880" colspan="2">Pitch Bright nævnte •097 den 6. januar 2020.<br>
+Fotoet kom den 26. januar.</td></tr>
 </table>
 
 </details>
@@ -125,10 +125,10 @@ Tabellen tæller •097 med i 2021, fordi den bruger fotoet fra den 22. marts 20
 <summary><b>Efter den første vinter</b></summary>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/696440104364802048"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 22. marts 2020 til 19. juni 2020 · 26 nye pladser fra marts til juni"></a></td><td width="880" colspan="2"><sub>22. marts 2020 til 19. juni 2020</sub> · <b>26 nye pladser fra marts til juni</b><br>
-Fra januar til Oddheaders video 20. april fandt spillerne 39 numre, heraf ni fra 18. til 25. marts.<br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/696440104364802048"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 18. marts 2020 til 19. juni 2020 · 26 nye pladser fra marts til juni"></a></td><td width="880" colspan="2"><sub>18. marts 2020 til 19. juni 2020</sub> · <b>26 nye pladser fra marts til juni</b><br>
+Fra januar til Oddheaders video 20. april fandt spillerne 40 numre, heraf ti fra 18. til 25. marts.<br>
 De søgte på eBay, Reddit og Facebook og skrev til ejere.<br>
-Marts gav 8 nye pladser, april 11, maj 4 og juni 3.<br>
+Marts gav 9 nye pladser, april 10, maj 4 og juni 3.<br>
 Fra marts til juni var Raezores den første til at oplyse 13 af de 31 nye numre med deres tegn.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 4. juli 2020 til 30. januar 2021 · Klistermærke 002 og fem måneders ventetid"></a></td><td colspan="2"><sub>4. juli 2020 til 30. januar 2021</sub> · <b>Klistermærke 002 og fem måneders ventetid</b><br>
 I juli delte Raezores et foto fra en gruppe på Facebook.<br>
@@ -163,7 +163,7 @@ Da Ian sammenlignede resultaterne med tilfældige gitre, var der ikke noget bill
 <h2 align="center">Hvor jagten på klistermærker begyndte</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · 22. december 2026 · Holdets liste før fundet af •300"></a></td><td width="880" colspan="2"><sub>22. december 2026</sub> · <b>Holdets liste før fundet af •300</b><br>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · 25. december 2026 · Holdets liste med •300"></a></td><td width="880" colspan="2"><sub>25. december 2026</sub> · <b>Holdets liste med •300</b><br>
 Søjlerne viser, hvor jagten begyndte for de 51 poster med foto, som Raezores bidrog til.<br>
 Da Raezores fandt •300 den 25. december 2026, steg antallet af fund fra eBay til 14.</td></tr>
 <tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L97"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Klistermærker med nummer på holdets liste"></a><br>
@@ -172,7 +172,7 @@ Da Raezores fandt •300 den 25. december 2026, steg antallet af fund fra eBay t
 Raezores var med til at finde 48 af klistermærkerne, nogle af dem sammen med andre spillere.<br>
 For 242, 312 og 475 tilføjede Raezores oplysninger senere.<br>
 Raezores står også ved 38 af 49 poster om mistede klistermærker og 49 af 52 poster uden kendt nummer.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · En besked fra eBay førte Raezores til et foto af papirposen med klistermærke 300."></a></td><td colspan="2"><b>En besked fra eBay førte Raezores til et foto af papirposen med klistermærke 300.</b><br>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Den 25. december 2026 fortalte Raezores om en annonce fra noir.sol på eBay. Et foto viste klistermærke 300 på papirposen."></a></td><td colspan="2"><b>Den 25. december 2026 fortalte Raezores om en annonce fra noir.sol på eBay. Et foto viste klistermærke 300 på papirposen.</b><br>
 Prikken udfyldte plads 84.<br>
 Nu er 66 af 108 pladser fyldt, og 42 er tomme.</td></tr>
 </table>
@@ -337,7 +337,7 @@ Raezores købte en mønt af wolfram som erstatning for klistermærket, som Raezo
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores · 25. december 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>25. december 2026</sub><br>
-En besked fra eBay førte Raezores til et foto af papirposen med klistermærke 300.<br>
+Den 25. december 2026 fortalte Raezores om en annonce fra noir.sol på eBay. Et foto viste klistermærke 300 på papirposen.<br>
 Prikken udfyldte plads 84.<br>
 Nu er 66 af 108 pladser fyldt, og 42 er tomme.</td></tr>
 <tr><td align="center"><a href="https://www.ebay.com/itm/198890038074"><img src="../.github/readme/links/link-inline-image-da.avif" height="28" alt="eBay · Foto · noir.sol · 25. december 2026"></a></td><td colspan="2">Foto · <picture><img src="../.github/readme/initials/4e.svg" width="24" align="absmiddle" alt="noir.sol"></picture>&nbsp;<b>noir.sol</b> <sub>25. december 2026</sub></td></tr>
@@ -352,7 +352,7 @@ Nu er 66 af 108 pladser fyldt, og 42 er tomme.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552077397493424272/1560012109432102975"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Kappa · 25. september 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-kappa.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> <sub>25. september 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552077397493424272/1553016082389012502"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Kappa · 25. september 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-kappa.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> <sub>25. september 2026</sub><br>
 Raezores delte et foto af 324 fra Twitter.<br>
 Da Kappa satte tegnene i et gitter på 9 gange 12, fik skråstregen den sidste plads.<br>
 Tallet 324 kan deles med 108 uden rest.</td></tr>
@@ -402,14 +402,14 @@ Flere numre kan udfylde samme plads.</td></tr>
 </table>
 
 <table>
-<tr><td width="72" align="center"><b>42</b></td><td width="940" colspan="2"><b>Bekræftet tabt</b><br>
+<tr><td width="72" align="center"><b>41</b></td><td width="940" colspan="2"><b>Bekræftet tabt</b><br>
 Holdet har fået bekræftet, at mærket er gået tabt.</td></tr>
-<tr><td align="center"><b>7</b></td><td colspan="2"><b>Sandsynligvis tabt</b><br>
+<tr><td align="center"><b>8</b></td><td colspan="2"><b>Sandsynligvis tabt</b><br>
 Holdet mangler at få tabet bekræftet.</td></tr>
-<tr><td align="center"><b>21</b></td><td colspan="2"><b>Ejer bekræftet</b><br>
+<tr><td align="center"><b>22</b></td><td colspan="2"><b>Ejer bekræftet</b><br>
 Ejeren er kendt.<br>
 Nummeret eller mærkets skæbne er stadig ukendt.</td></tr>
-<tr><td align="center"><b>31</b></td><td colspan="2"><b>Ikke bekræftet</b><br>
+<tr><td align="center"><b>30</b></td><td colspan="2"><b>Ikke bekræftet</b><br>
 Holdet har fundet en mulig ejer.</td></tr>
 </table>
 

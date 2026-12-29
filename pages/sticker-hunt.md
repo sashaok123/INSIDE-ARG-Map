@@ -6,7 +6,7 @@
 
 <h1><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/banner-hunt-en-light.avif"><img src="../.github/readme/banner-hunt-en-dark.avif" width="100%" alt="Sticker hunt"></picture></h1>
 
-<p align="center"><b>Each INSIDE Collector’s Edition box held one numbered sticker with a slash, a dash or a dot.</b><br>
+<p align="center"><b>Inside the box of the INSIDE Collector’s Edition is a paper bag. The sticker on it bears a number and one sign: a slash, a dash or a dot.</b><br>
 The signs form a row of 108 places that players can’t yet read, so they need photos for the 42 empty places.</p>
 
 <table>
@@ -52,7 +52,7 @@ The signs match in all 18 known repeats.</p>
 </table>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · September 27, 2026 · A report of a dot on 369"></a></td><td width="880" colspan="2"><sub>September 27, 2026</sub> · <b>A report of a dot on 369</b><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · September 27, 2026 · On 22 September 2026 Byokugen reported •369 under Oddheader’s video. Raezores shared the comment on Discord on 27 September."></a></td><td width="880" colspan="2"><sub>September 27, 2026</sub> · <b>On 22 September 2026 Byokugen reported •369 under Oddheader’s video. Raezores shared the comment on Discord on 27 September.</b><br>
 All eight dots in the photos fall between places 84 and 98.<br>
 The dot reported on sticker 369 would go at 45, so that place stays empty until a photo arrives.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · September 27, 2026 · A report of a dot on 427"></a></td><td colspan="2"><sub>September 27, 2026</sub> · <b>A report of a dot on 427</b><br>
@@ -90,18 +90,18 @@ Stickers 038, 194 and 252 had slashes.<br>
 Sticker 193 had a dot.</td></tr>
 </table>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-arrivals-en-light.avif"><img src="../.github/readme/hunt-arrivals-en-dark.avif" width="100%" alt="New sticker numbers in photos by year"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-arrivals-en-light.avif"><img src="../.github/readme/hunt-arrivals-en-dark.avif" width="100%" alt="59 new numbers in 2020. Numbers/places at year end. 2019 3/3 · 2020 62/53 · 2021 67/57 · 2022 70/59 · 2023 71/59 · 2024 74/60 · 2025 80/64 · 2026 84/66"></picture>
 
 <details>
 <summary><b>Numbers and places by year</b></summary>
 
-<p align="center"><b>The table counts new sticker numbers in photos and new places in the row. The sticker records also show who first reported both the number and the symbol and when, with or without a photo.</b></p>
+<p align="center"><b>The table counts new sticker numbers and new places in the row. Each date marks the first report of both the number and the sign, with or without a photo.</b></p>
 
 <table>
 <tr><th width="132" align="center">Year</th><th width="440" align="center">Numbers</th><th width="440" align="center">Places</th></tr>
 <tr><td align="center">2019</td><td align="center">3</td><td align="center">3</td></tr>
-<tr><td align="center">2020</td><td align="center">58</td><td align="center">49</td></tr>
-<tr><td align="center">2021</td><td align="center">6</td><td align="center">5</td></tr>
+<tr><td align="center">2020</td><td align="center">59</td><td align="center">50</td></tr>
+<tr><td align="center">2021</td><td align="center">5</td><td align="center">4</td></tr>
 <tr><td align="center">2022</td><td align="center">3</td><td align="center">2</td></tr>
 <tr><td align="center">2023</td><td align="center">1</td><td align="center">0</td></tr>
 <tr><td align="center">2024</td><td align="center">3</td><td align="center">1</td></tr>
@@ -110,12 +110,12 @@ Sticker 193 had a dot.</td></tr>
 </table>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/787431236343431179"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · On 12 December 2020 Twinysam reported 62 stickers."></a></td><td width="880" colspan="2">On 12 December 2020 Twinysam reported 62 stickers.<br>
-By the dates of the photos in this table, players had documented 61 numbers by the end of 2020.</td></tr>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/787431236343431179"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · On 12 December 2020 Twinysam reported 62 stickers."></a></td><td width="880" colspan="2">On 12 December 2020 Twinysam reported 62 stickers.<br>
+The timeline also shows 62 numbers for 53 places by the end of 2020.</td></tr>
 <tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L33"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · The team’s list dates •097 to January 2020."></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · HTML_Earth · •097 · 2020"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/823581676960612442"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The photo of •097 used in the table"></a></td><td width="880" colspan="2">The team’s list dates •097 to January 2020.<br>
-The table counts •097 in 2021 because it uses the photo dated 22 March 2021.</td></tr>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/663738149939314698"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Pitch Bright reported •097 on 6 January 2020."></a></td><td width="880" colspan="2">Pitch Bright reported •097 on 6 January 2020.<br>
+The photo came on 26 January.</td></tr>
 </table>
 
 </details>
@@ -124,10 +124,10 @@ The table counts •097 in 2021 because it uses the photo dated 22 March 2021.</
 <summary><b>The search after the first winter</b></summary>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/696440104364802048"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · March 22, 2020 to June 19, 2020 · 26 new places from March to June"></a></td><td width="880" colspan="2"><sub>March 22, 2020 to June 19, 2020</sub> · <b>26 new places from March to June</b><br>
-From January until Oddheader’s video on 20 April, players found 39 numbers, nine from 18 to 25 March.<br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/696440104364802048"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · March 18, 2020 to June 19, 2020 · 26 new places from March to June"></a></td><td width="880" colspan="2"><sub>March 18, 2020 to June 19, 2020</sub> · <b>26 new places from March to June</b><br>
+From January until Oddheader’s video on 20 April, players found 40 numbers, ten from 18 to 25 March.<br>
 Players searched eBay, Reddit and Facebook and wrote to owners.<br>
-March added 8 places, April 11, May 4 and June 3.<br>
+March added 9 places, April 10, May 4 and June 3.<br>
 Raezores first reported 13 of the 31 new numbers and their symbols from March through June.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · July 4, 2020 to January 30, 2021 · Sticker 002 and a five-month wait"></a></td><td colspan="2"><sub>July 4, 2020 to January 30, 2021</sub> · <b>Sticker 002 and a five-month wait</b><br>
 In July Raezores shared a photo from a Facebook group.<br>
@@ -162,7 +162,7 @@ No picture stood out when Ian compared the results with random grids.</td></tr>
 <h2 align="center">Where the search for stickers began</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · December 22, 2026 · The team’s list before •300"></a></td><td width="880" colspan="2"><sub>December 22, 2026</sub> · <b>The team’s list before •300</b><br>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L96"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · December 25, 2026 · The team’s list with •300"></a></td><td width="880" colspan="2"><sub>December 25, 2026</sub> · <b>The team’s list with •300</b><br>
 The bars show where the search began for the 51 entries with photos that Raezores helped document.<br>
 The eBay count rose to 14 when Raezores found •300 on 25 December 2026.</td></tr>
 <tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L15-L97"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Numbered stickers in the team’s list"></a><br>
@@ -171,7 +171,7 @@ The eBay count rose to 14 when Raezores found •300 on 25 December 2026.</td></
 Raezores helped find 48 of the stickers, some together with other players.<br>
 For 242, 312 and 475, Raezores added information later.<br>
 The list also credits Raezores in 38 of 49 entries for lost stickers and 49 of 52 entries with no known number.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · An eBay alert led Raezores to a photo of sticker 300 on the paper bag."></a></td><td colspan="2"><b>An eBay alert led Raezores to a photo of sticker 300 on the paper bag.</b><br>
+<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · On 25 December 2026 Raezores reported finding a listing by noir.sol on eBay. One photo showed sticker 300 on the paper bag."></a></td><td colspan="2"><b>On 25 December 2026 Raezores reported finding a listing by noir.sol on eBay. One photo showed sticker 300 on the paper bag.</b><br>
 The dot filled place 84.<br>
 That brought the total to 66 of 108 places, with 42 still empty.</td></tr>
 </table>
@@ -336,7 +336,7 @@ Raezores bought a tungsten coin to replace the sticker sent to Playdead.</td></t
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores · December 25, 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> <sub>December 25, 2026</sub><br>
-An eBay alert led Raezores to a photo of sticker 300 on the paper bag.<br>
+On 25 December 2026 Raezores reported finding a listing by noir.sol on eBay. One photo showed sticker 300 on the paper bag.<br>
 The dot filled place 84.<br>
 That brought the total to 66 of 108 places, with 42 still empty.</td></tr>
 <tr><td align="center"><a href="https://www.ebay.com/itm/198890038074"><img src="../.github/readme/links/link-inline-image-en.avif" height="28" alt="eBay · Photo · noir.sol · December 25, 2026"></a></td><td colspan="2">Photo · <picture><img src="../.github/readme/initials/4e.svg" width="24" align="absmiddle" alt="noir.sol"></picture>&nbsp;<b>noir.sol</b> <sub>December 25, 2026</sub></td></tr>
@@ -351,7 +351,7 @@ That brought the total to 66 of 108 places, with 42 still empty.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552077397493424272/1560012109432102975"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Kappa · September 25, 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-kappa.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> <sub>September 25, 2026</sub><br>
+<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1552077397493424272/1553016082389012502"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Kappa · September 25, 2026"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-github-kappa.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> <sub>September 25, 2026</sub><br>
 Raezores shared a photo of 324 from Twitter.<br>
 When Kappa arranged the signs in a grid of 9 by 12, this slash went in the last place.<br>
 The number divides evenly by 108.</td></tr>
@@ -401,14 +401,14 @@ Several numbers can fill the same place.</td></tr>
 </table>
 
 <table>
-<tr><td width="72" align="center"><b>42</b></td><td width="940" colspan="2"><b>Confirmed lost</b><br>
+<tr><td width="72" align="center"><b>41</b></td><td width="940" colspan="2"><b>Confirmed lost</b><br>
 The team confirmed the loss.</td></tr>
-<tr><td align="center"><b>7</b></td><td colspan="2"><b>Probably lost</b><br>
+<tr><td align="center"><b>8</b></td><td colspan="2"><b>Probably lost</b><br>
 The team suspects a loss but has no confirmation.</td></tr>
-<tr><td align="center"><b>21</b></td><td colspan="2"><b>Owner confirmed</b><br>
+<tr><td align="center"><b>22</b></td><td colspan="2"><b>Owner confirmed</b><br>
 Someone owned the box.<br>
 The number or the fate of the sticker is still unknown.</td></tr>
-<tr><td align="center"><b>31</b></td><td colspan="2"><b>Not confirmed</b><br>
+<tr><td align="center"><b>30</b></td><td colspan="2"><b>Not confirmed</b><br>
 The team found a possible owner.</td></tr>
 </table>
 
