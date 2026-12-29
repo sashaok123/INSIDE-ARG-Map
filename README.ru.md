@@ -195,7 +195,7 @@
 <td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="204" alt="2025 · Мальчик на берегу в моде Kappa от 5 ноября 2026 года"></a></td>
 <td width="685" colspan="2" valign="middle">25 октября ghaith показывает две вырезанные сцены. В одной Сгусток выпускает мальчика на берег, в другой у мальчика взрывается голова.<br>
 На снимке видна сцена из мода Kappa от 5 ноября 2026 года.<br>
-23 и 24 декабря зрители Oddheader показывают стикеры 476, 072 и 317. В ряду знаков заполняются три пропуска.</td>
+22 декабря выходит ролик Oddheader об INSIDE и других играх. 23 и 24 декабря TheNinjaDefuse и ColinFrick заполняют три пропуска в ряду знаков стикерами 476, 072 и 317.</td>
 </tr>
 <tr>
 <td width="230" align="center" valign="middle"><p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="204" alt="2026 · Принтер на Android"></a></p>
