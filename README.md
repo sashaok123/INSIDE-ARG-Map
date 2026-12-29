@@ -173,8 +173,8 @@ Its 41st step, laid over the picture from the printer, spells LIFE DETECTED.</td
 </tr>
 <tr>
 <td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · The Huddle beside the safe"></a></td>
-<td width="685" colspan="2" valign="middle">On 25 January Raezores posted two eBay links in the Discord channel #solving-arg. In a photo from seller roma_kreu’s listing, Raezores spotted a dash. A member whose account was later deleted read the number as 178.<br>
-On 29 January Raezores shared clearer photos from roma_kreu in the same channel. Stickers 178 and 179 both show a dash.<br>
+<td width="685" colspan="2" valign="middle">On 25 January Raezores posted two eBay links in the Discord channel #solving-arg. In a photo from the seller’s listing, Raezores spotted a dash. A member whose account was later deleted read the number as 178.<br>
+On 29 January Raezores shared clearer photos from the seller in the same channel. Stickers 178 and 179 both show a dash.<br>
 On 30 January ghaith showed the Huddle beside a safe. A script by ghaith lets the player switch between the boy and the Huddle.</td>
 </tr>
 <tr>

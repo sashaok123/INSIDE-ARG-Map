@@ -174,8 +174,8 @@ Lægger man mønsterets 41. trin oven på billedet fra printeren, står der LIFE
 </tr>
 <tr>
 <td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · Huddle ved pengeskabet"></a></td>
-<td width="685" colspan="2" valign="middle">Den 25. januar delte Raezores to eBay-links i Discord-kanalen #solving-arg. Raezores så en streg på et foto i sælgeren roma_kreus annonce. En deltager med en nu slettet konto læste nummeret som 178.<br>
-Den 29. januar delte Raezores tydeligere billeder fra roma_kreu i samme kanal. Mærke 178 og 179 har begge en streg.<br>
+<td width="685" colspan="2" valign="middle">Den 25. januar delte Raezores to eBay-links i Discord-kanalen #solving-arg. Raezores så en streg på et foto i sælgerens annonce. En deltager med en nu slettet konto læste nummeret som 178.<br>
+Den 29. januar delte Raezores tydeligere billeder fra sælgeren i samme kanal. Mærke 178 og 179 har begge en streg.<br>
 Den 30. januar viste ghaith Huddle ved et pengeskab. Med et lille program fra ghaith kan spilleren skifte mellem drengen og Huddle.</td>
 </tr>
 <tr>
