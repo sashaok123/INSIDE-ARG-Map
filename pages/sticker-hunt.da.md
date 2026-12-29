@@ -1,7 +1,11 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="sticker-hunt.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="sticker-hunt.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="sticker-hunt.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-en-medium.avif"><img src="../.github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-da-current-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-da-current-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-da-current-medium.avif"><img src="../.github/readme/links/language-da-current-wide.avif" width="33.33%" alt="Dansk"></picture><a href="sticker-hunt.ru.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-ru-medium.avif"><img src="../.github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+</p>
+
+<p align="center">
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a>
 </p>
 
 <h1><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/banner-hunt-da-light.avif"><img src="../.github/readme/banner-hunt-da-dark.avif" width="100%" alt="Jagten på klistermærker"></picture></h1>
@@ -454,7 +458,7 @@ Respekter et nej eller et manglende svar.</td></tr>
 > 
 > Hvis du vil, kommer dit navn med i historien om jagten på hjemmesiden, i bøgerne og på GitHub.
 > 
-> `https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt`<br>
+> `https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&at=hunt`<br>
 > `https://discord.gg/dS7uYDNzrw`<br>
 > `https://github.com/twinysam/INSIDE-ARG/issues/new`
 
@@ -485,11 +489,11 @@ Den 21. april åbnede twinysam arkivet for alle.<br>
 Fra en gåde kan man følge sporene til et foto, en gemt fil eller den oprindelige besked.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Arkivet"></a></td><td colspan="2" valign="middle"><b>Arkivet</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Listen over mærker"></a></td><td colspan="2" valign="middle"><b>Listen over mærker</b></td></tr>
-<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="sashaok123.github.io · 2026. Kortet og bogen"></a></td><td colspan="2" valign="middle"><b>Kortet og bogen</b> <sub>2026</sub><br>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="sashaok123.github.io · 2026. Kortet og bogen"></a></td><td colspan="2" valign="middle"><b>Kortet og bogen</b> <sub>2026</sub><br>
 Kappa samlede fundene på kortet og i en bog.<br>
 Siden bruger en gemt kopi af holdets liste fra GitHub.<br>
 Hvert kort om et mistet eller ukendt mærke har et link til posten.</td></tr>
-<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=flow"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="sashaok123.github.io · Kort over fund"></a></td><td colspan="2" valign="middle"><b>Kort over fund</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="sashaok123.github.io · Kort over fund"></a></td><td colspan="2" valign="middle"><b>Kort over fund</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/sashaok123/INSIDE-ARG-Map"><img src="../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Projekt på GitHub"></a></td><td colspan="2" valign="middle"><b>Projekt på GitHub</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/live/twinysam.json"><img src="../.github/readme/links/link-inline-file-da.avif" height="28" alt="JSON · Sidens liste"></a></td><td colspan="2" valign="middle"><b>Sidens liste</b></td></tr>
 </table>
@@ -516,7 +520,7 @@ Skriv gerne, hvis æsken er forseglet.</td></tr>
 <p align="center"><b>Vælg, hvor du vil sende billedet.</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src="../.github/readme/links/card-website-da.avif" width="32%" alt="Hjemmeside uden login"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&amp;at=hunt"><img src="../.github/readme/links/card-website-da.avif" width="32%" alt="Hjemmeside uden login"></a>
 <a href="https://discord.gg/dS7uYDNzrw"><img src="../.github/readme/links/card-discord-ru.avif" width="32%" alt="Playdead Unofficial på Discord"></a>
 <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src="../.github/readme/links/card-github-ru.avif" width="32%" alt="GitHub (alle kan se de vedhæftede filer)"></a>
 </p>
@@ -565,7 +569,7 @@ Har du mistet dit eget mærke, så skriv det, så spillerne kan holde op med at 
 > 
 > Hvis du vil, kommer dit navn med i historien om jagten på hjemmesiden, i bøgerne og på GitHub.
 > 
-> `https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt`<br>
+> `https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&at=hunt`<br>
 > `https://discord.gg/dS7uYDNzrw`<br>
 > `https://github.com/twinysam/INSIDE-ARG/issues/new`
 
@@ -617,7 +621,7 @@ Raezores fandt ejere og gemte deres svar.<br>
 På twinysams liste kan man se, hvem der hjalp med at finde mærkerne.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663425393503764481"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Den fælles liste"></a></td><td colspan="2" valign="middle"><b>Den fælles liste</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Søgemetoder"></a></td><td colspan="2" valign="middle"><b>Søgemetoder</b></td></tr>
-<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt&amp;part=people"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="sashaok123.github.io · Personer"></a></td><td colspan="2" valign="middle"><b>Personer</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&amp;at=hunt&amp;part=people"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="sashaok123.github.io · Personer"></a></td><td colspan="2" valign="middle"><b>Personer</b></td></tr>
 </table>
 
 <h3 align="center">Fund i spillets filer</h3>
@@ -638,5 +642,9 @@ Kappa samlede dele af billederne og læste ordene “the end”.</td></tr>
 </p>
 
 <p align="center">
-<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="sticker-hunt.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src="../.github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="sticker-hunt.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
+<a href="../README.da.md"><img src="../.github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="#top"><img src="../.github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
+</p>
+
+<p align="center">
+<a href="sticker-hunt.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-en-medium.avif"><img src="../.github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-da-current-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-da-current-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-da-current-medium.avif"><img src="../.github/readme/links/language-da-current-wide.avif" width="33.33%" alt="Dansk"></picture><a href="sticker-hunt.ru.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-ru-medium.avif"><img src="../.github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
 </p>

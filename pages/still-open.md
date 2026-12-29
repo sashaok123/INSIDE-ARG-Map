@@ -1,7 +1,11 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="still-open.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="still-open.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-en-current-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-en-current-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-en-current-medium.avif"><img src="../.github/readme/links/language-en-current-wide.avif" width="33.33%" alt="English"></picture><a href="still-open.da.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-da-medium.avif"><img src="../.github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="still-open.ru.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-ru-medium.avif"><img src="../.github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+</p>
+
+<p align="center">
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a>
 </p>
 
 <h1><picture><img src="../.github/readme/head-open-en.avif" width="100%" alt="Not solved yet"></picture></h1>
@@ -477,7 +481,7 @@ look for a copy of the page from December 2017.</td></tr>
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=hidden-text-hidde-page-html"><img src="../.github/readme/small/aux_hidde.avif" width="260" alt="Hidden text with HIDDE on page __.html"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=hidden-text-hidde-page-html"><img src="../.github/readme/small/aux_hidde.avif" width="430" alt="Hidden text with HIDDE on page __.html"></a>
 </p>
 
 <table>
@@ -567,7 +571,7 @@ lay the two sets of rectangles over each other and write down every difference.<
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=column-x-dots-page-terminateall"><img src="../.github/readme/small/hidden_x_signs.avif" width="260" alt="Hidden x signs and dots on the page terminateall"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=column-x-dots-page-terminateall"><img src="../.github/readme/small/hidden_x_signs.avif" width="430" alt="Hidden x signs and dots on the page terminateall"></a>
 </p>
 
 <table>
@@ -656,5 +660,9 @@ It also keeps the ideas that did not work out, so that you don't have to try the
 </p>
 
 <p align="center">
-<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <picture><img src="../.github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="still-open.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="still-open.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+<a href="../README.md"><img src="../.github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <a href="#top"><img src="../.github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+</p>
+
+<p align="center">
+<picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-en-current-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-en-current-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-en-current-medium.avif"><img src="../.github/readme/links/language-en-current-wide.avif" width="33.33%" alt="English"></picture><a href="still-open.da.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-da-medium.avif"><img src="../.github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="still-open.ru.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-ru-medium.avif"><img src="../.github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
 </p>

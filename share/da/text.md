@@ -1,7 +1,11 @@
+<p align="center">
+<a href="../en/text.md"><picture><source media="(max-width: 389px)" srcset="../../.github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset="../../.github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset="../../.github/readme/links/language-en-medium.avif"><img src="../../.github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><picture><source media="(max-width: 389px)" srcset="../../.github/readme/links/language-da-current-compact.avif"><source media="(max-width: 539px)" srcset="../../.github/readme/links/language-da-current-phone.avif"><source media="(max-width: 839px)" srcset="../../.github/readme/links/language-da-current-medium.avif"><img src="../../.github/readme/links/language-da-current-wide.avif" width="33.33%" alt="Dansk"></picture><a href="../ru/text.md"><picture><source media="(max-width: 389px)" srcset="../../.github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset="../../.github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset="../../.github/readme/links/language-ru-medium.avif"><img src="../../.github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+</p>
+
 ## Kort opslag
 
 Send et foto af dit INSIDE-klistermærke! Vis tegn og nummer. På GitHub kan alle se fotoet.
-https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
+https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&at=hunt
 https://discord.gg/dS7uYDNzrw
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
@@ -16,7 +20,7 @@ Tegnene på klistermærkerne er en del af en gåde. Der mangler stadig 42 af 108
 Send dit foto her
 
 Hjemmeside · Tjek nummeret og send et foto eller et link uden en konto.
-https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
+https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&at=hunt
 
 Discord · Tal med holdet på serveren Playdead Unofficial.
 https://discord.gg/dS7uYDNzrw
@@ -39,7 +43,7 @@ Tegnene på klistermærkerne er en del af en gåde. Der mangler stadig 42 af 108
 Send dit foto her
 
 Hjemmeside · Tjek nummeret og send et foto eller et link uden en konto.
-https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
+https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&at=hunt
 
 Discord · Tal med holdet på serveren Playdead Unofficial.
 https://discord.gg/dS7uYDNzrw
@@ -62,3 +66,7 @@ I den åbne æske med samlerudgaven af INSIDE ligger en sort papirpakke ved side
 ## Overskrift til Reddit
 
 Send et foto af dit INSIDE-klistermærke!
+
+<p align="center">
+<a href="../en/text.md"><picture><source media="(max-width: 389px)" srcset="../../.github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset="../../.github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset="../../.github/readme/links/language-en-medium.avif"><img src="../../.github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><picture><source media="(max-width: 389px)" srcset="../../.github/readme/links/language-da-current-compact.avif"><source media="(max-width: 539px)" srcset="../../.github/readme/links/language-da-current-phone.avif"><source media="(max-width: 839px)" srcset="../../.github/readme/links/language-da-current-medium.avif"><img src="../../.github/readme/links/language-da-current-wide.avif" width="33.33%" alt="Dansk"></picture><a href="../ru/text.md"><picture><source media="(max-width: 389px)" srcset="../../.github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset="../../.github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset="../../.github/readme/links/language-ru-medium.avif"><img src="../../.github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+</p>

@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="README.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src=".github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture>
+<a href="README.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-medium.avif"><img src=".github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><a href="README.da.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-current-medium.avif"><img src=".github/readme/links/language-ru-current-wide.avif" width="33.33%" alt="Русский"></picture>
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src=".github/readme/links/card-website-ru.avif" width="32%" alt="Сайт без регистрации"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-ru.avif" width="32%" alt="Сервер Playdead Unofficial в Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src=".github/readme/links/card-github-ru.avif" width="32%" alt="GitHub. Вложения видны всем."></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers&amp;at=hunt"><img src=".github/readme/links/card-website-ru.avif" width="32%" alt="Сайт без регистрации"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-ru.avif" width="32%" alt="Сервер Playdead Unofficial в Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src=".github/readme/links/card-github-ru.avif" width="32%" alt="GitHub. Вложения видны всем."></a>
 </p>
 
 <a id="credits"></a>
@@ -162,7 +162,7 @@
 Большая картинка на ней похожа на сплошной шум, но и в нём нашлись планета и ещё один адрес.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Квадрат из девяти фонов стикеров"></a></td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Девять фонов стикеров"></a></td>
 <td width="685" colspan="2" valign="middle">На стикерах из коллекционного издания есть едва заметные фрагменты картинки.<br>
 Разных фрагментов девять, и вместе они сложились в адрес на terminal41.link.<br>
 Он вёл к вопросу: отключить терминал, да или нет?<br>
@@ -176,8 +176,8 @@
 </tr>
 <tr>
 <td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · Сгусток у сейфа"></a></td>
-<td width="685" colspan="2" valign="middle">25 января Raezores замечает на снимке тире. Участник Discord с удалённой учётной записью читает номер 178.<br>
-29 января Raezores публикует снимки продавца со стикерами 178 и 179.<br>
+<td width="685" colspan="2" valign="middle">25 января Raezores публикует в канале Discord #solving-arg две ссылки на eBay. На фото из объявления Raezores замечает тире. Участник с удалённой учётной записью читает номер 178.<br>
+29 января Raezores публикует в том же канале более чёткие снимки продавца. На стикерах 178 и 179 видно тире.<br>
 30 января ghaith показывает Сгусток у сейфа. Программа ghaith позволяет переключаться между мальчиком и Сгустком.</td>
 </tr>
 <tr>
@@ -306,7 +306,7 @@
 </p>
 
 <p align="center">
-<a href="README.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src=".github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture> <a href="#top"><img src=".github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+<a href="#top"><img src=".github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
 </p>
 
 <a id="playdead"></a>
@@ -316,3 +316,7 @@
 Студия Playdead создала INSIDE и владеет правами на игру и её графику.<br>
 Это проект поклонников игры, Playdead и iam8bit к нему отношения не имеют.</td></tr>
 </table>
+
+<p align="center">
+<a href="README.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-medium.avif"><img src=".github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><a href="README.da.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-current-medium.avif"><img src=".github/readme/links/language-ru-current-wide.avif" width="33.33%" alt="Русский"></picture>
+</p>

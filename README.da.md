@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="README.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src=".github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<a href="README.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-medium.avif"><img src=".github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-current-medium.avif"><img src=".github/readme/links/language-da-current-wide.avif" width="33.33%" alt="Dansk"></picture><a href="README.ru.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@ Er æsken forseglet, så skriv det blot.</td></tr>
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src=".github/readme/links/card-website-da.avif" width="32%" alt="Hjemmeside uden login"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-ru.avif" width="32%" alt="Playdead Unofficial på Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src=".github/readme/links/card-github-ru.avif" width="32%" alt="GitHub. Alle kan se de vedhæftede filer."></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&amp;at=hunt"><img src=".github/readme/links/card-website-da.avif" width="32%" alt="Hjemmeside uden login"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-ru.avif" width="32%" alt="Playdead Unofficial på Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src=".github/readme/links/card-github-ru.avif" width="32%" alt="GitHub. Alle kan se de vedhæftede filer."></a>
 </p>
 
 <a id="credits"></a>
@@ -160,7 +160,7 @@ Stemmen nævnte siden gate/98 på terminal41.link.<br>
 Her lå et stort billede fuldt af støj, og i støjen gemte der sig en planet og endnu en adresse.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Ni mærkebaggrunde i et kvadrat"></a></td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Ni mærkebaggrunde"></a></td>
 <td width="685" colspan="2" valign="middle">På klistermærkerne fra samlerudgaven er der blege stykker af et billede i baggrunden.<br>
 Der er ni forskellige, og tilsammen viser de en adresse på terminal41.link.<br>
 Den førte til et spørgsmål: Skal terminalen lukkes ned, ja eller nej?<br>
@@ -174,8 +174,8 @@ Lægger man mønsterets 41. trin oven på billedet fra printeren, står der LIFE
 </tr>
 <tr>
 <td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · Huddle ved pengeskabet"></a></td>
-<td width="685" colspan="2" valign="middle">Den 25. januar så Raezores en streg på billedet. En Discord-deltager med en nu slettet konto læste nummeret som 178.<br>
-Den 29. januar delte Raezores sælgerens billeder af mærke 178 og 179.<br>
+<td width="685" colspan="2" valign="middle">Den 25. januar delte Raezores to eBay-links i Discord-kanalen #solving-arg. Raezores så en streg på et foto i sælgerens annonce. En deltager med en nu slettet konto læste nummeret som 178.<br>
+Den 29. januar delte Raezores tydeligere billeder fra sælgeren i samme kanal. Mærke 178 og 179 har begge en streg.<br>
 Den 30. januar viste ghaith Huddle ved et pengeskab. Med et lille program fra ghaith kan spilleren skifte mellem drengen og Huddle.</td>
 </tr>
 <tr>
@@ -302,7 +302,7 @@ Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
 </p>
 
 <p align="center">
-<a href="README.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <picture><img src=".github/readme/links/nav-da-now-en.avif" height="34" alt="Dansk"></picture> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src=".github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
+<a href="#top"><img src=".github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
 </p>
 
 <a id="playdead"></a>
@@ -312,3 +312,7 @@ Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
 Playdead skabte INSIDE og ejer spillet og dets grafik.<br>
 Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.</td></tr>
 </table>
+
+<p align="center">
+<a href="README.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-medium.avif"><img src=".github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-current-medium.avif"><img src=".github/readme/links/language-da-current-wide.avif" width="33.33%" alt="Dansk"></picture><a href="README.ru.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+</p>

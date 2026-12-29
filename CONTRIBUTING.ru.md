@@ -1,7 +1,11 @@
 <a id="top"></a>
 
 <p align="center">
-<a href="README.ru.md"><img src=".github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="CONTRIBUTING.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="CONTRIBUTING.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src=".github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture>
+<a href="CONTRIBUTING.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-medium.avif"><img src=".github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><a href="CONTRIBUTING.da.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-current-medium.avif"><img src=".github/readme/links/language-ru-current-wide.avif" width="33.33%" alt="Русский"></picture>
+</p>
+
+<p align="center">
+<a href="README.ru.md"><img src=".github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a>
 </p>
 
 <h1 align="center">Как прислать находку для карты</h1>
@@ -67,7 +71,7 @@
 <p align="center"><b>Выберите, куда отправить снимок.</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src=".github/readme/links/card-website-ru.avif" width="32%" alt="Сайт без регистрации"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-ru.avif" width="32%" alt="Сервер Playdead Unofficial в Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src=".github/readme/links/card-github-ru.avif" width="32%" alt="GitHub. Вложения видны всем."></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers&amp;at=hunt"><img src=".github/readme/links/card-website-ru.avif" width="32%" alt="Сайт без регистрации"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-ru.avif" width="32%" alt="Сервер Playdead Unofficial в Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src=".github/readme/links/card-github-ru.avif" width="32%" alt="GitHub. Вложения видны всем."></a>
 </p>
 
 <table>
@@ -131,5 +135,9 @@
 </table>
 
 <p align="center">
-<a href="README.ru.md"><img src=".github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="CONTRIBUTING.md"><img src=".github/readme/links/nav-en-en.avif" height="34" alt="English"></a> <a href="CONTRIBUTING.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <picture><img src=".github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture> <a href="#top"><img src=".github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+<a href="README.ru.md"><img src=".github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="#top"><img src=".github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+</p>
+
+<p align="center">
+<a href="CONTRIBUTING.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-medium.avif"><img src=".github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><a href="CONTRIBUTING.da.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-current-medium.avif"><img src=".github/readme/links/language-ru-current-wide.avif" width="33.33%" alt="Русский"></picture>
 </p>

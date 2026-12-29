@@ -1,10 +1,11 @@
 <a id="top"></a>
 
 <p align="center">
+<a href="README.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-en-medium.avif"><img src="../.github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><a href="README.da.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-da-medium.avif"><img src="../.github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-ru-current-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-ru-current-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-ru-current-medium.avif"><img src="../.github/readme/links/language-ru-current-wide.avif" width="33.33%" alt="Русский"></picture>
+</p>
+
+<p align="center">
 <a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a>
-<a href="README.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a>
-<a href="README.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a>
-<picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture>
 </p>
 
 <h1 align="center">Пришлите фото своего стикера из INSIDE!</h1>
@@ -23,7 +24,7 @@
 <p align="center"><b>На сайте можно прислать снимок без регистрации.</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src="../.github/readme/links/card-website-ru.avif" width="32%" alt="Сайт без регистрации"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers&amp;at=hunt"><img src="../.github/readme/links/card-website-ru.avif" width="32%" alt="Сайт без регистрации"></a>
 <a href="https://discord.gg/dS7uYDNzrw"><img src="../.github/readme/links/card-discord-ru.avif" width="32%" alt="Сервер Playdead Unofficial в Discord"></a>
 <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src="../.github/readme/links/card-github-ru.avif" width="32%" alt="GitHub. Вложения видны всем."></a>
 </p>
@@ -76,7 +77,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="en/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="English · Квадрат"></a><br>
 <a href="en/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="English · Широкий"></a><br>
-<a href="en/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="English · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="150" src="../.github/readme/share/en.avif" alt="English · Send a photo of your INSIDE sticker!"></picture></p></td></tr>
+<a href="en/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="English · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="480" src="../.github/readme/share/en.avif" alt="English · Send a photo of your INSIDE sticker!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Русский</h3>
@@ -89,7 +90,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="ru/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="Русский · Квадрат"></a><br>
 <a href="ru/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="Русский · Широкий"></a><br>
-<a href="ru/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Русский · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="150" src="../.github/readme/share/ru.avif" alt="Русский · Пришлите фото своего стикера из INSIDE!"></picture></p></td></tr>
+<a href="ru/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Русский · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="480" src="../.github/readme/share/ru.avif" alt="Русский · Пришлите фото своего стикера из INSIDE!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Dansk</h3>
@@ -102,7 +103,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="da/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="Dansk · Квадрат"></a><br>
 <a href="da/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="Dansk · Широкий"></a><br>
-<a href="da/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Dansk · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="150" src="../.github/readme/share/da.avif" alt="Dansk · Send et foto af dit INSIDE-klistermærke!"></picture></p></td></tr>
+<a href="da/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Dansk · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="480" src="../.github/readme/share/da.avif" alt="Dansk · Send et foto af dit INSIDE-klistermærke!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Español</h3>
@@ -115,7 +116,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="es/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="Español · Квадрат"></a><br>
 <a href="es/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="Español · Широкий"></a><br>
-<a href="es/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Español · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="150" src="../.github/readme/share/es.avif" alt="Español · ¡Envía una foto de tu pegatina INSIDE!"></picture></p></td></tr>
+<a href="es/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Español · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="480" src="../.github/readme/share/es.avif" alt="Español · ¡Envía una foto de tu pegatina INSIDE!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Português (Brasil)</h3>
@@ -128,7 +129,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="pt-br/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="Português (Brasil) · Квадрат"></a><br>
 <a href="pt-br/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="Português (Brasil) · Широкий"></a><br>
-<a href="pt-br/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Português (Brasil) · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="150" src="../.github/readme/share/pt-br.avif" alt="Português (Brasil) · Mande uma foto do seu adesivo de INSIDE!"></picture></p></td></tr>
+<a href="pt-br/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Português (Brasil) · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="480" src="../.github/readme/share/pt-br.avif" alt="Português (Brasil) · Mande uma foto do seu adesivo de INSIDE!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Deutsch</h3>
@@ -141,7 +142,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="de/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="Deutsch · Квадрат"></a><br>
 <a href="de/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="Deutsch · Широкий"></a><br>
-<a href="de/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Deutsch · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="150" src="../.github/readme/share/de.avif" alt="Deutsch · Schick uns ein Foto vom INSIDE-Sticker!"></picture></p></td></tr>
+<a href="de/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Deutsch · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="480" src="../.github/readme/share/de.avif" alt="Deutsch · Schick uns ein Foto vom INSIDE-Sticker!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Français</h3>
@@ -154,7 +155,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="fr/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="Français · Квадрат"></a><br>
 <a href="fr/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="Français · Широкий"></a><br>
-<a href="fr/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Français · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="150" src="../.github/readme/share/fr.avif" alt="Français · Envoyez la photo de l’autocollant INSIDE"></picture></p></td></tr>
+<a href="fr/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Français · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="480" src="../.github/readme/share/fr.avif" alt="Français · Envoyez la photo de l’autocollant INSIDE"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Italiano</h3>
@@ -167,7 +168,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="it/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="Italiano · Квадрат"></a><br>
 <a href="it/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="Italiano · Широкий"></a><br>
-<a href="it/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Italiano · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="150" src="../.github/readme/share/it.avif" alt="Italiano · Invia una foto dell’adesivo di INSIDE!"></picture></p></td></tr>
+<a href="it/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Italiano · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="480" src="../.github/readme/share/it.avif" alt="Italiano · Invia una foto dell’adesivo di INSIDE!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Polski</h3>
@@ -180,7 +181,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="pl/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="Polski · Квадрат"></a><br>
 <a href="pl/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="Polski · Широкий"></a><br>
-<a href="pl/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Polski · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="150" src="../.github/readme/share/pl.avif" alt="Polski · Wyślij zdjęcie swojej naklejki z INSIDE!"></picture></p></td></tr>
+<a href="pl/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="Polski · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="480" src="../.github/readme/share/pl.avif" alt="Polski · Wyślij zdjęcie swojej naklejki z INSIDE!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">日本語</h3>
@@ -193,7 +194,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="ja/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="日本語 · Квадрат"></a><br>
 <a href="ja/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="日本語 · Широкий"></a><br>
-<a href="ja/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="日本語 · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="150" src="../.github/readme/share/ja.avif" alt="日本語 · INSIDEのシールの写真を送ってください！"></picture></p></td></tr>
+<a href="ja/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="日本語 · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="480" src="../.github/readme/share/ja.avif" alt="日本語 · INSIDEのシールの写真を送ってください！"></picture></p></td></tr>
 </table>
 
 <h3 align="center">한국어</h3>
@@ -206,7 +207,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="ko/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="한국어 · Квадрат"></a><br>
 <a href="ko/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="한국어 · Широкий"></a><br>
-<a href="ko/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="한국어 · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="150" src="../.github/readme/share/ko.avif" alt="한국어 · INSIDE 스티커 사진을 보내 주세요!"></picture></p></td></tr>
+<a href="ko/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="한국어 · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="480" src="../.github/readme/share/ko.avif" alt="한국어 · INSIDE 스티커 사진을 보내 주세요!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">简体中文</h3>
@@ -219,7 +220,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="zh/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="简体中文 · Квадрат"></a><br>
 <a href="zh/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="简体中文 · Широкий"></a><br>
-<a href="zh/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="简体中文 · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="150" src="../.github/readme/share/zh.avif" alt="简体中文 · 请把你的《INSIDE》贴纸照片发给我们！"></picture></p></td></tr>
+<a href="zh/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="简体中文 · История"></a></td><td width="880" colspan="2" valign="middle" align="center"><p align="center"><picture><img width="480" src="../.github/readme/share/zh.avif" alt="简体中文 · 请把你的《INSIDE》贴纸照片发给我们！"></picture></p></td></tr>
 </table>
 
 <p align="center">
@@ -235,9 +236,9 @@
 </table>
 
 <p align="center">
-<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a>
-<a href="README.md"><img src="../.github/readme/links/nav-en-en.avif" height="34" alt="English"></a>
-<a href="README.da.md"><img src="../.github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a>
-<picture><img src="../.github/readme/links/nav-ru-now-en.avif" height="34" alt="Русский"></picture>
-<a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+<a href="../README.ru.md"><img src="../.github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="#top"><img src="../.github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
+</p>
+
+<p align="center">
+<a href="README.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-en-medium.avif"><img src="../.github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><a href="README.da.md"><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-da-medium.avif"><img src="../.github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><picture><source media="(max-width: 389px)" srcset="../.github/readme/links/language-ru-current-compact.avif"><source media="(max-width: 539px)" srcset="../.github/readme/links/language-ru-current-phone.avif"><source media="(max-width: 839px)" srcset="../.github/readme/links/language-ru-current-medium.avif"><img src="../.github/readme/links/language-ru-current-wide.avif" width="33.33%" alt="Русский"></picture>
 </p>

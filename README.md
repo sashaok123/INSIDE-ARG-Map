@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<picture><img src=".github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
+<picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-current-medium.avif"><img src=".github/readme/links/language-en-current-wide.avif" width="33.33%" alt="English"></picture><a href="README.da.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="README.ru.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
 </p>
 
 <p align="center">
@@ -159,7 +159,7 @@ The voice named the page gate/98 on terminal41.link.<br>
 The big picture there looks like noise, but it hid a planet and one more address.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Nine sticker backgrounds in a square"></a></td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Nine sticker backgrounds"></a></td>
 <td width="685" colspan="2" valign="middle">The stickers from the Collector's Edition have faint pieces of a picture in the background.<br>
 There are nine different ones, and together they show an address on terminal41.link.<br>
 It led to a question: shut the terminal down, yes or no?<br>
@@ -173,8 +173,8 @@ Its 41st step, laid over the picture from the printer, spells LIFE DETECTED.</td
 </tr>
 <tr>
 <td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · The Huddle beside the safe"></a></td>
-<td width="685" colspan="2" valign="middle">On 25 January Raezores saw a dash in the photo. A Discord member whose account was later deleted read the number as 178.<br>
-On 29 January Raezores shared the seller’s photos of stickers 178 and 179.<br>
+<td width="685" colspan="2" valign="middle">On 25 January Raezores posted two eBay links in the Discord channel #solving-arg. In a photo from the seller’s listing, Raezores spotted a dash. A member whose account was later deleted read the number as 178.<br>
+On 29 January Raezores shared clearer photos from the seller in the same channel. Stickers 178 and 179 both show a dash.<br>
 On 30 January ghaith showed the Huddle beside a safe. A script by ghaith lets the player switch between the boy and the Huddle.</td>
 </tr>
 <tr>
@@ -302,7 +302,7 @@ If the owner accepts it, you can choose to show your name.</td></tr>
 </p>
 
 <p align="center">
-<picture><img src=".github/readme/links/nav-en-now-en.avif" height="34" alt="English"></picture> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src=".github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+<a href="#top"><img src=".github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
 </p>
 
 <a id="playdead"></a>
@@ -312,3 +312,7 @@ If the owner accepts it, you can choose to show your name.</td></tr>
 Playdead created INSIDE and owns the game and its artwork.<br>
 This is a fan project with no connection to Playdead or iam8bit.</td></tr>
 </table>
+
+<p align="center">
+<picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-current-medium.avif"><img src=".github/readme/links/language-en-current-wide.avif" width="33.33%" alt="English"></picture><a href="README.da.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="README.ru.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+</p>
