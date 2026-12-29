@@ -194,13 +194,14 @@ look in the updates of the Android version for other new things with an acorn or
 
 <div align="center">
 
-## Fordsjh Gjfhdfdjfhd Ujhdfr B02
+## The writing on the board and window 7
 
 </div>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=fordsjh-gjfhdfdjfhd-ujhdfr-b02-ford"><img src="../.github/readme/small/ford_text-large.avif" width="838" alt="Above: the text from the game files. Below: the same text on a board and, mirrored, on window 7."></a><br>
-<sub>Above: the text from the game files.<br>
+<sub><code>Fordsjh Gjfhdfdjfhd Ujhdfr B02</code><br>
+Above: the text from the game files.<br>
 Below: the same text on a board and, mirrored, on window 7.<br>
 Letters: game files.<br>
 Board: Atøm, Discord, 3 June 2020.<br>
@@ -496,7 +497,7 @@ find a reading that uses every sign and leaves the slashes where they are.</td><
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=hidden-text-hi-page-done-html"><img src="../media/flow/aux_hi.avif" width="260" alt="Hidden text with HI_ on page DONE.html"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=hidden-text-hi-page-done-html"><img src="../media/flow/aux_hi.avif" width="600" alt="Hidden text with HI_ on page DONE.html"></a>
 </p>
 
 <table>

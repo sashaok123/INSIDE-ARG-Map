@@ -4886,7 +4886,9 @@ But there are two acorns: one on the printer, one under it.
 <td colspan=2><a id="steam-channel_talhante_plays"></a><b>Talhante Plays</b> <sub>July 27, 2016</sub><br>Talhante identified the moment in the trailer when the writing on the glass appears.
 </table>
 
-<a id="puzzle-multipleprobesdispatched"></a><h4>MULTIPLEPROBESDISPATCHED</h4>
+<a id="puzzle-multipleprobesdispatched"></a><h4>Multiple probes dispatched</h4>
+
+<code>MULTIPLEPROBESDISPATCHED</code>
 <table>
 <tr><td width=132 align=center>
 
@@ -5136,7 +5138,9 @@ ftsh looked at about a thousand orders, and only this one gave a whole figure.
 Rows of letters without sense, such as O O M M T T M.
 </table>
 
-<a id="puzzle-lifedetected"></a><h4>LIFEDETECTED</h4>
+<a id="puzzle-lifedetected"></a><h4>Life detected</h4>
+
+<code>LIFEDETECTED</code>
 <table>
 <tr><td width=132 align=center>
 
@@ -5873,7 +5877,9 @@ The server returned error 500.
 <td colspan=2><a id="glenn_gregory"></a><a id="xbox-glenn_gregory"></a><b>Glenn Gregory</b> <sub>January 3, 2019</sub><br>Glenn Gregory described Playdead’s work in Xbox Wire without directly quoting a studio employee.
 </table>
 
-<a id="puzzle-hibernation"></a><h4>HIBERNATIONINPROGRESSREBOOTPENDING</h4>
+<a id="puzzle-hibernation"></a><h4>Hibernation in progress. Reboot pending.</h4>
+
+<code>HIBERNATIONINPROGRESSREBOOTPENDING</code>
 <table>
 <tr><td width=132 align=center>
 
@@ -6145,7 +6151,7 @@ Panda had found the full address in a file list.
 The message gives no example connecting the two addresses.
 </table>
 
-<a id="puzzle-braille_typo"></a><h4>The sign !<br>in place of S in the word DISCOVERED</h4>
+<a id="puzzle-braille_typo"></a><h4>The sign ! in place of S in the word DISCOVERED</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -6349,7 +6355,9 @@ The lines still did not match.
 <td colspan=2><a id="redclover"></a><a id="discord-redclover"></a><b>redclover</b> <sub>July 9, 2018</sub><br>redclover pointed to a single slash on the right of the image.
 </table>
 
-<a id="puzzle-newplanetdiscovered"></a><h4>NEWPLANETDISCOVERED</h4>
+<a id="puzzle-newplanetdiscovered"></a><h4>New planet discovered</h4>
+
+<code>NEWPLANETDISCOVERED</code>
 <table>
 <tr><td width=132 align=center>
 
@@ -6795,7 +6803,7 @@ The real words were softer.
 </table>
 
 <details>
-<summary><b>More contributions (89)</b></summary>
+<summary><b>More contributions (90)</b></summary>
 
 <a id="puzzle-z812"></a><h4>Face in a mask on the backs of the iam8bit pins</h4>
 <table>
@@ -10151,7 +10159,7 @@ Both use the model Acorn43.
 <td colspan=2><b>iV</b> <sub>September 24, 2026</sub><br>According to the post, zlib recognized 12 DEFLATE headers, but this did not prove a complete stream existed.
 </table>
 
-<a id="puzzle-saf_gvylm"></a><h4>Line gvylmveqwr...<br>with plus signs on the page saf_dat_col</h4>
+<a id="puzzle-saf_gvylm"></a><h4>Line gvylmveqwr... with plus signs on the page saf_dat_col</h4>
 <table>
 <tr><td width=132 align=center>
 

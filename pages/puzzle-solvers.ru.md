@@ -4926,7 +4926,9 @@ Kappa пояснил, что провода не работают.<br>
 <td colspan=2><a id="steam-channel_talhante_plays"></a><b>Talhante Plays</b> <sub>27 июля 2016</sub><br>По отметке Talhante в трейлере можно найти кадр с надписью на стекле.
 </table>
 
-<a id="puzzle-multipleprobesdispatched"></a><h4>MULTIPLEPROBESDISPATCHED</h4>
+<a id="puzzle-multipleprobesdispatched"></a><h4>Отправлено несколько зондов</h4>
+
+<code>MULTIPLEPROBESDISPATCHED</code>
 <table>
 <tr><td width=132 align=center>
 
@@ -5178,7 +5180,9 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 Вышли ряды букв без смысла, например O O M M T T M.
 </table>
 
-<a id="puzzle-lifedetected"></a><h4>LIFEDETECTED</h4>
+<a id="puzzle-lifedetected"></a><h4>Обнаружена жизнь</h4>
+
+<code>LIFEDETECTED</code>
 <table>
 <tr><td width=132 align=center>
 
@@ -5919,7 +5923,9 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 <td colspan=2><a id="glenn_gregory"></a><a id="xbox-glenn_gregory"></a><b>Glenn Gregory</b> <sub>3 января 2019</sub><br>В статье Xbox Wire о загадке принтера работа Playdead описана без прямой цитаты сотрудника студии.
 </table>
 
-<a id="puzzle-hibernation"></a><h4>HIBERNATIONINPROGRESSREBOOTPENDING</h4>
+<a id="puzzle-hibernation"></a><h4>Система в спящем режиме. Ожидается перезагрузка.</h4>
+
+<code>HIBERNATIONINPROGRESSREBOOTPENDING</code>
 <table>
 <tr><td width=132 align=center>
 
@@ -6193,7 +6199,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 В сообщении нет примера связи между двумя адресами.
 </table>
 
-<a id="puzzle-braille_typo"></a><h4>Знак !<br>вместо буквы S в слове DISCOVERED</h4>
+<a id="puzzle-braille_typo"></a><h4>Знак ! вместо буквы S в слове DISCOVERED</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -6401,7 +6407,9 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 <td colspan=2><a id="redclover"></a><a id="discord-redclover"></a><b>redclover</b> <sub>9 июля 2018</sub><br>Справа на картинке видна косая черта, которая стоит отдельно от жёлудя.
 </table>
 
-<a id="puzzle-newplanetdiscovered"></a><h4>NEWPLANETDISCOVERED</h4>
+<a id="puzzle-newplanetdiscovered"></a><h4>Открыта новая планета</h4>
+
+<code>NEWPLANETDISCOVERED</code>
 <table>
 <tr><td width=132 align=center>
 
@@ -6849,7 +6857,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 </table>
 
 <details>
-<summary><b>Ещё 89 записей</b></summary>
+<summary><b>Ещё 90 записей</b></summary>
 
 <a id="puzzle-z812"></a><h4>Лицо в маске на обороте значков iam8bit</h4>
 <table>
@@ -10216,7 +10224,7 @@ Playdead нарочно делает их почти случайными, эт�
 <td colspan=2><b>iV</b> <sub>24 сентября 2026</sub><br>По сообщению в чате, zlib распознала 12 заголовков DEFLATE, но это не подтверждало наличие целого потока.
 </table>
 
-<a id="puzzle-saf_gvylm"></a><h4>Строка gvylmveqwr...<br>со знаками плюс на странице saf_dat_col</h4>
+<a id="puzzle-saf_gvylm"></a><h4>Строка gvylmveqwr... со знаками плюс на странице saf_dat_col</h4>
 <table>
 <tr><td width=132 align=center>
 

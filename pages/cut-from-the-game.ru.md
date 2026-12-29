@@ -323,31 +323,31 @@ Huddle называют ком из тел, частью которого мал
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=shoelace"><img src="../.github/readme/small/shoelace-1.avif" width="258" alt="Мальчик завязывает шнурок"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=shoelace"><img src="../.github/readme/small/shoelace-1.avif" width="380" alt="Мальчик завязывает шнурок"></a>
 </p>
 
 <p align="center"><b>Мальчик завязывает шнурок</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=pig_moments"><img src="../.github/readme/small/pig_moments-1.avif" width="260" alt="Две неиспользуемые сцены со свиньёй на ферме"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=pig_moments"><img src="../.github/readme/small/pig_moments-1.avif" width="380" alt="Две неиспользуемые сцены со свиньёй на ферме"></a>
 </p>
 
 <p align="center"><b>Две сцены со свиньёй на ферме</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=club_car"><img src="../.github/readme/small/club_car-1.avif" width="260" alt="Гольф-кар, за руль которого мог бы сесть мальчик"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=club_car"><img src="../.github/readme/small/club_car-1.avif" width="380" alt="Гольф-кар, за руль которого мог бы сесть мальчик"></a>
 </p>
 
 <p align="center"><b>Гольф-кар, за руль которого мог бы сесть мальчик</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=globe"><img src="../media/gamefiles/globe-1.avif" width="153" alt="Глобус с маленьким Huddle внутри"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=globe"><img src="../media/gamefiles/globe-1.avif" width="430" alt="Глобус с маленьким Huddle внутри"></a>
 </p>
 
 <p align="center"><b>Глобус с маленьким Huddle внутри</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=boy_344"><img src="../.github/readme/small/boy_344-1.avif" width="260" alt="По данным Kappa, для 344 из 1730 анимаций мальчика нет прямых ссылок."></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&item=boy_344"><img src="../.github/readme/small/boy_344-1.avif" width="380" alt="По данным Kappa, для 344 из 1730 анимаций мальчика нет прямых ссылок."></a>
 </p>
 
 <p align="center"><b>По данным Kappa, для 344 из 1730 анимаций мальчика нет прямых ссылок.</b></p>

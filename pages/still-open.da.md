@@ -195,13 +195,14 @@ Kig i opdateringerne til Android-versionen efter andre nye ting med et agern ell
 
 <div align="center">
 
-## Fordsjh Gjfhdfdjfhd Ujhdfr B02
+## Teksten på tavlen og rude 7
 
 </div>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=fordsjh-gjfhdfdjfhd-ujhdfr-b02-ford"><img src="../.github/readme/small/ford_text-large.avif" width="838" alt="Øverst: teksten fra spillets filer. Nederst: den samme tekst på en tavle og spejlvendt på vindue 7."></a><br>
-<sub>Øverst: teksten fra spillets filer.<br>
+<sub><code>Fordsjh Gjfhdfdjfhd Ujhdfr B02</code><br>
+Øverst: teksten fra spillets filer.<br>
 Nederst: den samme tekst på en tavle og spejlvendt på vindue 7.<br>
 Bogstaver: spillets filer.<br>
 Tavle: Atøm, Discord, 3. juni 2020.<br>
@@ -498,7 +499,7 @@ Find en læsning, der bruger alle tegn og lader skråstregerne stå, hvor de st�
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=hidden-text-hi-page-done-html"><img src="../media/flow/aux_hi.avif" width="260" alt="Skjult tekst med HI_ på siden DONE.html"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=hidden-text-hi-page-done-html"><img src="../media/flow/aux_hi.avif" width="600" alt="Skjult tekst med HI_ på siden DONE.html"></a>
 </p>
 
 <table>
