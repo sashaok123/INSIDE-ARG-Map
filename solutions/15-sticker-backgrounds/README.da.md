@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><b>Et hvidt klistermærke lukkede posen om samlerudgaven af INSIDE.</b></p>
+<p align="center"><b>I æsken med samlerudgaven holdt et hvidt klistermærke papirposen om PS4-spillets etui lukket.</b></p>
 
 <table>
 <tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Svage prikker bag det store tegn danner en del af et billede.</b><br>
@@ -158,7 +158,7 @@ I hvert felt står mærkets nummer, resten med blåt og bogstavet med gult.</td>
 Den 21. februar 2020 genkendte gsBASE printeren.<br>
 Biscy delte en tegning den 18. marts.<br>
 Den 20. marts viste Boognish mærke 066.<br>
-Elleve minutter senere viste aperson1 den første tegning med alle ni dele.<br>
+Tolv minutter senere viste aperson1 den første tegning med alle ni dele.<br>
 <code>2020-03-20_​aperson1_unknown.​png</code></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/699065915123433522"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 13. april 2020, midway23"></a></td><td colspan="2"><picture><img src="../../media/faces/e709c5552b34c24f.avif" width="24" align="absmiddle" alt="midway23"></picture>&nbsp;<b>midway23</b> &nbsp;<sub>13. april 2020</sub><br>
 Eksemplet på A er fra en senere dato. Det er mærke 334 fra midway23 den 13. april 2020.<br>

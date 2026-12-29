@@ -177,7 +177,7 @@ git -C INSIDE-ARG-Map sparse-checkout set solutions/10-pc-acorn-41
 </div>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/folder.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>В <code>materials</code> лежат исходные материалы, в <code>scripts</code> программы для повтора.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/folder.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>В папках 01–19 есть <code>materials</code>. Для решения 20 нужны файлы вашей игры. Программы лежат в <code>scripts</code>.</b><br>
 В некоторых папках есть и <code>tools</code>.<br>
 В списках файлов отмечены оригиналы участников, работы по их описаниям и проверки для карты.<br>
 Там же есть ссылки на страницы авторов.<br>

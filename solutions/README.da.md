@@ -177,7 +177,7 @@ Sammenlign <code>out</code> med <code>result</code>.</td></tr>
 </div>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/folder.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Du finder udgangspunktet i <code>materials</code> og programmerne i <code>scripts</code>.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/folder.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Mappe 01–19 har en mappe med navnet <code>materials</code>. Til opgave 20 skal du bruge dine egne spilfiler. Programmerne ligger i <code>scripts</code>.</b><br>
 Nogle mapper har også <code>tools</code>.<br>
 Fillisterne skelner mellem originale bidrag, filer genskabt efter indlæg og kontroller til kortet.<br>
 De henviser til deltagernes egne sider.<br>
