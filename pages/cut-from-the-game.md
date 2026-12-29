@@ -9,9 +9,9 @@
 <p align="center"><b>The files of INSIDE hold things that a player never sees: a lift that goes down from the secret bunker, a glowing watch for the boy, another ending on the beach.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Mods</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Mods</b><br>
 Players take them out of the files and bring them back in changed versions of the game, called mods.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Review</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Review</b><br>
 The captions identify mods and renders.<br>
 Players have yet to confirm a link between these scenes and a puzzle solution.</td></tr>
 </table>
@@ -42,28 +42,28 @@ Players have yet to confirm a link between these scenes and a puzzle solution.</
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=the_end"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../.github/readme/end-still.avif"><img src="../.github/readme/end.avif" width="100%" alt="Frames from the four columns of a cut sheet in the game files. The picture goes away, dark pieces stay behind and join up below to the words the end in very wide letters. Then the frames are stretched to 16:9 and the letters look normal"></picture></a>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>The files</b><br>
+<tr><td width="132" align="center" valign="middle"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td width="880" colspan="2" valign="middle"><b>The files</b><br>
 The game files hold a picture named <code>FX_​TheSecretScreens</code>, a cut sheet of 128 small frames.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td colspan="2"><b>The animation</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The animation</b><br>
 Read the sheet from the bottom row upwards.<br>
 The people go limp and fall.<br>
 Noise covers the frames.</td></tr>
-<tr><td align="center"><a href="#floor"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="The floor below the bunker"></a></td><td colspan="2"><b>The floor below the bunker</b><br>
+<tr><td align="center" valign="middle"><a href="#floor"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="The floor below the bunker"></a></td><td colspan="2" valign="middle"><b>The floor below the bunker</b><br>
 The finished game never shows this sheet.<br>
 Only the switched-off floor below the bunker refers to it.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>The letters</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The letters</b><br>
 On 24 December 2026 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> read <b>the end</b> in the noise.<br>
 The letters appear when the pieces from four columns of frames line up.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/eye.svg" width="44" alt=""></picture></td><td colspan="2"><b>The picture</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/eye.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The picture</b><br>
 A strip of the letter d is missing.<br>
 At a screen ratio of 16:9 the letters resemble Arial.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/idea.svg" width="44" alt=""></picture></td><td colspan="2"><b>The ideas</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/idea.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The ideas</b><br>
 The ideas that led here go back to 2016.<br>
 They came from <picture><img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b>, <picture><img src="../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i_hate_drm</b>, <picture><img src="../media/faces/e7d9d524bf7ba965.avif" width="24" align="absmiddle" alt="Algorythm"></picture>&nbsp;<b>Algorythm</b>, <picture><img src="../media/faces/7e4edb681efa71bd.avif" width="24" align="absmiddle" alt="Pickles"></picture>&nbsp;<b>Pickles</b>, <picture><img src="../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b>, <picture><img src="../media/faces/529fe4662915aaec.avif" width="24" align="absmiddle" alt="HurgBurg"></picture>&nbsp;<b>HurgBurg</b> and <picture><img src="../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="pingwheel"></picture>&nbsp;<b>pingwheel</b>.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>The question</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The question</b><br>
 What the words are for is unknown.<br>
 They may be the title of a cut ending, or the end title of an old film that was used as noise.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b>Repeat it yourself</b>, with every step, by hand or with a script.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Repeat it yourself</b>, with every step, by hand or with a script.</td></tr>
 </table>
 
 <p align="center">
@@ -86,22 +86,22 @@ They may be the title of a cut ending, or the end title of an old film that was 
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=bunker_lift"><img src="../.github/readme/links/link-inline-item-en.avif" height="28" alt="The elevator under the cornfield"></a></td><td width="880" colspan="2"><b>The elevator under the cornfield</b><br>
-Under the tunnel of the secret bunker a narrow lift stands in a pit, switched off.<br>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=bunker_lift"><img src="../.github/readme/links/link-inline-item-en.avif" height="28" alt="The elevator under the cornfield"></a></td><td width="880" colspan="2" valign="middle"><b>The elevator under the cornfield</b><br>
+The bunker contains a hidden elevator and four screens. All five are switched off.<br>
 Its markers lead about 25 metres down.</td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=bunker_screens"><img src="../.github/readme/links/link-inline-item-en.avif" height="28" alt="Four screens deep under the bunker"></a><br>
-<a href="#the-end"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="The words &quot;the end&quot;"></a></td><td colspan="2"><b>Four screens deep under the bunker</b><br>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=bunker_screens"><img src="../.github/readme/links/link-inline-item-en.avif" height="28" alt="Four screens deep under the bunker"></a><br>
+<a href="#the-end"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="The words &quot;the end&quot;"></a></td><td colspan="2" valign="middle"><b>Four screens deep under the bunker</b><br>
 <b>The words &quot;the end&quot;</b><br>
 At the lower end stand four screens for the cut sheet of frames.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/location.svg" width="44" alt=""></picture></td><td colspan="2"><b>The room</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/location.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The room</b><br>
 The files have no walls and no floor for a room there.<br>
 The room in the picture comes from <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b>'s mod.</td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=puppet"><img src="../.github/readme/links/link-inline-item-en.avif" height="28" alt="The puppet that copies the boy"></a></td><td colspan="2"><b>The puppet that copies the boy</b><br>
-The figure under the ceiling is a puppet that walks, jumps and stops together with the boy.<br>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=puppet"><img src="../.github/readme/links/link-inline-item-en.avif" height="28" alt="The puppet that copies the boy"></a></td><td colspan="2" valign="middle"><b>The puppet that copies the boy</b><br>
+Behind the tunnel wall are two hidden models. One is a human figure hanging from a rod. The other is a bundle of tubes. The figure has animations for pressing the watch. Kappa’s reconstruction shows it moving with the boy.<br>
 In the released game a bundle of tubes hangs in the final room instead.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mods</b><br>
 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> put the elevator cabin in the game on 7 November 2020 and showed the puppet in motion on 3 April 2026.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2"><b>The screens</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The screens</b><br>
 On 30 July 2026 <picture><img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> played the frames on the screens in the game.</td></tr>
 </table>
 
@@ -122,16 +122,16 @@ Brightened</sub>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The game</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The game</b><br>
 In the released game a small stand with a lever opens the round door of the bunker.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2"><b>The screens</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/screen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The screens</b><br>
 The files hold a tall console with a screen for this place.<br>
 In Kappa’s reconstruction, a console with a screen rises from the floor as the boy approaches with the watch.<br>
 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> showed the screen in the game on 31 March 2026.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/time.svg" width="44" alt=""></picture></td><td colspan="2"><b>The watch</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/time.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The watch</b><br>
 On 26 June 2018 <picture><img src="../media/faces/7a4ddd7d25c89c81.avif" width="24" align="absmiddle" alt="Jojokesuke"></picture>&nbsp;<b>Jojokesuke</b> noticed an invisible object called WristSecret on the boy’s wrist.<br>
 The lever needs this object to accept a code.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mods</b><br>
 On 7 November 2020 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> restored the watch in the game.<br>
 On 12 April 2026 <picture><img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> activated the glowing display.</td></tr>
 </table>
@@ -157,13 +157,13 @@ On 12 April 2026 <picture><img src="../media/faces/4d9bb52582b5b43a.avif" width=
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The game</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The game</b><br>
 The game hides 14 orbs.<br>
 When the 13 lamps on the board are lit, the last one opens, the giant orb.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2"><b>The files</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The files</b><br>
 The room inside it is in the released game, but the files hold more for it: four animations of the boy at the hatch, railings that a shockwave could tear off, and a timer.<br>
 In Kappa’s reconstruction, the boy’s head bursts if he does not pull the plug in time.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mods</b><br>
 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> put the parts together in a mod.<br>
 In it the hatch blows open, the boy has 12 seconds, and he leaves with the watch.<br>
 These three things are Kappa's own idea.</td></tr>
@@ -185,11 +185,11 @@ These three things are Kappa's own idea.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/book.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The ending</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/book.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The ending</b><br>
 The Huddle is the lump of bodies that the boy becomes part of near the end of the game.<br>
 The files hold another ending for the last beach: the player holds the stick in five directions, and the boy comes out of the Huddle and lies on the sand.<br>
 The trigger that starts this part is switched off.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2"><b>The scene</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The scene</b><br>
 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> posted a film of the birth in October 2025 and described the hidden stick puzzle on 29 March 2026.<br>
 The same evening the scene ran in the game, after <picture><img src="../.github/readme/people-discord-ripecentipede.avif" width="24" align="absmiddle" alt="ripecentipede"></picture>&nbsp;<b>ripecentipede</b> named two bytes to change.<br>
 On 29 September 2026 <picture><img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower"></picture>&nbsp;<b>Meower</b> showed the boy coming out of the Huddle. <picture><img src="../media/faces/a5a0da51fbc8b950.avif" width="24" align="absmiddle" alt="Cr4nkSt4r"></picture>&nbsp;<b>Cr4nkSt4r</b> showed the scene with the animals switched on.</td></tr>
@@ -211,10 +211,10 @@ On 29 September 2026 <picture><img src="../media/faces/b32f118c90b5696e.avif" wi
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The game</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/game.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The game</b><br>
 In the big water tank the boy becomes part of the Huddle.<br>
 An early version of this moment is still in the level, switched off: seven more arms reach out when he swims near, and the camera moves over to the Huddle.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td colspan="2"><b>The animation</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The animation</b><br>
 The boy's own animation is missing.<br>
 Only its name is left, <code>HuddleEnter_​Symbiotically</code>.<br>
 In <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b>'s render another animation takes its place.</td></tr>
@@ -232,18 +232,18 @@ In <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="ab
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&item=ceo_head"><img src="../.github/readme/small/ceo_head-1.avif" width="838" alt="Kappa's mod: the Huddle reaches the office of the CEO"></a><br>
-<sub>Kappa's mod: the Huddle reaches the office of the CEO</sub>
+<sub>The CEO at the window in Kappa’s mod.</sub>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/computer.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The office</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/computer.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The office</b><br>
 In the released game the Huddle takes the CEO through the window.<br>
 In a different ending in the files, the CEO covers his head and it bursts.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mods</b><br>
 On 24 April 2026 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> ran the scene in the game.<br>
 <picture><img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> used a separate script to start the animation that day.<br>
 Kappa chose the timing for the mod.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2"><b>The cafeteria</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The cafeteria</b><br>
 In an unused scene the heads of workers near the Huddle burst in the cafeteria.<br>
 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> rendered the scene on 29 September 2026 and showed it in the game on 27 October.</td></tr>
 </table>
@@ -269,11 +269,11 @@ In an unused scene the heads of workers near the Huddle burst in the cafeteria.<
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The animation</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The animation</b><br>
 In the game a wounded patient suddenly appears at the glass.<br>
 The files contain a 19-second animation.<br>
 The patient falls, stands, walks to the glass and touches it.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2"><b>The scene</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/play.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The scene</b><br>
 On 30 September 2026 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> rendered the full scene and <picture><img src="../media/faces/b32f118c90b5696e.avif" width="24" align="absmiddle" alt="Meower"></picture>&nbsp;<b>Meower</b> showed it in the game.</td></tr>
 </table>
 
@@ -295,10 +295,10 @@ Frame taken in the PC game in 4K for this map after Kappa</sub>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The files</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The files</b><br>
 The files for the last beach include deer, fish and birds.<br>
 The released game hides them.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2"><b>Mods</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mods</b><br>
 On 1 April 2026 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="24" align="absmiddle" alt="ghaith"></picture>&nbsp;<b>ghaith</b> restored a deer and on 5 August the birds.</td></tr>
 </table>
 
@@ -343,7 +343,7 @@ On 1 April 2026 <picture><img src="../media/faces/7cfdef2424adc3f2.avif" width="
 <p align="center"><b>Kappa found no direct references to 344 of the boy’s 1,730 animations.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The map</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The map</b><br>
 The page Cut from the game on the map has all of them.<br>
 Each one fills the screen, most in a scene of their own, and most have a film.</td></tr>
 </table>

@@ -61,7 +61,7 @@
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>About the project</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>About the project</b><br>
 INSIDE and its artwork belong to Playdead.<br>
 This is a fan project with no connection to Playdead or iam8bit.</td></tr>
 </table>

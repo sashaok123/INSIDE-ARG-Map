@@ -415,8 +415,7 @@ Pickle liked SENTIENT, Fortis Fortem Lucem found the way too broad.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1551979620251869184)</i>
 
-<td colspan=2><b>Jacob Ford</b> <sub>September 22, 2026</sub><br>Jacob ¶.<br>
-Ford looked at old copies of the forum gaming.gladblad.dk in the web archive.<br>
+<td colspan=2><b>Jacob ¶. Ford</b> <sub>September 22, 2026</sub><br>Jacob ¶. Ford looked at old copies of the forum gaming.gladblad.dk in the web archive.<br>
 The forum closed between July 2016 and May 2017.<br>
 No explanation of the sign was found.
 <tr><td align=center>
@@ -892,7 +891,7 @@ The lever sequence did not work.
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=32#c2592234299543969937)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>June 27, 2017</sub><br>TranceFormation tried all six ways to read the three digits in the record by pandapricot as Morse code.<br>
+<td colspan=2><b>TranceFormation</b> <sub>June 27, 2017</sub><br>TranceFormation tried all six mappings of the first printer string.<br>
 None of the six readings made sense.
 <tr><td align=center>
 
@@ -969,7 +968,7 @@ All the lamps on the panel went out.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/626035819945263115)</i>
 
-<td colspan=2><b>thingy</b> <sub>September 24, 2019</sub><br>thingy explained that the video shows only a fall out of the map, which was done many times before.
+<td colspan=2><b>thingy</b> <sub>September 24, 2019</sub><br>According to thingy, the video shows the player falling outside the map.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1487961561267179550)</i>
@@ -1332,7 +1331,7 @@ In a comment, FunWithGuru compared the figure to an astronaut in Playdead’s sk
 In 2020 Panda joined the search and found a web address in the site index.<br>
 twinysam recognised it from the sticker picture.<br>
 2025: viewers shared 476 and 072, then 317 followed.<br>
-In 2026, viewers reported 369 and 427 without photos. On 25 September 2026 Douleur873 reported •427 under Oddheader’s video. Raezores shared the comment on Discord on 27 September.
+Byokugen reported •369 on 22 September 2026. Douleur873 reported •427 on 25 September. Neither supplied a photo.
 </table>
 
 <details>
@@ -1492,7 +1491,7 @@ twinysam read the name and number in the reversed lettering.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1172513013908127804)</i>
 
-<td colspan=2><a id="zarrakun"></a><a id="discord-zarrakun"></a><b>Zarrakun</b> <sub>November 10, 2023</sub><br>Zarrakun recognized a pixelated Windows blue screen in the not_again picture.
+<td colspan=2><a id="zarrakun"></a><a id="discord-zarrakun"></a><b>Zarrakun</b> <sub>November 10, 2023</sub><br>Zarrakun thought the image looked like a pixelated blue screen.
 </table>
 
 <a id="puzzle-z564"></a><h4>The picture SIGN_SecretArrow2</h4>
@@ -1754,7 +1753,7 @@ Kappa’s recording also shows an unused body animation.
 <td colspan=2><a id="project_3_hopeium"></a><a id="discord-project_3_hopeium"></a><b>Project 3 hopeium</b> <sub>September 22, 2026</sub><br>Project 3 hopeium shared a recording of the boy jumping behind the raised shield as the wave hit.
 </table>
 
-<a id="puzzle-z496"></a><h4>A hidden Morse input for testers</h4>
+<a id="puzzle-z496"></a><h4>A hidden Morse input, possibly for testers</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -1831,7 +1830,7 @@ Kappa’s recording also shows an unused body animation.
 <td colspan=2><b>EropKol</b> <sub>April 21, 2026</sub><br>EropKol found the scene in the game files.
 </table>
 
-<a id="puzzle-new_40"></a><h4>The Huddle that giggles on the slope</h4>
+<a id="puzzle-new_40"></a><h4>The giggle SendyTheEndless reported on 15 July 2016</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -1895,7 +1894,7 @@ elkhunt remembered seeing the marks before and wondered if they were Morse code.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554152502415327323)</i>
 
-<td width=880 colspan=2><b>Kappa</b> <sub>September 28, 2026</sub><br>Kappa checked the code of all 17 buttons: holding does nothing and nothing counts or times the presses.
+<td width=880 colspan=2><b>Kappa</b> <sub>September 28, 2026</sub><br>On 28 September 2026 Kappa checked the code for all 17 red buttons. They use the same script in 16 places. At the lift, one model replaces another. The script only queues the presses that still wait to be carried out. It does not measure how long the button is held. No total is kept. At one hatch, the game counts how often it cues the boy to look. Once the count exceeds eight, the next check ends the hints.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1554143554945687683)</i>
@@ -1982,7 +1981,7 @@ Lines that look like signs, but it was hard to tell which.
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/591856589716062211)</i>
 
 <td colspan=2><b>thingy</b> <sub>June 22, 2019</sub><br>thingy went through the files again and found the elevator and the screens that Atøm had described.<br>
-The game loads the bunker scene with the elevator and screens switched off.
+On 22 June 2019 thingy reported that the hidden objects did not appear in the game. The game loads the bunker scene with the elevator and screens switched off.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/549049029992906768)</i>
@@ -2151,7 +2150,7 @@ aperson1 pointed out that such warnings usually show an upside-down U.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1553948485366059031)</i>
 
-<td colspan=2><b>Meower</b> <sub>September 28, 2026</sub><br>Meower switched on a screen with a U in the pig barn and asked if it is known.
+<td colspan=2><b>Meower</b> <sub>September 28, 2026</sub><br>Meower shared a picture of a lit U in the pig barn and asked if anyone had seen it before.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/587816271886942208)</i>
@@ -2622,7 +2621,7 @@ On 30 July 2026 EropKol showed the hidden screens below the bunker playing the c
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/591856589716062211)</i>
 
 <td colspan=2><b>thingy</b> <sub>June 22, 2019</sub><br>thingy opens the files again.<br>
-The game loads the bunker scene with the elevator and screens switched off.
+On 22 June 2019 thingy reported that the hidden objects did not appear in the game. The game loads the bunker scene with the elevator and screens switched off.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/774754763433574431)</i>
@@ -2707,7 +2706,7 @@ Meower gets the scene to run the same day, and the picture is from that film.
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=57#c1727575977525944836)</i>
 
 <td colspan=2><a id="steam-pikol"></a><b>Pikol</b> <sub>June 21, 2018</sub><br>Pikol changed the position of the boy in the memory of the game and put him where the elevator should be.<br>
-There is only void where the elevator should be, and the boy falls.
+In Pikol’s test, the boy fell through the empty shaft.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1553921219731005462)</i>
@@ -2787,7 +2786,7 @@ In 2017 a guide by Gila adds how to find the hatch in the corn.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/471035260235284490)</i>
 
-<td colspan=2><b>skyfox</b> <sub>July 23, 2018</sub><br>skyfox said that two radios near orbs give the tune for the door.
+<td colspan=2><b>skyfox</b> <sub>July 23, 2018</sub><br>skyfox recalled two radios near orbs but was unsure where the second was.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/735511215756935288)</i>
@@ -3301,7 +3300,7 @@ At number 22 the door opens, and number 22 is not the known code.
 
 <i>[![Steam][p2]](https://steamcommunity.com/sharedfiles/filedetails/?id=722870367)</i>
 
-<td colspan=2><a id="lawrence_z"></a><a id="steam-lawrence_z"></a><b>Lawrence.Z</b> <sub>July 12, 2016</sub><br>Lawrence.Z published the sequence of 14 bunker lever moves in a Steam guide.
+<td colspan=2><a id="lawrence_z"></a><a id="steam-lawrence_z"></a><b>Lawrence.Z</b> <sub>July 2016</sub><br>Lawrence.Z published the sequence of 14 bunker lever moves in a Steam guide.
 <tr><td align=center>
 
 <i>[![Comment][p4]](https://www.youtube.com/watch?v=8JrxAhIRM3k&amp;lc=Ugik2DlJB2LzHXgCoAEC)</i>
@@ -3399,7 +3398,7 @@ Why did loading the cornfield directly change the hatch?
 <td colspan=2><a id="blocksshaded"></a><a id="discord-blocksshaded"></a><b>BlocksShaded</b> <sub>April 6, 2026</sub><br>BlocksShaded suggested that the name alienRoom might mislead people reading the game files.
 </table>
 
-<a id="puzzle-z384"></a><h4>Lamp 2 goes out after a visit to the bunker</h4>
+<a id="puzzle-z384"></a><h4>Lamp 2 goes dark when the room reloads</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -3669,7 +3668,7 @@ Fish saw no variation in the timing that could carry a message.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1489653029933289575)</i>
 
-<td colspan=2><b>ghaith</b> <sub>April 3, 2026</sub><br>ghaith asked, carefully, whether the mastermind was once a real person and not a bundle of wires.
+<td colspan=2><b>ghaith</b> <sub>April 3, 2026</sub><br>The game files contain two disabled copies of MasterMind, a human figure in a mind control helmet. ghaith thinks it was an early version of the mastermind.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1532352626283253951)</i>
@@ -3685,7 +3684,7 @@ EropKol suggested testing whether the game could display the unused model.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1263997783757557770)</i>
 
-<td colspan=2><a id="sirik"></a><a id="discord-sirik"></a><b>Sirik</b> <sub>July 19, 2024</sub><br>Sirik was unsure whether another boy was connected in place of the Mastermind cables in the secret ending.
+<td colspan=2><a id="sirik"></a><a id="discord-sirik"></a><b>Sirik</b> <sub>July 19, 2024</sub><br>Sirik remembers another boy in place of the yellow wires in the secret ending.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/861701655266590742)</i>
@@ -3961,7 +3960,7 @@ The shape moved, but no body was visible.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1489019396339793940)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>April 1, 2026</sub><br>DarkMatter showed that the screen matches a Kaypro photo on inanis.net pixel by pixel.
+<td colspan=2><b>DarkMatter</b> <sub>April 1, 2026</sub><br>DarkMatter reported a pixel-perfect match with the third Kaypro photo on inanis.net.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554495060215865475)</i>
@@ -4027,7 +4026,7 @@ Meower opened the script: it only compares 14 moves with the code of the bunker 
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488674897545658520)</i>
 
-<td colspan=2><b>ghaith</b> <sub>March 31, 2026</sub><br>ghaith supposed that the right input could draw pictures.
+<td colspan=2><b>ghaith</b> <sub>March 31, 2026</sub><br>ghaith asked whether the right input could draw pictures.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488938619216597082)</i>
@@ -4302,7 +4301,7 @@ Later all lamps on the board were dark.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1561225661971169412)</i>
 
-<td colspan=2><b>jt</b> <sub>October 18, 2026</sub><br>jt read the code: nothing happens when the plug is half out.
+<td colspan=2><b>jt</b> <sub>October 18, 2026</sub><br>The first tug produces a sound, sparks and a flicker. The tubes jerk. As jt found, the game does not save this position. The secret ending starts when the boy pulls the plug all the way out.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/765832673222459423)</i>
@@ -4418,7 +4417,7 @@ Had anyone reached it without a guide?
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554481153258291323)</i>
 
-<td colspan=2><b>Uncanny</b> <sub>September 29, 2026</sub><br>Uncanny came to the same idea of an early orb.
+<td colspan=2><b>Uncanny</b> <sub>September 29, 2026</sub><br>Uncanny also thought the suitcases might be an early version of the orbs.
 </table>
 
 <a id="puzzle-z931"></a><h4>Why the game has hidden orbs: Peter Buchardt, a former level designer</h4>
@@ -4472,7 +4471,7 @@ Could the instructions refer to the panels?
 <td colspan=2><a id="teroshock_animations"></a><a id="discord-teroshock_animations"></a><b>Teroshock Animations</b> <sub>September 22, 2026</sub><br>Teroshock Animations asked whether the panel lights might give a sequence to try at the giant orb.
 </table>
 
-<a id="puzzle-z396"></a><h4>One of five sound hints plays a wrong bunker code</h4>
+<a id="puzzle-z396"></a><h4>Four sound hints play the bunker code. A fifth recording with another sequence is switched off.</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -4865,7 +4864,7 @@ But there are two acorns: one on the printer, one under it.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1574905843147874337)</i>
 
-<td colspan=2><b>ripecentipede</b> <sub>November 24, 2026</sub><br>ripecentipede found that PrintingPaperEasterEgg is switched off in the Android version, so the printer probably won&#x27;t print anything.
+<td colspan=2><b>ripecentipede</b> <sub>November 24, 2026</sub><br>On 24 November 2026 ripecentipede suggested that the Android printer probably would not print. The paper is switched off in the files.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=2#c360670708775376293)</i>
@@ -6343,7 +6342,7 @@ The lines still did not match.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/465971199500091403)</i>
 
-<td colspan=2><a id="redclover"></a><a id="discord-redclover"></a><b>redclover</b> <sub>July 9, 2018</sub><br>redclover pointed at a single slash on the right that has no link to the acorn.
+<td colspan=2><a id="redclover"></a><a id="discord-redclover"></a><b>redclover</b> <sub>July 9, 2018</sub><br>redclover pointed to a single slash on the right of the image.
 </table>
 
 <a id="puzzle-newplanetdiscovered"></a><h4>NEWPLANETDISCOVERED</h4>
@@ -6564,7 +6563,7 @@ Controllers could mean Switch and Cutout could mean Mac.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/463106924708233216/801484559031599134)</i>
 
-<td colspan=2><b>4987372</b> <sub>January 20, 2021</sub><br>4987372 explained that the accepted words belong to a session number, so after the first word only the next one is needed.<br>
+<td colspan=2><b>4987372</b> <sub>January 20, 2021</sub><br>4987372 used an example to show how a session identifier might connect successive entries.<br>
 Ten days earlier ghaith had searched the scripts of the page and concluded that the words are kept on the server.
 <tr><td align=center>
 
@@ -6833,7 +6832,7 @@ The patterns were similar but faced different ways.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703427729260806166)</i>
 
-<td colspan=2><a id="jacob_ford"></a><a id="discord-jacob_ford"></a><b>Jacob Ford</b> <sub>April 25, 2020</sub><br>Jacob Ford noticed that the dashes along the edges of the iam8bit pins vary in length.
+<td colspan=2><a id="jacob_ford"></a><a id="discord-jacob_ford"></a><b>Jacob ¶. Ford</b> <sub>April 25, 2020</sub><br>Jacob ¶. Ford noticed that the dashes along the edges of the iam8bit pins vary in length.
 </table>
 
 <a id="puzzle-z930"></a><h4>The SOS post of iam8bit in January 2020</h4>
@@ -6905,6 +6904,10 @@ Pitch Bright also ruled out INSIDE.
 
 <td colspan=2><b>Kappa</b> <sub>April 29, 2026</sub><br>Kappa asked whether finding the website address had solved the sticker puzzle.
 <tr><td align=center>
+
+<i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1499078147759669399)</i>
+
+<td colspan=2 align="center"><b>DarkMatter</b> <sub>April 29, 2026</sub><br>DarkMatter said it was unclear which puzzles remained open.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1497630502880940226)</i>
 
@@ -7168,7 +7171,7 @@ The picture shows all 71 groups, read again from the original sheet: the second 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463435654169362481)</i>
 
 <td colspan=2><b>TranceFormation</b> <sub>July 2, 2018</sub><br>TranceFormation noticed the strip of coloured lines on the sheet.<br>
-___mh___. answered 50 minutes later with the first idea.
+About 50 minutes later, ___mh___. suggested dividing the bar in half.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463685169346510868)</i>
@@ -7454,7 +7457,7 @@ Pitch Bright suggested that these were different terminals.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702169551931965522)</i>
 
-<td colspan=2><b>dragonslayer875</b> <sub>April 21, 2020</sub><br>dragonslayer875 recalled 42 from the second acorn.
+<td colspan=2><b>dragonslayer875</b> <sub>April 21, 2020</sub><br>dragonslayer875 asked where 42 had appeared before. Pitch Bright suggested the black-and-white acorn.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/466036684971048961)</i>
@@ -8094,7 +8097,7 @@ It is the first mention in the saved messages.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/460626942190813186/461043994520977408)</i>
 
-<td colspan=2><b>Cowrus</b> <sub>June 26, 2018</sub><br>The address terminal41.link was registered on 1 December 2017.<br>
+<td colspan=2><b>Cowrus</b> <sub>June 26, 2018</sub><br>Cowrus dated the site’s creation to 1 December 2017.<br>
 Cowrus put this day into a timeline in June 2018, and thingy confirmed it in 2019.<br>
 The YouTube channel of the stream followed on 6 December.
 </table>
@@ -8537,8 +8540,7 @@ The broadcast did not start.
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/463106924708233216/708806979421863946)</i>
 
 <td colspan=2><b>aperson1</b> <sub>May 9, 2020</sub><br>aperson1 reported another test.<br>
-A screenshot by Jacob ¶.<br>
-Ford shows 42 viewers waiting.<br>
+A screenshot by Jacob ¶. Ford shows 42 viewers waiting.<br>
 aperson1 saw nothing unusual.
 <tr><td align=center>
 
@@ -8565,9 +8567,8 @@ Rover presented the reading as a possibility.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/463106924708233216/708805595402338364)</i>
 
-<td colspan=2><b>Jacob Ford</b> <sub>May 9, 2020</sub><br>aperson1 reported another test.<br>
-A screenshot by Jacob ¶.<br>
-Ford shows 42 viewers waiting.<br>
+<td colspan=2><b>Jacob ¶. Ford</b> <sub>May 9, 2020</sub><br>aperson1 reported another test.<br>
+A screenshot by Jacob ¶. Ford shows 42 viewers waiting.<br>
 aperson1 saw nothing unusual.
 <tr><td align=center>
 
@@ -9774,7 +9775,7 @@ At least one unknown line got its name there.
 4987372 collected current and former names from Discord, Steam and Reddit.<br>
 By May, five entries still lacked names.<br>
 4987372 doubted that players could identify all five because some contributors had changed names or left.<br>
-The map now lists names for 115 of the 118 distinct entries.
+The map now lists names for 114 of the 118 distinct entries.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567062245708791819)</i>
@@ -10301,7 +10302,7 @@ It contains 48 signs.
 <td colspan=2><b>BHKR</b> <sub>March 8, 2023</sub><br>BHKR&#x27;s answer: the lines seem to be there just for looks.
 </table>
 
-<a id="puzzle-contributors_unknown"></a><h4>Three unknown names in the list of contributors on terminal41.link</h4>
+<a id="puzzle-contributors_unknown"></a><h4>Four unknown names in the list of contributors on terminal41.link</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -10574,11 +10575,9 @@ Both have a slash.
 <td colspan=2><a id="athelas"></a><a id="discord-athelas"></a><b>Athelas</b> <sub>January 26, 2020</sub><br>Athelas reported different combinations of sticker symbols and background pieces.
 <tr><td align=center>
 
-<i>[![Message][p0]](https://discord.com/channels/270635340610404353/286969896288649216/1562191764373119050)</i>
+<i>[![Message][p0]](https://discord.com/channels/460626942190813184/1552078195631726612/1563963161156128870)</i>
 
-<td colspan=2><a id="aflatonios"></a><a id="discord-aflatonios"></a><b>aflatonios</b><br>aflatonios suggested the Collectors Edition server on Discord.<br>
-Raezores asked there about the sticker.<br>
-The owner does not yet know its number (U63).
+<td colspan=2><a id="aflatonios"></a><a id="discord-aflatonios"></a><b>aflatonios</b><br>Raezores reported that aflatonios had lost the sticker from the Collector’s Edition (L48).
 <tr><td align=center>
 
 <i>[![Archive][p7]](https://github.com/twinysam/INSIDE-ARG/pull/41)</i>
@@ -10816,7 +10815,7 @@ DarkMatter proposed a slash at a missing place in the longer group.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1554385682687070292)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>September 29, 2026</sub><br>The FAQ by DarkMatter calls Morse code unlikely, because the first 85 places have no dots.
+<td colspan=2><b>DarkMatter</b> <sub>September 29, 2026</sub><br>DarkMatter thought Morse unlikely because the known dots clustered near the end: in September 2026 the first one stood at place 85.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/667475031504453674)</i>
@@ -12949,7 +12948,7 @@ None of them is for Android.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1574905843147874337)</i>
 
-<td colspan=2><b>ripecentipede</b> <sub>November 24, 2026</sub><br>ripecentipede thought the printer probably printed nothing on Android. The parent object of PrintingPaperEasterEgg is off in this build.
+<td colspan=2><b>ripecentipede</b> <sub>November 24, 2026</sub><br>On 24 November 2026 ripecentipede suggested that the Android printer probably would not print. The paper is switched off in the files.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1575262909737603204)</i>
@@ -13026,7 +13025,7 @@ LukeFZ shared the upright picture, and ftsh pointed to 41 in the corner.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/568192533625045012)</i>
 
-<td colspan=2><b>Rozza</b> <sub>April 17, 2019</sub><br>Rozza joked that acorn 43 would follow acorns 41 and 42.
+<td colspan=2><b>Rozza</b> <sub>April 17, 2019</sub><br>On 17 April 2019, Rozza joked about getting acorn 43.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567106942657495041)</i>
@@ -13144,7 +13143,7 @@ BHKR asked about the object names and Wakerra about the images on the paper.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1574919610749292554)</i>
 
-<td colspan=2><b>ghaith</b> <sub>November 24, 2026</sub><br>ghaith found audio files that other versions do not have.
+<td colspan=2><b>ghaith</b> <sub>November 24, 2026</sub><br>ghaith found more audio files in the Android build.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1575056605555462284)</i>

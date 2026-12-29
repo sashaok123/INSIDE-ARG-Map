@@ -9,8 +9,8 @@
 <p align="center"><b>Для сайта нужен локальный веб-сервер.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Сначала установите Git и Python.</b></td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Выполните команды в PowerShell.</b></td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2" valign="middle"><b>Сначала установите Git и Python.</b></td></tr>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2" valign="middle"><b>Выполните команды в PowerShell.</b></td></tr>
 </table>
 
 ```powershell
@@ -26,7 +26,7 @@ python -m http.server --bind 127.0.0.1
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>macOS · Linux</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>macOS · Linux</b><br>
 На macOS и Linux после загрузки выполните <code>cd INSIDE-ARG-Map</code> и <code>python3 -m http.server --bind 127.0.0.1</code>.</td></tr>
 </table>
 
@@ -57,7 +57,7 @@ python -m http.server --bind 127.0.0.1
 <h2 align="center">Только находки</h2>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>JSON</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>JSON</b><br>
 Чтобы работать с находками, весь сайт не нужен.<br>
 На странице <b>Об этой карте</b> они лежат в JSON, там же строки принтера простым текстом и все находки в виде книги.<br>
 Если захотите сделать из этого что-то своё, берите.</td></tr>
@@ -74,11 +74,11 @@ python -m http.server --bind 127.0.0.1
 <h3 align="center"><code>data/people.json</code></h3>
 
 <table>
-<tr><td width="132" align="center"><a href="../data/people.json"><img src="../.github/readme/links/link-inline-file-ru.avif" height="28" alt="data/people.json"></a></td><td width="880" colspan="2">У каждого участника один ключ <b><code>id</code></b>.<br>
+<tr><td width="132" align="center" valign="middle"><a href="../data/people.json"><img src="../.github/readme/links/link-inline-file-ru.avif" height="28" alt="data/people.json"></a></td><td width="880" colspan="2" valign="middle">У каждого участника один ключ <b><code>id</code></b>.<br>
 В <b><code>lists.stickers</code></b> дела сгруппированы по площадкам.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td colspan="2">В <b><code>lists.arg.items</code></b> перечислены шаги участника.<br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle">В <b><code>lists.arg.items</code></b> перечислены шаги участника.<br>
 Для каждого шага указаны загадка, вклад и источник.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2">Массив <b><code>arg_order</code></b> задаёт порядок имён.<br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle">Массив <b><code>arg_order</code></b> задаёт порядок имён.<br>
 Участники из начала страницы ARG отмечены значением <b><code>true</code></b> в поле <b><code>lists.arg.core</code></b>.<br>
 В поле <b><code>lists.arg.text</code></b> кратко описан вклад участника.</td></tr>
 </table>
@@ -86,12 +86,12 @@ python -m http.server --bind 127.0.0.1
 <h3 align="center"><code>data/hunt.json</code></h3>
 
 <table>
-<tr><td width="132" align="center"><a href="../data/hunt.json"><img src="../.github/readme/links/link-inline-file-ru.avif" height="28" alt="data/hunt.json"></a></td><td width="880" colspan="2">В <b><code>arrivals</code></b> указаны номер стикера, знак, место, дата и источник.<br>
+<tr><td width="132" align="center" valign="middle"><a href="../data/hunt.json"><img src="../.github/readme/links/link-inline-file-ru.avif" height="28" alt="data/hunt.json"></a></td><td width="880" colspan="2" valign="middle">В <b><code>arrivals</code></b> указаны номер стикера, знак, место, дата и источник.<br>
 В <b><code>sum</code></b> номера и места посчитаны отдельно.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td colspan="2">В <b><code>reported</code></b> собраны сообщения без фото.<br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle">В <b><code>reported</code></b> собраны сообщения без фото.<br>
 В <b><code>cards</code></b> описаны потери и случаи без ответа.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2">Имена для титров есть в <b><code>credits</code></b>.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2">Оба файла JSON записаны в UTF-8.<br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle">Имена для титров есть в <b><code>credits</code></b>.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle">Оба файла JSON записаны в UTF-8.<br>
 В полях с переводами выберите <b><code>en</code></b>, <b><code>ru</code></b> или <b><code>da</code></b>.<br>
 Если данных нет, стоит <b><code>null</code></b> или пустой список.</td></tr>
 </table>

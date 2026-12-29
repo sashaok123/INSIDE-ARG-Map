@@ -11,7 +11,7 @@
 <p align="center"><b>In INSIDE, the large numbers identify the panes.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Each small pair gives one letter.</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Each small pair gives one letter.</b><br>
 The words led players to a poem by <b>E. E. Cummings</b>.</td></tr>
 </table>
 
@@ -26,9 +26,9 @@ The words led players to a poem by <b>E. E. Cummings</b>.</td></tr>
 </div>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>By hand.</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>By hand.</b><br>
 Use squared paper and the three photographs in materials.</td></tr>
-<tr><td align="center"><picture><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b>With Python 3.</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>With Python 3.</b><br>
 Open PowerShell in <code>03-window-digits</code> and run these commands.</td></tr>
 </table>
 
@@ -40,7 +40,7 @@ python scripts/polybius_windows.py
 ```
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Tip</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Tip</b><br>
 Compare <code>out</code> with the results.<br>
 The script uses the text beside each picture.<br>
 It does not recognize digits in an image.</td></tr>
@@ -57,8 +57,8 @@ It does not recognize digits in an image.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 10 July 2016, i_hate_drm"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547950465523"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 10 July 2016, MASTAN"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 July 2016</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 10 July 2016, i_hate_drm"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547950465523"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 10 July 2016, MASTAN"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 July 2016</sub><br>
 <picture><img src="../../.github/readme/people-steam-mastan.avif" width="24" align="absmiddle" alt="MASTAN"></picture>&nbsp;<b>MASTAN</b> &nbsp;<sub>10 July 2016</sub><br>
 On 10 July 2016 <b>i_hate_drm</b> posted the two rows from each of windows 04 and 4 and credited MrHassanSan and GregUCF90.<br>
 MASTAN supplied 4K pictures that day.<br>
@@ -78,8 +78,8 @@ The three pictures here come from the map.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="880" colspan="2"><b>Draw the Polybius square</b></td></tr>
-<tr><td align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 11 July 2016, i_hate_drm"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 July 2016</sub><br>
+<tr><td width="132" align="center" valign="middle"><picture><img src="../../.github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="880" colspan="2" valign="middle"><b>Draw the Polybius square</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 11 July 2016, i_hate_drm"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 July 2016</sub><br>
 On 11 July 2016 <b>i_hate_drm</b> described the table.<br>
 Number five columns from the left and five rows from the top.<br>
 Fill the rows with A to X.<br>
@@ -92,9 +92,9 @@ The script highlights column 2 and row 1.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td width="880" colspan="2"><b>Read window 04</b></td></tr>
-<tr><td align="center"><a href="materials/glass_04.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · 21 · materials/glass_04.txt"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 11 July 2016, i_hate_drm"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 July 2016</sub><br>
+<tr><td width="132" align="center" valign="middle"><picture><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td width="880" colspan="2" valign="middle"><b>Read window 04</b></td></tr>
+<tr><td align="center" valign="middle"><a href="materials/glass_04.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · 21 · materials/glass_04.txt"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 11 July 2016, i_hate_drm"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 July 2016</sub><br>
 Start with 21.<br>
 The first digit selects the column, the second the row.<br>
 You get B.<br>
@@ -109,12 +109,12 @@ The square alone also permits Z.<br>
 </p>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td width="880" colspan="2"><b>Keep window 4 separate</b></td></tr>
-<tr><td align="center"><a href="materials/0_glass_4.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · the picture · materials/0_glass_4.png"></a><br>
+<tr><td width="132" align="center" valign="middle"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td width="880" colspan="2" valign="middle"><b>Keep window 4 separate</b></td></tr>
+<tr><td align="center" valign="middle"><a href="materials/0_glass_4.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · the picture · materials/0_glass_4.png"></a><br>
 <a href="materials/glass_4.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · the pairs · materials/glass_4.txt"></a><br>
 <a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · poem"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 11 July 2016, i_hate_drm"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547957395966"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 12 July 2016, camdevs"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 July 2016</sub><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547957395966"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 12 July 2016, camdevs"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 July 2016</sub><br>
 <picture><img src="../../.github/readme/initials/43.svg" width="24" align="absmiddle" alt="camdevs"></picture>&nbsp;<b>camdevs</b> &nbsp;<sub>12 July 2016</sub><br>
 Compare the picture with the pairs.<br>
 Start at 33, which gives M.<br>
@@ -130,12 +130,12 @@ On 12 July camdevs explained the pun on mankind and unkind.<br>
 </p>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/step-4.svg" width="44" alt="4"></picture></td><td width="880" colspan="2"><b>Check window 03</b></td></tr>
-<tr><td align="center"><a href="materials/glass_03.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · two more rows · materials/glass_03.txt"></a><br>
+<tr><td width="132" align="center" valign="middle"><picture><img src="../../.github/readme/icons/step-4.svg" width="44" alt="4"></picture></td><td width="880" colspan="2" valign="middle"><b>Check window 03</b></td></tr>
+<tr><td align="center" valign="middle"><a href="materials/glass_03.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · two more rows · materials/glass_03.txt"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942101890476"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 14 July 2016, Atøm"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=11#c361798516960606150"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 23 August 2016, Atøm"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436756933303"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 28 August 2016, Atøm"></a><br>
-<a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · the illuminated pane · materials/0_glass_03.png"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>14 July 2016</sub><br>
+<a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · the illuminated pane · materials/0_glass_03.png"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>14 July 2016</sub><br>
 <picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>23 August 2016</sub><br>
 <picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>28 August 2016</sub><br>
 On 14 July <b>Atøm</b> found two more rows in the files.<br>
@@ -161,8 +161,8 @@ The script retains the order of discovery.<br>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=3#c360670708781011813"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 28 July 2016, Santi"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436756933303"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 28 August 2016, Atøm"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>28 July 2016</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=3#c360670708781011813"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 28 July 2016, Santi"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436756933303"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 28 August 2016, Atøm"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>28 July 2016</sub><br>
 <picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>28 August 2016</sub><br>
 On 28 July 2016 Santi could not make out the digits on window 03.<br>
 <b>Atøm</b> needed the clearer picture to confirm the location.</td></tr>
@@ -177,9 +177,9 @@ On 28 July 2016 Santi could not make out the digits on window 03.<br>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=3#c360670708781011813"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 28 July 2016, Santi"></a><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=3#c360670708781011813"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 28 July 2016, Santi"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436756933303"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 28 August 2016, Atøm"></a><br>
-<a href="https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 26 June 2020, Santi"></a></td><td width="880" colspan="2"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>28 July 2016</sub><br>
+<a href="https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 26 June 2020, Santi"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>28 July 2016</sub><br>
 <picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>28 August 2016</sub><br>
 <picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>26 June 2020</sub><br>
 What does window 03 say?<br>
@@ -202,49 +202,49 @@ On 26 June 2020 Santi explained how the poem also fits the macOS printout.</td><
 <summary><b>Show all 12 files</b></summary>
 
 <table>
-<thead><tr><th>File</th><th colspan="2">What it is · Where it comes from</th></tr></thead>
-<tr><td width="132" align="center"><a href="materials/0_glass_04.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/0_glass_04.png"></a></td><td width="880" colspan="2"><b><code>materials/0_glass_​04.png</code></b><br>
+<thead><tr><th valign="middle">File</th><th colspan="2" valign="middle">What it is · Where it comes from</th></tr></thead>
+<tr><td width="132" align="center" valign="middle"><a href="materials/0_glass_04.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/0_glass_04.png"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/0_glass_​04.png</code></b><br>
 Window 04 with both lines of digits<br>
 Made for this map</td></tr>
-<tr><td align="center"><a href="materials/glass_04.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/glass_04.txt"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 10 July 2016, i_hate_drm"></a></td><td colspan="2"><b><code>materials/glass_​04.txt</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/glass_04.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/glass_04.txt"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 10 July 2016, i_hate_drm"></a></td><td colspan="2" valign="middle"><b><code>materials/glass_​04.txt</code></b><br>
 Digit pairs on window 04<br>
 Rebuilt for this map after i_hate_drm<br>
 <picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 July 2016</sub></td></tr>
-<tr><td align="center"><a href="materials/0_glass_4.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/0_glass_4.png"></a></td><td colspan="2"><b><code>materials/0_glass_​4.png</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/0_glass_4.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/0_glass_4.png"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​4.png</code></b><br>
 Window 4 with both lines of digits<br>
 Made for this map</td></tr>
-<tr><td align="center"><a href="materials/glass_4.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/glass_4.txt"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 10 July 2016, i_hate_drm"></a></td><td colspan="2"><b><code>materials/glass_4.​txt</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/glass_4.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/glass_4.txt"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 10 July 2016, i_hate_drm"></a></td><td colspan="2" valign="middle"><b><code>materials/glass_4.​txt</code></b><br>
 Digit pairs on window 4<br>
 Rebuilt for this map after i_hate_drm<br>
 <picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 July 2016</sub></td></tr>
-<tr><td align="center"><a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/0_glass_03.png"></a></td><td colspan="2"><b><code>materials/0_glass_​03.png</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/0_glass_03.png"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​03.png</code></b><br>
 Window 03 with both lines of digits<br>
 Made for this map</td></tr>
-<tr><td align="center"><a href="materials/glass_03.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/glass_03.txt"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942101890476"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 14 July 2016, Atøm"></a></td><td colspan="2"><b><code>materials/glass_​03.txt</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/glass_03.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/glass_03.txt"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942101890476"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 14 July 2016, Atøm"></a></td><td colspan="2" valign="middle"><b><code>materials/glass_​03.txt</code></b><br>
 Digit pairs on window 03<br>
 Rebuilt for this map after Atøm<br>
 <picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>14 July 2016</sub></td></tr>
-<tr><td align="center"><a href="scripts/polybius_windows.py"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · scripts/polybius_windows.py"></a><br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 11 July 2016, i_hate_drm"></a></td><td colspan="2"><b><code>scripts/polybius_​windows.py</code></b><br>
+<tr><td align="center" valign="middle"><a href="scripts/polybius_windows.py"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · scripts/polybius_windows.py"></a><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 11 July 2016, i_hate_drm"></a></td><td colspan="2" valign="middle"><b><code>scripts/polybius_​windows.py</code></b><br>
 Read each pair as column and row<br>
 Rebuilt for this map after i_hate_drm and Atøm<br>
 <picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>11 July 2016</sub></td></tr>
-<tr><td align="center"><a href="result/1_square.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/1_square.png"></a></td><td colspan="2"><b><code>result/1_square.png</code></b><br>
+<tr><td align="center" valign="middle"><a href="result/1_square.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/1_square.png"></a></td><td colspan="2" valign="middle"><b><code>result/1_square.png</code></b><br>
 Column 2 and row 1 meet at B<br>
 Comes out of <code>scripts/polybius_​windows.py</code></td></tr>
-<tr><td align="center"><a href="result/2_glass_04.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/2_glass_04.png"></a></td><td colspan="2"><b><code>result/2_glass_04.​png</code></b><br>
+<tr><td align="center" valign="middle"><a href="result/2_glass_04.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/2_glass_04.png"></a></td><td colspan="2" valign="middle"><b><code>result/2_glass_04.​png</code></b><br>
 Window 04 reads BUSY MONSTER<br>
 Comes out of <code>scripts/polybius_​windows.py</code></td></tr>
-<tr><td align="center"><a href="result/3_glass_4.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/3_glass_4.png"></a></td><td colspan="2"><b><code>result/3_glass_4.​png</code></b><br>
+<tr><td align="center" valign="middle"><a href="result/3_glass_4.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/3_glass_4.png"></a></td><td colspan="2" valign="middle"><b><code>result/3_glass_4.​png</code></b><br>
 Window 4 reads MANUN KIND<br>
 Comes out of <code>scripts/polybius_​windows.py</code></td></tr>
-<tr><td align="center"><a href="result/4_glass_03.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/4_glass_03.png"></a></td><td colspan="2"><b><code>result/4_glass_03.​png</code></b><br>
+<tr><td align="center" valign="middle"><a href="result/4_glass_03.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · result/4_glass_03.png"></a></td><td colspan="2" valign="middle"><b><code>result/4_glass_03.​png</code></b><br>
 Window 03 reads PITY THIS<br>
 Comes out of <code>scripts/polybius_​windows.py</code></td></tr>
-<tr><td align="center"><a href="result/windows.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · result/windows.txt"></a></td><td colspan="2"><b><code>result/windows.txt</code></b><br>
+<tr><td align="center" valign="middle"><a href="result/windows.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · result/windows.txt"></a></td><td colspan="2" valign="middle"><b><code>result/windows.txt</code></b><br>
 The three readings in discovery order<br>
 Comes out of <code>scripts/polybius_​windows.py</code></td></tr>
 </table>
@@ -264,8 +264,8 @@ Comes out of <code>scripts/polybius_​windows.py</code></td></tr>
 <!-- links -->
 
 <table>
-<thead><tr><th>Link</th><th colspan="2">By · What it is</th></tr></thead>
-<tr><td width="132" align="center"><a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · pity this busy monster, manunkind"></a></td><td width="880" colspan="2"><b>pity this busy monster, manunkind</b><br>
+<thead><tr><th valign="middle">Link</th><th colspan="2" valign="middle">By · What it is</th></tr></thead>
+<tr><td width="132" align="center" valign="middle"><a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · pity this busy monster, manunkind"></a></td><td width="880" colspan="2" valign="middle"><b>pity this busy monster, manunkind</b><br>
 <picture><img src="../../.github/readme/initials/45.svg" width="24" align="absmiddle" alt="E. E. Cummings"></picture>&nbsp;<b>E. E. Cummings</b><br>
 Compare the words with the first line</td></tr>
 </table>

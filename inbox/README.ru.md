@@ -11,9 +11,9 @@
 <picture><img src="../.github/readme/links/divider-inbox-1.svg" width="100%" alt=""></picture>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/mail.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Форма</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/mail.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Форма</b><br>
 С 23 декабря 2026 года форма на карте отправляет их в закрытую папку входящих.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Проверка</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Проверка</b><br>
 Владелец карты проверяет каждую находку перед публикацией на карте.</td></tr>
 </table>
 

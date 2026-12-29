@@ -11,9 +11,9 @@
 <picture><img src="../.github/readme/links/divider-inbox-1.svg" width="100%" alt=""></picture>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/mail.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Formularen</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/mail.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Formularen</b><br>
 Siden 23. december 2026 har formularen på kortet sendt dem til en privat indbakke.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Gennemgang</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Gennemgang</b><br>
 Kortets ejer gennemgår hvert fund, før det vises på kortet.</td></tr>
 </table>
 

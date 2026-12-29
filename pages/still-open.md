@@ -9,9 +9,9 @@
 <p align="center"><b>The map lists 30 unsolved puzzles.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The puzzles</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The puzzles</b><br>
 Each puzzle below has a next step you can try.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>The question</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The question</b><br>
 The map also lists 72 other open questions under “Not decided”.<br>
 They cover details and ideas that players still need to check.</td></tr>
 </table>
@@ -33,7 +33,7 @@ They cover details and ideas that players still need to check.</td></tr>
 <a href="#acorn43"><img src="../.github/readme/links/link-toc-still-acorn43-en.avif" height="28" alt="Two acorns on Android"></a> <a href="#ford"><img src="../.github/readme/links/link-toc-still-ford-en.avif" height="28" alt="Fordsjh Gjfhdfdjfhd Ujhdfr B02"></a> <a href="#lamps"><img src="../.github/readme/links/link-toc-still-lamps-en.avif" height="28" alt="The lamp board"></a> <a href="#cover"><img src="../.github/readme/links/link-toc-still-cover-en.avif" height="28" alt="The cover of the PS4 edition"></a></p>
 
 <p align="center"><b>Data, names and other puzzles</b><br>
-<a href="#data"><img src="../.github/readme/links/link-toc-still-data-en.avif" height="28" alt="The damaged data"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-en.avif" height="28" alt="Three names"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-en.avif" height="28" alt="The other puzzles"></a></p>
+<a href="#data"><img src="../.github/readme/links/link-toc-still-data-en.avif" height="28" alt="The damaged data"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-en.avif" height="28" alt="Four names"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-en.avif" height="28" alt="The other puzzles"></a></p>
 
 <a id="stickers"></a>
 
@@ -44,10 +44,10 @@ They cover details and ideas that players still need to check.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=sticker-symbols-9-12-grid"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Sticker signs in a 9 by 12 grid"></a></td><td width="880" colspan="2"><b>Sticker signs in a 9 by 12 grid</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=sticker-symbols-9-12-grid"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Sticker signs in a 9 by 12 grid"></a></td><td width="880" colspan="2" valign="middle"><b>Sticker signs in a 9 by 12 grid</b><br>
 What do the dots, dashes and slashes on the stickers mean?<br>
 Photos of 84 different numbers cover 66 of the 108 places.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 Check your sticker against the list below.<br>
 Photos are still missing for 42 places.</td></tr>
 </table>
@@ -86,16 +86,16 @@ Drawing for this map, strings from the list of the Game Detectives wiki</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://wiki.gamedetectives.net/w/Inside_ARG"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="Game Detectives · INSIDE"></a></td><td width="880" colspan="2"><b>Game Detectives · INSIDE</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://wiki.gamedetectives.net/w/Inside_ARG"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="Game Detectives · INSIDE"></a></td><td width="880" colspan="2" valign="middle"><b>Game Detectives · INSIDE</b><br>
 The nine short strings from the PC printer contain 73 characters.<br>
 The Xbox printer has twelve with 227.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/667513771509547028"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. gsBASE · 16 January 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-gsbase.avif" width="24" align="absmiddle" alt="gsBASE"></picture>&nbsp;<b>gsBASE</b> &nbsp;<sub>16 January 2020</sub><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/667513771509547028"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. gsBASE · 16 January 2020"></a></td><td colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-gsbase.avif" width="24" align="absmiddle" alt="gsBASE"></picture>&nbsp;<b>gsBASE</b> &nbsp;<sub>16 January 2020</sub><br>
 On 16 January 2020 gsBASE gave the total, 300.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/727321205509455892"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Discord · 30 June 2020"></a></td><td colspan="2"><b>Discord</b> &nbsp;<sub>30 June 2020</sub><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/727321205509455892"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Discord · 30 June 2020"></a></td><td colspan="2" valign="middle"><b>Discord</b> &nbsp;<sub>30 June 2020</sub><br>
 A message on 30 June named both platforms.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/727333077751431239"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Mykonos · 30 June 2020"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-mykonos.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>30 June 2020</sub><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/727333077751431239"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Mykonos · 30 June 2020"></a></td><td colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-mykonos.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>30 June 2020</sub><br>
 Mykonos noted that only the short PC strings include slashes.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 look for one rule that uses all 73 signs of the PC strings and gives words.<br>
 Then test it on the Xbox strings.<br>
 If it works for only one of the two, it is probably chance.</td></tr>
@@ -110,7 +110,7 @@ If it works for only one of the two, it is probably chance.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=twelve-short-xbox-strings"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Twelve short strings of the Xbox printer"></a></td><td width="880" colspan="2"><b>Twelve short strings of the Xbox printer</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=twelve-short-xbox-strings"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Twelve short strings of the Xbox printer"></a></td><td width="880" colspan="2" valign="middle"><b>Twelve short strings of the Xbox printer</b></td></tr>
 </table>
 
 <p align="center">
@@ -135,13 +135,13 @@ Drawing for this map, text from the saved page of terminal41.link</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 4 October 2026 · flowchart"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-darkmatter.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 October 2026 · flowchart</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 4 October 2026 · flowchart"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-darkmatter.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 October 2026 · flowchart</sub><br>
 On 25 June 2020 <picture><img src="../.github/readme/people-discord-mykonos.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> read “hibernation in progress reboot pending” in the Mac printer strings.<br>
 By then terminal41.link had closed.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>The question</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The question</b><br>
 The phrase produced no response on playdead.com.<br>
 What would trigger a reboot?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 watch playdead.com and terminal41.link, above all when the studio shows its next game.<br>
 If a page with a field appears, try the phrase there.</td></tr>
 </table>
@@ -167,16 +167,16 @@ Two frames of a video by Kappa, Discord, 24 November 2026</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="In the Android version Kappa showed on 24 November 2026, tape covers the printer slot."></a></td><td width="880" colspan="2"><b>In the Android version Kappa showed on 24 November 2026, tape covers the printer slot.</b><br>
-INSIDE came to Android on 20 November 2026.<br>
-Tape covers the printer slot. PrintingPaper is disabled.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1574731239431077888"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Kappa · 24 November 2026"></a></td><td colspan="2"><picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>24 November 2026</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="In the Android version Kappa showed on 24 November 2026, tape covers the printer slot."></a></td><td width="880" colspan="2" valign="middle"><b>In the Android version Kappa showed on 24 November 2026, tape covers the printer slot.</b><br>
+INSIDE came to Android (ARM64) on 20 November 2026.<br>
+Tape covers the printer slot, and no paper comes out.</td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1574731239431077888"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Kappa · 24 November 2026"></a></td><td colspan="2" valign="middle"><picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>24 November 2026</sub><br>
 On 24 November Kappa showed two acorns, one on the printer and one on the floor.<br>
 Both use the same model, Acorn43.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>The question</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The question</b><br>
 The earlier acorns bore the numbers 41 and 42.<br>
 What does 43 mean?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 look in the updates of the Android version for other new things with an acorn or the number 43.</td></tr>
 </table>
 
@@ -204,12 +204,12 @@ Window: PC game in 4K, frame taken for this map</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/717724329202417697"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Atøm · 3 June 2020"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>3 June 2020</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/460626942190813186/717724329202417697"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Atøm · 3 June 2020"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>3 June 2020</sub><br>
 This text stands in five places of the game, and the player can see three of them.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Review</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Review</b><br>
 Letter shifts, word lists and Morse code gave nothing.<br>
 19 of its 24 letters are the neighbouring keys D, F, G, H and J, so it may be nothing but random typing.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 find a sharper copy of the trailer of 2014.<br>
 A long dark line stands there beside the number 02, too blurred to read.</td></tr>
 </table>
@@ -236,14 +236,14 @@ Frame of the game, taken for this project in December 2026</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=23#c135510393197427454"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · AsinoEsel · 1 March 2017"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-steam-asinoesel.avif" width="24" align="absmiddle" alt="AsinoEsel"></picture>&nbsp;<b>AsinoEsel</b> &nbsp;<sub>1 March 2017 · Steam</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=23#c135510393197427454"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · AsinoEsel · 1 March 2017"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-steam-asinoesel.avif" width="24" align="absmiddle" alt="AsinoEsel"></picture>&nbsp;<b>AsinoEsel</b> &nbsp;<sub>1 March 2017 · Steam</sub><br>
 Each of the 13 lamps represents a hidden orb.<br>
 In 2017 AsinoEsel checked an idea from Reddit.<br>
 The heights of the lamps roughly match the depths of the orbs.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>The question</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The question</b><br>
 Why do only lamps 2, 4, 11 and 12 have numbers?<br>
 Why do lines connect three pairs of lamps?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 make a table of all 13 orbs with their place, antenna, wire and tune, and see what 2, 4, 11 and 12 have in common.</td></tr>
 </table>
 
@@ -267,18 +267,18 @@ make a table of all 13 orbs with their place, antenna, wire and tune, and see wh
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/700782524409839687"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. AnnaTheRed · 17 April 2020"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-annathered.avif" width="24" align="absmiddle" alt="AnnaTheRed"></picture>&nbsp;<b>AnnaTheRed</b> &nbsp;<sub>17 April 2020</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/700782524409839687"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. AnnaTheRed · 17 April 2020"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-annathered.avif" width="24" align="absmiddle" alt="AnnaTheRed"></picture>&nbsp;<b>AnnaTheRed</b> &nbsp;<sub>17 April 2020</sub><br>
 Scan: AnnaTheRed, Discord, 17 April 2020</td></tr>
-<tr><td align="center"><a href="https://twitter.com/iam8bit/status/1203007268930764800"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="iam8bit · 6 December 2019"></a></td><td colspan="2"><picture><img src="../.github/readme/people-youtube-channel_iam8bit.avif" width="24" align="absmiddle" alt="iam8bit"></picture>&nbsp;<b>iam8bit</b> &nbsp;<sub>6 December 2019</sub><br>
+<tr><td align="center" valign="middle"><a href="https://twitter.com/iam8bit/status/1203007268930764800"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="iam8bit · 6 December 2019"></a></td><td colspan="2" valign="middle"><picture><img src="../.github/readme/people-youtube-channel_iam8bit.avif" width="24" align="absmiddle" alt="iam8bit"></picture>&nbsp;<b>iam8bit</b> &nbsp;<sub>6 December 2019</sub><br>
 On 6 December 2019 iam8bit mentioned a hidden clue on the reversible cover.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/656258035999703041"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Phoenix · 16 December 2019"></a></td><td colspan="2"><picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> &nbsp;<sub>16 December 2019</sub><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/656258035999703041"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Phoenix · 16 December 2019"></a></td><td colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-phoenix.avif" width="24" align="absmiddle" alt="Phoenix"></picture>&nbsp;<b>Phoenix</b> &nbsp;<sub>16 December 2019</sub><br>
 Phoenix noticed four screens that differ from those in the game.<br>
 Three show a circle, a curve with three dots and a small window with a bar.<br>
 The clock reads 12:12.</td></tr>
-<tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1494060998863097916"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Raezores · 15 April 2026"></a></td><td colspan="2"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> &nbsp;<sub>15 April 2026</sub><br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1494060998863097916"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Raezores · 15 April 2026"></a></td><td colspan="2" valign="middle"><picture><img src="../.github/readme/people-github-raezores.avif" width="24" align="absmiddle" alt="Raezores"></picture>&nbsp;<b>Raezores</b> &nbsp;<sub>15 April 2026</sub><br>
 In April 2026 Raezores photographed both sides with light behind the cover.<br>
 Which detail is the clue?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 Photograph the same area with and without a polarizing filter.<br>
 Keep the camera and light in place.</td></tr>
 </table>
@@ -292,7 +292,7 @@ Keep the camera and light in place.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=cover-detail-screen-circle"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Screen with a circle on the PS4 cover"></a></td><td width="880" colspan="2"><b>Screen with a circle on the PS4 cover</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=cover-detail-screen-circle"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Screen with a circle on the PS4 cover"></a></td><td width="880" colspan="2" valign="middle"><b>Screen with a circle on the PS4 cover</b></td></tr>
 </table>
 
 <p align="center">
@@ -300,7 +300,7 @@ Keep the camera and light in place.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Screen with a bar and a curve on the PS4 cover"></a></td><td width="880" colspan="2"><b>Screen with a bar and a curve on the PS4 cover</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Screen with a bar and a curve on the PS4 cover"></a></td><td width="880" colspan="2" valign="middle"><b>Screen with a bar and a curve on the PS4 cover</b></td></tr>
 </table>
 
 <p align="center">
@@ -308,7 +308,7 @@ Keep the camera and light in place.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=cover-detail-screen-small-window"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Screen with a small window on the PS4 cover"></a></td><td width="880" colspan="2"><b>Screen with a small window on the PS4 cover</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=cover-detail-screen-small-window"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Screen with a small window on the PS4 cover"></a></td><td width="880" colspan="2" valign="middle"><b>Screen with a small window on the PS4 cover</b></td></tr>
 </table>
 
 <p align="center">
@@ -316,7 +316,7 @@ Keep the camera and light in place.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=cover-detail-clock"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="The clock at 12:12 on the PS4 cover"></a></td><td width="880" colspan="2"><b>The clock at 12:12 on the PS4 cover</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=cover-detail-clock"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="The clock at 12:12 on the PS4 cover"></a></td><td width="880" colspan="2" valign="middle"><b>The clock at 12:12 on the PS4 cover</b></td></tr>
 </table>
 
 <p align="center">
@@ -342,15 +342,15 @@ Drawing for this map, text of the saved page</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567155697431609385"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Discord · 15 April 2019 · discussion of saf_dat_col"></a></td><td width="880" colspan="2"><b>Discord</b> &nbsp;<sub>15 April 2019 · discussion of saf_dat_col</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/567155697431609385"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Discord · 15 April 2019 · discussion of saf_dat_col"></a></td><td width="880" colspan="2" valign="middle"><b>Discord</b> &nbsp;<sub>15 April 2019 · discussion of saf_dat_col</sub><br>
 Players recovered the acorn marked 42 from part of the 2 MB on saf_dat_col.<br>
 Much of the rest looks like part of an image.</td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=damaged-picture-5000-pixels-wide-saf-dat"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="The image 5000 pixels wide"></a></td><td colspan="2"><b>The image 5000 pixels wide</b><br>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=damaged-picture-5000-pixels-wide-saf-dat"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="The image 5000 pixels wide"></a></td><td colspan="2" valign="middle"><b>The image 5000 pixels wide</b><br>
 Both <picture><img src="../.github/readme/people-discord-iv.avif" width="24" align="absmiddle" alt="iV"></picture>&nbsp;<b>iV</b> and <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> calculated a width of 5000 pixels.<br>
 What does it show?</td></tr>
-<tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=what-damaged-jpeg-shows"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Damaged JPEG from page 534brn"></a></td><td colspan="2"><b>Damaged JPEG from page 534brn</b><br>
+<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=what-damaged-jpeg-shows"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Damaged JPEG from page 534brn"></a></td><td colspan="2" valign="middle"><b>Damaged JPEG from page 534brn</b><br>
 The address on the stickers led to a different damaged image on page 534brn.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 Compare the colors in the image from saf_dat_col with other images from terminal41.link.<br>
 The JPEG on page 534brn was already damaged on the site.<br>
 Look for an independent copy of that image.</td></tr>
@@ -366,28 +366,28 @@ Look for an independent copy of that image.</td></tr>
 
 <div align="center">
 
-## Three names
+## Four names
 
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Three hashes without a name."></a><br>
-<sub>Three hashes without a name.</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Four hashes without a name."></a><br>
+<sub>Four hashes without a name.</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1502976545747107902"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. EropKol · 10 May 2026 · five entries at the time"></a></td><td width="880" colspan="2"><picture><img src="../.github/readme/people-discord-eropkol.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>10 May 2026 · five entries at the time</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1502976545747107902"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. EropKol · 10 May 2026 · five entries at the time"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-eropkol.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>10 May 2026 · five entries at the time</sub><br>
 Drawing for this map, lines from the saved page</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>The question</b><br>
-Players have matched names to 115 of the 118 distinct entries on the thank-you page of terminal41.link.<br>
-Which three names are missing?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The question</b><br>
+Players have matched names to 114 of the 118 distinct entries on the thank-you page of terminal41.link.<br>
+Which four names are missing?</td></tr>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 Did you help in 2018 or April 2019?<br>
 Share a link to your public post from that time.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. Three unknown names in the list of contributors on terminal41.link"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. Four unknown names in the list of contributors on terminal41.link"></a>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-1.svg" width="100%" alt=""></picture>
@@ -405,9 +405,9 @@ Share a link to your public post from that time.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Rorschach Desgn, Noah x200564</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Rorschach Desgn, Noah x200564</b><br>
 The words on laboratory window 03.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 mirror the other black and white pictures of the ARG along the middle, like an inkblot.</td></tr>
 </table>
 
@@ -420,9 +420,9 @@ mirror the other black and white pictures of the ARG along the middle, like an i
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Terminal41 emergency comms transmission</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Terminal41 emergency comms transmission</b><br>
 What the YouTube stream was for.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 open the video with YouTube Premium on a computer and see if the recording of 6 December 2017 can be downloaded.</td></tr>
 </table>
 
@@ -435,9 +435,9 @@ open the video with YouTube Premium on a computer and see if the recording of 6 
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Thumbnail of the stream</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Thumbnail of the stream</b><br>
 Colours, signs and a relief on the picture of the stream.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 search the photos that the camera HiRISE took of Mars for the same craters.</td></tr>
 </table>
 
@@ -450,9 +450,9 @@ search the photos that the camera HiRISE took of Mars for the same craters.</td>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b><code>qpzympraddjjnymblns</code></b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b><code>qpzympraddjjnymblns</code></b><br>
 The letters in the address that sent the emails.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 find a second address of the same sender.<br>
 It would show whether the letters follow a rule.</td></tr>
 </table>
@@ -466,9 +466,9 @@ It would show whether the letters follow a rule.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>22 empty places</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>22 empty places</b><br>
 An input line with 22 empty places on the main page of terminal41.link.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 look for a copy of the page from December 2017.</td></tr>
 </table>
 
@@ -481,9 +481,9 @@ look for a copy of the page from December 2017.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>HIDDE</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>HIDDE</b><br>
 Dots, dashes and slashes after this word on page __.html.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 find a reading that uses every sign and leaves the slashes where they are.</td></tr>
 </table>
 
@@ -496,9 +496,9 @@ find a reading that uses every sign and leaves the slashes where they are.</td><
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>HI_</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>HI_</b><br>
 Morse signs and a column of dots on page <code>___________DONE.html</code>.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 check whether the two dashes in the column match the gaps in the line.</td></tr>
 </table>
 
@@ -511,9 +511,9 @@ check whether the two dashes in the column match the gaps in the line.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>gvylmveqwr</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>gvylmveqwr</b><br>
 A line with plus signs in the damaged data starts like this.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 try the groups 56, 567, 6 and 41212 as places on the other saved pages.</td></tr>
 </table>
 
@@ -526,9 +526,9 @@ try the groups 56, 567, 6 and 41212 as places on the other saved pages.</td></tr
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>fsd5t355gf</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>fsd5t355gf</b><br>
 A string that stands like an address in the damaged data.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 look for a rule that turns it into 7hg553 or 89B from the drawing of Facility 89B.</td></tr>
 </table>
 
@@ -541,9 +541,9 @@ look for a rule that turns it into 7hg553 or 89B from the drawing of Facility 89
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>16 December 2016</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>16 December 2016</b><br>
 A second date in the damaged picture from the sticker page.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 compare it with the concept art that Playdead posted on that day.</td></tr>
 </table>
 
@@ -556,9 +556,9 @@ compare it with the concept art that Playdead posted on that day.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Rectangles in gate/98</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Rectangles in gate/98</b><br>
 Black rectangles and a dotted line above the second copy of the hidden address.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 lay the two sets of rectangles over each other and write down every difference.</td></tr>
 </table>
 
@@ -571,9 +571,9 @@ lay the two sets of rectangles over each other and write down every difference.<
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>terminateall</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>terminateall</b><br>
 46 signs x and twelve dots, black on black, on the last page of the site.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 look for a column of 46 signs or a row of twelve dots on the other saved pages.</td></tr>
 </table>
 
@@ -586,10 +586,10 @@ look for a column of 46 signs or a row of twelve dots on the other saved pages.<
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>FOR_ CIPHER</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>FOR_ CIPHER</b><br>
 One letter on the acorn marked 42 is unclear.<br>
 Does the text refer to the inscription ending in B02?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 Look for an earlier copy of the acorn.<br>
 The known copy lacks one pixel.</td></tr>
 </table>
@@ -603,10 +603,10 @@ The known copy lacks one pixel.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>69 more Braille signs</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>69 more Braille signs</b><br>
 The Xbox circle has 69 signs outside the word <code>NEWPLANETDISCOVERED</code>.<br>
 What are they for?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 Look for the Braille chart the developers used and compare the eleven patterns with it.</td></tr>
 </table>
 
@@ -619,10 +619,10 @@ Look for the Braille chart the developers used and compare the eleven patterns w
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>AnSet</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>AnSet</b><br>
 The damaged picture from page 534brn lists AnSet as its author.<br>
 Who signed it?</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 Look for a copy of the picture with the original author field intact.</td></tr>
 </table>
 
@@ -635,9 +635,9 @@ Look for a copy of the picture with the original author field intact.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Anthony T. Setrinamairé</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Anthony T. Setrinamairé</b><br>
 In December 2025 <picture><img src="../.github/readme/people-discord-eropkol.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> suggested that AnSet might be short for the name of the email sender.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 Look for another file that lists both names together.</td></tr>
 </table>
 
@@ -646,7 +646,7 @@ Look for another file that lists both names together.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The map</b><br>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/map.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The map</b><br>
 The map has all of them on one page, with what is known and what was already tried.<br>
 It also keeps the ideas that did not work out, so that you don't have to try them again.</td></tr>
 </table>
