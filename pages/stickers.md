@@ -220,7 +220,7 @@ The links say why.</p>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=stickers-matrix-code-data-matrix-qr"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · A QR code or Data Matrix"></a></td><td width="880" colspan="2"><b>A QR code or Data Matrix</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=symbols-code-128-barcode"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · A Code 128 barcode"></a></td><td colspan="2"><b>A Code 128 barcode</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=all-variants-sticker-grid-tried-computer"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="INSIDE ARG Map · Trying all variants of the sticker grid by computer"></a></td><td colspan="2"><b>Trying all variants of the sticker grid by computer</b><br>
-A computer can't try all variants while so many places are empty.</td></tr>
+BHKR estimated the number of possible arrangements in October 2026, assuming two choices for each empty place.</td></tr>
 </table>
 
 <p align="center">

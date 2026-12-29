@@ -144,6 +144,11 @@
 Потом взялись за принтер: он печатает строки из точек, тире и косых черт.</td>
 </tr>
 <tr>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=pc-ps4-printer-41-strings"><img src=".github/readme/year-2017.avif" width="300" alt="2017 · 41 строка принтера"></a></td>
+<td colspan="2">17 февраля AsinoEsel показывает на видео 126 распечаток из версии INSIDE для ПК.<br>
+18 февраля i_hate_drm и AsinoEsel насчитывают 41 разную строку. Каждая встречается хотя бы дважды.</td>
+</tr>
+<tr>
 <td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="300" alt="2018 · Страница терминала"></a></td>
 <td colspan="2">Название трансляции на YouTube привело на сайт terminal41.link, похожий на старый терминал.<br>
 А в июле из длинных строк, которые принтер печатает на ПК, сложилась картинка: жёлудь и число 41.</td>
@@ -170,12 +175,34 @@
 Если сделать 41 шаг и наложить результат на картинку с принтера, получится надпись LIFE DETECTED.</td>
 </tr>
 <tr>
+<td valign="top" align="center"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="300" alt="2022 · Сгусток у сейфа"></a></td>
+<td colspan="2">30 января ghaith показывает Сгусток у сейфа. Программа ghaith позволяет переключаться между мальчиком и Сгустком.<br>
+Ещё 25 января участник чата показывает стикер 178, а 29 января Raezores публикует снимки 178 и 179.</td>
+</tr>
+<tr>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="300" alt="2023 · Мальчик у рычага в бункере"></a></td>
+<td colspan="2">21 октября Raezores и BigDusty начинают проверять коды для рычага в бункере с разных концов списка.<br>
+12 ноября они заканчивают последнюю из 20 частей. Найти второй код из 14 движений не удалось.<br>
+Ещё 25 января DarkMatter показывает схему загадок INSIDE.</td>
+</tr>
+<tr>
+<td valign="top" align="center"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="300" alt="2024 · Мальчик над круглым аппаратом"></a></td>
+<td colspan="2">28 февраля CRUSADER2 показывает две иллюстрации INSIDE из статьи в App Store. В музее поклонников игры их нет. TenRan432 добавляет обе. Рисунок Playdead.<br>
+Ещё 5 января Heresyourfries показывает стикер 393, и число известных знаков достигает 60 из 108.</td>
+</tr>
+<tr>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="300" alt="2025 · Мальчик на берегу в моде Kappa от 5 ноября 2026 года"></a></td>
+<td colspan="2">25 октября ghaith показывает две вырезанные сцены. В одной Сгусток выпускает мальчика на берег, в другой у мальчика взрывается голова.<br>
+На снимке видна сцена из мода Kappa от 5 ноября 2026 года.<br>
+23 и 24 декабря зрители Oddheader показывают стикеры 476, 072 и 317. В ряду знаков заполняются три пропуска.</td>
+</tr>
+<tr>
 <td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026 · Принтер на Android"></a><br>
 <a href="https://www.youtube.com/watch?v=ZqYhhptmhmo"><img src=".github/readme/links/link-inline-video-ru.avif" height="28" alt="Ролик Oddheader об INSIDE за 2026 год"></a></td>
 <td colspan="2">В апреле Kappa нашёл в шуме gate/98 кадр из клипа Рика Эстли.<br>
 В сентябре вышло видео Oddheader о нерешённых загадках, и за неделю на сервер в Discord пришли 329 человек.<br>
 20 ноября INSIDE вышла на Android.<br>
-Принтер в этой версии заклеен и ничего не печатает.<br>
+Лента закрывает щель принтера. Объект PrintingPaper отключён.<br>
 24 ноября Kappa показал два жёлудя.<br>
 Один лежит на принтере, другой под ним.<br>
 Почему имя общей модели Acorn43 заканчивается числом 43?</td>

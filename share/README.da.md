@@ -231,8 +231,8 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 Skriv gerne, hvad der lyder forkert.<br>
 Send sætningen og dit forslag via et af de tre links ovenfor.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b><code>build/build.py</code></b><br>
-Byg alle opslag og galleriet fra de gemte data med <code>python build/build.py</code>.<br>
-Kontrollér filerne med <code>python build/build.py --check</code>.</td></tr>
+Kør <code>python build/build.py --check</code> fra share.<br>
+Opslagene stemmer, men scriptet melder om en forskel i galleriet. En ny kørsel uden --check erstatter alle tre gallerisider.</td></tr>
 </table>
 
 <p align="center">

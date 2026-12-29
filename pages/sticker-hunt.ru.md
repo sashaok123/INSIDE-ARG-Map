@@ -44,7 +44,7 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-repeats-ru-light.avif"><img src="../.github/readme/hunt-repeats-ru-dark.avif" width="100%" alt="Для 16 мест есть снимки разных стикеров. Во всех 18 случаях знаки совпали."></picture>
 
 <p align="center"><b>Для 16 мест есть снимки разных стикеров.</b><br>
-Во всех 18 случаях знаки совпали.</p>
+Во всех 18 известных повторах знаки совпадают.</p>
 
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/123.ru.html"><img src="../.github/readme/links/link-inline-photo-ru.avif" height="28" alt="Фото стикера 123"></a></td><td width="880" colspan="2"><b>123</b></td></tr>
@@ -58,7 +58,7 @@
 Точка со стикера 369 попала бы на место 45.<br>
 Поэтому до появления снимка это место на стене пустует.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 27 сентября 2026 · Сообщение о точке на стикере 427"></a></td><td colspan="2"><sub>27 сентября 2026</sub> · <b>Сообщение о точке на стикере 427</b><br>
-Зритель сообщил о точке на стикере 427.<br>
+25 сентября 2026 года Douleur873 сообщает о •427 под роликом Oddheader. 27 сентября Raezores переносит комментарий в Discord.<br>
 На стене место 103 отмечено полосками.<br>
 Место засчитают, когда точку подтвердят по фото.</td></tr>
 </table>
@@ -79,14 +79,14 @@
 На Twitch прошла распаковка коллекционного издания (Dareitus).<br>
 По данным команды, первое сообщение о стикере /171 появилось 14 декабря 2019 года.<br>
 15 декабря в Discord появилось сообщение от kobutsu со сведениями о /171 с Reddit.<br>
-В тот же день в Discord появилось первое фото стикера.<br>
+В тот же день в Discord появилось самое раннее фото стикера в архиве.<br>
 На снимке от Phoenix виден чёрный бумажный пакет со стикером /059.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663347109587582997"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 4 января 2020 по 5 января 2020 · Точка на стикере 095"></a></td><td colspan="2"><sub>С 4 января 2020 по 5 января 2020</sub> · <b>Точка на стикере 095</b><br>
-На видео с распаковкой издания Zet удалось разглядеть точку (DAD3ANK).<br>
+Пользователь с ником DAD3ANK заметил точку в ролике, где Zet открывает коробку.<br>
 Номер читался с трудом.<br>
 На следующий день от Zet пришли номер 095, отметка 4:14 в ролике и фотографии.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/664655999860473929"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 7 января 2020 по 9 января 2020 · Четыре стикера на одном снимке с eBay"></a></td><td colspan="2"><sub>С 7 января 2020 по 9 января 2020</sub> · <b>Четыре стикера на одном снимке с eBay</b><br>
-По предложению Pitch Bright игроки пополняли общий список номеров.<br>
+Pitch Bright предлагает игрокам добавлять номера в общий список.<br>
 В ответ на просьбу dragonslayer875 продавец с eBay прислал фото четырёх пакетов.<br>
 На стикерах 038, 194 и 252 стояли косые черты.<br>
 На стикере 193 была точка.</td></tr>
@@ -97,7 +97,7 @@
 <details>
 <summary><b>Номера и места по годам</b></summary>
 
-<p align="center"><b>В таблице указаны новые номера на фото и новые места в ряду.</b></p>
+<p align="center"><b>В таблице указаны новые номера на фото и новые места в ряду. В записях о стикерах также указано, кто и когда впервые сообщил номер и знак стикера, с фотографией или без неё.</b></p>
 
 <table>
 <tr><th width="132" align="center">Год</th><th width="440" align="center">Номеров</th><th width="440" align="center">Мест</th></tr>
@@ -130,7 +130,7 @@
 С января до выхода ролика Oddheader 20 апреля нашли 39 номеров, из них девять с 18 по 25 марта.<br>
 Искали на eBay, Reddit и Facebook, писали владельцам.<br>
 В марте прибавилось 8 мест, в апреле 11, в мае 4, в июне 3.<br>
-По словам Raezores (13 первых фото из 31, больше всех), одной причины у наплыва не было.</td></tr>
+С марта по июнь первые сообщения о 13 из 31 нового номера со знаком поступили от Raezores.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 4 июля 2020 по 30 января 2021 · Стикер 002 и пять месяцев ожидания"></a></td><td colspan="2"><sub>С 4 июля 2020 по 30 января 2021</sub> · <b>Стикер 002 и пять месяцев ожидания</b><br>
 В июле от Raezores пришло фото из группы в Facebook.<br>
 Номер 002 по-прежнему самый маленький среди 84 стикеров с фото.<br>
@@ -401,9 +401,9 @@ Kappa разложил знаки в сетке 9 на 12.<br>
 <h2 align="center">Потерянные стикеры и возможные владельцы</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · В списке команды 49 записей о потерях."></a></td><td width="880" colspan="2"><b>В списке команды 49 записей о потерях.</b><br>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · В списке команды 49 записей о подтверждённых или возможных потерях."></a></td><td width="880" colspan="2"><b>В списке команды 49 записей о подтверждённых или возможных потерях.</b><br>
 Ещё в 52 случаях судьба стикера или его номер неизвестны.<br>
-Здесь считают коробки.<br>
+Числа показывают количество записей.<br>
 На одно место могут попасть разные номера.</td></tr>
 </table>
 
@@ -432,8 +432,8 @@ Kappa разложил знаки в сетке 9 на 12.<br>
 
 <h2 align="center">Как ищут владельцев</h2>
 
-<p align="center"><b>По словам Raezores, игроки искали владельцев в Twitter, на Reddit и на форумах и писали им.</b><br>
-Читали и комментарии к новостям вплоть до анонса в марте 2018 года.</p>
+<p align="center"><b>Участник с ником Raezores искал владельцев в Twitter, на Reddit, на форумах и в комментариях к новостям с марта 2018 года.</b><br>
+Затем писал им.</p>
 
 <table>
 <tr><td width="132" align="center"><picture><img src="../.github/readme/icons/step-1.svg" width="44" alt="1"></picture><br>
@@ -466,7 +466,7 @@ Kappa разложил знаки в сетке 9 на 12.<br>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1254231720748777563"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 23 июня 2024 · От записи в Twitter до стикера 436"></a></td><td width="880" colspan="2"><sub>23 июня 2024</sub> · <b>От записи в Twitter до стикера 436</b><br>
-По записям в Twitter нашёлся ролик с распаковкой на YouTube (Raezores).<br>
+По записям в Twitter участник с ником Raezores нашёл на YouTube ролик с распаковкой.<br>
 На одном кадре удалось разглядеть тире и номер 436.</td></tr>
 </table>
 
@@ -476,8 +476,8 @@ Kappa разложил знаки в сетке 9 на 12.<br>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/460643186331615232"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 2018. Из Discord в Google Docs"></a></td><td width="880" colspan="2"><b>Из Discord в Google Docs</b> <sub>2018</sub><br>
-25 июня в Discord предложили записывать находки и способы их повторить.<br>
-Список распечаток вёл Pitch Bright.<br>
+25 июня hi предложил записывать в общем документе, что и как нашли игроки.<br>
+Pitch Bright записывает коды принтера.<br>
 30 июня появилась ссылка на общий документ Google Docs.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/461450111843696651"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Записи Pitch Bright"></a></td><td colspan="2"><b>Записи Pitch Bright</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/462637922944811028/462686163736461312"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Общий документ"></a></td><td colspan="2"><b>Общий документ</b></td></tr>
@@ -488,13 +488,13 @@ Kappa разложил знаки в сетке 9 на 12.<br>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690178214978519151"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Запись о владельце"></a></td><td colspan="2"><b>Запись о владельце</b></td></tr>
 <tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Записи Raezores"></a></td><td colspan="2"><b>Записи Raezores</b></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 2020. Открытый архив на GitHub"></a></td><td colspan="2"><b>Открытый архив на GitHub</b> <sub>2020</sub><br>
-21 апреля архив twinysam стал доступен всем.<br>
+21 апреля twinysam открывает архив для всех.<br>
 Из разбора загадки можно перейти к фотографии, сохранённому файлу или первому сообщению о находке.</td></tr>
 <tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Архив"></a></td><td colspan="2"><b>Архив</b></td></tr>
 <tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Список стикеров"></a></td><td colspan="2"><b>Список стикеров</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="sashaok123.github.io · 2026. Карта и книга"></a></td><td colspan="2"><b>Карта и книга</b> <sub>2026</sub><br>
 Kappa собрал находки на карте и в книге.<br>
-Сайт берёт список команды с GitHub.<br>
+Сайт использует сохранённую копию списка команды с GitHub.<br>
 В каждой карточке потери или неизвестного стикера есть ссылка на запись из списка.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=flow"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="sashaok123.github.io · Карта находок"></a></td><td colspan="2"><b>Карта находок</b></td></tr>
 <tr><td align="center"><a href="https://github.com/sashaok123/INSIDE-ARG-Map"><img src="../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Проект на GitHub"></a></td><td colspan="2"><b>Проект на GitHub</b></td></tr>

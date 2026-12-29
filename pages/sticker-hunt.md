@@ -43,7 +43,7 @@ A row of 108 was the shortest that fit, though some longer rows fit too.</td></t
 <picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-repeats-en-light.avif"><img src="../.github/readme/hunt-repeats-en-dark.avif" width="100%" alt="Different sticker numbers share 16 places. All 18 repeat signs match."></picture>
 
 <p align="center"><b>Different sticker numbers share 16 places.</b><br>
-All 18 repeat signs match.</p>
+The signs match in all 18 known repeats.</p>
 
 <table>
 <tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/sticker/123.html"><img src="../.github/readme/links/link-inline-photo-en.avif" height="28" alt="Photo of sticker 123"></a></td><td width="880" colspan="2"><b>123</b></td></tr>
@@ -56,7 +56,7 @@ All 18 repeat signs match.</p>
 All eight dots in the photos fall between places 84 and 98.<br>
 The dot reported on sticker 369 would go at 45, so that place stays empty until a photo arrives.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553797079992901797"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · September 27, 2026 · A report of a dot on 427"></a></td><td colspan="2"><sub>September 27, 2026</sub> · <b>A report of a dot on 427</b><br>
-A viewer reported a dot on sticker 427.<br>
+On 25 September 2026 Douleur873 reported •427 under Oddheader’s video. Raezores shared the comment on Discord on 27 September.<br>
 Stripes mark place 103 on the wall.<br>
 That place will count once a photo confirms the dot.</td></tr>
 </table>
@@ -77,7 +77,7 @@ That place will count once a photo confirms the dot.</td></tr>
 Dareitus opened the Collector’s Edition on Twitch.<br>
 The team dates the first report of /171 to 14 December 2019.<br>
 On 15 December kobutsu shared the number from Reddit in Discord.<br>
-That day Phoenix posted the first sticker photo in Discord.<br>
+That day Phoenix posted the earliest sticker photo in the Discord archive.<br>
 It showed /059 on the black paper bag.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663347109587582997"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · January 4, 2020 to January 5, 2020 · A dot on sticker 095"></a></td><td colspan="2"><sub>January 4, 2020 to January 5, 2020</sub> · <b>A dot on sticker 095</b><br>
 DAD3ANK spotted a dot in a video of Zet opening the box.<br>
@@ -95,7 +95,7 @@ Sticker 193 had a dot.</td></tr>
 <details>
 <summary><b>Numbers and places by year</b></summary>
 
-<p align="center"><b>The table counts new sticker numbers in photos and new places in the row.</b></p>
+<p align="center"><b>The table counts new sticker numbers in photos and new places in the row. The sticker records also show who first reported both the number and the symbol and when, with or without a photo.</b></p>
 
 <table>
 <tr><th width="132" align="center">Year</th><th width="440" align="center">Numbers</th><th width="440" align="center">Places</th></tr>
@@ -128,7 +128,7 @@ The table counts •097 in 2021 because it uses the photo dated 22 March 2021.</
 From January until Oddheader’s video on 20 April, players found 39 numbers, nine from 18 to 25 March.<br>
 Players searched eBay, Reddit and Facebook and wrote to owners.<br>
 March added 8 places, April 11, May 4 and June 3.<br>
-Raezores shared more first photos than anyone (13 of 31) and saw no single cause.</td></tr>
+Raezores first reported 13 of the 31 new numbers and their symbols from March through June.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · July 4, 2020 to January 30, 2021 · Sticker 002 and a five-month wait"></a></td><td colspan="2"><sub>July 4, 2020 to January 30, 2021</sub> · <b>Sticker 002 and a five-month wait</b><br>
 In July Raezores shared a photo from a Facebook group.<br>
 Sticker 002 still has the lowest number among the 84 photographed stickers.<br>
@@ -182,8 +182,8 @@ That brought the total to 66 of 108 places, with 42 still empty.</td></tr>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1553826265738510388"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · September 27, 2026 · Two more videos by Oddheader"></a></td><td width="880" colspan="2"><sub>September 27, 2026</sub> · <b>Two more videos by Oddheader</b><br>
 After the second video came 476 from TheNinjaDefuse, 072 from ColinFrick and 317 via ColinFrick.<br>
 After the third came reports of dots on 369 and 427 without photos.</td></tr>
-<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>The September video brought pex to the hunt.</b><br>
-New sources for 021, 223 and 324 came from pex.<br>
+<tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>After the September video</b><br>
+pex shared new sources for 021, 223 and 324.<br>
 A Reddit reply led to U47, two sealed copies.</td></tr>
 </table>
 
@@ -395,8 +395,8 @@ The seller had a second copy and sent photos of both stickers, 178 and 179.</td>
 <h2 align="center">Lost stickers and possible owners</h2>
 
 <table>
-<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · The team list covers 49 losses and 52 cases with an unknown outcome."></a></td><td width="880" colspan="2"><b>The team list covers 49 losses and 52 cases with an unknown outcome.</b><br>
-These counts refer to boxes.<br>
+<tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · The list has 49 entries for confirmed or possible losses and 52 cases with an unknown outcome."></a></td><td width="880" colspan="2"><b>The list has 49 entries for confirmed or possible losses and 52 cases with an unknown outcome.</b><br>
+These counts refer to entries.<br>
 Several numbers can fill the same place.</td></tr>
 </table>
 
@@ -468,7 +468,7 @@ A single frame showed a dash and the number 436.</td></tr>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/460643186331615232"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · 2018. From Discord to Google Docs"></a></td><td width="880" colspan="2"><b>From Discord to Google Docs</b> <sub>2018</sub><br>
-On 25 June a player suggested a shared record of each find and how to repeat it.<br>
+On 25 June hi suggested a shared document to record each find and how players made it.<br>
 Pitch Bright kept the printer notes.<br>
 On 30 June the group shared a Google Docs link.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/461450111843696651"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Pitch Bright’s notes"></a></td><td colspan="2"><b>Pitch Bright’s notes</b></td></tr>
@@ -485,7 +485,7 @@ Players can trace a find from the puzzle page to a photo, saved file or the orig
 <tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Sticker list"></a></td><td colspan="2"><b>Sticker list</b></td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="sashaok123.github.io · 2026. The map and the book"></a></td><td colspan="2"><b>The map and the book</b> <sub>2026</sub><br>
 Kappa brought the finds together on the map and in a book.<br>
-The site reads the team list from GitHub.<br>
+The site uses a saved copy of the team’s list from GitHub.<br>
 Each lost or unknown sticker links to its entry.</td></tr>
 <tr><td align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=flow"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="sashaok123.github.io · Map of finds"></a></td><td colspan="2"><b>Map of finds</b></td></tr>
 <tr><td align="center"><a href="https://github.com/sashaok123/INSIDE-ARG-Map"><img src="../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Project on GitHub"></a></td><td colspan="2"><b>Project on GitHub</b></td></tr>

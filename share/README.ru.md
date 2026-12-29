@@ -230,8 +230,8 @@
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Если это ваш родной язык, подскажите, что звучит неестественно.</b><br>
 Пришлите строку и свой вариант любым из трёх способов выше.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b><code>build/build.py</code></b><br>
-Чтобы собрать посты и галерею из сохранённых данных, запустите <code>python build/build.py</code>.<br>
-Для проверки запустите <code>python build/build.py --check</code>.</td></tr>
+Из папки share запустите <code>python build/build.py --check</code>.<br>
+Тексты совпадают, но скрипт сообщает о расхождении в галерее. Сборка заменяет все три страницы галереи.</td></tr>
 </table>
 
 <p align="center">

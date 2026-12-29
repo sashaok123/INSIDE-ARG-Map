@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center"><b>A white sticker sealed the bag around the Collector’s Edition of INSIDE.</b></p>
+<p align="center"><b>A white sticker held the paper bag around the PS4 game case closed inside the Collector’s Edition box.</b></p>
 
 <table>
 <tr><td width="72" align="center"><picture><img src="../../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Faint dots behind the large symbol form part of a picture.</b><br>
@@ -160,7 +160,7 @@ In the diagram each box gives the sticker number, the remainder in blue and the 
 On 21 February 2020 gsBASE recognised the printer.<br>
 Biscy shared a drawing on 18 March.<br>
 On 20 March Boognish posted sticker 066.<br>
-Eleven minutes later aperson1 posted the first drawing with all nine parts.<br>
+Twelve minutes later aperson1 posted the first drawing with all nine parts.<br>
 <code>2020-03-20_​aperson1_unknown.​png</code></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/699065915123433522"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2020, midway23"></a></td><td colspan="2"><picture><img src="../../media/faces/e709c5552b34c24f.avif" width="24" align="absmiddle" alt="midway23"></picture>&nbsp;<b>midway23</b> &nbsp;<sub>13 April 2020</sub><br>
 The example for A comes from a later post. On 13 April 2020, midway23 shared sticker 334.<br>

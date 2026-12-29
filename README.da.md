@@ -142,6 +142,11 @@ I juli tydede spillerne tallene på vinduerne i laboratoriet: De står for bogst
 Derefter tog spillerne fat på printeren, som udskriver rækker af prikker, streger og skråstreger.</td>
 </tr>
 <tr>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=pc-ps4-printer-41-strings"><img src=".github/readme/year-2017.avif" width="300" alt="2017 · De 41 tegnfølger fra printeren"></a></td>
+<td colspan="2">Den 17. februar viste AsinoEsel en video med 126 udskrifter fra pc-udgaven af INSIDE.<br>
+Den 18. februar talte i_hate_drm og AsinoEsel 41 forskellige tegnfølger. De så hver af dem mindst to gange.</td>
+</tr>
+<tr>
 <td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="300" alt="2018 · Terminalsiden"></a></td>
 <td colspan="2">Titlen på en YouTube-stream førte til terminal41.link, en hjemmeside, der lignede en gammel terminal.<br>
 I juli viste det sig, at de lange tegnrækker fra printeren i pc-versionen danner et billede: et agern med tallet 41.</td>
@@ -168,12 +173,34 @@ Acorn, altså agern, er også navnet på et startmønster i Conways Game of Life
 Lægger man mønsterets 41. trin oven på billedet fra printeren, står der LIFE DETECTED.</td>
 </tr>
 <tr>
+<td valign="top" align="center"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="300" alt="2022 · Huddle ved pengeskabet"></a></td>
+<td colspan="2">Den 30. januar viste ghaith Huddle ved et pengeskab. Med et lille program fra ghaith kan spilleren skifte mellem drengen og Huddle.<br>
+Tidligere på måneden, den 25. januar, viste en deltager på Discord klistermærke 178, og den 29. januar delte Raezores billeder af 178 og 179.</td>
+</tr>
+<tr>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="300" alt="2023 · Drengen ved håndtaget i bunkeren"></a></td>
+<td colspan="2">Den 21. oktober begyndte Raezores og BigDusty i hver sin ende af en liste med koder til håndtaget i bunkeren.<br>
+Den 12. november var de færdige med alle 20 dele. De fandt ingen anden kode på 14 bevægelser.<br>
+Tidligere på året, den 25. januar, viste DarkMatter en oversigt over gåderne i INSIDE.</td>
+</tr>
+<tr>
+<td valign="top" align="center"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="300" alt="2024 · Drengen over en rund maskine"></a></td>
+<td colspan="2">Den 28. februar pegede CRUSADER2 på to tegninger fra INSIDE i en artikel i App Store. Begge manglede på fansenes museum. TenRan432 tilføjede dem. Tegning af Playdead.<br>
+Allerede den 5. januar viste Heresyourfries mærke 393, så spillerne nu kendte 60 af de 108 tegn.</td>
+</tr>
+<tr>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="300" alt="2025 · Drengen på stranden i Kappas mod fra 5. november 2026"></a></td>
+<td colspan="2">Den 25. oktober viste ghaith to scener, som ikke kom med i spillet. I den ene slipper Huddle drengen fri på stranden. I den anden eksploderer drengens hoved.<br>
+Billedet er fra Kappas mod fra den 5. november 2026.<br>
+Den 23. og 24. december udfyldte Oddheaders seere tre huller i rækken med mærke 476, 072 og 317.</td>
+</tr>
+<tr>
 <td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026 · Printeren på Android"></a><br>
 <a href="https://www.youtube.com/watch?v=ZqYhhptmhmo"><img src=".github/readme/links/link-inline-video-en.avif" height="28" alt="Oddheaders video om INSIDE fra 2026"></a></td>
 <td colspan="2">I april fandt Kappa et billede fra en musikvideo med Rick Astley i støjen på gate/98.<br>
 I september udgav Oddheader en video om de åbne gåder, og på en uge kom der 329 nye med på Discord-serveren.<br>
 Den 20. november udkom INSIDE til Android.<br>
-Der er sat tape over printeren, og den udskriver intet.<br>
+Tape dækker printerens åbning. PrintingPaper er slået fra.<br>
 Den 24. november viste Kappa to agern, ét på printeren og ét under den.<br>
 Hvorfor ender navnet på deres fælles model, Acorn43, på 43?</td>
 </tr>

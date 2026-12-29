@@ -225,7 +225,7 @@ twinysam mente, at de var prøver på ekko til rum og haller.
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1555253498181058563)</i>
 
 <td colspan=2><b>Kappa</b> <sub>1. oktober 2026</sub><br>Meower fandt den hændelse, der starter lyden.<br>
-Spillet afspiller den faktisk ved kæmpekuglen, men meget svagt, i et højere toneleje end i filen og uden de høje toner.<br>
+Ifølge Meower høres lyden svagt ved den store kugle. Tonehøjden er hævet, og de høje frekvenser er dæmpet.<br>
 Kappa pegede på det samme sted.
 <tr><td align=center>
 
@@ -249,7 +249,7 @@ aperson1 tænkte, at filen måske var kodet forkert.
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1555241414785237003)</i>
 
 <td colspan=2><b>Meower</b> <sub>1. oktober 2026</sub><br>Meower fandt den hændelse, der starter lyden.<br>
-Spillet afspiller den faktisk ved kæmpekuglen, men meget svagt, i et højere toneleje end i filen og uden de høje toner.<br>
+Ifølge Meower høres lyden svagt ved den store kugle. Tonehøjden er hævet, og de høje frekvenser er dæmpet.<br>
 Kappa pegede på det samme sted.
 <tr><td align=center>
 
@@ -423,7 +423,7 @@ Der blev ikke fundet nogen forklaring på teksten.
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=3#c366298942112616122)</i>
 
-<td colspan=2><b>arthur_x</b> <sub>17. juli 2016</sub><br>arthur_x fandt en hjemmeside med det samme ord, gaming.gladblad.dk.
+<td colspan=2><b>arthur_x</b> <sub>17. juli 2016</sub><br>arthur_x fandt en hjemmeside med det samme ord, gaming.gladblad.dk. spor arthur_x.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1553965941975683174)</i>
@@ -507,7 +507,7 @@ Gættet: Det er Greenwich-tid.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1550656089937289296)</i>
 
-<td colspan=2><b>puzzled-soup</b> <sub>18. september 2026</sub><br>puzzled-soup fortalte, at uret på kontoret går i rigtig tid, men ikke følger systemets ur.
+<td colspan=2><b>puzzled-soup</b> <sub>18. september 2026</sub><br>puzzled-soup skrev, at kontoruret går i normalt tempo, men ikke følger systemuret.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1556696467089920080)</i>
@@ -875,7 +875,7 @@ Ifølge Sirik var de ubrugte filer blevet liggende efter flere opdateringer.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1227496592349724692)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>10. april 2024</sub><br>DarkMatter huskede, at lyset på toget varer forskelligt hver gang og nok er tilfældigt.
+<td colspan=2><b>DarkMatter</b> <sub>10. april 2024</sub><br>DarkMatter huskede blinkene på toget som sandsynligvis tilfældige og mente, at varigheden havde varieret.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/704329648535896066)</i>
@@ -919,7 +919,7 @@ Farverne adskiller de tre serier.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/773246826454319104)</i>
 
-<td colspan=2><b>abho</b> <sub>3. november 2020</sub><br>abho skrev rækken af blink ned og bemærkede, at der var for mange streger.
+<td colspan=2><b>abho</b> <sub>3. november 2020</sub><br>abho skrev ghaiths talrække med morsetegn og bemærkede, at der var for mange skråstreger.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/705331262545461338)</i>
@@ -934,7 +934,7 @@ Farverne adskiller de tre serier.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/773246679905468439)</i>
 
-<td colspan=2><b>9-Year Limbo Enjoyer</b> <sub>3. november 2020</sub><br>Efter den foreslåede regel stod 1 for en prik, 2 for en streg og 3 for et mellemrum.
+<td colspan=2><b>9-Year Limbo Enjoyer</b> <sub>3. november 2020</sub><br>9-Year Limbo Enjoyer foreslog, at ghaiths talrække måske var morsekode med 1 som prik, 2 som streg og 3 som mellemrum.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1550732434323275786)</i>
@@ -944,7 +944,7 @@ Farverne adskiller de tre serier.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/773247023964225588)</i>
 
-<td colspan=2><b>THE HUDDLE</b> <sub>3. november 2020</sub><br>THE HUDDLE læste ghaiths nye optegnelse af blinkene som morsekode og fik intet læseligt ud af det.
+<td colspan=2><b>THE HUDDLE</b> <sub>3. november 2020</sub><br>THE HUDDLE syntes ikke, at resultatet så ud til at betyde noget.
 </table>
 
 <a id="puzzle-z645"></a><h4>Jagten på en tredje slutning</h4>
@@ -959,7 +959,7 @@ Alle lamper på panelet slukkede.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/672902531860529202)</i>
 
-<td colspan=2><b>Raezores</b> <sub>31. januar 2020</sub><br>Raezores svarede, at man kun kender to slutninger.
+<td colspan=2><b>Raezores</b> <sub>31. januar 2020</sub><br>Raezores svarede, at der så vidt vides kun var to kendte slutninger.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1554202519691993159)</i>
@@ -969,7 +969,7 @@ Alle lamper på panelet slukkede.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1567488276863000737)</i>
 
-<td colspan=2><b>Kappa</b> <sub>4. november 2026</sub><br>Kappa fandt ingen forbindelser mellem fødselsscenen og de hemmelige områder og kaldte den for den oprindelige slutning, som senere blev udskiftet.
+<td colspan=2><b>Kappa</b> <sub>4. november 2026</sub><br>Kappa fandt ingen forbindelse til de hemmelige områder og mente, at fødslen var den oprindelige slutning.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/626035819945263115)</i>
@@ -1036,7 +1036,7 @@ Næste dag var sunbatherbenny enig i, at det ikke er en slutning.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1511662450414456943)</i>
 
-<td colspan=2><b>Soroush</b> <sub>3. juni 2026</sub><br>Soroush så billedet ved det store stik som et tegn på en tredje slutning, uden bevis.
+<td colspan=2><b>Soroush</b> <sub>3. juni 2026</sub><br>Soroush foreslog, at billedet ved det store stik måske pegede på en tredje slutning.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1487854855346196721)</i>
@@ -1117,7 +1117,7 @@ Billedet fra editoren viser hjortenes placering.
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=23#c135510393197427454)</i>
 
-<td colspan=2><b>AsinoEsel</b> <sub>1. marts 2017</sub><br>AsinoEsel efterprøvede på Steam en idé fra Reddit: Højden på hver lampe på tavlen passer med højden på dens kugle i spillet.
+<td colspan=2><b>AsinoEsel</b> <sub>1. marts 2017</sub><br>AsinoEsel efterprøvede en idé fra Reddit og skrev på Steam, at højden på hver lampe nogenlunde svarede til højden på den tilhørende kugle.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/711094049049935892)</i>
@@ -1337,7 +1337,7 @@ I en kommentar sammenlignede FunWithGuru figuren med en astronaut på skitserne 
 I 2020 kom Panda til og fandt en webadresse i oversigten over filer på hjemmesiden.<br>
 twinysam genkendte den fra tegningen på mærkerne.<br>
 I 2025 viste seere 476 og 072, og derefter kom 317 til.<br>
-I 2026 meldte seere om 369 og 427, stadig uden fotos.
+I 2026 meldte seere om 369 og 427 uden fotos. Den 25. september 2026 nævnte Douleur873 •427 under Oddheaders video. Den 27. september delte Raezores kommentaren på Discord.
 </table>
 
 <details>
@@ -1365,7 +1365,7 @@ Ordene og tallene hører til samme objekt med navnet Label.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488718788223307927)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>1. april 2026</sub><br>BigDusty koblede glasset sammen med en blækklat og mønsteret Noah&#x27;s Ark fra Game of Life.
+<td colspan=2><b>BigDusty</b> <sub>1. april 2026</sub><br>BigDusty mente, at glasset måske havde noget med en blækklat og mønsteret Noah's ark fra Game of Life at gøre.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942106503235)</i>
@@ -1574,8 +1574,7 @@ Det er cifrene fra filerne.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554298094718558260)</i>
 
-<td colspan=2><b>DollarThomas</b> <sub>29. september 2026</sub><br>DollarThomas mente, at det, der drejer rundt bag vindue 03, er papir.<br>
-elkhunt tvivlede, fordi det langsomt skifter farve.<br>
+<td colspan=2><b>DollarThomas</b> <sub>29. september 2026</sub><br>DollarThomas troede, at det, der drejede rundt bag vindue 03, var papir. elkhunt tvivlede, fordi det langsomt skiftede farve.<br>
 Kortets eget tjek af spillets filer: Der drejer tre ark papir rundt i vandet dér.
 </table>
 
@@ -1597,13 +1596,13 @@ De tegnrækker, der passer, kom først i juni 2020 med macOS-versionen.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725846123058823179)</i>
 
-<td colspan=2><b>Mykonos</b> <sub>25. juni 2020</sub><br>Mykonos koblede digtet sammen med printeren på macOS: Ordenes længder passer.
+<td colspan=2><b>Mykonos</b> <sub>25. juni 2020</sub><br>Mykonos foreslog digtet og opdagede sammen med shikshake, at det passede til tegnrækkerne fra macOS-printeren.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042)</i>
 
-<td colspan=2><b>EitherOr</b> <sub>25. juni 2020</sub><br>Et medlem med en slettet konto foreslog at lægge printerens tegnrækker oven på en tekst, så prikkerne peger på bestemte bogstaver.<br>
-Opsummeringen dagen efter nævner EitherOr som den, der fik idéen.
+<td colspan=2><b>EitherOr</b> <sub>25. juni 2020</sub><br>EitherOr foreslog at lægge printerens tegn over en tekst for at se, hvilke bogstaver prikkerne pegede på.<br>
+Dagen efter tilskrev Santi idéen EitherOr.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123)</i>
@@ -1696,7 +1695,7 @@ aperson1 tvivlede på, at der er et i netop den lyd.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1555243891257774110)</i>
 
-<td colspan=2><b>Meower</b> <sub>1. oktober 2026</sub><br>Meower fik billedet frem på en anden måde: Del lyden op i rækker på 610 værdier, og læg dem under hinanden.<br>
+<td colspan=2><b>Meower</b> <sub>1. oktober 2026</sub><br>Meower beskrev, hvordan man kunne lægge lydens måleværdier i rækker med 610 værdier i hver.<br>
 Resultatet er et rent foto i gråtoner.
 <tr><td align=center>
 
@@ -1744,7 +1743,7 @@ Hvad betød 43?
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554456116195491922)</i>
 
 <td width=880 colspan=2><b>Kappa</b> <sub>29. september 2026</sub><br>Kappa fandt tre zoner, én over hvert skjold.<br>
-Hvis hovedet er i zonen, når bølgen rammer, mister drengen hovedet.<br>
+Bølgen udløser denne død, når drengen kommer ind i zonen.<br>
 I sin optagelse aktiverede Kappa også en ubrugt animation af kroppen.
 <tr><td align=center>
 
@@ -1783,7 +1782,7 @@ I sin optagelse aktiverede Kappa også en ubrugt animation af kroppen.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554488412839616544)</i>
 
-<td width=880 colspan=2><b>Kappa</b> <sub>29. september 2026</sub><br>Kappa fandt ingen lydindgang i versionerne til nogen af platformene, men udelukkede ikke Xbox.
+<td width=880 colspan=2><b>Kappa</b> <sub>29. september 2026</sub><br>Kappa havde endnu ikke fundet tegn på lydinput i andre versioner og udelukkede ikke Xbox.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488601277385539804)</i>
@@ -1813,7 +1812,7 @@ I sin optagelse aktiverede Kappa også en ubrugt animation af kroppen.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1552416564316348447)</i>
 
-<td colspan=2><b>Sirik</b> <sub>23. september 2026</sub><br>Sirik huskede lyddesignerens foredrag: Hændelserne følger spillets egen musik, og en mikrofon på Windows er usandsynlig.
+<td colspan=2><b>Sirik</b> <sub>23. september 2026</sub><br>Sirik henviste til lyddesignerens foredrag om, hvordan spillets musik styrer hændelser, og fandt det usandsynligt, at spillet bruger mikrofonen i Windows.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1552187203919290439)</i>
@@ -1875,7 +1874,7 @@ elkhunt huskede mærkerne fra før og spurgte, om de var morse.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1575358890470674512)</i>
 
-<td colspan=2><b>Project 3 hopeium</b> <sub>26. november 2026</sub><br>Et medlem linkede til et indlæg på Reddit om kradserier på en væg og spurgte, om de er kendt.
+<td colspan=2><b>Project 3 hopeium</b> <sub>26. november 2026</sub><br>Project 3 hopeium linkede til et indlæg af deimosandkk på Reddit om streger på en væg og spurgte, om de var kendt.
 <tr><td align=center>
 
 <i>[![Reddit][p3]](https://www.reddit.com/r/PlaydeadsInside/comments/1y5lcto/i_found_this_weird_scribble_on_the_wall_on_the/19t71jtcygd35/)</i>
@@ -1969,7 +1968,7 @@ Kunne de to hænge sammen med B02 sidst i teksten, der begynder med Fordsjh?
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/538981240636702730)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>27. januar 2019</sub><br>TranceFormation nævnte mærket L08, som allerede stod i tråden på Steam.
+<td colspan=2><b>TranceFormation</b> <sub>27. januar 2019</sub><br>TranceFormation spurgte, om det var L08, og henviste til Steam-tråden.
 </table>
 
 <a id="puzzle-z604"></a><h4>Et ark med billeder fra spillets filer: Mennesker bliver slappe og falder</h4>
@@ -1986,7 +1985,7 @@ Linjer, der ligner tegn, men det var svært at sige hvilke.
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/591856589716062211)</i>
 
 <td colspan=2><b>thingy</b> <sub>22. juni 2019</sub><br>thingy gennemgik filerne igen og fandt elevatoren og de skærme, som Atøm havde beskrevet.<br>
-De er i filerne, men spillet indlæser dem ikke.
+Spillet indlæser bunkerscenen med elevatoren og skærmene slået fra.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/549049029992906768)</i>
@@ -2004,7 +2003,7 @@ Linjer, der ligner tegn, men det var svært at sige hvilke.
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1532461406790746212)</i>
 
 <td colspan=2><b>EropKol</b> <sub>30. juli 2026</sub><br>EropKol lærte at kalde banens hændelser i hånden og kaldte denne.<br>
-Billederne kørte i selve spillet: Skærmene kører, så blev skærmene mørke én efter én, og til sidst kom der et stort sort rektangel.
+Billederne blev afspillet i selve spillet. Skærmene blev mørke én efter én, og til sidst kom der et stort sort rektangel.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=11#c361798516960605505)</i>
@@ -2034,7 +2033,7 @@ Billederne kørte ikke på dem.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1454386277872046122)</i>
 
-<td colspan=2><b>pingwheel</b> <sub>27. december 2025</sub><br>pingwheel så bogstaver stige op fra bunden af klippet og spurgte, hvilket ord de danner.
+<td colspan=2><b>pingwheel</b> <sub>27. december 2025</sub><br>pingwheel syntes at se bogstaver dukke op nedefra i klippet og spurgte, hvilket ord de dannede.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/515946192320856064)</i>
@@ -2150,7 +2149,7 @@ aperson1 påpegede, at den slags advarsler normalt viser et omvendt U.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554080044463169599)</i>
 
-<td colspan=2><b>Cr4nkSt4r</b> <sub>28. september 2026</sub><br>Cr4nkSt4r talte syv objekter i editoren, der bruger skiltet.
+<td colspan=2><b>Cr4nkSt4r</b> <sub>28. september 2026</sub><br>Cr4nkSt4r fandt syv objekter i editoren med direkte henvisninger til U-teksturen.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1553948485366059031)</i>
@@ -2232,7 +2231,7 @@ s o u p påpegede, at det gav mindre mening ved rummet med vand oppe under lofte
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703431312203317290)</i>
 
-<td colspan=2><b>Bob_blib</b> <sub>25. april 2020</sub><br>Bob_blib lavede en liste over de bogstaver, man møder i spillet fra start til slut.
+<td colspan=2><b>Bob_blib</b> <sub>25. april 2020</sub><br>Bob_blib oplistede bogstaverne stort set i den rækkefølge, de optræder i spillet.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/725397641453895792)</i>
@@ -2619,14 +2618,14 @@ Farverne fulgte ikke den ventede rækkefølge af rød, grøn og blå.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/673003918099480577)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>1. februar 2020</sub><br>Pitch Bright nævnte 32 billeder af mennesker, der falder sammen.<br>
-Den 30. juli 2026 viste EropKol klippet på de skjulte skærme under bunkeren.
+<td colspan=2><b>Pitch Bright</b> <sub>1. februar 2020</sub><br>Pitch Bright tilskriver Atom fundet af de 32 billeder af personerne.<br>
+Den 30. juli 2026 viste EropKol, hvordan klippet afspilles på de skjulte skærme under bunkeren.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/591856589716062211)</i>
 
 <td colspan=2><b>thingy</b> <sub>22. juni 2019</sub><br>thingy åbnede filerne igen.<br>
-Elevatoren og skærmene ligger i bunkerens scene, men spillet indlæser dem ikke.
+Spillet indlæser bunkerscenen med elevatoren og skærmene slået fra.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/774754763433574431)</i>
@@ -2755,7 +2754,7 @@ Der er kun tomhed dér, hvor elevatoren burde være, og drengen falder.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/718546563747545090)</i>
 
-<td colspan=2><b>aperson1</b> <sub>5. juni 2020</sub><br>aperson1 beskrev skridtene hen over lugen: knas, knas, knas og så et klonk.
+<td colspan=2><b>aperson1</b> <sub>5. juni 2020</sub><br>aperson1 beskrev lyden af skridtene ved lugen som fire knas, et klonk og to knas til.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1492984749491359745)</i>
@@ -2791,13 +2790,13 @@ I 2017 tilføjede en guide af Gila, hvordan man finder lugen i majsen.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/471035260235284490)</i>
 
-<td colspan=2><b>skyfox</b> <sub>23. juli 2018</sub><br>skyfox skrev, at to radioer nær kugler spiller melodien til døren.
+<td colspan=2><b>skyfox</b> <sub>23. juli 2018</sub><br>Så vidt skyfox huskede, var der to radioer ved kuglerne.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/735511215756935288)</i>
 
 <td colspan=2><b>WindowPain</b> <sub>22. juli 2020</sub><br>WindowPain havde fundet lugen.<br>
-Nogle venner tastede en kode fra nettet ind, og ti minutter senere hørte WindowPain den samme melodi fra en radio.
+WindowPains venner indtastede en kode fra nettet. Ti minutter senere hørte WindowPain samme melodi fra en radio.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/sharedfiles/filedetails/?id=719831162&amp;ctp=4#comment_358417008722124225)</i>
@@ -2841,7 +2840,7 @@ Nogle venner tastede en kode fra nettet ind, og ti minutter senere hørte Window
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703149036118474823)</i>
 
-<td colspan=2><b>Algorythm</b> <sub>24. april 2020</sub><br>Algorythm regnede med mere end 18 dage til alle koder på 14 bevægelser og kaldte det for meget.
+<td colspan=2><b>Algorythm</b> <sub>24. april 2020</sub><br>Med tre bevægelser i sekundet ville det ifølge Algorythm tage mere end 18 dage at prøve alle koder på 14 bevægelser. Det var for længe.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1492976780552704260)</i>
@@ -2913,7 +2912,7 @@ Spillet var det samme.
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1492973000926957658)</i>
 
 <td colspan=2><b>EropKol</b> <sub>12. april 2026</sub><br>EropKol åbnede banerne og fandt seks zoner til WristSecret, fem i bunkeren og en ved den sidste kugle.<br>
-De gør én ting: får lyset på drengens armbåndsur til at blinke.<br>
+Zonerne styrer lysstyrken på uret.<br>
 Det passer med gættet fra 2017.<br>
 Det mærke, den sidste kugle sætter, læses kun af håndtaget i bunkeren.
 <tr><td align=center>
@@ -3014,7 +3013,7 @@ I sin rekonstruktion forbandt han dem kun for syns skyld.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1055603498869342248)</i>
 
-<td colspan=2><b>grky</b> <sub>22. december 2022</sub><br>grky lagde mærke til, at kugle 1, 6 og 7 er skåret af og ikke har nogen antenne, men at deres lamper alligevel virker.
+<td colspan=2><b>grky</b> <sub>22. december 2022</sub><br>Ifølge grky var ledningerne til kugle 1, 6 og 7 skåret over. Kuglerne havde ingen antenner, men lamperne virkede alligevel.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1055481484917624853)</i>
@@ -3160,7 +3159,7 @@ Hvad var der særligt ved den sidste?
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/460866233647104002)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>25. juni 2018</sub><br>TranceFormation skrev, at omkring tre kugler har en antenne.
+<td colspan=2><b>TranceFormation</b> <sub>25. juni 2018</sub><br>TranceFormation mente, at tre af kuglerne skød en antenne op.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703407419874607235)</i>
@@ -3523,7 +3522,7 @@ i_hate_drm bemærkede ingen yderligere virkning.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1172939482325074071)</i>
 
-<td colspan=2><b>grky</b> <sub>11. november 2023</sub><br>Efter en undersøgelse af alle koder til håndtaget skrev grky, at tavlen højst sandsynligt ikke har noget med døren at gøre.
+<td colspan=2><b>grky</b> <sub>11. november 2023</sub><br>Den 11. november skrev grky, at tavlen nok ikke havde noget med døren at gøre, som Ekans havde påpeget. Dagen efter meldte Raezores testen færdig.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1582055446263631882)</i>
@@ -3668,7 +3667,7 @@ Fish så ingen variation i pauserne mellem blinkene, der kunne danne en besked.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554398683502739486)</i>
 
-<td colspan=2><b>Kappa</b> <sub>29. september 2026</sub><br>Kappa viste en drengelignende dukke med hjelm, som er klippet ud, efterligner alle bevægelser og trykker på uret.
+<td colspan=2><b>Kappa</b> <sub>29. september 2026</sub><br>Kappa viste en kasseret dukke, der lignede en dreng med hjelm. Dukken efterligner drengens bevægelser og trykker på uret.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1489653029933289575)</i>
@@ -3699,7 +3698,7 @@ EropKol foreslog at undersøge, om spillet kunne vise den ubrugte model.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/861701771763253248)</i>
 
-<td colspan=2><b>Sarusassl</b> <sub>5. juli 2021</sub><br>Sarusassl tog først bundtet for et menneske i en hjelm og var efter en video enig i, at der ikke er noget menneske.
+<td colspan=2><b>Sarusassl</b> <sub>5. juli 2021</sub><br>Sarusassl troede først, at bundtet var et menneske med hjelm. Efter at have set en video var Sarusassl enig i, at der tilsyneladende ikke var noget menneske.
 </table>
 
 <a id="puzzle-z404"></a><h4>Tallet 23 på en skjult tæller</h4>
@@ -3723,7 +3722,7 @@ EropKol foreslog at undersøge, om spillet kunne vise den ubrugte model.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1556492592621949080)</i>
 
-<td colspan=2><b>puzzled-soup</b> <sub>5. oktober 2026</sub><br>puzzled-soup viste en skjult tæller med 23 i rummet med den sidste kugle.
+<td colspan=2><b>puzzled-soup</b> <sub>5. oktober 2026</sub><br>puzzled-soup viste to skærmbilleder af en skjult tæller med tallet 23 i rummet med den sidste kugle.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1564386046920097814)</i>
@@ -3798,7 +3797,7 @@ Selv da buret var sænket, lykkedes det ikke at lande på taget.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1513135775934578789)</i>
 
-<td colspan=2><b>BlocksShaded</b> <sub>7. juni 2026</sub><br>BlocksShaded gættede på, at en arbejder samlede fotoene som beviser.
+<td colspan=2><b>BlocksShaded</b> <sub>7. juni 2026</sub><br>BlocksShaded gættede på, at en whistleblower tog billederne som bevis.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=56#c1694923613863830941)</i>
@@ -4030,7 +4029,7 @@ Meower åbnede scriptet: Det sammenligner kun 14 bevægelser med koden til bunke
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488674897545658520)</i>
 
-<td colspan=2><b>ghaith</b> <sub>31. marts 2026</sub><br>ghaith gættede på, at det rigtige input kan tegne billeder.
+<td colspan=2><b>ghaith</b> <sub>31. marts 2026</sub><br>ghaith spurgte, om BigDusty mente, at det rigtige input kunne få computeren til at tegne billeder.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488938619216597082)</i>
@@ -4086,7 +4085,7 @@ Klippet blev skåret fra.
 <td width=880 colspan=2><b>Kappa</b> <sub>29. september 2026</sub><br>Kappa læste den kode, der er tilbage i spillet.<br>
 Den var lavet til rummet med kæmpekuglen.<br>
 Inde i kuglen går en nedtælling i gang.<br>
-Hvis drengen ikke trækker stikket ud i tide, brister hans hoved.
+I Kappas rekonstruktion eksploderer drengens hoved, hvis han ikke trækker stikket ud i tide.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/591856912019226634)</i>
@@ -4101,7 +4100,7 @@ Hvis drengen ikke trækker stikket ud i tide, brister hans hoved.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1532479452683042886)</i>
 
-<td colspan=2><b>EropKol</b> <sub>30. juli 2026</sub><br>EropKol fandt ud af, at scriptet til hovedet, der svulmer op, ikke bliver brugt nogen steder i spillet.
+<td colspan=2><b>EropKol</b> <sub>30. juli 2026</sub><br>EropKol fandt ingen brug af scriptet til det opsvulmede hoved i den undersøgte version.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=39#c1471967615859483960)</i>
@@ -4131,7 +4130,7 @@ Ved siden af videoen giver navnet mening.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554576372817723534)</i>
 
-<td colspan=2><b>endlessendings</b> <sub>29. september 2026</sub><br>endlessendings fandt de fire animationer af vejen ind i kuglen hele og intet, der starter dem.
+<td colspan=2><b>endlessendings</b> <sub>29. september 2026</sub><br>endlessendings fandt alle fire animationer af drengens vej ind i kuglen i intakt stand, men fandt intet, der starter dem.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554467927519133728)</i>
@@ -4168,7 +4167,7 @@ Kun endelsen TION var til at genkende.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/703400996616929333)</i>
 
-<td colspan=2><b>aperson1</b> <sub>25. april 2020</sub><br>aperson1 læste nu den første linje som ENTER CODE SEQUENCE.
+<td colspan=2><b>aperson1</b> <sub>25. april 2020</sub><br>aperson1 mente nu, at der stod ENTER CODE SEQUENCE på den første linje.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942108022176)</i>
@@ -4213,7 +4212,7 @@ Måske stod der ENTER A lige før.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/549051045842518043)</i>
 
-<td width=880 colspan=2><b>Pitch Bright</b> <sub>24. februar 2019</sub><br>Pitch Bright så bogstaver i den, drejet 90 grader.
+<td width=880 colspan=2><b>Pitch Bright</b> <sub>24. februar 2019</sub><br>Pitch Bright syntes, at det lignede bogstaver drejet 90 grader.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/549045665628553219)</i>
@@ -4223,7 +4222,7 @@ Måske stod der ENTER A lige før.
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/#c359543951729033291)</i>
 
-<td colspan=2><b>i_hate_drm</b> <sub>25. juli 2016</sub><br>i_hate_drm lavede et levende billede af filmbillederne og gjorde det dobbelt så stort.<br>
+<td colspan=2><b>i_hate_drm</b> <sub>25. juli 2016</sub><br>i_hate_drm samlede billederne i en animeret gif og fordoblede størrelsen.<br>
 Senere ledte medlemmer efter bogstaverne i den slags film.
 <tr><td align=center>
 
@@ -4245,7 +4244,7 @@ Det har 128 små filmbilleder med striber og støj over.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1454386307064266827)</i>
 
-<td colspan=2><b>pingwheel</b> <sub>27. december 2025</sub><br>pingwheel så bogstaver komme op fra bunden af filmen og spurgte, hvilket ord det er.
+<td colspan=2><b>pingwheel</b> <sub>27. december 2025</sub><br>pingwheel syntes at se bogstaver dukke op nedefra og spurgte, hvilket ord de dannede.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/731762204361359432)</i>
@@ -4277,8 +4276,8 @@ ghaith mente, at spillet regnede drengen for død.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/591842181078188032)</i>
 
-<td colspan=2><b>dragonslayer875</b> <sub>22. juni 2019</sub><br>dragonslayer875 trak stikket halvt ud og så, at drengen bliver ved med at være forpustet, uanset hvor længe han hviler sig.<br>
-Det så Axeshizzle også.<br>
+<td colspan=2><b>dragonslayer875</b> <sub>22. juni 2019</sub><br>Den 21. juni trak dragonslayer875 stikket delvist ud. Efter løb eller hop i rummet var drengen forpustet, uanset hvor længe han hvilede sig.<br>
+Samme dag bemærkede Axeshizzle også, at drengen var forpustet.<br>
 Efter et tjek skrev dragonslayer875, at det kun sker i det rum.
 <tr><td align=center>
 
@@ -4329,7 +4328,7 @@ Senere var alle lamper på tavlen slukket.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703403786059776072)</i>
 
-<td colspan=2><b>aperson1</b> <sub>25. april 2020</sub><br>aperson1 svarede, at firkanterne viser håndtagets form.
+<td colspan=2><b>aperson1</b> <sub>25. april 2020</sub><br>aperson1 mente, at firkanterne viste håndtagets form.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1492978998534340689)</i>
@@ -4421,7 +4420,7 @@ Havde nogen nået den uden hjælp?
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554481153258291323)</i>
 
-<td colspan=2><b>Uncanny</b> <sub>29. september 2026</sub><br>Uncanny fik også den idé, at kufferten er en tidlig kugle.
+<td colspan=2><b>Uncanny</b> <sub>29. september 2026</sub><br>Uncanny foreslog også, at kufferten måske var en tidlig udgave af en kugle.
 </table>
 
 <a id="puzzle-z931"></a><h4>Hvorfor spillet har skjulte kugler: Peter Buchardt, tidligere banedesigner</h4>
@@ -4451,7 +4450,7 @@ Interviewet nævner ikke ARG&#x27;en eller printeren.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1492984040440205323)</i>
 
-<td colspan=2><b>EropKol</b> <sub>12. april 2026</sub><br>EropKol så, at der ikke er knyttet nogen scripts til dem.
+<td colspan=2><b>EropKol</b> <sub>12. april 2026</sub><br>Ifølge EropKol så der ikke ud til at være nogen scripts knyttet til dette kabinet.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460849554334547979/1580994305504317440)</i>
@@ -4506,7 +4505,7 @@ Billedet viser kassettebåndet.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1453596099892875396)</i>
 
-<td width=880 colspan=2><b>aperson1</b> <sub>25. december 2025</sub><br>aperson1 kaldte sætningen et tilfælde: Bogstaverne er almindelige, og man må flytte rundt på dem.
+<td width=880 colspan=2><b>aperson1</b> <sub>25. december 2025</sub><br>aperson1 mente, at det nok var et tilfælde, fordi bogstaverne var almindelige og skulle flyttes rundt.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=22#c135510194254261041)</i>
@@ -4616,7 +4615,7 @@ Rudernes placering gav ingen læselig tekst.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1582021628198391951)</i>
 
-<td colspan=2><b>Rover</b> <sub>14. december 2026</sub><br>Rover talte 12 ledninger på et nærbillede fra Cr4nkSt4r og tilføjede, at der sandsynligvis er 13.
+<td colspan=2><b>Rover</b> <sub>14. december 2026</sub><br>Rover mente at have talt 12 ledninger på et nærbillede fra Cr4nkSt4r, men tilføjede, at der nok var 13.
 </table>
 
 </details>
@@ -4995,7 +4994,7 @@ Med almindelige mørke controllere kom der en tredje kode, R3G3B3.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/462622076147073024)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>30. juni 2018</sub><br>Pitch Brights optælling viste, at én tegnrække kommer ud dobbelt så tit som de andre.
+<td colspan=2><b>Pitch Bright</b> <sub>30. juni 2018</sub><br>Pitch Bright talte den første række ni gange, dobbelt så mange gange som gennemsnittet.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/462702461140992000)</i>
@@ -5097,7 +5096,7 @@ Det kom der ikke noget ud af.
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/467379956473659404)</i>
 
 <td colspan=2><b>Layk</b> <sub>13. juli 2018</sub><br>Layk prøvede at læse billedet af agernet som morsekode.<br>
-Der kom ikke noget klart ud af det.
+Layk kunne i hvert fald ikke selv se noget tydeligt resultat.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=20#c135509472108422533)</i>
@@ -5121,7 +5120,7 @@ Det viste sig at være nytteløst.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/485904177503928320)</i>
 
-<td colspan=2><b>Kil</b> <sub>2. september 2018</sub><br>Kil skrev en liste over forsøgene på at tyde agernets prikker: punktskrift, morsekode og optælling af rækker og kolonner.<br>
+<td colspan=2><b>Kil</b> <sub>2. september 2018</sub><br>Kil opregnede forsøgene på at tyde prikkerne i agernet: punktskrift, morsekode og optælling af prikkerne i hver række og kolonne.<br>
 Der kom ingen tekst ud af det.
 <tr><td align=center>
 
@@ -5163,7 +5162,7 @@ Rækker af bogstaver uden mening, for eksempel O O M M T T M.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/692509772880019487)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>25. marts 2020</sub><br>Pitch Bright mindede de andre om, at selve gåden fra pc-versionen stadig ikke er løst.
+<td colspan=2><b>Pitch Bright</b> <sub>25. marts 2020</sub><br>Pitch Bright mindede de andre om, at gåden fra pc-versionen teknisk set stadig ikke var løst.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/466123266788950016)</i>
@@ -5862,7 +5861,7 @@ Serveren meldte fejl 500.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1575630255291375797)</i>
 
-<td colspan=2><b>BlocksShaded</b> <sub>26. november 2026</sub><br>BlocksShaded ser anderledes på det: Agernet er ikke nøglen til noget, det er selve det færdige svar.
+<td colspan=2><b>BlocksShaded</b> <sub>26. november 2026</sub><br>BlocksShaded overvejede, om agernet i sig selv kunne være et tvetydigt svar frem for en nøgle.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/692764506128121988)</i>
@@ -5908,8 +5907,8 @@ Mykonos huskede den sidste besked “all systems hibernating”.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042)</i>
 
-<td colspan=2><b>EitherOr</b> <sub>25. juni 2020</sub><br>Et medlem med en slettet konto tænkte på, om stregerne skal lægges oven på en tekst, så prikkerne peger på bestemte bogstaver.<br>
-Opsummeringen dagen efter nævner EitherOr som den, der fik idéen.
+<td colspan=2><b>EitherOr</b> <sub>25. juni 2020</sub><br>EitherOr foreslog at lægge printerens tegn over en tekst for at se, hvilke bogstaver prikkerne pegede på.<br>
+Dagen efter tilskrev Santi idéen EitherOr.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/797200742795837490)</i>
@@ -7005,7 +7004,7 @@ twinysam mente, at siden var for almindelig til at være et spor.
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1560519530202009611)</i>
 
 <td colspan=2><b>WhippedPistol</b> <sub>16. oktober 2026</sub><br>WhippedPistol konkluderede, at nummeret på den besøgende bliver nulstillet mindst én gang om dagen.<br>
-Derfor er et fjerde billede til ét særligt nummer usandsynligt.
+WhippedPistol tvivlede derfor på, at ét bestemt nummer ville give et fjerde billede.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/692764506128121988)</i>
@@ -7211,7 +7210,7 @@ Ud over afsenderens navn kunne spillerne sammenligne emnelinje og vedhæftede fi
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/786504259448602654)</i>
 
-<td colspan=2><b>dragonslayer875</b> <sub>10. december 2020</sub><br>dragonslayer875 huskede, at folk havde undersøgt den og ikke fundet noget, der lignede et chiffer.
+<td colspan=2><b>dragonslayer875</b> <sub>10. december 2020</sub><br>dragonslayer875 mente at kunne huske, at nogen havde undersøgt adressen uden at finde noget, der lignede et chiffer.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=52#c1696048879956308450)</i>
@@ -7721,7 +7720,7 @@ Billedet viser agern 42.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1170414395097096282)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>4. november 2023</sub><br>BigDusty var enig i, at nye løsninger kun ville lukke gamle spørgsmål.
+<td colspan=2><b>BigDusty</b> <sub>4. november 2023</sub><br>BigDusty var enig i, at nye løsninger kun ville besvare gamle spørgsmål.
 </table>
 
 <a id="puzzle-aux_hidde"></a><h4>Skjult tekst med HIDDE på siden __.html</h4>
@@ -7924,12 +7923,12 @@ Arkivet mangler en kopi af all_sys_hibernate.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1170184343075967027)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>4. november 2023</sub><br>BigDusty troede, at fsd5t355gf bliver til 89B 7hg553, men fandt ingen regel, der gør det.
+<td colspan=2><b>BigDusty</b> <sub>4. november 2023</sub><br>BigDusty var overbevist om, at fsd5t355gf bliver til 89B 7hg553, men fandt ingen regel for det.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/1083173743850950686/1083174267652427786)</i>
 
-<td colspan=2><b>BHKR</b> <sub>8. marts 2023</sub><br>BHKR søgte efter 7hg553 på Google og fandt kun en testside uden forbindelse til gåden.
+<td colspan=2><b>BHKR</b> <sub>8. marts 2023</sub><br>BHKR søgte på 7hg553 på Google og fandt, hvad der så ud til at være en testside til søgemaskineoptimering.
 </table>
 
 <a id="puzzle-viewgate_002"></a><h4>Hovedsiden på terminal41.link: viewgate_002</h4>
@@ -7949,7 +7948,7 @@ Arkivet mangler en kopi af all_sys_hibernate.
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/568194111509889034)</i>
 
 <td colspan=2><b>shikshake</b> <sub>17. april 2019</sub><br>shikshake skrev, at viewgate_002 lige var gået offline.<br>
-Rozza svarede, at den allerede var nede, og at shikshake havde set en kopi fra browserens cache.
+Rozza svarede, at siden allerede var nede. Både thingy og Rozza foreslog, at shikshake havde set en kopi fra browserens cache.
 </table>
 
 <a id="puzzle-status_013"></a><h4>Statusside 013: mærket PLANET</h4>
@@ -8084,7 +8083,7 @@ På tegningen fra side 004 kan man kende skema 2 på de 24 rækker fra iOS.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/461278400548700170)</i>
 
-<td width=880 colspan=2><b>Pitch Bright</b> <sub>26. juni 2018</sub><br>Pitch Bright gentog, at kæden kun er en visuel effekt.
+<td width=880 colspan=2><b>Pitch Bright</b> <sub>26. juni 2018</sub><br>Pitch Bright gentog sin formodning om, at kæden kun skulle give en visuel effekt.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/460630250426990603)</i>
@@ -8111,7 +8110,7 @@ YouTube-kanalen med streamen fulgte den 6. december.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463956837570576385)</i>
 
-<td width=880 colspan=2><b>Pitch Bright</b> <sub>4. juli 2018</sub><br>Pitch Bright sagde, at de ældre linjer bliver opfattet som en del af historien.
+<td width=880 colspan=2><b>Pitch Bright</b> <sub>4. juli 2018</sub><br>Pitch Bright mente, at de ældre poster nok var blevet opfattet som en del af historien.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567010426387169300)</i>
@@ -8321,7 +8320,7 @@ Pitch Bright sammenlignede dem med billederne fra Photoshop og fandt dem meget r
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776)</i>
 
-<td colspan=2><b>mechler</b> <sub>6. juli 2018</sub><br>mechler skrev de seks koder fra Switch op, én for hver farve controller.<br>
+<td colspan=2><b>mechler</b> <sub>6. juli 2018</sub><br>mechler skrev de seks Switch-koder op, én for hver af de seks controllerfarver.<br>
 Ingen vidste endnu, hvad de skulle bruges til.
 </table>
 
@@ -8430,7 +8429,7 @@ Pitch Bright gjorde det sort-hvidt: Den øverste halvdel er næsten helt lys, de
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566774079198330881)</i>
 
-<td colspan=2><b>Rozza</b> <sub>13. april 2019</sub><br>Rozza beholdt kun de helt sorte pixels, og så kom der en cirkel frem.
+<td colspan=2><b>Rozza</b> <sub>13. april 2019</sub><br>Rozza viste de helt sorte pixels med hvidt, så der kom en cirkel frem.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566736023514775572)</i>
@@ -9068,7 +9067,7 @@ Det så &quot;more like something&quot; ud, men der blev ikke nævnt nogen bogst
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566634773829779457)</i>
 
-<td colspan=2><b>Zet</b> <sub>13. april 2019</sub><br>Zet var enig i, at det er et billede af en lyd.
+<td colspan=2><b>Zet</b> <sub>13. april 2019</sub><br>Zet syntes også, at det tydeligt lignede et spektrogram.
 </table>
 
 <a id="puzzle-layer_030303"></a><h4>Det grå lag #030303 i billedet fra gate/98</h4>
@@ -9221,7 +9220,7 @@ Kan man høre en besked?
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1459879980761878815)</i>
 
-<td colspan=2><b>BlocksShaded</b> <sub>11. januar 2026</sub><br>BlocksShaded kørte tegnene i Game of Life, og kun en linje på tre celler bliver tilbage og drejer rundt.
+<td colspan=2><b>BlocksShaded</b> <sub>11. januar 2026</sub><br>BlocksShaded afprøvede tegnene i Game of Life. Kun en linje på tre celler blev ved med at vippe 90 grader frem og tilbage.
 </table>
 
 <a id="puzzle-z163"></a><h4>En antenne, der svajer, i videoen fra Playdeads nye spil</h4>
@@ -9405,7 +9404,7 @@ Spillerne havde allerede set side 003 og 004 forsvinde.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/736249652772470784)</i>
 
-<td colspan=2><b>DAD3ANK</b> <sub>24. juli 2020</sub><br>DAD3ANK skrev adressen på fillisten igen i et spørgsmål om bogstaverne i slutningen af den.
+<td colspan=2><b>DAD3ANK</b> <sub>24. juli 2020</sub><br>DAD3ANK delte igen adressen på fillisten og spurgte til bogstaverne sidst i adressen.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702049528551047238)</i>
@@ -9506,7 +9505,7 @@ Hver tabel har flere grå felter forneden.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567000717210943493)</i>
 
-<td colspan=2><b>thingy</b> <sub>14. april 2019</sub><br>thingy2 fortalte om to statussider for printeren, 16 og SD, og bemærkede sort tekst på sort baggrund nederst på SD.
+<td colspan=2><b>thingy2</b> <sub>14. april 2019</sub><br>thingy2 fortalte om to statussider for printeren, 16 og SD, og bemærkede sort tekst på sort baggrund nederst på SD.
 </table>
 
 <a id="puzzle-terminateall"></a><h4>Den sorte side terminateall</h4>
@@ -9539,7 +9538,7 @@ Hver tabel har flere grå felter forneden.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567001594965655572)</i>
 
-<td colspan=2><b>thingy</b> <sub>14. april 2019</sub><br>thingy2 så sort tekst på sort baggrund nederst på siden.
+<td colspan=2><b>thingy2</b> <sub>14. april 2019</sub><br>thingy2 så sort tekst på sort baggrund nederst på siden. spor thingy2.
 </table>
 
 <a id="puzzle-sd_warning"></a><h4>Advarsel om indbrud: siden PROT6y723g90ty9r80234</h4>
@@ -9595,7 +9594,7 @@ Hver tabel har flere grå felter forneden.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567000717210943493)</i>
 
-<td width=880 colspan=2><b>thingy</b> <sub>14. april 2019</sub><br>thingy fortalte om side 016 sammen med siden SD den 14. april 2019.
+<td width=880 colspan=2><b>thingy2</b> <sub>14. april 2019</sub><br>thingy fortalte om side 016 sammen med siden SD den 14. april 2019.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567001194917134346)</i>
@@ -9623,7 +9622,7 @@ Hver tabel har flere grå felter forneden.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/581929074365169674)</i>
 
-<td width=880 colspan=2><b>DAD3ANK</b> <sub>25. maj 2019</sub><br>Chatten regnede ud, at der var gået 41 dage, og hjemmesiden var ikke tilbage.<br>
+<td width=880 colspan=2><b>DAD3ANK</b> <sub>25. maj 2019</sub><br>Den 25. maj spurgte Ex32, om der var gået 41 dage. En deltager svarede ja, men der var kun gået 38 dage siden den 17. april. Hjemmesiden var stadig ikke tilbage.<br>
 DAD3ANK opgav den teori.
 <tr><td align=center>
 
@@ -9705,7 +9704,7 @@ LukeFZ genkendte de første bogstaver BM: et billede i formatet BMP.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567001702725713965)</i>
 
-<td colspan=2><b>thingy</b> <sub>14. april 2019</sub><br>Da nedlukningssiden var åbnet, bad thingy2 folk om at prøve adressen /dat/saf_dat_col.<br>
+<td colspan=2><b>thingy2</b> <sub>14. april 2019</sub><br>Da nedlukningssiden var åbnet, bad thingy2 folk om at prøve adressen /dat/saf_dat_col.<br>
 Den virkede: 2 MB ødelagte tegn.<br>
 Det lignede et billede, der var lavet om til tekst, syntes gsBASE.
 <tr><td align=center>
@@ -10062,7 +10061,7 @@ Begge billeder var et virvar.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1071564693111570513)</i>
 
-<td width=880 colspan=2><b>DarkMatter</b> <sub>4. februar 2023</sub><br>DarkMatter fandt ud af, at prikkerne og den store trekant af skråstreger passer sammen, når det ene vendes om.
+<td width=880 colspan=2><b>DarkMatter</b> <sub>4. februar 2023</sub><br>DarkMatter viste, at prikkerne og den store trekant af skråstreger passer sammen, når man vender trekanten på hovedet.
 </table>
 
 <a id="puzzle-new_20"></a><h4>Tallet 43 på siden saf_dat_col</h4>
@@ -10091,7 +10090,7 @@ Begge bruger modellen Acorn43.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552754616247132325)</i>
 
-<td width=880 colspan=2><b>DarkMatter</b> <sub>24. september 2026</sub><br>DarkMatter talte spørgsmålstegnene: De linjer, der ikke indeholder andet, og hvis længde kan deles med 43, har præcis 43 gange 43 af dem.
+<td width=880 colspan=2><b>DarkMatter</b> <sub>24. september 2026</sub><br>DarkMatter talte spørgsmålstegnene på de linjer, der kun består af spørgsmålstegn, og hvis længde er delelig med 43. Tilsammen er der præcis 43 gange 43 spørgsmålstegn.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552684108935729254)</i>
@@ -10140,12 +10139,12 @@ Begge bruger modellen Acorn43.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567019539557253142)</i>
 
-<td colspan=2><b>LukeFZ</b> <sub>14. april 2019</sub><br>LukeFZ delte siden som en hentet fil, så tegnene forbliver, som de er.
+<td colspan=2><b>LukeFZ</b> <sub>14. april 2019</sub><br>LukeFZ delte siden som en tekstfil for at bevare tegnene uændret.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567001702725713965)</i>
 
-<td colspan=2><b>thingy</b> <sub>14. april 2019</sub><br>thingy2 foreslog adressen /dat/saf_dat_col, og siden åbnede sig.
+<td colspan=2><b>thingy2</b> <sub>14. april 2019</sub><br>thingy2 foreslog adressen /dat/saf_dat_col. Tyve sekunder senere skrev gsBASE, at den virkede. svar thingy2.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552655980188143650)</i>
@@ -10404,19 +10403,19 @@ Hvad betyder den?
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/462637922944811028/702164281168232458)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>21. april 2020</sub><br>Pitch Bright skrev hele vejen ned: klistermærkerne, siden 534brn9653f9j8mmd og så nedlukningssiden.
+<td colspan=2><b>Pitch Bright</b> <sub>21. april 2020</sub><br>Pitch Bright beskrev hele forløbet fra klistermærkerne over siden 534brn9653f9j8mmd til nedlukningssiden.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702209299908264006)</i>
 
 <td colspan=2><b>Algorythm</b> <sub>21. april 2020</sub><br>Twinysam lagde mærke til tegnrækken <code>W5M0MpCehiHzreS​zNTczkc9d</code> i koden til siden 534brn.<br>
-Algorythm fandt ud af, at den er et standardmærke for XMP, de noter, som programmer skriver ind i billedfiler.
+Algorythm henviste til en artikel og mente, at tegnrækken så ud til at være en normal del af XMP, som bruges til at gemme oplysninger i billedfiler.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702050849744093215)</i>
 
 <td colspan=2><b>aperson1</b> <sub>21. april 2020</sub><br>aperson1 gemte sidens tekst.<br>
-Den kopi blev senere kaldt den bedste.
+EropKol mente senere, at det måske var den bedste kopi.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702063713724661830)</i>
@@ -10451,7 +10450,7 @@ Det røde ord på ryggen lignede IN8IDE.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1552712505241903166)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>24. september 2026</sub><br>BigDusty kendte kun én anden ting, der ser spejlvendt ud: Mønsteret Noah&#x27;s Ark i Game of Life ligner en af Rorschachs blækklatter.
+<td colspan=2><b>BigDusty</b> <sub>24. september 2026</sub><br>BigDusty understregede, at sammenhængen var søgt. Mønstret Noah's Ark i Game of Life lignede en Rorschachtest og var den eneste mulige forbindelse til spejling, BigDusty kendte.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1552484983665459212)</i>
@@ -10693,7 +10692,7 @@ I omvendt rækkefølge giver grupperne 128 foran »unsolved«.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1559663836460617779)</i>
 
-<td colspan=2><b>Narbam</b> <sub>13. oktober 2026</sub><br>Narbam tastede 128UNSOLVED ind i printeren og fik ingenting.
+<td colspan=2><b>Narbam</b> <sub>13. oktober 2026</sub><br>Wakerra spurgte, om nogen havde prøvet 128UNSOLVED på printeren. Narbam svarede, at det desværre ikke gav noget.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1559661664817778691)</i>
@@ -10919,7 +10918,7 @@ To steder står der 9. august og ét sted 16. december 2016.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/707069099783749652)</i>
 
-<td colspan=2><b>Rozza</b> <sub>5. maj 2020</sub><br>Rozza fik den samme skade med en anden JPEG: Filen blev gemt som ISO 8859-1-tekst, åbnet som UTF-8 og gemt igen.<br>
+<td colspan=2><b>Rozza</b> <sub>5. maj 2020</sub><br>Rozza genskabte skaden på en anden JPEG-fil ved at gemme den som ISO 8859-1-tekst, åbne den som UTF-8 og gemme den igen som UTF-8.<br>
 Efter Rozzas mening blev billedet fra siden 534brn beskadiget på samme måde.
 <tr><td align=center>
 
@@ -10940,7 +10939,7 @@ Efter Rozzas mening blev billedet fra siden 534brn beskadiget på samme måde.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/958958844577472532)</i>
 
-<td colspan=2><b>ripecentipede</b> <sub>31. marts 2022</sub><br>ripecentipede indsnævrede det tabte billedes størrelse: Hver side er på 128 til 255 pixels.<br>
+<td colspan=2><b>ripecentipede</b> <sub>31. marts 2022</sub><br>ripecentipede anslog, at billedets bredde og højde hver især lå mellem 128 og 255 pixels.<br>
 De bytes, der angiver størrelsen, er væk, og det er næsten kun bytes med de værdier, der er gået tabt.
 <tr><td align=center>
 
@@ -11262,7 +11261,7 @@ aperson1 nævnte, at rækken kunne have enten 100 eller 108 pladser.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1434876955500609556)</i>
 
-<td colspan=2><b>BHKR</b> <sub>3. november 2025</sub><br>BHKR advarede om, at en chatbot er god til at finde på metoder, men laver fejl, når den selv løser en gåde.
+<td colspan=2><b>BHKR</b> <sub>3. november 2025</sub><br>BHKR skrev, at en chatbot er bedre til at opremse metoder end til selv at løse en gåde.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1433980924462108683)</i>
@@ -11878,7 +11877,7 @@ Del I hører til numre, der er delelige med ni, blandt andet 009 og 018.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1434666591559225515)</i>
 
-<td colspan=2><b>BHKR</b> <sub>2. november 2025</sub><br>BHKR lagde mærke til, at adressen 534brn9653f9j8mmd har ni cifre, prøvede dem som rækkefølge, 534965398, og fik intet billede.
+<td colspan=2><b>BHKR</b> <sub>2. november 2025</sub><br>BHKR prøvede de ni cifre i adressen 534brn9653f9j8mmd i rækkefølgen 534965398. Det så ikke ud til at give et billede.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1162212809568964608)</i>
@@ -12049,7 +12048,7 @@ TranceFormation genkendte et tegn fra printergåden.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1570685339662557297)</i>
 
-<td colspan=2><b>Kappa</b> <sub>13. november 2026</sub><br>Kappa foreslog et andet link, lavet af de første bogstaver i figurernes navne, men prøvede det ikke af.
+<td colspan=2><b>Kappa</b> <sub>13. november 2026</sub><br>Kappa foreslog at danne et link af forbogstaverne i tegnenes navne. Indlægget beskriver ingen afprøvning.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1569455433352085525)</i>
@@ -12124,7 +12123,7 @@ I eksemplet har hyppige bogstaver kortere koder end sjældne bogstaver.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1205983611007017032)</i>
 
-<td colspan=2><b>BHKR</b> <sub>10. februar 2024</sub><br>BHKR ville vente, fordi der mangler for mange tegn.
+<td colspan=2><b>BHKR</b> <sub>10. februar 2024</sub><br>BHKR mente, at de mange manglende tegn gjorde det svært, men ville gerne prøve, når flere tegn var kendt.
 </table>
 
 <a id="puzzle-z196"></a><h4>Tegnene på klistermærkerne som kode i totals- eller tretalssystemet</h4>
@@ -12166,7 +12165,7 @@ BigDusty anså forklaringen for meget usandsynlig.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1574904723151130655)</i>
 
-<td width=880 colspan=2><b>DarkMatter</b> <sub>24. november 2026</sub><br>DarkMatter vurderede chancen for et tilfælde til omkring 15 %.
+<td width=880 colspan=2><b>DarkMatter</b> <sub>24. november 2026</sub><br>DarkMatter anslog sandsynligheden for, at mønstret var opstået ved et tilfælde, til omkring 15 %.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1575972085040152931)</i>
@@ -12182,7 +12181,7 @@ En tegning viste tre rækker med 36 pladser i hver.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1574919717620027573)</i>
 
-<td colspan=2><b>BHKR</b> <sub>24. november 2026</sub><br>BHKR lagde mærke til, at én linje så ville afhænge af de to andre, så beskeden er kortere.
+<td colspan=2><b>BHKR</b> <sub>24. november 2026</sub><br>BHKR bemærkede, at én række så ville afhænge af de to andre, og at beskeden derfor ville være kortere.
 </table>
 
 <a id="puzzle-z197"></a><h4>Klistermærkerne som QR-kode eller Data Matrix</h4>
@@ -12236,7 +12235,7 @@ Grå er baggrunden, og stregernes røde felter tegner noget.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1502960920568135761)</i>
 
-<td colspan=2><b>EropKol</b> <sub>10. maj 2026</sub><br>EropKol foreslog et felt på 9 gange 12, hvor prikkerne fylder de sidste tre linjer.
+<td colspan=2><b>EropKol</b> <sub>10. maj 2026</sub><br>EropKol mente, at et gitter på 9 gange 12 felter var mere sandsynligt, med de sidste tre rækker til de gule felter.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/667374704897818634)</i>
@@ -12331,7 +12330,7 @@ Tegnene lægges oven på en anden tekst og markerer de bogstaver, man skal læse
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1556817770535059517)</i>
 
-<td colspan=2><b>Wakerra</b> <sub>5. oktober 2026</sub><br>Wakerra lagde hullerne for prikken, 12, 8 og 3, sammen og fik 23.
+<td colspan=2><b>Wakerra</b> <sub>5. oktober 2026</sub><br>Wakerra lagde rækkenumrene for prikkens tre huller sammen og fik 23 af 12, 8 og 3.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1553080070879576164)</i>
@@ -12893,7 +12892,7 @@ De korte mærker langs kanterne kunne bruges til at tælle rækkerne.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/699516018757992479)</i>
 
-<td colspan=2><b>Bob_blib</b> <sub>14. april 2020</sub><br>Bob_blib lagde mærke til, at coveret skærer agernet over præcis på midten, hvor prikkerne begynder.
+<td colspan=2><b>Bob_blib</b> <sub>14. april 2020</sub><br>Bob_blib skrev, at prikkerne begynder præcis midtvejs, og at billedet på omslaget så ud til at være beskåret dér.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/655832962457403432)</i>
@@ -12909,7 +12908,7 @@ De korte mærker langs kanterne kunne bruges til at tælle rækkerne.
 
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/group-android.avif" width="100%" alt="Rød tape på printeren i Android-versionen af INSIDE. Åbn fundet på kortet."></a>
 
-<a id="puzzle-new_0"></a><h4>Android: Der er sat tape over printeren, og den udskriver ingenting</h4>
+<a id="puzzle-new_0"></a><h4>I den Android-version, som Kappa viste den 24. november 2026, er printerens åbning dækket med tape.</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -12962,7 +12961,7 @@ Ingen af dem er til Android.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1574905843147874337)</i>
 
-<td colspan=2><b>ripecentipede</b> <sub>24. november 2026</sub><br>ripecentipede fandt ud af, at PrintingPaperEasterEgg er slået fra i Android-versionen, så printeren udskriver sandsynligvis ingenting.
+<td colspan=2><b>ripecentipede</b> <sub>24. november 2026</sub><br>ripecentipede mente, at printeren nok ikke udskrev noget på Android. Det overordnede objekt for PrintingPaperEasterEgg er slået fra i denne version.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1575262909737603204)</i>

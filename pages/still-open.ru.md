@@ -167,9 +167,9 @@
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Android: принтер заклеен и ничего не печатает"></a></td><td width="880" colspan="2"><b>Android: принтер заклеен и ничего не печатает</b><br>
+<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="В версии Android, которую Kappa показывает 24 ноября 2026 года, лента закрывает щель принтера."></a></td><td width="880" colspan="2"><b>В версии Android, которую Kappa показывает 24 ноября 2026 года, лента закрывает щель принтера.</b><br>
 INSIDE вышла на Android 20 ноября 2026 года.<br>
-Принтер заклеен и ничего не печатает.</td></tr>
+Лента закрывает щель принтера. Объект PrintingPaper отключён.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1574731239431077888"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. Kappa · 24 ноября 2026 года"></a></td><td colspan="2"><picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>24 ноября 2026 года</sub><br>
 24 ноября Kappa показал два жёлудя.<br>
 Один лежит на принтере, другой на полу.<br>

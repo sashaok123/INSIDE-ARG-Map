@@ -167,9 +167,9 @@ To billeder fra en video af Kappa, Discord, 24. november 2026</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Android: Der er sat tape over printeren, og den udskriver ingenting"></a></td><td width="880" colspan="2"><b>Android: Der er sat tape over printeren, og den udskriver ingenting</b><br>
+<tr><td width="132" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=android-printer-taped-prints-nothing"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="I den Android-version, som Kappa viste den 24. november 2026, er printerens åbning dækket med tape."></a></td><td width="880" colspan="2"><b>I den Android-version, som Kappa viste den 24. november 2026, er printerens åbning dækket med tape.</b><br>
 INSIDE udkom til Android den 20. november 2026.<br>
-Der er tape over printeren, og den udskriver ingenting.</td></tr>
+Tape dækker printerens åbning. PrintingPaper er slået fra.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/460626942190813186/1574731239431077888"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. Kappa · 24. november 2026"></a></td><td colspan="2"><picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> &nbsp;<sub>24. november 2026</sub><br>
 Den 24. november viste Kappa to agern.<br>
 Det ene ligger på printeren, det andet på gulvet.<br>
