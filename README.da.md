@@ -18,7 +18,7 @@
 
 <h3><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/head-hunt-da-light.avif"><img src=".github/readme/head-hunt-da-dark.avif" width="100%" alt="Jagten på klistermærker"></picture></h3>
 
-<p align="center"><b>I hver æske med samlerudgaven af INSIDE lå et nummereret klistermærke med en skråstreg, en streg eller en prik.</b></p>
+<p align="center"><b>I æsken med samlerudgaven af INSIDE ligger en papirpose. Klistermærket på den har et nummer og ét tegn: en skråstreg, en streg eller en prik.</b></p>
 
 <p align="center">Der mangler stadig fotos til 42 af de 108 pladser i rækken af tegn.</p>
 
@@ -174,19 +174,20 @@ Lægger man mønsterets 41. trin oven på billedet fra printeren, står der LIFE
 </tr>
 <tr>
 <td valign="top" align="center"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="300" alt="2022 · Huddle ved pengeskabet"></a></td>
-<td colspan="2">Den 30. januar viste ghaith Huddle ved et pengeskab. Med et lille program fra ghaith kan spilleren skifte mellem drengen og Huddle.<br>
-Tidligere på måneden, den 25. januar, viste en deltager på Discord klistermærke 178, og den 29. januar delte Raezores billeder af 178 og 179.</td>
+<td colspan="2">Den 25. januar så Raezores en streg på billedet. En Discord-deltager med en nu slettet konto læste nummeret som 178.<br>
+Den 29. januar delte Raezores sælgerens billeder af mærke 178 og 179.<br>
+Den 30. januar viste ghaith Huddle ved et pengeskab. Med et lille program fra ghaith kan spilleren skifte mellem drengen og Huddle.</td>
 </tr>
 <tr>
 <td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="300" alt="2023 · Drengen ved håndtaget i bunkeren"></a></td>
-<td colspan="2">Den 21. oktober begyndte Raezores og BigDusty i hver sin ende af en liste med koder til håndtaget i bunkeren.<br>
-Den 12. november var de færdige med alle 20 dele. De fandt ingen anden kode på 14 bevægelser.<br>
-Tidligere på året, den 25. januar, viste DarkMatter en oversigt over gåderne i INSIDE.</td>
+<td colspan="2">Den 25. januar viste DarkMatter en oversigt over gåderne i INSIDE.<br>
+Den 21. oktober begyndte Raezores og BigDusty i hver sin ende af en liste med koder til håndtaget i bunkeren.<br>
+Den 12. november var de færdige med alle 20 dele. De fandt ingen anden kode på 14 bevægelser.</td>
 </tr>
 <tr>
 <td valign="top" align="center"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="300" alt="2024 · Drengen over en rund maskine"></a></td>
-<td colspan="2">Den 28. februar pegede CRUSADER2 på to tegninger fra INSIDE i en artikel i App Store. Begge manglede på fansenes museum. TenRan432 tilføjede dem. Tegning af Playdead.<br>
-Allerede den 5. januar viste Heresyourfries mærke 393, så spillerne nu kendte 60 af de 108 tegn.</td>
+<td colspan="2">Den 5. januar viste Heresyourfries mærke 393, så spillerne nu kendte 60 af de 108 tegn.<br>
+Den 28. februar pegede CRUSADER2 på to tegninger fra INSIDE i en artikel i App Store. Begge manglede på fansenes museum. TenRan432 tilføjede dem. Tegning af Playdead.</td>
 </tr>
 <tr>
 <td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="300" alt="2025 · Drengen på stranden i Kappas mod fra 5. november 2026"></a></td>
@@ -200,7 +201,7 @@ Den 23. og 24. december udfyldte Oddheaders seere tre huller i rækken med mærk
 <td colspan="2">I april fandt Kappa et billede fra en musikvideo med Rick Astley i støjen på gate/98.<br>
 I september udgav Oddheader en video om de åbne gåder, og på en uge kom der 329 nye med på Discord-serveren.<br>
 Den 20. november udkom INSIDE til Android.<br>
-Tape dækker printerens åbning. PrintingPaper er slået fra.<br>
+Tape dækker printerens åbning, og der kommer intet papir ud.<br>
 Den 24. november viste Kappa to agern, ét på printeren og ét under den.<br>
 Hvorfor ender navnet på deres fælles model, Acorn43, på 43?</td>
 </tr>

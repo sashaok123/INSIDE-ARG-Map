@@ -18,7 +18,7 @@
 
 <h3><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/head-hunt-en-light.avif"><img src=".github/readme/head-hunt-en-dark.avif" width="100%" alt="Sticker hunt"></picture></h3>
 
-<p align="center"><b>Each INSIDE Collector’s Edition box held a numbered sticker with a slash, a dash or a dot.</b></p>
+<p align="center"><b>Inside the box of the INSIDE Collector’s Edition is a paper bag. The sticker on it bears a number and one sign: a slash, a dash or a dot.</b></p>
 
 <p align="center">Photos are still missing for 42 of the 108 places in the row of signs.</p>
 
@@ -173,19 +173,20 @@ Its 41st step, laid over the picture from the printer, spells LIFE DETECTED.</td
 </tr>
 <tr>
 <td valign="top" align="center"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="300" alt="2022 · The Huddle beside the safe"></a></td>
-<td colspan="2">On 30 January ghaith showed the Huddle beside a safe. A script by ghaith lets the player switch between the boy and the Huddle.<br>
-Earlier, on 25 January, a Discord member showed sticker 178, and on 29 January Raezores shared photos of 178 and 179.</td>
+<td colspan="2">On 25 January Raezores saw a dash in the photo. A Discord member whose account was later deleted read the number as 178.<br>
+On 29 January Raezores shared the seller’s photos of stickers 178 and 179.<br>
+On 30 January ghaith showed the Huddle beside a safe. A script by ghaith lets the player switch between the boy and the Huddle.</td>
 </tr>
 <tr>
 <td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="300" alt="2023 · The boy at the bunker lever"></a></td>
-<td colspan="2">On 21 October Raezores and BigDusty started at opposite ends of a list of codes for the bunker lever.<br>
-By 12 November they had tested all 20 parts of the list. They found no second code of 14 moves.<br>
-Earlier, on 25 January, DarkMatter shared a map of the puzzles in INSIDE.</td>
+<td colspan="2">On 25 January DarkMatter shared a map of the puzzles in INSIDE.<br>
+On 21 October Raezores and BigDusty started at opposite ends of a list of codes for the bunker lever.<br>
+By 12 November they had tested all 20 parts of the list. They found no second code of 14 moves.</td>
 </tr>
 <tr>
 <td valign="top" align="center"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="300" alt="2024 · The boy above a round machine"></a></td>
-<td colspan="2">On 28 February CRUSADER2 identified two INSIDE illustrations missing from the fan museum. TenRan432 added both from an App Store article. Picture: Playdead.<br>
-Earlier, on 5 January, Heresyourfries showed sticker 393, which brought the count to 60 known symbols out of 108.</td>
+<td colspan="2">On 5 January Heresyourfries showed sticker 393, which brought the count to 60 known symbols out of 108.<br>
+On 28 February CRUSADER2 identified two INSIDE illustrations missing from the fan museum. TenRan432 added both from an App Store article. Picture: Playdead.</td>
 </tr>
 <tr>
 <td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="300" alt="2025 · The boy on the beach in Kappa’s mod of 5 November 2026"></a></td>
@@ -199,7 +200,7 @@ On 23 and 24 December viewers of Oddheader’s video filled three gaps in the pa
 <td colspan="2">In April Kappa found a frame of a Rick Astley music video in the noise of gate/98.<br>
 In September Oddheader published a film about the open mysteries, and in one week 329 people joined the Discord server.<br>
 INSIDE came to Android on 20 November.<br>
-Tape covers the printer slot. PrintingPaper is disabled.<br>
+Tape covers the printer slot, and no paper comes out.<br>
 On 24 November Kappa showed two acorns, one on the printer and one under it.<br>
 Both use the same model in the game files.<br>
 Why does its name, Acorn43, end in 43?</td>

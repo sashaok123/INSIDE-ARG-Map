@@ -18,7 +18,7 @@
 
 <h3><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/head-hunt-ru-light.avif"><img src=".github/readme/head-hunt-ru-dark.avif" width="100%" alt="Охота на стикеры"></picture></h3>
 
-<p align="center"><b>В каждой коробке коллекционного издания INSIDE был стикер с номером и знаком (косая черта, тире или точка).</b></p>
+<p align="center"><b>В коробке коллекционного издания INSIDE лежит бумажный пакет. На нём стикер с номером и одним знаком: косой чертой, тире или точкой.</b></p>
 
 <p align="center">В ряду знаков не хватает фото для 42 из 108 мест.</p>
 
@@ -176,19 +176,20 @@
 </tr>
 <tr>
 <td valign="top" align="center"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="300" alt="2022 · Сгусток у сейфа"></a></td>
-<td colspan="2">30 января ghaith показывает Сгусток у сейфа. Программа ghaith позволяет переключаться между мальчиком и Сгустком.<br>
-Ещё 25 января участник чата показывает стикер 178, а 29 января Raezores публикует снимки 178 и 179.</td>
+<td colspan="2">25 января Raezores замечает на снимке тире. Участник Discord с удалённой учётной записью читает номер 178.<br>
+29 января Raezores публикует снимки продавца со стикерами 178 и 179.<br>
+30 января ghaith показывает Сгусток у сейфа. Программа ghaith позволяет переключаться между мальчиком и Сгустком.</td>
 </tr>
 <tr>
 <td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="300" alt="2023 · Мальчик у рычага в бункере"></a></td>
-<td colspan="2">21 октября Raezores и BigDusty начинают проверять коды для рычага в бункере с разных концов списка.<br>
-12 ноября они заканчивают последнюю из 20 частей. Найти второй код из 14 движений не удалось.<br>
-Ещё 25 января DarkMatter показывает схему загадок INSIDE.</td>
+<td colspan="2">25 января DarkMatter показывает схему загадок INSIDE.<br>
+21 октября Raezores и BigDusty начинают проверять коды для рычага в бункере с разных концов списка.<br>
+12 ноября они заканчивают последнюю из 20 частей. Найти второй код из 14 движений не удалось.</td>
 </tr>
 <tr>
 <td valign="top" align="center"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="300" alt="2024 · Мальчик над круглым аппаратом"></a></td>
-<td colspan="2">28 февраля CRUSADER2 показывает две иллюстрации INSIDE из статьи в App Store. В музее поклонников игры их нет. TenRan432 добавляет обе. Рисунок Playdead.<br>
-Ещё 5 января Heresyourfries показывает стикер 393, и число известных знаков достигает 60 из 108.</td>
+<td colspan="2">5 января Heresyourfries показывает стикер 393, и число известных знаков достигает 60 из 108.<br>
+28 февраля CRUSADER2 показывает две иллюстрации INSIDE из статьи в App Store. В музее поклонников игры их нет. TenRan432 добавляет обе. Рисунок Playdead.</td>
 </tr>
 <tr>
 <td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="300" alt="2025 · Мальчик на берегу в моде Kappa от 5 ноября 2026 года"></a></td>
@@ -202,7 +203,7 @@
 <td colspan="2">В апреле Kappa нашёл в шуме gate/98 кадр из клипа Рика Эстли.<br>
 В сентябре вышло видео Oddheader о нерешённых загадках, и за неделю на сервер в Discord пришли 329 человек.<br>
 20 ноября INSIDE вышла на Android.<br>
-Лента закрывает щель принтера. Объект PrintingPaper отключён.<br>
+Щель принтера заклеена лентой, бумага из неё не выходит.<br>
 24 ноября Kappa показал два жёлудя.<br>
 Один лежит на принтере, другой под ним.<br>
 Почему имя общей модели Acorn43 заканчивается числом 43?</td>
