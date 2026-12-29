@@ -39,7 +39,7 @@ Vil du rette et navn, så send et link til siden og den ønskede stavemåde.</td
 <tr><td align="center"><picture><img src=".github/readme/icons/idea.svg" width="44" alt=""></picture></td><td colspan="2"><b>Bidrag</b><br>
 Vil du tilføje et bidrag, så beskriv dit arbejde og vedlæg en kilde med dato.</td></tr>
 <tr><td align="center"><picture><img src=".github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Fjernelse</b><br>
-Vil du have et navn, et foto eller hele bidraget fjernet, så send linket og skriv, hvad vi skal fjerne.<br>
+Vil du have et navn, et foto eller hele bidraget fjernet, så send linket og skriv, hvad der skal fjernes.<br>
 Du behøver ikke give en grund.</td></tr>
 </table>
 
@@ -61,7 +61,7 @@ Send ét foto, der viser tegnet og nummeret.<br>
 Har du ikke længere papiret, så se efter gamle fotos eller en video fra udpakningen.</td></tr>
 <tr><td align="center"><picture><img src=".github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td colspan="2"><b>Forseglet æske</b><br>
 Er æsken stadig forseglet, kan du lade den være lukket.<br>
-Skriv gerne til os om det.</td></tr>
+Skriv gerne, hvis æsken er forseglet.</td></tr>
 </table>
 
 <p align="center"><b>Vælg, hvor du vil sende billedet.</b></p>
@@ -79,7 +79,7 @@ Linket på GitHub fører til arkivet hos twinysam (Santi) og Raezores.</td></tr>
 <tr><td align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt=""></picture></td><td colspan="2"><b>Personlige oplysninger</b><br>
 Sørg for, at billedet ikke viser adresser eller personlige oplysninger.</td></tr>
 <tr><td align="center"><picture><img src=".github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2"><b>Navn</b><br>
-Hvis du vil, nævner vi dig i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
+Hvis du vil, kommer dit navn med i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
 </table>
 
 <p align="center">

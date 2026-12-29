@@ -1,5 +1,5 @@
 """Reads the words in the noise on the cut sheet of frames: python scripts/the_end.py FX_TheSecretScreens.png
-OUR OWN script, made for the INSIDE ARG map after the find of Kappa, 24 December 2026. The picture comes from your own copy of the game, see README.md, step 1.
+This original script for the INSIDE ARG map follows Kappa’s discovery on 24 December 2026. The picture comes from your own copy of the game, see README.md, step 1.
 It writes one picture for each step into the folder out. Every dot of the strips is a dot of one frame. Nothing is smoothed, repaired or drawn in.
 Each half frame is compared with the halves that have the same light, because the light in column 1 changes on the way."""
 from __future__ import annotations

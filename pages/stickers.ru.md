@@ -18,7 +18,7 @@
 <table>
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Важно</b><br>
 Если коробка ещё запечатана, можете оставить её закрытой.<br>
-Сообщите нам об этом.</td></tr>
+Сообщите об этом.</td></tr>
 </table>
 
 <p align="center"><b>Выберите, куда отправить снимок.</b></p>

@@ -26,9 +26,9 @@ Afspil den som lyd, og lyt efter stien til gate/98.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="result/voice.wav"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · vores optagelse · result/voice.wav"></a></td><td width="880" colspan="2"><b>I hånden.</b><br>
+<tr><td width="132" align="center"><a href="result/voice.wav"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · optagelse · result/voice.wav"></a></td><td width="880" colspan="2"><b>I hånden.</b><br>
 Åbn masken i GIMP.<br>
-Afspil strimlen i Photosounder, eller lyt til vores optagelse fra det 29. sekund.<br>
+Afspil strimlen i Photosounder, eller lyt til optagelsen fra det 29. sekund.<br>
 <code>voice.wav</code></td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b>Med Python 3.</b><br>
 Åbn PowerShell i <code>11-hidden-voice</code>, og kør disse kommandoer.</td></tr>
@@ -90,7 +90,7 @@ Vælg en rektangulær markering.<br>
 Sæt positionen til <code>1739, 0</code> og størrelsen til <code>571, 6656</code> punkter.<br>
 Vælg Billede → Beskær til markering.<br>
 Programmet finder den første kolonne med indhold.<br>
-Vi målte bredden på billedet i trin 2.</td></tr>
+Bredden er målt på billedet i trin 2.</td></tr>
 </table>
 
 <p align="center">
@@ -184,8 +184,8 @@ Hvilke indstillinger brugte Rozza?<br>
 Det spurgte <b>thingy</b> om den 13. april 2019.<br>
 Rozza svarede “just normal settings”.<br>
 Indlæggene angiver hverken hastighed eller frekvensområde.<br>
-Vi valgte 44.100 målinger pr. sekund og 256 pr. kolonne.<br>
-Vores lyd varer 38,638 sekunder.</td></tr>
+Denne version bruger 44.100 målinger pr. sekund og 256 pr. kolonne.<br>
+Optagelsen varer 38,638 sekunder.</td></tr>
 </table>
 
 <picture><img src="../../.github/readme/links/divider-solutions-website-1.svg" width="100%" alt=""></picture>

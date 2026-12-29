@@ -63,7 +63,7 @@ Først når et foto bekræfter prikken, tæller pladsen med.</td></tr>
 </table>
 
 <p align="center">
-<a href="stickers.da.md#missing"><img src="../.github/readme/links/jump-numbers-da.avif" width="449" alt="Hvilke numre mangler vi?"></a>
+<a href="stickers.da.md#missing"><img src="../.github/readme/links/jump-numbers-da.avif" width="449" alt="Hvilke numre mangler?"></a>
 <a href="stickers.da.md#tried"><img src="../.github/readme/links/jump-attempts-da.avif" width="449" alt="Tidligere forsøg"></a>
 </p>
 
@@ -397,7 +397,7 @@ Sælgeren havde to eksemplarer og sendte fotos af begge mærker, 178 og 179.</td
 
 <table>
 <tr><td width="132" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Holdets liste omfatter 49 tab og 52 sager med ukendt udfald."></a></td><td width="880" colspan="2"><b>Holdets liste omfatter 49 tab og 52 sager med ukendt udfald.</b><br>
-Her tæller vi æsker.<br>
+Tallene gælder æsker.<br>
 Flere numre kan udfylde samme plads.</td></tr>
 </table>
 
@@ -444,7 +444,7 @@ Respekter et nej eller et manglende svar.</td></tr>
 <h3 align="center">Et eksempel på en besked</h3>
 
 > Hej!<br>
-> Vi samler oplysninger om mærkerne fra samlerudgaven af INSIDE.<br>
+> Spillere samler oplysninger om mærkerne fra samlerudgaven af INSIDE.<br>
 > Har du stadig dit mærke?<br>
 > Det hvide mærke holder det sorte papir lukket ved siden af PS4-etuiet.<br>
 > Vil du sende ét foto, hvor man kan se både tegn og nummer?<br>
@@ -510,7 +510,7 @@ Har du ikke længere papiret, så se efter gamle fotos eller en video fra udpakn
 <table>
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vigtigt</b><br>
 Er æsken stadig forseglet, kan du lade den være lukket.<br>
-Skriv gerne til os om det.</td></tr>
+Skriv gerne, hvis æsken er forseglet.</td></tr>
 </table>
 
 <p align="center"><b>Vælg, hvor du vil sende billedet.</b></p>
@@ -528,7 +528,7 @@ Alle kan se vedhæftede filer på GitHub.<br>
 Linket på GitHub fører til arkivet hos twinysam og Raezores.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Dit navn</b><br>
 Sørg for, at billedet ikke viser adresser eller personlige oplysninger.<br>
-Hvis du vil, nævner vi dig i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
+Hvis du vil, kommer dit navn med i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
 </table>
 
 <p align="center">
@@ -542,12 +542,12 @@ Hvis du vil, nævner vi dig i jagtens historie på hjemmesiden, i bøgerne og p�
 1, 6, 8, 11, 16, 22, 25, 27, 28, 33, 34, 35, 41, 45, 49, 50, 52, 54, 55, 58, 61, 62, 64, 67, 68, 73, 77, 82, 83, 87, 88, 91, 93, 94, 99, 100, 102, 103, 104, 105, 106, 107</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Har du set en andens mærke?</b><br>
 Send et link til annoncen, fotoet eller videoen.<br>
-Har du mistet dit eget mærke, så skriv til os, så vi kan afslutte søgningen efter det.</td></tr>
+Har du mistet dit eget mærke, så skriv det, så spillerne kan holde op med at lede efter det.</td></tr>
 </table>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&amp;at=hunt"><img src="../.github/readme/links/jump-check-da.avif" width="449" alt="Tjek mit nummer"></a>
-<a href="stickers.da.md#missing"><img src="../.github/readme/links/jump-numbers-da.avif" width="449" alt="Hvilke numre mangler vi?"></a>
+<a href="stickers.da.md#missing"><img src="../.github/readme/links/jump-numbers-da.avif" width="449" alt="Hvilke numre mangler?"></a>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=add"><img src="../.github/readme/links/jump-send-da.avif" width="449" alt="Har du set en andens mærke?"></a>
 </p>
 

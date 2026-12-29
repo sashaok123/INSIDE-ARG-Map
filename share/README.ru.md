@@ -15,7 +15,7 @@
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Важно</b><br>
 Не разворачивайте чёрную бумагу.<br>
 Сфотографируйте знак и номер вместе.<br>
-Если хотите оставить коробку запечатанной, просто сообщите нам об этом.</td></tr>
+Если хотите оставить коробку запечатанной, просто сообщите об этом.</td></tr>
 </table>
 
 <h2 align="center">Куда отправить фото</h2>
@@ -76,7 +76,7 @@
 <sub><b>Для соцсетей</b></sub><br>
 <a href="en/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-ru.avif" height="28" alt="English · Квадрат"></a><br>
 <a href="en/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-ru.avif" height="28" alt="English · Широкий"></a><br>
-<a href="en/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="English · История"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/en.avif" alt="English · Send us a photo of your INSIDE sticker!"></picture></p></td></tr>
+<a href="en/story.jpg"><img src="../.github/readme/links/link-inline-share-story-ru.avif" height="28" alt="English · История"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/en.avif" alt="English · Send a photo of your INSIDE sticker!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Русский</h3>

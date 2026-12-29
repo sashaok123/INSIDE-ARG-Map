@@ -7,7 +7,7 @@
 <a href="README.ru.md"><img src="../.github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
-<h1 align="center">Send us a photo of your INSIDE sticker!</h1>
+<h1 align="center">Send a photo of your INSIDE sticker!</h1>
 
 <p align="center"><b>Open the Collector’s Edition box.</b></p>
 
@@ -15,7 +15,7 @@
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Important</b><br>
 Leave the black paper sealed.<br>
 Take one photo showing the sign and the number.<br>
-If you prefer to keep the box sealed, just tell us.</td></tr>
+If you prefer to keep the box sealed, a short note is enough.</td></tr>
 </table>
 
 <h2 align="center">Choose where to send it</h2>
@@ -76,7 +76,7 @@ Copy the description into the alt text field.</td></tr>
 <sub><b>For social media</b></sub><br>
 <a href="en/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-en.avif" height="28" alt="English · Square"></a><br>
 <a href="en/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-en.avif" height="28" alt="English · Wide"></a><br>
-<a href="en/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="English · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/en.avif" alt="English · Send us a photo of your INSIDE sticker!"></picture></p></td></tr>
+<a href="en/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="English · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/en.avif" alt="English · Send a photo of your INSIDE sticker!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Русский</h3>
@@ -227,7 +227,7 @@ Copy the description into the alt text field.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>If you speak one of these languages at home, please tell us which words sound unnatural.</b><br>
+<tr><td width="72" align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>If you speak one of these languages at home, please identify any words that sound unnatural.</b><br>
 Send the line and your suggestion through any of the three links above.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b><code>build/build.py</code></b><br>
 Rebuild the posts and the gallery from the saved sticker data with <code>python build/build.py</code>.<br>

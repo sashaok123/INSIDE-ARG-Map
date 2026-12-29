@@ -1,5 +1,5 @@
 """Tries the orders of the half frames and of the four columns: python scripts/try_orders.py
-OUR OWN script, made again in a short form for the INSIDE ARG map after the work of 24 December 2026. It needs no game: it reads the grey sheet of all 128 frames, result/2_pieces_all.png, or your own one in the folder out.
+This short version of the original INSIDE ARG map script follows the work of 24 December 2026. It needs no game: it reads the grey sheet of all 128 frames, result/2_pieces_all.png, or your own one in the folder out.
 Part 1 asks which half frames continue each other, a fit of 1 is best. Part 2 draws all 24 orders of the columns in one picture, out/3_all_orders.png, and the eye chooses."""
 from __future__ import annotations
 

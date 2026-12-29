@@ -112,7 +112,7 @@ Rozza записал шесть кодов.<br>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566797180032122883"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 14 апреля 2019, Rozza"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/566796503092559875"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 14 апреля 2019, Rozza"></a></td><td colspan="2"><picture><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> &nbsp;<sub>14 апреля 2019</sub><br>
 14 апреля 2019 года Rozza совместил круги и показал результат.<br>
-Для повтора мы измерили опорные точки.<br>
+Для повтора измерены координаты опорных точек.<br>
 В каждой паре сначала указан столбец, потом строка исходника.<br>
 Переместите шесть точек в одно место.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/location.svg" width="44" alt=""></picture></td><td colspan="2"><b><code>020206 (1204,1777)</code>, <code>030101 (68,60)</code>, <code>030303 (66,875)</code>, <code>050105 (51,1660)</code>, <code>010401 (1081,81)</code>, <code>030300 (1157,811)</code>.</b></td></tr>
@@ -188,7 +188,7 @@ Algorythm взял каждый шестнадцатый пиксель.<br>
 В GIMP выделите на каждой сетке, кроме чёрной, квадрат 48 × 48 от <code>left, top</code> из <code>alignment.txt</code>.<br>
 Вставьте квадраты слоями в рисунок 48 × 48.<br>
 Выберите режим «Только светлое».<br>
-Координаты углов мы определили по готовому рисунку.<br>
+Координаты углов измерены по готовому рисунку.<br>
 Сценарий проверяет, что все 1660 цветных точек занимают разные клетки.</td></tr>
 </table>
 
@@ -208,7 +208,7 @@ Algorythm взял каждый шестнадцатый пиксель.<br>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/462637922944811028/567094079784222774"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 14 апреля 2019, Сообщение в Discord без имени"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/initials/421.svg" width="24" align="absmiddle" alt="Сообщение в Discord без имени"></picture>&nbsp;<b>Сообщение в Discord без имени</b> &nbsp;<sub>14 апреля 2019</sub><br>
 Чёрную сетку опубликовали 14 апреля 2019 года.<br>
 Вырежьте квадрат со столбца 4 и строки 3.<br>
-Наша проверка дала 1540 совпадений с пятью цветами.<br>
+Проверка показала 1540 совпадений с пятью цветами.<br>
 Две лишние точки стоят в <code>(3,0)</code> и <code>(14,0)</code>.<br>
 Все 120 красных точек отсутствуют.<br>
 Сравните три рисунка.</td></tr>

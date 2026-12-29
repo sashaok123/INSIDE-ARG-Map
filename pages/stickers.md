@@ -18,7 +18,7 @@ If you no longer have the paper, check old photos or unboxing videos.</td></tr>
 <table>
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Important</b><br>
 If the box is still sealed, you can leave it closed.<br>
-Please tell us if you have one.</td></tr>
+Please say if your box is still sealed.</td></tr>
 </table>
 
 <p align="center"><b>Choose where to send the photo.</b></p>
@@ -36,7 +36,7 @@ Anyone can see attachments on GitHub.<br>
 The GitHub link opens the archive of twinysam (Santi) and Raezores.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Your name</b><br>
 Keep addresses and personal details out of the picture.<br>
-With permission, we’ll record your name in the hunt’s history on our website, in our books and on GitHub.</td></tr>
+With your permission, your name will appear in the history of the hunt on the website, in the books and on GitHub.</td></tr>
 </table>
 
 <p align="center">
@@ -75,12 +75,12 @@ The remainder gives the place, and zero means place 108.<br>
 The dashes on stickers 178 and 179 fill places 70 and 71.</td></tr>
 </table>
 
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=stickers"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-field-en-light.avif"><img src="../.github/readme/hunt-field-en-dark.avif" width="100%" alt="Photos of 84 stickers cover 66 of 108 places. We still need photos for 42."></picture></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=stickers"><picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-field-en-light.avif"><img src="../.github/readme/hunt-field-en-dark.avif" width="100%" alt="Photos of 84 stickers cover 66 of 108 places. Photos are still missing for 42 places."></picture></a>
 
 <table>
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Slash (36) · Dash (22) · Dot (8)</b><br>
 Photos of 84 stickers cover 66 of 108 places.<br>
-We still need photos for 42.</td></tr>
+Photos are still missing for 42 places.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2"><b>Symbols</b><br>
 A question mark means someone reported a sign without a photo.<br>
 An underscore marks a place without a report.</td></tr>
@@ -115,7 +115,7 @@ _ / _ ? _ _ _ _ /
 
 <h2 align="center">Which numbers are missing</h2>
 
-<p align="center"><b>We need photos for 42 places.</b></p>
+<p align="center"><b>Photos are missing for 42 places.</b></p>
 
 <table>
 <tr><td width="132" align="center"><picture><img src="../.github/readme/icons/number.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>One photo from each row is enough.</b><br>

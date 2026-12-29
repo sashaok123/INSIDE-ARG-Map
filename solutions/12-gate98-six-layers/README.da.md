@@ -112,7 +112,7 @@ De seks nummererede lag svarer til PNG-filerne i et Discord-indlæg uden navn fr
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/566797180032122883"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/566796503092559875"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Rozza"></a></td><td colspan="2"><picture><img src="../../media/faces/a564a9019b71ee1b.avif" width="24" align="absmiddle" alt="Rozza"></picture>&nbsp;<b>Rozza</b> &nbsp;<sub>14. april 2019</sub><br>
 Den 14. april 2019 lagde Rozza cirklerne oven i hinanden og viste resultatet.<br>
-Vi målte disse punkter til kortet.<br>
+Punkterne er målt til dette kort.<br>
 Hvert par angiver kolonne og række i originalen.<br>
 Flyt de seks punkter til samme sted.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/location.svg" width="44" alt=""></picture></td><td colspan="2"><b><code>020206 (1204,1777)</code>, <code>030101 (68,60)</code>, <code>030303 (66,875)</code>, <code>050105 (51,1660)</code>, <code>010401 (1081,81)</code>, <code>030300 (1157,811)</code>.</b></td></tr>
@@ -188,7 +188,7 @@ Et indlæg fra den 15. april nævner GraphicsGale.<br>
 Markér 48 × 48 punkter ved <code>left, top</code> i <code>alignment.txt</code> i GIMP for hvert gitter undtagen sort.<br>
 Indsæt dem som lag i et billede på 48 × 48.<br>
 Vælg Lighten only.<br>
-Vi målte hjørnerne på det færdige billede.<br>
+Hjørnernes koordinater er målt på det færdige billede.<br>
 Programmet tjekker, at alle 1.660 farvede prikker har hvert sit felt.</td></tr>
 </table>
 
@@ -208,7 +208,7 @@ Programmet tjekker, at alle 1.660 farvede prikker har hvert sit felt.</td></tr>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/462637922944811028/567094079784222774"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. april 2019, Discord-indlæg uden navn"></a></td><td width="880" colspan="2"><picture><img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord-indlæg uden navn"></picture>&nbsp;<b>Discord-indlæg uden navn</b> &nbsp;<sub>14. april 2019</sub><br>
 Det sorte gitter kom den 14. april 2019.<br>
 Tag et kvadrat fra kolonne 4, række 3.<br>
-Vores kontrol viser 1.540 fælles felter med fem farver.<br>
+Kontrollen viser 1.540 fælles felter med fem farver.<br>
 De to ekstra felter ligger ved <code>(3,0)</code> og <code>(14,0)</code>.<br>
 De 120 røde prikker mangler.<br>
 Sammenlign felterne herunder.</td></tr>

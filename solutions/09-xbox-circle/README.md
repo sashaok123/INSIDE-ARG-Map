@@ -325,7 +325,7 @@ On 3 July another attempt failed to reveal words.</td></tr>
 Did the printer show a typo?<br>
 Unch Punchem asked on 7 July 2018.<br>
 That day Pitch Bright reported seeing the same line several times.<br>
-The repeats do not tell us whether the extra dot was deliberate.</td></tr>
+The repeats do not show whether the extra dot was deliberate.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/465288569087590422"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 7 July 2018, Discord message without a name"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/465289674714513420"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 7 July 2018, Pitch Bright"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/465289896555315210"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 7 July 2018, Discord message without a name"></a></td><td colspan="2"><picture><img src="../../.github/readme/initials/44.svg" width="24" align="absmiddle" alt="Discord message without a name"></picture>&nbsp;<b>Discord message without a name</b> &nbsp;<sub>7 July 2018</sub><br>

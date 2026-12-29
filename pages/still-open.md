@@ -49,7 +49,7 @@ What do the dots, dashes and slashes on the stickers mean?<br>
 Photos of 84 different numbers cover 66 of the 108 places.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2"><b>Next step:</b><br>
 Check your sticker against the list below.<br>
-We still need photos for 42 places.</td></tr>
+Photos are still missing for 42 places.</td></tr>
 </table>
 
 <p align="center">

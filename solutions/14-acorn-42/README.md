@@ -131,7 +131,7 @@ Open the file in GIMP and zoom to 1600%.</td></tr>
 <code>text_to_bmp.py</code> leaves 542 spaces after the header.<br>
 All 5432 bytes match the original post.<br>
 The copy in this folder has the same pixels.<br>
-Its header and row padding changed when we removed metadata.</td></tr>
+Removing metadata changed its header and row padding.</td></tr>
 </table>
 
 <p align="center">

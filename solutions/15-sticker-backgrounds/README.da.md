@@ -70,7 +70,7 @@ Den 20. marts 2020 forklarede rono forskellen.</td></tr>
 <tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Twinysams oversigt"></a></td><td colspan="2"><b>De ni udsnit kommer fra Twinysams oversigt.</b><br>
 Hvert udsnit viser midten i gråtoner, 450 gange 450 punkter, uden nummeret.<br>
 På 059 og 182 stod nummeret til højre.<br>
-Vi drejede de to billeder 90° med uret, så nummeret kom nederst.</td></tr>
+De to billeder er drejet 90° med uret, så nummeret står nederst.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655530872182800395"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 14. december 2019, kobutsu"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 15. december 2019, kobutsu"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 26. januar 2020, dragonslayer875"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-discord-kobutsu.avif" width="24" align="absmiddle" alt="kobutsu"></picture>&nbsp;<b>kobutsu</b> &nbsp;<sub>14. december 2019</sub><br>
@@ -79,7 +79,7 @@ Vi drejede de to billeder 90° med uret, så nummeret kom nederst.</td></tr>
 Den 14. december 2019 delte kobutsu fotos fra <b>Dareitus</b> og oplyste næste dag nummeret 171.<br>
 Ifølge <picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Twinysam"></picture>&nbsp;<b>Twinysam</b> kom 328 fra <b>mepo_pines</b> via dragonslayer875.<br>
 Oversigten angiver den 2. januar 2020 for foto 132 fra <picture><img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b>.<br>
-Vi fandt intet særskilt indlæg med det foto.</td></tr>
+Der er ikke fundet et særskilt indlæg med det foto.</td></tr>
 </table>
 
 <picture><img src="../../.github/readme/links/divider-solutions-stickers-1.svg" width="100%" alt=""></picture>
@@ -112,7 +112,7 @@ Bekræft, og vælg Colors → Invert.<br>
 Se over stregen.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2"><b>Med scriptet.</b><br>
 <code>nine_pieces.py</code> viser udsnittet ved siden af dets negativ.<br>
-Vi valgte niveauerne til disse fotos.<br>
+Niveauerne er tilpasset disse fotos.<br>
 Beskederne angiver ingen præcise værdier.</td></tr>
 </table>
 
@@ -161,7 +161,7 @@ Den 20. marts viste Boognish mærke 066.<br>
 Elleve minutter senere viste aperson1 den første tegning med alle ni dele.<br>
 <code>2020-03-20_​aperson1_unknown.​png</code></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/699065915123433522"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 13. april 2020, midway23"></a></td><td colspan="2"><picture><img src="../../media/faces/e709c5552b34c24f.avif" width="24" align="absmiddle" alt="midway23"></picture>&nbsp;<b>midway23</b> &nbsp;<sub>13. april 2020</sub><br>
-Vi brugte et senere eksempel på A, mærke 334 fra midway23 den 13. april 2020.<br>
+Eksemplet på A er fra en senere dato. Det er mærke 334 fra midway23 den 13. april 2020.<br>
 Andre mærker kan give andre store tegn i firkanten.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>I hånden i GIMP.</b><br>
 Hver linje viser nummeret, de to inputniveauer og afstanden fra venstre (X) og fra toppen (Y) i billedpunkter.</td></tr>

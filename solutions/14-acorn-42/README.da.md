@@ -131,7 +131,7 @@ Tjek størrelsen på 5432 byte.<br>
 <code>text_to_bmp.py</code> bevarer 542 mellemrum efter filhovedet.<br>
 Alle 5432 byte svarer til den oprindelige fil.<br>
 Kopien her har de samme billedpunkter.<br>
-Da vi fjernede metadata, ændrede filhovedet og fyldet efter rækkerne sig.</td></tr>
+Da metadata blev fjernet, ændrede filhovedet og fyldet efter rækkerne sig.</td></tr>
 </table>
 
 <p align="center">

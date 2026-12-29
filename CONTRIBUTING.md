@@ -61,7 +61,7 @@ Send one photo that shows the sign and number.<br>
 If you no longer have the paper, check old photos or unboxing videos.</td></tr>
 <tr><td align="center"><picture><img src=".github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td colspan="2"><b>Sealed box</b><br>
 If the box is still sealed, you can leave it closed.<br>
-Please tell us if you have one.</td></tr>
+Please say if your box is still sealed.</td></tr>
 </table>
 
 <p align="center"><b>Choose where to send the photo.</b></p>
@@ -79,7 +79,7 @@ The GitHub link opens the archive of twinysam (Santi) and Raezores.</td></tr>
 <tr><td align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt=""></picture></td><td colspan="2"><b>Personal details</b><br>
 Keep addresses and personal details out of the picture.</td></tr>
 <tr><td align="center"><picture><img src=".github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2"><b>Name</b><br>
-With permission, we’ll record your name in the hunt’s history on our website, in our books and on GitHub.</td></tr>
+With your permission, your name will appear in the history of the hunt on the website, in the books and on GitHub.</td></tr>
 </table>
 
 <p align="center">

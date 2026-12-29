@@ -4,8 +4,8 @@ NAV = "[English](README.md) · [Русский](README.ru.md) · [Dansk](README.
 FORMAT = ("post-square", "post-wide", "story")
 COPY = {
     "en": (
-        "Send us a photo of your INSIDE sticker!",
-        "Open the Collector’s Edition box. Leave the black paper sealed. Take one photo showing the sign and the number. If you prefer to keep the box sealed, just tell us.",
+        "Send a photo of your INSIDE sticker!",
+        "Open the Collector’s Edition box. Leave the black paper sealed. Take one photo showing the sign and the number. If you prefer to keep the box sealed, a short note is enough.",
         "Choose where to send it",
         "[Website]({hunt}) without an account · [Playdead Unofficial on Discord]({discord}) · [GitHub archive]({github})",
         "twinysam and Raezores maintain the archive. Anyone can see your GitHub post and attachments. Keep addresses and other personal details out of the photo.",
@@ -15,13 +15,13 @@ COPY = {
         "For X, use the wide image and the short post. For Reddit, use the suggested title, the wide image and the detailed post.",
         "For Steam or a forum, use the detailed post with the wide image. For print, use the A4 PDF.",
         "Each text file includes three posts, an image description and a Reddit title. Copy the description into the alt text field.",
-        "If you speak one of these languages at home, please tell us which words sound unnatural. Send the line and your suggestion through any of the three links above.",
+        "If you speak one of these languages at home, please identify any words that sound unnatural. Send the line and your suggestion through any of the three links above.",
         "Preview|Language|Posts|Leaflet|Square|Wide|Story",
         "Rebuild the posts and the gallery from the saved sticker data with",
         "Check the files with"),
     "ru": (
         "Пришлите фото своего стикера из INSIDE!",
-        "Откройте коробку коллекционного издания. Не разворачивайте чёрную бумагу. Сфотографируйте знак и номер вместе. Если хотите оставить коробку запечатанной, просто сообщите нам об этом.",
+        "Откройте коробку коллекционного издания. Не разворачивайте чёрную бумагу. Сфотографируйте знак и номер вместе. Если хотите оставить коробку запечатанной, просто сообщите об этом.",
         "Куда отправить фото",
         "[Сайт без регистрации]({hunt}) · [Сервер Playdead Unofficial в Discord]({discord}) · [Архив на GitHub]({github})",
         "Архив ведут twinysam и Raezores. На GitHub запись и вложения сразу увидят все. Оставьте за кадром адреса и другие личные данные.",
@@ -37,7 +37,7 @@ COPY = {
         "Для проверки запустите"),
     "da": (
         "Send et foto af dit INSIDE-klistermærke!",
-        "Åbn æsken med samlerudgaven. Lad det sorte papir være lukket. Tag ét foto af tegnet og nummeret. Vil du beholde æsken forseglet, så skriv bare til os.",
+        "Åbn æsken med samlerudgaven. Lad det sorte papir være lukket. Tag ét foto af tegnet og nummeret. Vil du beholde æsken forseglet, så skriv det blot.",
         "Hvor vil du sende dit foto hen?",
         "[Hjemmesiden uden konto]({hunt}) · [Playdead Unofficial på Discord]({discord}) · [Arkivet på GitHub]({github})",
         "twinysam og Raezores vedligeholder arkivet. Alle kan se dit opslag og dine vedhæftede filer på GitHub. Undgå at få adresser og andre personlige oplysninger med på billedet.",
@@ -47,7 +47,7 @@ COPY = {
         "Til X passer det brede billede og den korte tekst. Til Reddit kan du bruge den foreslåede titel, det brede billede og den lange tekst.",
         "Til Steam og andre fora kan du bruge den lange tekst og det brede billede. Brug PDF-filen i A4 til udskrift.",
         "Hver tekstfil indeholder tre opslag, en billedbeskrivelse og en titel til Reddit. Kopiér billedbeskrivelsen til feltet med alternativ tekst.",
-        "Er et af sprogene dit modersmål? Fortæl os gerne, hvad der lyder forkert. Send sætningen og dit forslag via et af de tre links ovenfor.",
+        "Er et af sprogene dit modersmål? Skriv gerne, hvad der lyder forkert. Send sætningen og dit forslag via et af de tre links ovenfor.",
         "Billede|Sprog|Opslag|Flyveblad|Kvadratisk|Bredt|Story",
         "Byg alle opslag og galleriet fra de gemte data med",
         "Kontrollér filerne med"),

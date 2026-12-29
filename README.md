@@ -20,12 +20,12 @@
 
 <p align="center"><b>Each INSIDE Collector’s Edition box held a numbered sticker with a slash, a dash or a dot.</b></p>
 
-<p align="center">We still need photos for 42 of the 108 places in the row of signs.</p>
+<p align="center">Photos are still missing for 42 of the 108 places in the row of signs.</p>
 
 <table>
 <tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Important</b><br>
 Leave the black paper closed and take one photo showing both the sign and the number.<br>
-If the box is sealed, just tell us.</td></tr>
+If the box is sealed, a short note is enough.</td></tr>
 </table>
 
 <p align="center">
@@ -189,11 +189,11 @@ Players have yet to read it.</p>
 <table>
 <tr><td width="72" align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt="Photos"></picture></td><td width="940" colspan="2"><b>Photos</b><br>
 Photos of 84 stickers cover 66 of 108 places.<br>
-We still need photos for 42.</td></tr>
+Photos are still missing for 42 places.</td></tr>
 </table>
 
 <p align="center">
-<a href="pages/stickers.md#missing"><img src=".github/readme/links/jump-numbers-en.avif" width="449" alt="Which numbers we need"></a>
+<a href="pages/stickers.md#missing"><img src=".github/readme/links/jump-numbers-en.avif" width="449" alt="Missing numbers"></a>
 <a href="pages/still-open.md"><img src=".github/readme/links/jump-open-en.avif" width="449" alt="Not solved yet"></a>
 </p>
 

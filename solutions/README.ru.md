@@ -181,7 +181,7 @@ git -C INSIDE-ARG-Map sparse-checkout set solutions/10-pc-acorn-41
 В некоторых папках есть и <code>tools</code>.<br>
 В списках файлов отмечены оригиналы участников, работы по их описаниям и проверки для карты.<br>
 Там же есть ссылки на страницы авторов.<br>
-Личные сведения из файлов мы убрали.</td></tr>
+Из файлов удалены личные сведения.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/message.svg" width="44" alt=""></picture></td><td colspan="2"><b>Если у вас есть исходная программа или поправка, откройте обсуждение.</b></td></tr>
 </table>
 

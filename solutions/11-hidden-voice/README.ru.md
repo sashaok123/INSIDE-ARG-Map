@@ -26,9 +26,9 @@
 </div>
 
 <table>
-<tr><td width="132" align="center"><a href="result/voice.wav"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · нашу запись · result/voice.wav"></a></td><td width="880" colspan="2"><b>Вручную.</b><br>
+<tr><td width="132" align="center"><a href="result/voice.wav"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · запись · result/voice.wav"></a></td><td width="880" colspan="2"><b>Вручную.</b><br>
 Откройте маску в GIMP.<br>
-Прослушайте полосу в Photosounder или включите нашу запись с 29-й секунды.<br>
+Прослушайте полосу в Photosounder или включите запись с 29-й секунды.<br>
 <code>voice.wav</code></td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b>С помощью Python 3.</b><br>
 Откройте PowerShell в <code>11-hidden-voice</code> и выполните команды.</td></tr>
@@ -90,7 +90,7 @@ Rozza заметил прозрачный участок вверху.<br>
 Задайте позицию <code>1739, 0</code> и размер <code>571, 6656</code> в пикселях.<br>
 Выберите «Изображение → Кадрировать в выделение».<br>
 Сценарий находит первый непустой столбец.<br>
-Ширину мы определили по рисунку из шага 2.</td></tr>
+Ширина измерена по рисунку из шага 2.</td></tr>
 </table>
 
 <p align="center">
@@ -184,7 +184,7 @@ SSSZmeY показал другую запись, где <code>repo</code> ст�
 13 апреля 2019 года об этом спросил <b>thingy</b>.<br>
 В тот же день Rozza ответил «just normal settings».<br>
 Точной скорости и диапазона частот в выгрузках нет.<br>
-Мы выбрали 44 100 отсчётов в секунду и 256 на столбец.<br>
+В этой версии 44 100 отсчётов в секунду и 256 на столбец.<br>
 Запись длится 38,638 секунды.</td></tr>
 </table>
 

@@ -122,7 +122,7 @@ python scripts/tones_to_moves.py
 </p>
 
 <table>
-<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>Для снимка мы вручную включили свет, который появляется после отключения большой сферы.</b><br>
+<tr><td width="132" align="center"><picture><img src="../../.github/readme/icons/camera.svg" width="44" alt=""></picture></td><td width="880" colspan="2"><b>На снимке включён свет, который появляется после отключения большой сферы.</b><br>
 Обе лампы светят втрое ярче обычного.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Сравните два начала</b></td></tr>
 <tr><td align="center"><a href="https://www.youtube.com/watch?v=8JrxAhIRM3k&amp;lc=Ugik2DlJB2LzHXgCoAEC.8FlrnzXLDzU8Fo0fkomWu5"><img src="../../.github/readme/links/link-inline-youtube-ru.avif" height="28" alt="Комментарий · YouTube, 1 июля 2016, balbright78"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-youtube-balbright78.avif" width="24" align="absmiddle" alt="balbright78"></picture>&nbsp;<b>balbright78</b> &nbsp;<sub>1 июля 2016</sub><br>
