@@ -541,8 +541,8 @@
     "A10N7 и L08 в игре: это коды или обычная маркировка?"
    ],
    "answer": [
-    "A10N7 appears on a single sign above the tracks. The game files hold 14 L08 signs, and four of them are switched on. One is in view during normal play, barely visible in the dark: the wrecked train in the flooded tunnel. L08 is below the right window. Only the free camera shows the other three markings on two mine carts and a lab lamp. Players compared A10N7 with ALONE, studio head Arnt’s name and the “Wow!” radio signal. No interpretation fits all the characters. A link to the ARG remains unproven.",
-    "Над путями висит одна табличка A10N7. В файлах игры есть 14 надписей L08. Из них включены четыре. При обычной игре в кадр попадает только одна надпись на разбитом поезде в затопленном тоннеле. В темноте она едва видна. Надпись находится под правым окном вагона. Остальные три надписи видны только со свободной камеры на двух вагонетках и лампе в лаборатории. Игроки сравнивали A10N7 со словом ALONE, именем главы студии Арнта и радиосигналом «Wow!». Ни одна версия не объясняет все знаки. Связь с ARG не доказана."
+    "A10N7 appears on a single sign above the tracks. The Steam files contain 14 L08 signs on mine carts, locomotive parts, the wrecked train and one lab lamp. Four signs are switched on. Only the sign below the right window of the wrecked train comes into view during normal play. It is barely visible in the dark of the flooded tunnel. The free camera shows the other three active signs on two mine carts and the lamp. Players compared A10N7 with ALONE, studio head Arnt’s name and the “Wow!” radio signal. No interpretation fits all the characters. A link to the ARG remains unproven.",
+    "Над путями висит одна табличка A10N7. В файлах Steam есть 14 надписей L08 на вагонетках, деталях локомотива, разбитом поезде и одной лампе в лаборатории. Включены четыре надписи. При обычной игре в кадр попадает только надпись под правым окном вагона. В темноте затопленного тоннеля она едва видна. Со свободной камеры видны остальные три включённые надписи на двух вагонетках и лампе. Игроки сравнивали A10N7 со словом ALONE, именем главы студии Арнта и радиосигналом «Wow!». Ни одна версия не объясняет все знаки. Связь с ARG не доказана."
    ],
    "text": "A10N7\nL08",
    "next": [
@@ -14168,8 +14168,8 @@
     "Что это за комната, где мальчик сидит с кассетой и телефоном, и нет ли в ней послания?"
    ],
    "answer": [
-    "On a Mac or iPhone that cannot run INSIDE, the game shows the Sorry room. The room changes over time. Food, drawings of the Huddle, a computer cabinet and visitors appear. The boy gets one present a year for ten years. We found no text, code or numbers in the drawings. Another room below the floor contains a printer on a cart. The camera in the Sorry room cannot see it.",
-    "Если Mac или iPhone не может запустить INSIDE, игра показывает комнату Sorry. Со временем в ней появляются еда, рисунки Huddle, шкаф с компьютером и гости. Десять лет подряд мальчик получает по одному подарку в год. На рисунках мы не нашли текста, кода или чисел. Под полом есть ещё одна комната. В ней стоит принтер на тележке. Камера комнаты Sorry его не показывает."
+    "On a Mac or iPhone that cannot run INSIDE, the game shows the Sorry room. The room changes over time. Food, drawings of the Huddle, a computer cabinet and visitors appear. The boy gets one present a year for ten years. The drawings show no text, code or numbers. Another room below the floor contains a printer on a cart. The camera in the Sorry room cannot see it.",
+    "Если Mac или iPhone не может запустить INSIDE, игра показывает комнату Sorry. Со временем в ней появляются еда, рисунки Huddle, шкаф с компьютером и гости. Десять лет подряд мальчик получает по одному подарку в год. На рисунках нет текста, кода или чисел. Под полом есть ещё одна комната. В ней стоит принтер на тележке. Камера комнаты Sorry его не показывает."
    ],
    "text": "",
    "next": [],
@@ -15780,8 +15780,8 @@
      "date": "2026-11-25",
      "role": "answer",
      "who": "",
-     "en": "We checked the game files for this map. The game uses the same model for all three sheets. Each sheet has a faint mark. No text is legible.",
-     "ru": "Мы проверили файлы игры для этой карты. Игра использует одну модель для трёх листов. На каждом листе есть слабый след. Читаемого текста нет.",
+     "en": "The game uses the same model for all three sheets. Each sheet has a faint mark. No text is legible.",
+     "ru": "Игра использует одну модель для трёх листов. На каждом листе есть слабый след. Читаемого текста нет.",
      "link": ""
     }
    ]
@@ -25960,8 +25960,8 @@
     "Складываются ли надписи A10, N7, L08 и B02 из разных мест игры в один код?"
    ],
    "answer": [
-    "Pitch Bright suggested that these markings might form a key. Locomotives also have similar class codes. A10 and N7 form one sign, A10N7. B02 ends a separate inscription. No one has shown that the markings form a code. The game files hold 14 L08 signs, and four of them are switched on. One is in view during normal play, barely visible in the dark: the wrecked train in the flooded tunnel. Only the free camera shows the other three markings on two mine carts and a lab lamp.",
-    "По версии Pitch Bright, надписи могли составлять ключ. Похожие обозначения есть у разных классов локомотивов. A10 и N7 стоят вместе на одной табличке A10N7. B02 завершает другую надпись. Связь этих знаков с кодом не доказана. В файлах игры есть 14 надписей L08. Из них включены четыре. При обычной игре в кадр попадает только одна надпись на разбитом поезде в затопленном тоннеле. В темноте она едва видна. Остальные три надписи видны только со свободной камеры на двух вагонетках и лампе в лаборатории."
+    "Pitch Bright suggested that these markings might form a key. Locomotives also have similar class codes. A10 and N7 form one sign, A10N7. B02 ends a separate inscription. No one has shown that the markings form a code. The Steam files contain 14 L08 signs on mine carts, locomotive parts, the wrecked train and one lab lamp. Four signs are switched on. Only the sign below the right window of the wrecked train comes into view during normal play. It is barely visible in the dark of the flooded tunnel. The free camera shows the other three active signs on two mine carts and the lamp.",
+    "По версии Pitch Bright, надписи могли составлять ключ. Похожие обозначения есть у разных классов локомотивов. A10 и N7 стоят вместе на одной табличке A10N7. B02 завершает другую надпись. Связь этих знаков с кодом не доказана. В файлах Steam есть 14 надписей L08 на вагонетках, деталях локомотива, разбитом поезде и одной лампе в лаборатории. Включены четыре надписи. При обычной игре в кадр попадает только надпись под правым окном вагона. В темноте затопленного тоннеля она едва видна. Со свободной камеры видны остальные три включённые надписи на двух вагонетках и лампе."
    ],
    "text": "",
    "next": [

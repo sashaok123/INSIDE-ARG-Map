@@ -26,7 +26,7 @@
 <tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Важно</b><br>
 Не разворачивайте чёрную бумагу.<br>
 Снимите знак и номер на одном фото.<br>
-Если коробка запечатана, просто напишите нам.</td></tr>
+Если коробка запечатана, просто напишите об этом.</td></tr>
 </table>
 
 <p align="center">

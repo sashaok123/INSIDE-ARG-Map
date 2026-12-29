@@ -1,7 +1,7 @@
 {
   "en": {
     "poster": {
-      "title1": "Send us a photo of",
+      "title1": "Send a photo of",
       "title2": "your INSIDE sticker!",
       "intro": "It is inside the Collector’s Edition box.",
       "location": "Open the box. Leave the black paper sealed.",
@@ -44,7 +44,7 @@
       "intro": "Det sidder i æsken med samlerudgaven.",
       "location": "Åbn æsken. Lad det sorte papir være lukket.",
       "ask": "Tag ét foto af tegnet og nummeret.",
-      "count": "Vi mangler stadig {missing} af {places} tegn. Måske er dit et af dem.",
+      "count": "Der mangler stadig {missing} af {places} tegn. Måske er dit et af dem.",
       "send": "Send dit foto her"
     },
     "routes": {

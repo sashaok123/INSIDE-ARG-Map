@@ -70,7 +70,7 @@ On 20 March 2020 rono explained this distinction.</td></tr>
 <tr><td align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · Twinysam’s catalogue"></a></td><td colspan="2"><b>The nine crops come from Twinysam’s catalogue.</b><br>
 Each shows the centre in grey, 450 by 450 pixels, with the number outside the crop.<br>
 The number was on the right in 059 and 182.<br>
-We turned those photos 90° clockwise to put the number at the bottom.</td></tr>
+The photos are rotated 90° clockwise so that the number is at the bottom.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655530872182800395"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 14 December 2019, kobutsu"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 15 December 2019, kobutsu"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 26 January 2020, dragonslayer875"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-discord-kobutsu.avif" width="24" align="absmiddle" alt="kobutsu"></picture>&nbsp;<b>kobutsu</b> &nbsp;<sub>14 December 2019</sub><br>
@@ -79,7 +79,7 @@ We turned those photos 90° clockwise to put the number at the bottom.</td></tr>
 On 14 December 2019 kobutsu shared photos from <b>Dareitus</b> and identified 171 the next day.<br>
 <picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Twinysam"></picture>&nbsp;<b>Twinysam</b> credits 328 to <b>mepo_pines</b> via dragonslayer875.<br>
 The catalogue dates 132 from <picture><img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> to 2 January 2020.<br>
-We found no separate post for that photo.</td></tr>
+No separate post for that photo was found.</td></tr>
 </table>
 
 <picture><img src="../../.github/readme/links/divider-solutions-stickers-1.svg" width="100%" alt=""></picture>
@@ -113,7 +113,7 @@ Confirm and choose Colors → Invert.<br>
 Look above the dash.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2"><b>With the script.</b><br>
 <code>nine_pieces.py</code> shows the crop and its negative side by side.<br>
-We chose the levels for these photos.<br>
+The levels are specific to these photos.<br>
 The posts give no exact settings.</td></tr>
 </table>
 
@@ -163,7 +163,7 @@ On 20 March Boognish posted sticker 066.<br>
 Eleven minutes later aperson1 posted the first drawing with all nine parts.<br>
 <code>2020-03-20_​aperson1_unknown.​png</code></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/699065915123433522"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 13 April 2020, midway23"></a></td><td colspan="2"><picture><img src="../../media/faces/e709c5552b34c24f.avif" width="24" align="absmiddle" alt="midway23"></picture>&nbsp;<b>midway23</b> &nbsp;<sub>13 April 2020</sub><br>
-We used a later example for A, sticker 334 from midway23 on 13 April 2020.<br>
+The example for A comes from a later post. On 13 April 2020, midway23 shared sticker 334.<br>
 Other choices of stickers change the large symbols in the square.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>By hand in GIMP.</b><br>
 Each row below gives the number, the two input levels and the offsets X and Y in pixels.</td></tr>

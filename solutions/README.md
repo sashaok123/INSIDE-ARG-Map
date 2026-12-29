@@ -182,7 +182,7 @@ Run the programs in <code>scripts</code>.<br>
 Some folders also have <code>tools</code>.<br>
 The file lists distinguish original contributions, reconstructions from messages and checks for this map.<br>
 They link to the authors' own pages.<br>
-We removed private details from the files.</td></tr>
+Personal details have been removed from the files.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/message.svg" width="44" alt=""></picture></td><td colspan="2"><b>If you have an original script or a correction, open an issue.</b></td></tr>
 </table>
 

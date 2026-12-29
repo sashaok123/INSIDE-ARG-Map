@@ -73,7 +73,7 @@ python scripts/nine_pieces.py
 На каждом видна середина стикера в оттенках серого, 450 на 450 пикселей.<br>
 Номер остался за краем фрагмента.<br>
 На снимках 059 и 182 номер был справа.<br>
-Мы повернули эти снимки на 90° по часовой стрелке, чтобы номер оказался снизу.</td></tr>
+Эти снимки повёрнуты на 90° по часовой стрелке, поэтому номер виден снизу.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/655530872182800395"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 14 декабря 2019, kobutsu"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/655592380266840077"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 15 декабря 2019, kobutsu"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 26 января 2020, dragonslayer875"></a></td><td colspan="2"><picture><img src="../../.github/readme/people-discord-kobutsu.avif" width="24" align="absmiddle" alt="kobutsu"></picture>&nbsp;<b>kobutsu</b> &nbsp;<sub>14 декабря 2019</sub><br>
@@ -83,7 +83,7 @@ python scripts/nine_pieces.py
 На следующий день у kobutsu есть уточнение номера 171.<br>
 По каталогу <picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Twinysam"></picture>&nbsp;<b>Twinysam</b>, снимок 328 от <b>mepo_pines</b> попал в чат через dragonslayer875.<br>
 Для снимка 132 от <picture><img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> в каталоге стоит дата 2 января 2020 года.<br>
-Отдельного сообщения с этим снимком мы не нашли.</td></tr>
+Отдельное сообщение с этим снимком не нашлось.</td></tr>
 </table>
 
 <picture><img src="../../.github/readme/links/divider-solutions-stickers-1.svg" width="100%" alt=""></picture>
@@ -115,7 +115,7 @@ python scripts/nine_pieces.py
 Подтвердите выбор и нажмите Colors → Invert.<br>
 Посмотрите над чертой.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/code.svg" width="44" alt=""></picture></td><td colspan="2"><b>Сценарий</b> <code>nine_pieces.py</code> показывает фрагмент и его негатив рядом.<br>
-Уровни мы подобрали под эти снимки.<br>
+Уровни подобраны для этих снимков.<br>
 В сообщениях нет точных настроек.</td></tr>
 </table>
 
@@ -163,7 +163,7 @@ python scripts/nine_pieces.py
 Через 11 минут у aperson1 был готов первый рисунок со всеми девятью частями.<br>
 <code>2020-03-20_​aperson1_unknown.​png</code></td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/699065915123433522"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 13 апреля 2020, midway23"></a></td><td colspan="2"><picture><img src="../../media/faces/e709c5552b34c24f.avif" width="24" align="absmiddle" alt="midway23"></picture>&nbsp;<b>midway23</b> &nbsp;<sub>13 апреля 2020</sub><br>
-Для A мы взяли более поздний пример, стикер 334 из сообщения midway23 от 13 апреля 2020 года.<br>
+Пример для A появился позже. Это стикер 334 из сообщения midway23 от 13 апреля 2020 года.<br>
 При другом наборе стикеров крупные знаки могут отличаться.</td></tr>
 <tr><td align="center"><picture><img src="../../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Вручную в GIMP.</b><br>
 В каждой строке указаны номер, два входных уровня и отступы в пикселях слева (X) и сверху (Y).</td></tr>

@@ -1,5 +1,5 @@
 """Takes the picture FX_TheSecretScreens out of your own copy of INSIDE: python scripts/take_picture.py "<folder of the game>"
-OUR OWN script, made for the INSIDE ARG map. It needs UnityPy (pip install UnityPy). It only reads the game and writes out/FX_TheSecretScreens.png."""
+An original script for the INSIDE ARG map. It needs UnityPy (pip install UnityPy). It only reads the game and writes out/FX_TheSecretScreens.png."""
 from __future__ import annotations
 
 import sys

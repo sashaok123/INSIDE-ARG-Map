@@ -20,12 +20,12 @@
 
 <p align="center"><b>I hver æske med samlerudgaven af INSIDE lå et nummereret klistermærke med en skråstreg, en streg eller en prik.</b></p>
 
-<p align="center">Vi mangler stadig fotos til 42 af de 108 pladser i rækken af tegn.</p>
+<p align="center">Der mangler stadig fotos til 42 af de 108 pladser i rækken af tegn.</p>
 
 <table>
 <tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vigtigt</b><br>
 Lad det sorte papir være lukket, og tag ét foto, der viser både tegn og nummer.<br>
-Er æsken forseglet, så skriv bare til os.</td></tr>
+Er æsken forseglet, så skriv det blot.</td></tr>
 </table>
 
 <p align="center">
@@ -193,7 +193,7 @@ Der mangler fotos til 42 pladser.</td></tr>
 </table>
 
 <p align="center">
-<a href="pages/stickers.da.md#missing"><img src=".github/readme/links/jump-numbers-da.avif" width="449" alt="Hvilke numre mangler vi?"></a>
+<a href="pages/stickers.da.md#missing"><img src=".github/readme/links/jump-numbers-da.avif" width="449" alt="Hvilke numre mangler?"></a>
 <a href="pages/still-open.da.md"><img src=".github/readme/links/jump-open-da.avif" width="449" alt="Ikke løst endnu"></a>
 </p>
 

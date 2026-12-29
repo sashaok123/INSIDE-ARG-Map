@@ -204,7 +204,7 @@ The video distinguishes facts from theories.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://youtu.be/zhCdGdqCIRU"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="Video · iam8bit"></a><br>
 <a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L97"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · iam8bit"></a></td><td align="center"><a id="channel_iam8bit"></a><a id="youtube-channel_iam8bit"></a><picture><img src="../.github/readme/people-youtube-channel_iam8bit.avif" width="24" alt="iam8bit"></picture></td><td colspan="2"><b>iam8bit</b></td></tr>
 <tr><td colspan="3">The iam8bit unboxing video shows -597.<br>
-The video does not tell us whether iam8bit kept the sticker.</td></tr>
+The video does not show whether iam8bit kept the sticker.</td></tr>
 <tr><td rowspan="2" valign="top" align="center"><a href="https://youtu.be/bNx16AWyjD8"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="Video · Outside Xbox"></a></td><td align="center"><a id="channel_outsidexbox"></a><a id="youtube-channel_outsidexbox"></a><picture><img src="../.github/readme/people-youtube-channel_outsidexbox.avif" width="24" alt="Outside Xbox"></picture></td><td colspan="2"><b>Outside Xbox</b> · Mike, Jane, Andy, Ellen</td></tr>
 <tr><td colspan="3">Outside Xbox used footage from iam8bit to describe the Collector’s Edition.<br>
 The footage shows the same sticker, number 597.</td></tr>

@@ -181,7 +181,7 @@ Sammenlign <code>out</code> med <code>result</code>.</td></tr>
 Nogle mapper har også <code>tools</code>.<br>
 Fillisterne skelner mellem originale bidrag, filer genskabt efter indlæg og kontroller til kortet.<br>
 De henviser til deltagernes egne sider.<br>
-Vi har fjernet private oplysninger fra filerne.</td></tr>
+Private oplysninger er fjernet fra filerne.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/message.svg" width="44" alt=""></picture></td><td colspan="2"><b>Har du et originalt program eller en rettelse, kan du oprette en sag.</b></td></tr>
 </table>
 

@@ -188,7 +188,7 @@ A post on 15 April names GraphicsGale.<br>
 In GIMP select 48 × 48 pixels at <code>left, top</code> in <code>alignment.txt</code> for each grid except black.<br>
 Paste as layers in a new 48 × 48 image.<br>
 Use Lighten only.<br>
-We measured the corners from the finished picture.<br>
+The corner coordinates come from the finished picture.<br>
 The script checks that all 1,660 colored dots occupy different cells.</td></tr>
 </table>
 

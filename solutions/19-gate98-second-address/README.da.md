@@ -87,7 +87,7 @@ Vælg Tærskel i hvert lag med begge grænser på 1.<br>
 Værdien 1 bliver til 255.<br>
 Resten bliver nul.<br>
 Sammensæt lagene i rækkefølgen blå, grøn, rød.<br>
-Vi fandt rækkefølgen ved at sammenligne alle 756.633 punkter i det viste udsnit.<br>
+Rækkefølgen bygger på en sammenligning af alle 756.633 punkter i det viste udsnit.<br>
 Eksemplet begynder ved <code>(3,2972)</code>.<br>
 Programmet tjekker udsnittet mod <code>value1.png</code>.</td></tr>
 </table>
@@ -121,7 +121,7 @@ Se række 212 til 369 i <code>lower.png</code>.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 27. april 2026, DarkMatter"></a></td><td colspan="2"><picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27. april 2026</sub><br>
 Den 27. april 2026 skrev DarkMatter hele første linje og bemærkede den stiplede linje ovenover.<br>
 Sammenlign med <code>2_address.png</code> i mappe 12.<br>
-Vi talte kanalværdier på 1 i felter på 4 × 4 i række 3060 til 3319.<br>
+I række 3060 til 3319 er kanalværdier på 1 talt i hvert felt på 4 × 4.<br>
 Teksten under billedet er fra DarkMatter.<br>
 Programmet genkender ikke bogstaver.</td></tr>
 </table>

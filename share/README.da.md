@@ -15,7 +15,7 @@
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vigtigt</b><br>
 Lad det sorte papir være lukket.<br>
 Tag ét foto af tegnet og nummeret.<br>
-Vil du beholde æsken forseglet, så skriv bare til os.</td></tr>
+Vil du beholde æsken forseglet, så skriv det blot.</td></tr>
 </table>
 
 <h2 align="center">Hvor vil du sende dit foto hen?</h2>
@@ -76,7 +76,7 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 <sub><b>Til sociale medier</b></sub><br>
 <a href="en/post-square.jpg"><img src="../.github/readme/links/link-inline-share-square-da.avif" height="28" alt="English · Kvadrat"></a><br>
 <a href="en/post-wide.jpg"><img src="../.github/readme/links/link-inline-share-wide-da.avif" height="28" alt="English · Bred"></a><br>
-<a href="en/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="English · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/en.avif" alt="English · Send us a photo of your INSIDE sticker!"></picture></p></td></tr>
+<a href="en/story.jpg"><img src="../.github/readme/links/link-inline-share-story-en.avif" height="28" alt="English · Story"></a></td><td width="880" colspan="2"><p align="center"><picture><img width="150" src="../.github/readme/share/en.avif" alt="English · Send a photo of your INSIDE sticker!"></picture></p></td></tr>
 </table>
 
 <h3 align="center">Русский</h3>
@@ -228,7 +228,7 @@ Kopiér billedbeskrivelsen til feltet med alternativ tekst.</td></tr>
 
 <table>
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Er et af sprogene dit modersmål?</b><br>
-Fortæl os gerne, hvad der lyder forkert.<br>
+Skriv gerne, hvad der lyder forkert.<br>
 Send sætningen og dit forslag via et af de tre links ovenfor.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/terminal.svg" width="44" alt=""></picture></td><td colspan="2"><b><code>build/build.py</code></b><br>
 Byg alle opslag og galleriet fra de gemte data med <code>python build/build.py</code>.<br>

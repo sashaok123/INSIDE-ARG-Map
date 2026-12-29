@@ -87,7 +87,7 @@ For each layer use Colors → Threshold with both limits at 1.<br>
 A match becomes 255.<br>
 Everything else becomes zero.<br>
 Compose the layers in blue, green, red order.<br>
-We found this order by comparing all 756,633 pixels in the published crop.<br>
+A comparison of all 756,633 pixels in the published crop revealed this order.<br>
 The example starts at <code>(3,2972)</code>.<br>
 The script checks that crop against <code>value1.png</code>.</td></tr>
 </table>
@@ -107,7 +107,7 @@ To make the letters easier to see, crop the lower 2048 × 2048 pixels.<br>
 In GIMP use Image → Scale Image.<br>
 Unlink the dimensions and set the height to 512.<br>
 Keep the width at 2048.<br>
-Our script takes the maximum in each group of four vertical pixels.<br>
+The script takes the maximum in each group of four vertical pixels.<br>
 Interpolation in GIMP can give fainter dots.<br>
 Inspect rows 212 to 369 of <code>lower.png</code>.</td></tr>
 </table>
@@ -121,7 +121,7 @@ Inspect rows 212 to 369 of <code>lower.png</code>.</td></tr>
 <tr><td align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1498390970788614144"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 April 2026, DarkMatter"></a></td><td colspan="2"><picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 April 2026</sub><br>
 On 27 April 2026, DarkMatter gave the whole first line and noted the dotted rule above it.<br>
 Compare it with <code>2_address.png</code> in folder 12.<br>
-For contrast we counted channel matches in 4 × 4 squares across rows 3060 to 3319.<br>
+For contrast, channel matches were counted in each 4 × 4 square across rows 3060 to 3319.<br>
 The lower caption gives the reading by DarkMatter.<br>
 The script does not recognize letters.</td></tr>
 </table>

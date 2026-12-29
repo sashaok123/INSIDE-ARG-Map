@@ -1,12 +1,12 @@
-import{_35_a as ne}from"./shared-c6c23f7e.js";import{_36_a as Bt,_36_b as an}from"./shared-c6c23f7e.js";import{a as Ht,c as At}from"./chunk-aed982c6.js";import{_37_a as qt,_37_b as nn}from"./shared-c6c23f7e.js";import{_40_a as vt}from"./shared-c6c23f7e.js";import{_41_b as yt,_41_c as St,_41_d as ee}from"./shared-c6c23f7e.js";import{d as tn,e as en}from"./chunk-2564a7b9.js";import{_42_c as _t}from"./shared-c6c23f7e.js";import{_19_b as gt}from"./app-c6c23f7e.js";import{_22_a as Qe}from"./app-c6c23f7e.js";import{_4_f as Dt,_4_g as de,_4_i as te}from"./app-c6c23f7e.js";import{_5_a as Nt,_5_d as Ze,_5_f as Xe,_5_p as Je}from"./app-c6c23f7e.js";import{_14_a as Ye}from"./app-c6c23f7e.js";import{_6_ga as Qt,_6_q as jt}from"./app-c6c23f7e.js";import{_11_l as It,_11_v as e}from"./app-c6c23f7e.js";import{_8_h as tt,_8_q as Rt,_8_w as U}from"./app-c6c23f7e.js";import{_13_f as Ot}from"./app-c6c23f7e.js";function Cn(t,{place:n,id:a,exact:s,match:l,highest:d,report:c}){return+a>d?{en:"The highest number we have seen is "+d+`.
+import{_35_a as ne}from"./shared-c6c23f7e.js";import{_36_a as Bt,_36_b as an}from"./shared-c6c23f7e.js";import{a as Ht,c as At}from"./chunk-aed982c6.js";import{_37_a as qt,_37_b as nn}from"./shared-c6c23f7e.js";import{_40_a as vt}from"./shared-c6c23f7e.js";import{_41_b as yt,_41_c as St,_41_d as ee}from"./shared-c6c23f7e.js";import{d as tn,e as en}from"./chunk-2564a7b9.js";import{_42_c as _t}from"./shared-c6c23f7e.js";import{_19_b as gt}from"./app-c6c23f7e.js";import{_22_a as Qe}from"./app-c6c23f7e.js";import{_4_f as Dt,_4_g as de,_4_i as te}from"./app-c6c23f7e.js";import{_5_a as Nt,_5_d as Ze,_5_f as Xe,_5_p as Je}from"./app-c6c23f7e.js";import{_14_a as Ye}from"./app-c6c23f7e.js";import{_6_ga as Qt,_6_q as jt}from"./app-c6c23f7e.js";import{_11_l as It,_11_v as e}from"./app-c6c23f7e.js";import{_8_h as tt,_8_q as Rt,_8_w as U}from"./app-c6c23f7e.js";import{_13_f as Ot}from"./app-c6c23f7e.js";function Cn(t,{place:n,id:a,exact:s,match:l,highest:d,report:c}){return+a>d?{en:"The highest known number is "+d+`.
 Check the number in your photo.`,ru:"Самый большой известный номер "+d+`.
-Сверьте номер со снимком.`,da:"Det højeste nummer, vi har set, er "+d+`.
+Сверьте номер со снимком.`,da:"Det højeste kendte nummer er "+d+`.
 Tjek nummeret på dit foto.`}[t]:c?{en:"Place "+n+" · "+c.id+` · Only reported.
 A photo can confirm the sign.`,ru:"Место "+n+" · "+c.id+` · Только со слов.
 Подтвердите знак на фото.`,da:"Plads "+n+" · "+c.id+` · Kun omtalt.
-Et foto kan bekræfte tegnet.`}[t]:s?{en:"We have a photo of "+a+" at place "+n+`.
+Et foto kan bekræfte tegnet.`}[t]:s?{en:"There is a photo of "+a+" at place "+n+`.
 You can send a clearer photo.`,ru:"Фото №"+a+" уже есть на месте "+n+`.
-Можно прислать более чёткий снимок.`,da:"Vi har et foto af "+a+" på plads "+n+`.
+Можно прислать более чёткий снимок.`,da:"Der er et foto af "+a+" på plads "+n+`.
 Du kan sende et tydeligere foto.`}[t]:l?{en:"Sticker "+l.id+" shows the sign at place "+n+`.
 Your photo can confirm it.`,ru:"На месте "+n+" уже есть знак со стикера "+l.id+`.
 Ваше фото поможет его подтвердить.`,da:"Klistermærke "+l.id+" viser tegnet på plads "+n+`.

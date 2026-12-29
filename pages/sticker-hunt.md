@@ -11,7 +11,7 @@ The signs form a row of 108 places that players can’t yet read, so they need p
 
 <table>
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Photos of 84 stickers cover 66 of 108 places.</b><br>
-We still need photos for 42.</td></tr>
+Photos are still missing for 42 places.</td></tr>
 </table>
 
 <p align="center">
@@ -25,7 +25,7 @@ We still need photos for 42.</td></tr>
 
 <h2 align="center">How the numbers fit</h2>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-field-en-light.avif"><img src="../.github/readme/hunt-field-en-dark.avif" width="100%" alt="Photos of 84 stickers cover 66 of 108 places. We still need photos for 42."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-field-en-light.avif"><img src="../.github/readme/hunt-field-en-dark.avif" width="100%" alt="Photos of 84 stickers cover 66 of 108 places. Photos are still missing for 42 places."></picture>
 
 <table>
 <tr><td width="132" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · January 25, 2022 to January 29, 2022 · Why ask for a photo?"></a></td><td width="880" colspan="2"><sub>January 25, 2022 to January 29, 2022</sub> · <b>Why ask for a photo?</b><br>
@@ -62,7 +62,7 @@ That place will count once a photo confirms the dot.</td></tr>
 </table>
 
 <p align="center">
-<a href="stickers.md#missing"><img src="../.github/readme/links/jump-numbers-en.avif" width="449" alt="Which numbers we need"></a>
+<a href="stickers.md#missing"><img src="../.github/readme/links/jump-numbers-en.avif" width="449" alt="Missing numbers"></a>
 <a href="stickers.md#tried"><img src="../.github/readme/links/jump-attempts-en.avif" width="449" alt="Tests so far"></a>
 </p>
 
@@ -442,7 +442,7 @@ Respect a refusal or no reply.</td></tr>
 <h3 align="center">A sample message</h3>
 
 > Hello!<br>
-> We are documenting the stickers from the INSIDE Collector’s Edition.<br>
+> Players are documenting the stickers from the INSIDE Collector’s Edition.<br>
 > Do you still have yours?<br>
 > A white sticker holds the black paper closed beside the PS4 case.<br>
 > Could you send one photo that shows the sign and number?<br>
@@ -508,7 +508,7 @@ If you no longer have the paper, check old photos or unboxing videos.</td></tr>
 <table>
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Important</b><br>
 If the box is still sealed, you can leave it closed.<br>
-Please tell us if you have one.</td></tr>
+Please say if your box is still sealed.</td></tr>
 </table>
 
 <p align="center"><b>Choose where to send the photo.</b></p>
@@ -526,7 +526,7 @@ Anyone can see attachments on GitHub.<br>
 The GitHub link opens the archive of twinysam and Raezores.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Your name</b><br>
 Keep addresses and personal details out of the picture.<br>
-With permission, we’ll record your name in the hunt’s history on our website, in our books and on GitHub.</td></tr>
+With your permission, your name will appear in the history of the hunt on the website, in the books and on GitHub.</td></tr>
 </table>
 
 <p align="center">
@@ -540,12 +540,12 @@ With permission, we’ll record your name in the hunt’s history on our website
 1, 6, 8, 11, 16, 22, 25, 27, 28, 33, 34, 35, 41, 45, 49, 50, 52, 54, 55, 58, 61, 62, 64, 67, 68, 73, 77, 82, 83, 87, 88, 91, 93, 94, 99, 100, 102, 103, 104, 105, 106, 107</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2"><b>Saw someone else’s sticker?</b><br>
 Send a link to the listing, photo or video.<br>
-If you lost yours, tell us so we can close the search for that box.</td></tr>
+If you lost yours, please say so. Players can then stop searching for that box.</td></tr>
 </table>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=stickers&amp;at=hunt"><img src="../.github/readme/links/jump-check-en.avif" width="449" alt="Check my sticker number"></a>
-<a href="stickers.md#missing"><img src="../.github/readme/links/jump-numbers-en.avif" width="449" alt="Which numbers we need"></a>
+<a href="stickers.md#missing"><img src="../.github/readme/links/jump-numbers-en.avif" width="449" alt="Missing numbers"></a>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=add"><img src="../.github/readme/links/jump-send-en.avif" width="449" alt="Saw someone else’s sticker?"></a>
 </p>
 

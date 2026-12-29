@@ -1,5 +1,5 @@
 """Compare archived register rows and check the public map records. Run python scripts/verify_register.py
-OUR OWN script, made for the INSIDE ARG map.
+An original script for the INSIDE ARG map.
 Writes diagrams and a text record in out.
 """
 from pathlib import Path

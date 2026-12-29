@@ -18,7 +18,7 @@ Har du ikke længere papiret, så se efter gamle fotos eller en video fra udpakn
 <table>
 <tr><td width="72" align="center"><picture><img src="../.github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vigtigt</b><br>
 Er æsken stadig forseglet, kan du lade den være lukket.<br>
-Skriv gerne til os om det.</td></tr>
+Skriv gerne, hvis æsken er forseglet.</td></tr>
 </table>
 
 <p align="center"><b>Vælg, hvor du vil sende billedet.</b></p>
@@ -36,7 +36,7 @@ Alle kan se vedhæftede filer på GitHub.<br>
 Linket på GitHub fører til arkivet hos twinysam (Santi) og Raezores.</td></tr>
 <tr><td align="center"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2"><b>Dit navn</b><br>
 Sørg for, at billedet ikke viser adresser eller personlige oplysninger.<br>
-Hvis du vil, nævner vi dig i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
+Hvis du vil, kommer dit navn med i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
 </table>
 
 <p align="center">
