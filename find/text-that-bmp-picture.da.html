@@ -41,7 +41,7 @@
 <p class="soft">Stykket af saf_dat_col mellem to rækker skråstreger. Det begynder med BM ligesom alle BMP-billeder. </p>
 <p class="ask">Hvad er den mærkelige tekst mellem rækkerne af skråstreger på siden saf_dat_col?</p>
 <h2>Svar</h2>
-<p>Det er et BMP-billede, der er gemt som tekst. De første bogstaver, BM, afslører det. Konvertér teksten fra UTF-8 tilbage til ANSI, så får du et billede på 42 gange 42 pixels med et agern.</p>
+<p>Bogstaverne BM markerer starten på BMP-data gemt som tekst. DarkMatter konverterede teksten fra UTF-8 til ANSI og tilføjede tre manglende byte. Resultatet var et billede af et agern på 42 × 42 pixel.</p>
 <h2>Hvor man ved det fra</h2>
 <ul>
 <li>Gættet fra LukeFZ: Teksten er et BMP-billede. <a class="soft" href="https://discord.com/channels/460626942190813184/461275582970462209/567030356247707659" rel="noopener noreferrer">solving-arg</a></li>

@@ -8905,7 +8905,7 @@ There was no result.
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566801968035528724)</i>
 
 <td width=880 colspan=2><b>Pitch Bright</b> <sub>April 14, 2019</sub><br>Pitch Bright had tried the address without REPO three times and later asked why the same address had not worked before.<br>
-It did not open, the reason is not known.
+It did not open.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566796503092559875)</i>

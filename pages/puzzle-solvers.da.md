@@ -8913,7 +8913,7 @@ Der kom ikke noget resultat.
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566801968035528724)</i>
 
 <td width=880 colspan=2><b>Pitch Bright</b> <sub>14. april 2019</sub><br>Pitch Bright havde prøvet adressen uden REPO tre gange og spurgte senere, hvorfor den samme adresse ikke havde virket før.<br>
-Den åbnede ikke, og man ved ikke hvorfor.
+Den åbnede ikke.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566796503092559875)</i>
