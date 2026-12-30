@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <script>location.replace("../?lang=ru#view=flow&find=morse-code-through-red-buttons")</script>
-<meta name="description" content="Опровергнуто. Некоторые кнопки можно нажимать сколько угодно, отсюда вопрос Reineke: не вводят ли ими код? Kappa проверил все 17: игра не считает нажатий и не замечает удержания.">
+<meta name="description" content="Опровергнуто. Reineke спрашивает, можно ли ввести код повторными нажатиями. Kappa проверил все 17 объектов красных кнопок. Скрипт считает нажатия в очереди и не измеряет, сколько времени игрок держит кнопку.">
 <link rel="canonical" href="https://sashaok123.github.io/INSIDE-ARG-Map/find/morse-code-through-red-buttons.ru.html">
 <link rel="alternate" hreflang="en" href="https://sashaok123.github.io/INSIDE-ARG-Map/find/morse-code-through-red-buttons.html">
 <link rel="alternate" hreflang="ru" href="https://sashaok123.github.io/INSIDE-ARG-Map/find/morse-code-through-red-buttons.ru.html">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="INSIDE ARG Map">
 <meta property="og:title" content="Красные кнопки и азбука Морзе">
-<meta property="og:description" content="Опровергнуто. Некоторые кнопки можно нажимать сколько угодно, отсюда вопрос Reineke: не вводят ли ими код? Kappa проверил все 17: игра не считает нажатий и не замечает удержания.">
+<meta property="og:description" content="Опровергнуто. Reineke спрашивает, можно ли ввести код повторными нажатиями. Kappa проверил все 17 объектов красных кнопок. Скрипт считает нажатия в очереди и не измеряет, сколько времени игрок держит кнопку.">
 <meta property="og:url" content="https://sashaok123.github.io/INSIDE-ARG-Map/find/morse-code-through-red-buttons.ru.html">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:image" content="https://sashaok123.github.io/INSIDE-ARG-Map/media/share/red_buttons.jpg">
@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="Красные кнопки и азбука Морзе">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Красные кнопки и азбука Морзе">
-<meta name="twitter:description" content="Опровергнуто. Некоторые кнопки можно нажимать сколько угодно, отсюда вопрос Reineke: не вводят ли ими код? Kappa проверил все 17: игра не считает нажатий и не замечает удержания.">
+<meta name="twitter:description" content="Опровергнуто. Reineke спрашивает, можно ли ввести код повторными нажатиями. Kappa проверил все 17 объектов красных кнопок. Скрипт считает нажатия в очереди и не измеряет, сколько времени игрок держит кнопку.">
 <meta name="twitter:image" content="https://sashaok123.github.io/INSIDE-ARG-Map/media/share/red_buttons.jpg">
 <meta name="theme-color" content="#7a6688">
 <title>Красные кнопки и азбука Морзе · INSIDE ARG Map</title>
@@ -41,7 +41,7 @@
 <p class="soft">Мальчик перед стойкой с красной кнопкой. </p>
 <p class="ask">Можно ли передать сообщение азбукой Морзе с помощью красных кнопок?</p>
 <h2>Почему это не так</h2>
-<p>Нет, хотя некоторые красные кнопки и правда можно нажимать снова и снова (Reineke). Kappa проверил код игры: у всех 17 красных кнопок один скрипт, удержание ничего не делает, нажатия не считают и не засекают по времени. Каждая кнопка просто переключает что-то одно, например дверь или лифт.</p>
+<p>По наблюдению Reineke, некоторые кнопки можно нажимать многократно. В версии Steam один скрипт используют 17 объектов красных кнопок в 16 местах. У лифта две модели показывают состояния одной кнопки. Скрипт ставит нажатия в очередь и не измеряет длительность удержания. Ввода азбукой Морзе не нашли.</p>
 <p class="soft">28 сентября 2026 года Kappa проверил код всех 17 красных кнопок: нажатие только переключает кнопку, его не считают и не засекают по времени.</p>
 <h2>Откуда это известно</h2>
 <ul>
