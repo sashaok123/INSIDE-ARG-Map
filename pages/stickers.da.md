@@ -37,7 +37,7 @@ Skriv gerne, hvis æsken er forseglet.</td></tr>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Hjemmesiden og GitHub</b><br>
 Du kan bruge hjemmesiden uden login.<br>
 Alle kan se vedhæftede filer på GitHub.<br>
-Linket på GitHub fører til arkivet hos twinysam (Santi) og Raezores.</td></tr>
+Linket på GitHub fører til arkivet hos Santi og Raezores.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Dit navn</b><br>
 Sørg for, at billedet ikke viser adresser eller personlige oplysninger.<br>
 Hvis du vil, kommer dit navn med i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
@@ -71,8 +71,8 @@ De ved endnu ikke, hvad tegnene betyder.</p>
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · I marts nævnte en spiller 108 som den korteste mulige gentagelse."></a></td><td width="880" colspan="2" valign="middle"><b>I marts nævnte en spiller 108 som den korteste mulige gentagelse.</b><br>
 I december viste DarkMatter hvorfor.<br>
-Hvis to forskellige tegn endte på samme plads, var rækken udelukket.<br>
-Den korteste række, der passede, havde 108 pladser, men længere rækker passede også.</td></tr>
+Hvis to forskellige tegn endte på samme plads, var den længde udelukket.<br>
+Den korteste række, der passede, havde 108 pladser, men nogle længere rækker passede også.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Et foto viser både tegnet og nummeret."></a></td><td colspan="2" valign="middle"><b>Et foto viser både tegnet og nummeret.</b><br>
 Del nummeret med 108 for at finde tegnets plads.<br>
 Resten giver pladsen, og nul betyder plads 108.<br>
@@ -192,7 +192,7 @@ Tabellen slutter ved 597, det højeste tal på et foto.</td></tr>
 <p align="center"><b>Tjek et nummer for at se dets plads i rækken.</b></p>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Spillerne fører en liste med fotos i arkivet hos twinysam."></a></td><td width="880" colspan="2" valign="middle">Spillerne fører en liste med fotos i arkivet hos <b>twinysam</b>.</td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Spillerne fører en liste med fotos i arkivet hos Santi."></a></td><td width="880" colspan="2" valign="middle">Spillerne fører en liste med fotos i arkivet hos <b>Santi</b>.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275526716194818/689150938384039977"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Raezores begyndte at lede efter ejere i 2020."></a></td><td colspan="2" valign="middle"><b>Raezores</b> begyndte at lede efter ejere i <sub>2020</sub>.</td></tr>
 </table>
 

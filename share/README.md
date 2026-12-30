@@ -31,7 +31,7 @@ If you prefer to keep the box sealed, a short note is enough.</td></tr>
 
 <table>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/archive.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>GitHub</b><br>
-twinysam (Santi) and Raezores maintain the archive.<br>
+Santi and Raezores maintain the archive.<br>
 Anyone can see your GitHub post and attachments.<br>
 Keep addresses and other personal details out of the photo.</td></tr>
 </table>

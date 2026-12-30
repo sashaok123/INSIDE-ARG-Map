@@ -34,8 +34,8 @@ Photos are still missing for 42 places.</td></tr>
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · January 25, 2022 to January 29, 2022 · Why ask for a photo?"></a></td><td width="880" colspan="2" valign="middle"><sub>January 25, 2022 to January 29, 2022</sub> · <b>Why ask for a photo?</b><br>
 A photo shows the sign and the number together.<br>
-Divide the number by 108 to find the place.<br>
-The remainder gives the place, and zero means place 108.<br>
+To find the place, divide the number by 108 and take the remainder.<br>
+A remainder of zero means place 108.<br>
 The dashes on stickers 178 and 179 fill places 70 and 71.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · March 26, 2021 to December 11, 2021 · Why a row of 108 places?"></a></td><td colspan="2" valign="middle"><sub>March 26, 2021 to December 11, 2021</sub> · <b>Why a row of 108 places?</b><br>
 In March a player reported that the shortest possible row had 108 signs.<br>
@@ -114,7 +114,7 @@ Sticker 193 had a dot.</td></tr>
 </table>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/787431236343431179"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · On 12 December 2020 Twinysam reported 62 stickers."></a></td><td width="880" colspan="2" valign="middle">On 12 December 2020 Twinysam reported 62 stickers.<br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/787431236343431179"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · On 12 December 2020 Santi reported 62 stickers."></a></td><td width="880" colspan="2" valign="middle">On 12 December 2020 Santi reported 62 stickers.<br>
 The timeline also shows 62 numbers for 53 places by the end of 2020.</td></tr>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L33"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · The team’s list dates •097 to January 2020."></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · HTML_Earth · •097 · 2020"></a><br>
@@ -134,8 +134,8 @@ Players searched eBay, Reddit and Facebook and wrote to owners.<br>
 March added 9 places, April 10, May 4 and June 3.<br>
 Raezores first reported 13 of the 31 new numbers and their symbols from March through June.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · July 4, 2020 to January 30, 2021 · Sticker 002 and a five-month wait"></a></td><td colspan="2" valign="middle"><sub>July 4, 2020 to January 30, 2021</sub> · <b>Sticker 002 and a five-month wait</b><br>
-In July Raezores shared a photo from a Facebook group.<br>
-Sticker 002 still has the lowest number among the 84 photographed stickers.<br>
+In July Raezores shared a photo of sticker 002 from a Facebook group.<br>
+It still has the lowest number among the 84 photographed stickers.<br>
 July and August added two places each.<br>
 After 19 August the next new place came on 30 January 2021.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1117863980757700618"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · June 12, 2023 to August 2, 2024 · New numbers, familiar places"></a></td><td colspan="2" valign="middle"><sub>June 12, 2023 to August 2, 2024</sub> · <b>New numbers, familiar places</b><br>
@@ -235,7 +235,7 @@ A Reddit reply led to U47, two sealed copies.</td></tr>
 On 26 January dragonslayer875 shared photos of 328 and Athelas matched 059 to 248.<br>
 From eight pieces gsBASE recognized the printer.<br>
 On the night of 19 to 20 March 2020, aperson1 confirmed the ninth piece on Boognish’s 066.<br>
-On 21 April twinysam (Santi) recognized the address Panda found.</td></tr>
+On 21 April Santi recognized the address Panda found.</td></tr>
 </table>
 
 <details>
@@ -277,7 +277,7 @@ On 21 April twinysam (Santi) recognized the address Panda found.</td></tr>
 <tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · April 21, 2020 · Oddheader’s video of 20 April 2020"></a></td><td width="880" colspan="2" valign="middle"><sub>April 21, 2020</sub> · <b>Oddheader’s video of 20 April 2020</b><br>
 Oddheader’s video brought Panda to the hunt.<br>
 On 21 April Panda found an address in an index.<br>
-twinysam recognized it from the sticker backgrounds.</td></tr>
+Santi recognized it from the sticker backgrounds.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://www.youtube.com/watch?v=ec_8HLCboDI"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="YouTube · Video from 2020"></a></td><td colspan="2" valign="middle"><b>Video from 2020</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275526716194818/702000204542640158"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Panda joined the search"></a></td><td colspan="2" valign="middle"><b>Panda joined the search</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The address"></a></td><td colspan="2" valign="middle"><b>The address</b></td></tr>
@@ -421,7 +421,7 @@ The team traced this copy through Discord and Twitter.<br>
 The owner confirmed the sticker was gone.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L180"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · August 10, 2023 · A question for the buyer"></a></td><td colspan="2" valign="middle"><sub>August 10, 2023</sub> · <b>A question for the buyer</b><br>
 An eBay seller sold the box and passed the team’s question about the sticker to the buyer.<br>
-The number never reached the list.</td></tr>
+The team never got the number.</td></tr>
 </table>
 
 <a id="search"></a>
@@ -482,7 +482,7 @@ They added replies, even when the sticker was lost.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690178214978519151"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · A note about an owner"></a></td><td colspan="2" valign="middle"><b>A note about an owner</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · How Raezores kept the list"></a></td><td colspan="2" valign="middle"><b>How Raezores kept the list</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · 2020. The public archive on GitHub"></a></td><td colspan="2" valign="middle"><b>The public archive on GitHub</b> <sub>2020</sub><br>
-On 21 April twinysam opened the archive to everyone.<br>
+On 21 April Santi opened the archive to everyone.<br>
 Players can trace a find from the puzzle page to a photo, saved file or the original message.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · The archive"></a></td><td colspan="2" valign="middle"><b>The archive</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Sticker list"></a></td><td colspan="2" valign="middle"><b>Sticker list</b></td></tr>
@@ -526,7 +526,7 @@ Please say if your box is still sealed.</td></tr>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Website and GitHub</b><br>
 You can use the website without an account.<br>
 Anyone can see attachments on GitHub.<br>
-The GitHub link opens the archive of twinysam and Raezores.</td></tr>
+The GitHub link opens the archive of Santi and Raezores.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Your name</b><br>
 Keep addresses and personal details out of the picture.<br>
 With your permission, your name will appear in the history of the hunt on the website, in the books and on GitHub.</td></tr>
@@ -572,11 +572,11 @@ If you lost yours, please say so. Players can then stop searching for that box.<
 
 </details>
 
-<p align="center"><b>If you tell this story, please name the players whose work you show.</b><br>
+<p align="center"><b>If you tell the story of these finds, please name the players whose work you show.</b><br>
 The links lead to their posts.<br>
 You can copy this line into your video description.</p>
 
-> Thanks to the INSIDE ARG community, Raezores for the sticker hunt, twinysam (Santi) for the archive (`https://github.com/twinysam/INSIDE-ARG`) and Kappa for the map and book (`https://sashaok123.github.io/INSIDE-ARG-Map/`).
+> Thanks to the INSIDE ARG community, Raezores for the sticker hunt, Santi for the archive (`https://github.com/twinysam/INSIDE-ARG`) and Kappa for the map and book (`https://sashaok123.github.io/INSIDE-ARG-Map/`).
 
 <h3 align="center">The PC printer and the acorn</h3>
 
@@ -593,7 +593,7 @@ LukeFZ completed the acorn, and ftsh read the number 41.</td></tr>
 
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=59#c1727575977535325829"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · The trail to terminal41.link"></a></td><td width="880" colspan="2" valign="middle"><b>Sean found a YouTube stream and then terminal41.link through its title.</b><br>
-Replies by khbat and gsBASE preserve both posts on Steam.</td></tr>
+Both of Sean’s posts survive in replies by khbat and gsBASE on Steam.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=59#c1727575977535686933"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · Sean’s second post in the reply from gsBASE"></a></td><td colspan="2" valign="middle"><b>Sean’s second post in the reply from gsBASE</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://www.youtube.com/watch?v=dWhmPSjOybI"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="YouTube · The stream"></a></td><td colspan="2" valign="middle"><b>The stream</b></td></tr>
 </table>
@@ -604,10 +604,10 @@ Replies by khbat and gsBASE preserve both posts on Steam.</td></tr>
 <tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The picture on the stickers"></a></td><td width="880" colspan="2" valign="middle"><b>Boognish shared sticker 066.</b><br>
 It gave aperson1 the ninth piece.<br>
 Panda found a web address.<br>
-twinysam recognized it from the picture.</td></tr>
+Santi recognized it from the picture.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Nine pieces together"></a></td><td colspan="2" valign="middle"><b>Nine pieces together</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Panda’s find"></a></td><td colspan="2" valign="middle"><b>Panda’s find</b></td></tr>
-<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The reply from twinysam"></a></td><td colspan="2" valign="middle"><b>The reply from twinysam</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The reply from Santi"></a></td><td colspan="2" valign="middle"><b>The reply from Santi</b></td></tr>
 </table>
 
 <h3 align="center">The sticker hunt</h3>
@@ -615,7 +615,7 @@ twinysam recognized it from the picture.</td></tr>
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · The sticker hunt"></a></td><td width="880" colspan="2" valign="middle"><b>Pitch Bright started a shared list.</b><br>
 Raezores searched for owners and recorded their replies.<br>
-The list on twinysam’s GitHub credits each contributor.</td></tr>
+The list on Santi’s GitHub credits each contributor.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663425393503764481"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The shared list"></a></td><td colspan="2" valign="middle"><b>The shared list</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Search methods"></a></td><td colspan="2" valign="middle"><b>Search methods</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt&amp;part=people"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="sashaok123.github.io · People"></a></td><td colspan="2" valign="middle"><b>People</b></td></tr>

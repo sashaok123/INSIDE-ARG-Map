@@ -149,10 +149,10 @@ Orange shows the earlier values.</td></tr>
 </div>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702226774704259144"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, twinysam"></a><br>
-<a href="https://discord.com/channels/460626942190813184/463106924708233216/980493729146232892"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 29 May 2022, 4987372"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21 April 2020</sub><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702226774704259144"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, Santi"></a><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/980493729146232892"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 29 May 2022, 4987372"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21 April 2020</sub><br>
 <picture><img src="../../.github/readme/people-discord-4987372.avif" width="24" align="absmiddle" alt="4987372"></picture>&nbsp;<b>4987372</b> &nbsp;<sub>29 May 2022</sub><br>
-On 21 April 2020, Twinysam suggested that the second copy added a missing name.<br>
+On 21 April 2020, Santi suggested that the second copy added a missing name.<br>
 No row changed between 16 and 19 April.<br>
 On 29 May 2022, <b>4987372</b> still counted five entries without names.</td></tr>
 </table>

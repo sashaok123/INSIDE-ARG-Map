@@ -39,10 +39,10 @@
 Нулю соответствует место 108.<br>
 Так тире со стикеров 178 и 179 заняли места 70 и 71.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 26 марта 2021 по 11 декабря 2021 · Почему в ряду 108 мест?"></a></td><td colspan="2" valign="middle"><sub>С 26 марта 2021 по 11 декабря 2021</sub> · <b>Почему в ряду 108 мест?</b><br>
-В марте один из игроков заметил, что для повтора знаков нужно хотя бы 108 мест.<br>
+В марте один из игроков заметил, что ряд знаков не может быть короче 108 мест.<br>
 В декабре появился расчёт DarkMatter.<br>
-Если на одно место попадали разные знаки, такая длина ряда не годилась.<br>
-Подошли ряды из 108 мест и некоторые более длинные.</td></tr>
+Длина ряда не годилась, если при ней на одно место попадали разные знаки.<br>
+Самым коротким подходящим оказался ряд из 108 мест, подошли и некоторые более длинные.</td></tr>
 </table>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-repeats-ru-light.avif"><img src="../.github/readme/hunt-repeats-ru-dark.avif" width="100%" alt="Для 16 мест есть снимки разных стикеров. Во всех 18 случаях знаки совпали."></picture>
@@ -116,7 +116,7 @@ Pitch Bright предлагает игрокам добавлять номера
 </table>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/787431236343431179"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · В сообщении Twinysam от 12 декабря 2020 года речь шла о 62 стикерах."></a></td><td width="880" colspan="2" valign="middle">В сообщении Twinysam от 12 декабря 2020 года речь шла о 62 стикерах.<br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/787431236343431179"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · В сообщении Santi от 12 декабря 2020 года речь шла о 62 стикерах."></a></td><td width="880" colspan="2" valign="middle">В сообщении Santi от 12 декабря 2020 года речь шла о 62 стикерах.<br>
 На шкале к концу 2020 года тоже 62 номера для 53 мест.</td></tr>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L33"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · В списке команды у стикера •097 стоит январь 2020 года."></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · HTML_Earth · •097 · 2020"></a><br>
@@ -136,19 +136,18 @@ Pitch Bright предлагает игрокам добавлять номера
 В марте прибавилось 9 мест, в апреле 10, в мае 4, в июне 3.<br>
 С марта по июнь первые сообщения о 13 из 31 нового номера со знаком поступили от Raezores.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 4 июля 2020 по 30 января 2021 · Стикер 002 и пять месяцев ожидания"></a></td><td colspan="2" valign="middle"><sub>С 4 июля 2020 по 30 января 2021</sub> · <b>Стикер 002 и пять месяцев ожидания</b><br>
-В июле от Raezores пришло фото из группы в Facebook.<br>
+В июле от Raezores пришло фото стикера 002 из группы в Facebook.<br>
 Номер 002 по-прежнему самый маленький среди 84 стикеров с фото.<br>
 В июле и августе прибавилось по два места.<br>
 После 19 августа следующее место удалось заполнить только 30 января 2021 года.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1117863980757700618"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 12 июня 2023 по 2 августа 2024 · Новые номера на знакомых местах"></a></td><td colspan="2" valign="middle"><sub>С 12 июня 2023 по 2 августа 2024</sub> · <b>Новые номера на знакомых местах</b><br>
 В 2023 году не прибавилось ни одного места.<br>
-На фото от Nintendo James у стикера 478 была косая черта на месте 46, как и у 154.<br>
-В 2024 году нашлось ещё одно совпадение (aperson1).<br>
-У 449 и 125 на месте 17 стояла косая черта.</td></tr>
+На фото от Nintendo James был стикер 478, но его косая черта попала на место 46, уже занятое такой же чертой со стикера 154.<br>
+В 2024 году нашлось ещё одно совпадение (aperson1): у стикеров 449 и 125 косая черта на месте 17.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1353387421953425493"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 23 марта 2025 · На снимке с eBay было 444 или 446?"></a></td><td colspan="2" valign="middle"><sub>23 марта 2025</sub> · <b>На снимке с eBay было 444 или 446?</b><br>
 На фото с eBay нашёлся стикер с тире (Raezores).<br>
 Последняя цифра походила на четвёрку или шестёрку.<br>
-На номере 444 сошлись Man и Raezores.<br>
+На номере 444 сошлись участник Man и Raezores.<br>
 Проверка BHKR показала, что на месте 12 уже было тире со стикера 336.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1452937605753606295"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 23 декабря 2025 по 24 декабря 2025 · Два зрителя проверили свои коробки"></a></td><td colspan="2" valign="middle"><sub>С 23 декабря 2025 по 24 декабря 2025</sub> · <b>Два зрителя проверили свои коробки</b><br>
 После ролика Oddheader в чате появились снимки стикеров 476 и 072 от TheNinjaDefuse и ColinFrick.<br>
@@ -237,10 +236,10 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · С 26 января 2020 по 20 марта 2020 · Рисунок из девяти фонов стикеров"></a></td><td width="880" colspan="2" valign="middle"><sub>С 26 января 2020 по 20 марта 2020</sub> · <b>Рисунок из девяти фонов стикеров</b><br>
-26 января пришли фото 328 (dragonslayer875) и совпали фоны 059 и 248 (Athelas).<br>
-По восьми частям узнали принтер (gsBASE).<br>
-В ночь на 20 марта 2020 года все девять частей сошлись по фото 066 от Boognish (aperson1).<br>
-21 апреля в адресе из сообщения Panda удалось узнать надпись на рисунке (twinysam (Santi)).</td></tr>
+26 января появились фото стикера 328 (dragonslayer875), а на стикерах 059 и 248 заметили одинаковый фон (Athelas).<br>
+Когда набралось восемь частей, в рисунке узнали принтер (gsBASE).<br>
+В ночь на 20 марта 2020 года фото стикера 066 от Boognish дало девятую часть (aperson1).<br>
+21 апреля в адресе из сообщения Panda узнали надпись с рисунка (Santi).</td></tr>
 </table>
 
 <details>
@@ -281,8 +280,8 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 21 апреля 2020 · Ролик Oddheader от 20 апреля 2020 года"></a></td><td width="880" colspan="2" valign="middle"><sub>21 апреля 2020</sub> · <b>Ролик Oddheader от 20 апреля 2020 года</b><br>
 Ролик Oddheader привёл Panda к поискам.<br>
-21 апреля от Panda пришёл адрес из указателя.<br>
-На рисунке из фонов стикеров был тот же адрес (twinysam).</td></tr>
+21 апреля пользователь с ником Panda нашёл адрес в указателе сайта.<br>
+Тот же адрес был на рисунке из фонов стикеров (Santi).</td></tr>
 <tr><td align="center" valign="middle"><a href="https://www.youtube.com/watch?v=ec_8HLCboDI"><img src="../.github/readme/links/link-inline-video-ru.avif" height="28" alt="YouTube · Ролик 2020 года"></a></td><td colspan="2" valign="middle"><b>Ролик 2020 года</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275526716194818/702000204542640158"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Сообщение Panda"></a></td><td colspan="2" valign="middle"><b>Сообщение Panda</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Адрес"></a></td><td colspan="2" valign="middle"><b>Адрес</b></td></tr>
@@ -427,7 +426,7 @@ Kappa разложил знаки в сетке 9 на 12.<br>
 Владелец подтвердил, что стикер не сохранился.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L180"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · 10 августа 2023 · Вопрос покупателю"></a></td><td colspan="2" valign="middle"><sub>10 августа 2023</sub> · <b>Вопрос покупателю</b><br>
 После продажи на eBay продавец передал покупателю вопрос о стикере.<br>
-Номер в список не попал.</td></tr>
+Номер так и остался неизвестным.</td></tr>
 </table>
 
 <a id="search"></a>
@@ -490,7 +489,7 @@ Pitch Bright записывает коды принтера.<br>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690178214978519151"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Запись о владельце"></a></td><td colspan="2" valign="middle"><b>Запись о владельце</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Записи Raezores"></a></td><td colspan="2" valign="middle"><b>Записи Raezores</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · 2020. Открытый архив на GitHub"></a></td><td colspan="2" valign="middle"><b>Открытый архив на GitHub</b> <sub>2020</sub><br>
-21 апреля twinysam открывает архив для всех.<br>
+21 апреля Santi открывает архив для всех.<br>
 Из разбора загадки можно перейти к фотографии, сохранённому файлу или первому сообщению о находке.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Архив"></a></td><td colspan="2" valign="middle"><b>Архив</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Список стикеров"></a></td><td colspan="2" valign="middle"><b>Список стикеров</b></td></tr>
@@ -534,7 +533,7 @@ Kappa собрал находки на карте и в книге.<br>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Сайт и GitHub</b><br>
 Сайт принимает фото без регистрации.<br>
 Вложения на GitHub видны всем.<br>
-Ссылка на GitHub ведёт в архив поисков twinysam и Raezores.</td></tr>
+Ссылка на GitHub ведёт в архив поисков Santi и Raezores.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Ваше имя</b><br>
 Оставьте адреса и личные данные за кадром.<br>
 Если хотите, ваше имя войдёт в историю поисков на сайте, в книгах и на GitHub.</td></tr>
@@ -585,13 +584,13 @@ Kappa собрал находки на карте и в книге.<br>
 По ссылкам можно прочитать их сообщения.<br>
 Строку ниже можно добавить в описание ролика.</p>
 
-> Thanks to the INSIDE ARG community, Raezores for the sticker hunt, twinysam (Santi) for the archive (`https://github.com/twinysam/INSIDE-ARG`) and Kappa for the map and book (`https://sashaok123.github.io/INSIDE-ARG-Map/`).
+> Thanks to the INSIDE ARG community, Raezores for the sticker hunt, Santi for the archive (`https://github.com/twinysam/INSIDE-ARG`) and Kappa for the map and book (`https://sashaok123.github.io/INSIDE-ARG-Map/`).
 
 <h3 align="center">Принтер на ПК и жёлудь</h3>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=19#c135509412989370116"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · Принтер на ПК и жёлудь"></a></td><td width="880" colspan="2" valign="middle"><b>Список строк принтера составил AsinoEsel.</b><br>
-Первый рисунок пришёл от Neuralzen.<br>
+<tr><td width="132" align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=19#c135509412989370116"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · Принтер на ПК и жёлудь"></a></td><td width="880" colspan="2" valign="middle"><b>Автор списка строк принтера: AsinoEsel.</b><br>
+Первый рисунок появился в сообщении Neuralzen.<br>
 На полном рисунке жёлудя от LukeFZ удалось прочитать число 41 (ftsh).</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/465922901372043297"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Первый рисунок Neuralzen"></a></td><td colspan="2" valign="middle"><b>Первый рисунок Neuralzen</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/465941425566253076"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Жёлудь от LukeFZ"></a></td><td colspan="2" valign="middle"><b>Жёлудь от LukeFZ</b></td></tr>
@@ -610,11 +609,11 @@ Kappa собрал находки на карте и в книге.<br>
 <h3 align="center">Рисунок на стикерах</h3>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Рисунок на стикерах"></a></td><td width="880" colspan="2" valign="middle"><b>Фото стикера 066 от Boognish дало девятый фрагмент рисунка (aperson1).</b><br>
-Когда от Panda пришёл адрес, в нём узнали надпись с рисунка (twinysam).</td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Рисунок на стикерах"></a></td><td width="880" colspan="2" valign="middle"><b>Фото стикера 066 от Boognish дало девятую часть рисунка (aperson1).</b><br>
+В адресе из сообщения Panda узнали надпись с рисунка (Santi).</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Девять частей вместе"></a></td><td colspan="2" valign="middle"><b>Девять частей вместе</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Находка Panda"></a></td><td colspan="2" valign="middle"><b>Находка Panda</b></td></tr>
-<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Ответ twinysam"></a></td><td colspan="2" valign="middle"><b>Ответ twinysam</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Ответ Santi"></a></td><td colspan="2" valign="middle"><b>Ответ Santi</b></td></tr>
 </table>
 
 <h3 align="center">Охота на стикеры</h3>
@@ -622,7 +621,7 @@ Kappa собрал находки на карте и в книге.<br>
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Охота на стикеры"></a></td><td width="880" colspan="2" valign="middle"><b>Общий список появился по предложению Pitch Bright.</b><br>
 В записях Raezores сохранились ответы владельцев.<br>
-В списке twinysam указано, кто помогал искать стикеры.</td></tr>
+В списке Santi указано, кто помогал искать стикеры.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663425393503764481"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Общий список"></a></td><td colspan="2" valign="middle"><b>Общий список</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Способы поиска"></a></td><td colspan="2" valign="middle"><b>Способы поиска</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers&amp;at=hunt&amp;part=people"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="sashaok123.github.io · Люди"></a></td><td colspan="2" valign="middle"><b>Люди</b></td></tr>
@@ -631,7 +630,7 @@ Kappa собрал находки на карте и в книге.<br>
 <h3 align="center">Находки в файлах игры</h3>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · Находки в файлах игры"></a></td><td width="880" colspan="2" valign="middle"><b>В файлах игры нашлись слово GLADBLAD в азбуке Морзе (xzs) и лист с кадрами Secret Screens (Atøm).</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · Находки в файлах игры"></a></td><td width="880" colspan="2" valign="middle"><b>В файлах игры нашлись слово GLADBLAD, записанное азбукой Морзе (xzs), и лист с кадрами Secret Screens (Atøm).</b><br>
 Из частей кадров удалось сложить слова «the end» (Kappa).</td></tr>
 <tr><td align="center" valign="middle"><a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/#c359543951725694342"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Steam · Лист с кадрами от Atøm"></a></td><td colspan="2" valign="middle"><b>Лист с кадрами от Atøm</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/549050789205901313"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Как выделить шум (Algorythm)"></a></td><td colspan="2" valign="middle"><b>Как выделить шум (Algorythm)</b></td></tr>

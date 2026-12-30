@@ -31,7 +31,7 @@
 
 <table>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/archive.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>GitHub</b><br>
-Архив ведут twinysam (Santi) и Raezores.<br>
+Архив ведут Santi и Raezores.<br>
 На GitHub запись и вложения сразу увидят все.<br>
 Оставьте за кадром адреса и другие личные данные.</td></tr>
 </table>
