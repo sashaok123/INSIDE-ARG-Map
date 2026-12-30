@@ -302,12 +302,12 @@ python scripts/life_42.py
 26 июня 2021 года в Steam у PitchBright речь шла о словах <code>LIFE DETECTED</code> на первом жёлуде.<br>
 Прочтения для 42 там нет.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/462637922944811028/857824267743657994"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2021, Santi"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/857841215688802354"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2021, twinysam"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/857841215688802354"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2021, Santi"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/857841714419728386"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2021, Pitch Bright"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>25 июня 2021</sub><br>
-<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>25 июня 2021</sub><br>
+<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>25 июня 2021</sub><br>
 <picture><img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> &nbsp;<sub>25 июня 2021</sub><br>
 25 июня 2021 года в сообщении Santi есть чтение <code>FORD CIPHER</code>.<br>
-Вопрос Twinysam касался того, угадали ли игроки эти слова.<br>
+Вопрос Santi касался того, угадали ли игроки эти слова.<br>
 По словам Pitch Bright, игроки сошлись на этом чтении.<br>
 Конец первого слова виден нечётко.<br>
 В сообщениях нет подтверждения, для чего нужны эти слова.</td></tr>

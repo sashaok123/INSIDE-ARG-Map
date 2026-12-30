@@ -300,12 +300,12 @@ The match from <b>4987372</b> on 10 June 2021 gives that number a use.<br>
 On 26 June 2021 PitchBright reported the reading <code>LIFE DETECTED</code> for the first acorn.<br>
 That post gives no reading for 42.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/462637922944811028/857824267743657994"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2021, Santi"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/857841215688802354"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2021, twinysam"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/857841215688802354"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2021, Santi"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/857841714419728386"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2021, Pitch Bright"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>25 June 2021</sub><br>
-<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>25 June 2021</sub><br>
+<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>25 June 2021</sub><br>
 <picture><img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> &nbsp;<sub>25 June 2021</sub><br>
 On 25 June 2021 Santi favoured <code>FORD CIPHER</code>.<br>
-Twinysam asked whether players had guessed it.<br>
+Santi asked whether players had guessed it.<br>
 Pitch Bright called it their shared reading.<br>
 The image leaves the end of the first word unclear.<br>
 The messages give no confirmed use for the words.</td></tr>

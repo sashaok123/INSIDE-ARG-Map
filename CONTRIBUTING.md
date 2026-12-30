@@ -75,7 +75,7 @@ Please say if your box is still sealed.</td></tr>
 You do not need an account on the website.</td></tr>
 <tr><td align="center"><picture><img src=".github/readme/icons/archive.svg" width="44" alt=""></picture></td><td colspan="2"><b>GitHub</b><br>
 Anyone can see attachments on GitHub.<br>
-The GitHub link opens the archive of twinysam (Santi) and Raezores.</td></tr>
+The GitHub link opens the archive of Santi and Raezores.</td></tr>
 <tr><td align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt=""></picture></td><td colspan="2"><b>Personal details</b><br>
 Keep addresses and personal details out of the picture.</td></tr>
 <tr><td align="center"><picture><img src=".github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2"><b>Name</b><br>

@@ -31,7 +31,7 @@ Vil du beholde æsken forseglet, så skriv det blot.</td></tr>
 
 <table>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/archive.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>GitHub</b><br>
-twinysam (Santi) og Raezores vedligeholder arkivet.<br>
+Santi og Raezores vedligeholder arkivet.<br>
 Alle kan se dit opslag og dine vedhæftede filer på GitHub.<br>
 Undgå at få adresser og andre personlige oplysninger med på billedet.</td></tr>
 </table>

@@ -37,7 +37,7 @@
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Сайт и GitHub</b><br>
 Сайт принимает фото без регистрации.<br>
 Вложения на GitHub видны всем.<br>
-Ссылка на GitHub ведёт в архив поисков twinysam (Santi) и Raezores.</td></tr>
+Ссылка на GitHub ведёт в архив поисков Santi и Raezores.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Ваше имя</b><br>
 Оставьте адреса и личные данные за кадром.<br>
 Если хотите, ваше имя войдёт в историю поисков на сайте, в книгах и на GitHub.</td></tr>
@@ -69,10 +69,10 @@
 <h2 align="center">108 мест</h2>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · В марте один из игроков заметил, что для повтора знаков нужно хотя бы 108 мест."></a></td><td width="880" colspan="2" valign="middle"><b>В марте один из игроков заметил, что для повтора знаков нужно хотя бы 108 мест.</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · В марте один из игроков заметил, что для повтора знаков нужно хотя бы 108 мест."></a></td><td width="880" colspan="2" valign="middle"><b>В марте один из игроков заметил, что ряд знаков не может быть короче 108 мест.</b><br>
 В декабре появился расчёт DarkMatter.<br>
-Если на одно место попадали разные знаки, такая длина ряда не годилась.<br>
-Подошли ряды из 108 мест и некоторые более длинные.</td></tr>
+Длина ряда не годилась, если при ней на одно место попадали разные знаки.<br>
+Самым коротким подходящим оказался ряд из 108 мест, подошли и некоторые более длинные.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · На фото видны и знак, и номер."></a></td><td colspan="2" valign="middle"><b>На фото видны и знак, и номер.</b><br>
 Чтобы найти место знака, разделите номер на 108 и возьмите остаток.<br>
 Нулю соответствует место 108.<br>
@@ -194,7 +194,7 @@ _ / _ ? _ _ _ _ /
 <p align="center"><b>Проверьте номер, чтобы узнать место в ряду.</b></p>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Игроки ведут список с фотографиями в архиве twinysam."></a></td><td width="880" colspan="2" valign="middle">Игроки ведут список с фотографиями в архиве <b>twinysam</b>.</td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Игроки ведут список с фотографиями в архиве Santi."></a></td><td width="880" colspan="2" valign="middle">Игроки ведут список с фотографиями в архиве <b>Santi</b>.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275526716194818/689150938384039977"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord · Raezores ищет владельцев с 2020 года."></a></td><td colspan="2" valign="middle"><b>Raezores</b> ищет владельцев с <sub>2020</sub> года.</td></tr>
 </table>
 

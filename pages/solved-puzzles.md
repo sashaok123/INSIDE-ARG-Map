@@ -469,16 +469,16 @@ The letters give the address <code>dat/534brn9653f9j8mmd</code>.</sub>
 </p>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/704766677287698512"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. twinysam · 28 April 2020"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>28 April 2020</sub><br>
-twinysam (Santi), 28 April 2020 · <picture><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b>, 20 March 2020 · Discord</td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/704766677287698512"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Santi · 28 April 2020"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>28 April 2020</sub><br>
+Santi, 28 April 2020 · <picture><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b>, 20 March 2020 · Discord</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. aperson1 · 20 March 2020"></a></td><td colspan="2" valign="middle"><picture><img src="../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>20 March 2020</sub><br>
 On 20 March 2020 aperson1 shared a drawing that joined all nine sticker backgrounds.<br>
 Sticker 066 from <picture><img src="../.github/readme/people-discord-boognish.avif" width="24" align="absmiddle" alt="Boognish"></picture>&nbsp;<b>Boognish</b> supplied the last piece.<br>
 Together the pieces showed a printer and part of an address.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Panda · 21 April 2020 · address"></a></td><td colspan="2" valign="middle"><picture><img src="../media/faces/75653099ed7ae167.avif" width="24" align="absmiddle" alt="Panda"></picture>&nbsp;<b>Panda</b> &nbsp;<sub>21 April 2020 · address</sub><br>
 On 21 April Panda found the full address in the public file list on terminal41.link.</td></tr>
-<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. twinysam · 21 April 2020"></a></td><td colspan="2" valign="middle"><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21 April 2020</sub><br>
-twinysam recognized the lettering from the stickers.</td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. Santi · 21 April 2020"></a></td><td colspan="2" valign="middle"><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21 April 2020</sub><br>
+Santi recognized the lettering from the stickers.</td></tr>
 </table>
 
 <p align="center">
