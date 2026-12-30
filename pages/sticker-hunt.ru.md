@@ -219,7 +219,6 @@ Kappa сверил знаки в сетке 9 на 12.<br>
 
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L18"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Стикер 021"></a></td><td width="880" colspan="2" valign="middle"><b>Стикер 021</b></td></tr>
-<tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L53"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Стикер 223"></a></td><td colspan="2" valign="middle"><b>Стикер 223</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L68"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Стикер 324"></a></td><td colspan="2" valign="middle"><b>Стикер 324</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L223"><img src="../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="GitHub · Два запечатанных издания (U47)"></a></td><td colspan="2" valign="middle"><b>Два запечатанных издания (U47)</b></td></tr>
 </table>
