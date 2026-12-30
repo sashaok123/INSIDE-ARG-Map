@@ -310,7 +310,8 @@ Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
 <table>
 <tr><td width="72" align="center" valign="middle"><picture><img src="https://github.com/sashaok123/INSIDE-ARG-Map/raw/main/.github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Om projektet</b><br>
 Playdead skabte INSIDE og ejer spillet og dets grafik.<br>
-Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.</td></tr>
+Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.<br>
+<a href="LICENSE.md">Licens</a>: kode MIT, projektets tekster CC BY 4.0.</td></tr>
 </table>
 
 <p align="center">
