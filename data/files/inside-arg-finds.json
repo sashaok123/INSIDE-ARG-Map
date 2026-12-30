@@ -3302,8 +3302,8 @@
      "date": "2020-06-26",
      "role": "confirmed",
      "who": "Santi",
-     "en": "Santi wrote the summary: the poem is the key to the macOS strings.",
-     "ru": "В чате объявили: код macOS решён, ключом стало стихотворение (Santi).",
+     "en": "Santi explained that the poem was the key to the printer strings.",
+     "ru": "В сообщении Santi сказано, что ключом к строкам принтера стало стихотворение.",
      "link": "https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113"
     }
    ]
@@ -3378,8 +3378,8 @@
      "date": "2020-06-26",
      "role": "confirmed",
      "who": "Santi",
-     "en": "Santi announced that the macOS code was solved, explained how, and attached a picture of the overlay.",
-     "ru": "В чате объявили, что код macOS решён. К итогам Santi приложена картинка с наложением.",
+     "en": "Santi explained how players solved the printer puzzle and attached a picture of the overlay.",
+     "ru": "В сообщении Santi есть решение загадки принтера и снимок наложения строк на стихотворение.",
      "link": "https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113"
     }
    ]
@@ -6254,19 +6254,20 @@
    "id": "hibernation",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/hibernation.html",
    "title": [
-    "HIBERNATIONINPROGRESSREBOOTPENDING",
-    "HIBERNATIONINPROGRESSREBOOTPENDING"
+    "The reboot phrase",
+    "Фраза о перезагрузке",
+    "Sætningen om genstart"
    ],
    "section": "printer",
    "kind": "code",
    "state": "open",
    "question": [
-    "What does “hibernation in progress reboot pending” mean in the Mac printer puzzle? Does it hint at a restart?",
-    "Что значит фраза «hibernation in progress reboot pending» из загадки принтера на Mac? Намекает ли она на перезагрузку?"
+    "What does “hibernation in progress reboot pending” mean? Does it hint at a reboot?",
+    "Что означает фраза «hibernation in progress reboot pending»? Намекает ли она на перезагрузку?"
    ],
    "answer": [
-    "Santi reports that the Mac printer strings matched the Cummings poem exactly. In the check for this map, each of the 34 dots marked the first matching letter. Players read the phrase in June 2020. The button was gone. Players reported no new response from playdead.com. The phrase may refer to “all systems hibernating” on terminal41.link. In September 2026 Kira reported that the domain was active but pointed nowhere.",
-    "По словам Santi, строки принтера на Mac точно совпали со стихотворением Каммингса. При проверке для карты каждая из 34 точек указала на первую подходящую букву. Игроки прочли фразу в июне 2020 года. Кнопки уже не было. Нового ответа от playdead.com игроки не получили. Фраза может отсылать к сообщению «all systems hibernating» на terminal41.link. В сентябре 2026 года Kira пишет, что домен действует, но никуда не ведёт."
+    "Santi reported that the strings printed in the Mac version of INSIDE matched the Cummings poem exactly. In the check for this map, each of the 34 dots marked the first matching letter. Players read the phrase in June 2020. The button was gone. Players reported no new response from playdead.com. The phrase may refer to “all systems hibernating” on terminal41.link. In September 2026 Kira reported that the domain was active but pointed nowhere.",
+    "По словам Santi, строки, которые принтер печатает в версии игры для Mac, точно совпали со стихотворением Каммингса. При проверке для карты каждая из 34 точек указала на первую подходящую букву. Игроки прочли фразу в июне 2020 года. Кнопки уже не было. Нового ответа от playdead.com игроки не получили. Фраза может отсылать к сообщению «all systems hibernating» на terminal41.link. В сентябре 2026 года Kira пишет, что домен действует, но никуда не ведёт."
    ],
    "text": "HIBERNATIONINPROGRESSREBOOTPENDING",
    "next": [
@@ -6297,8 +6298,8 @@
      "date": "2020-06-25",
      "role": "answer",
      "who": "Mykonos",
-     "en": "Mykonos read the phrase from the poem and the macOS strings.",
-     "ru": "У Mykonos фраза сложилась из стихотворения и строк macOS.",
+     "en": "Mykonos read the phrase by matching the printer strings to the poem.",
+     "ru": "Mykonos сопоставил строки принтера со стихотворением и прочёл фразу.",
      "link": "https://discord.com/channels/460626942190813184/461275582970462209/725849274813906964"
     },
     {
@@ -11071,7 +11072,7 @@
      "who": "khbat",
      "en": "khbat described on Steam the chain of redirects that starts at the root of terminal41.link.",
      "ru": "Рассказ khbat в Steam о цепочке переходов, которая начинается прямо с адреса terminal41.link.",
-     "link": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=63#c1727575977537446319"
+     "link": "https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=60#c1727575977537446319"
     },
     {
      "date": "2018-06-25",
@@ -16328,8 +16329,8 @@
      "date": "2020-06-26",
      "role": "dead_end",
      "who": "Mykonos",
-     "en": "Mykonos tried the macOS phrase on the Playdead site and in terminal41 addresses and got nothing.",
-     "ru": "Фраза из версии для macOS не подошла ни на сайте Playdead, ни в адресах terminal41. Проверка Mykonos.",
+     "en": "Mykonos tried the phrase from the poem on playdead.com and in terminal41 URLs. Neither test produced a result.",
+     "ru": "Mykonos проверил фразу из стихотворения на playdead.com и в адресах terminal41. Обе проверки не дали результата.",
      "link": "https://discord.com/channels/460626942190813184/461275582970462209/725866669934641174"
     },
     {
@@ -18635,8 +18636,8 @@
      "date": "2023-06-13",
      "role": "question",
      "who": "Namekian",
-     "en": "Namekian asked if the ARG has a string of 108 characters, as with the macOS code.",
-     "ru": "Вопрос от Namekian: нет ли в ARG строки на 108 символов? С кодом macOS ведь помог готовый текст.",
+     "en": "Namekian asked if the ARG included a text of 108 characters, recalling how the poem helped solve the printer puzzle.",
+     "ru": "Namekian спросил, есть ли в ARG текст из 108 знаков. В загадке принтера уже помогло стихотворение.",
      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1118219120081641502"
     },
     {
@@ -31470,8 +31471,8 @@
    "to": "braille_other_signs",
    "kind": "could_decide",
    "why": [
-    "The word signs of the Xbox message were read. The remaining signs of the same circle give a row of digits in which 5 never appears.",
-    "Слова в послании Xbox прочитали. А остальные знаки того же круга дают ряд цифр, в котором ни разу не встречается 5."
+    "Players read the words in the circle made from the printer strings in the Xbox version. The other symbols form a sequence of digits with no 5.",
+    "Игроки прочли слова в круге из строк принтера в версии игры для Xbox. Остальные знаки образуют ряд цифр, в котором нет пятёрки."
    ],
    "sure": 0.75
   },
@@ -32500,8 +32501,8 @@
    "to": "z137",
    "kind": "leads_to",
    "why": [
-    "The Mac phrase was found after the site had gone off, so there was no place left to enter it.",
-    "Фразу из принтера на Mac нашли, когда сайт уже отключили, и вводить её было некуда."
+    "Players found the phrase in the poem after the site closed. There was nowhere left to enter it.",
+    "Игроки прочли фразу в стихотворении после закрытия сайта. Вводить её было уже некуда."
    ],
    "sure": 0.7
   },
@@ -32540,8 +32541,8 @@
    "to": "site_input",
    "kind": "uses",
    "why": [
-    "Members typed the phrase of the Mac printer into the field on playdead.com. The site did not accept it.",
-    "Фразу из принтера на Mac ввели в поле на playdead.com, но сайт её не принял."
+    "Players entered the phrase from the poem on playdead.com. The site did not accept it.",
+    "Игроки ввели фразу из стихотворения в поле на playdead.com. Сайт её не принял."
    ],
    "sure": 0.7
   },

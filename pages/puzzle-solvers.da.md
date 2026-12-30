@@ -1587,7 +1587,7 @@ Kortets eget tjek af spillets filer: Der drejer tre ark papir rundt i vandet dé
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>26. juni 2020</sub><br>twinysam skrev opsummeringen: Digtet er nøglen til tegnrækkerne fra macOS.
+<td width=880 colspan=2><b>twinysam</b> <sub>26. juni 2020</sub><br>twinysam skrev, at digtet var nøglen til printerens tegnrækker.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/462134171876196353)</i>
@@ -5420,7 +5420,7 @@ Mykonos delte den skjulte besked.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113)</i>
 
-<td colspan=2><b>twinysam</b> <sub>26. juni 2020</sub><br>twinysam fortalte, at koden fra macOS var løst, forklarede hvordan og vedhæftede et billede, hvor tegnrækkerne ligger oven på digtet.
+<td colspan=2><b>twinysam</b> <sub>26. juni 2020</sub><br>twinysam forklarede løsningen på printergåden og vedhæftede et billede af tegnrækkerne oven på digtet.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725653987625402380)</i>
@@ -5881,7 +5881,7 @@ Serveren meldte fejl 500.
 <td colspan=2><a id="glenn_gregory"></a><a id="xbox-glenn_gregory"></a><b>Glenn Gregory</b> <sub>3. januar 2019</sub><br>I Xbox Wire beskrev Glenn Gregory Playdeads arbejde uden at citere en medarbejder direkte.
 </table>
 
-<a id="puzzle-hibernation"></a><h4>Systemet er i dvale og venter på genstart</h4>
+<a id="puzzle-hibernation"></a><h4>Sætningen om genstart</h4>
 
 <code>HIBERNATIONINPROGRESSREBOOTPENDING</code>
 <table>
@@ -7621,7 +7621,7 @@ DAD3ANK syntes, at de lignede hinanden.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/824780809100853288)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>25. marts 2021</sub><br>Svaret på Mac-gåden sluttede med REBOOT PENDING.<br>
+<td colspan=2><b>gsBASE</b> <sub>25. marts 2021</sub><br>Sætningen slutter med REBOOT PENDING.<br>
 gsBASE spurgte, om spillerne skulle gøre noget for at genstarte siden.
 <tr><td align=center>
 
@@ -7632,7 +7632,7 @@ gsBASE spurgte, om spillerne skulle gøre noget for at genstarte siden.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725866669934641174)</i>
 
-<td colspan=2><b>Mykonos</b> <sub>26. juni 2020</sub><br>Mykonos undersøgte Mac-svaret på begge sider.<br>
+<td colspan=2><b>Mykonos</b> <sub>26. juni 2020</sub><br>Mykonos skrev, at sætningen var afprøvet på begge sider.<br>
 Mykonos fik intet resultat.
 <tr><td align=center>
 
@@ -7674,7 +7674,7 @@ Håndtaget kontrollerer kun koden til den hemmelige slutning.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725866335770378252)</i>
 
-<td colspan=2><b>shikshake</b> <sub>26. juni 2020</sub><br>Ifølge svaret på spørgsmålet om teksten fra Mac gav det intet resultat at indtaste den på de to websteder.
+<td colspan=2><b>shikshake</b> <sub>26. juni 2020</sub><br>Ifølge svaret virkede sætningen fra digtet ikke på nogen af de to sider.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1574425978657050677)</i>
@@ -10743,7 +10743,7 @@ I omvendt rækkefølge giver grupperne 128 foran »unsolved«.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1118219120081641502)</i>
 
-<td colspan=2><b>Namekian</b> <sub>13. juni 2023</sub><br>Namekian spurgte, om ARG&#x27;en har en række på 108 tegn, ligesom med macOS-koden.
+<td colspan=2><b>Namekian</b> <sub>13. juni 2023</sub><br>Namekian spurgte, om der var en tekst på 108 tegn i ARG’en. Et digt havde hjulpet med printergåden.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1384174408314257498)</i>
