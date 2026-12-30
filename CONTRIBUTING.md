@@ -1,143 +1,143 @@
 <a id="top"></a>
 
 <p align="center">
-<picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-current-medium.avif"><img src=".github/readme/links/language-en-current-wide.avif" width="33.33%" alt="English"></picture><a href="CONTRIBUTING.da.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="CONTRIBUTING.ru.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map?tab=contributing-ov-file#top"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-medium.avif"><img src=".github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/da?tab=contributing-ov-file#top"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-current-medium.avif"><img src=".github/readme/links/language-ru-current-wide.avif" width="33.33%" alt="Русский"></picture>
 </p>
 
 <p align="center">
-<a href="README.md"><img src=".github/readme/links/nav-home-en.avif" height="34" alt="Home"></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/ru?tab=readme-ov-file#top"><img src=".github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a>
 </p>
 
-<h1 align="center">Add a find to the map</h1>
+<h1 align="center">Как прислать находку для карты</h1>
 
-<p align="center"><b>Select <b>Send a find</b> on the map.</b></p>
+<p align="center"><b>На карте нажмите <b>Прислать находку</b>.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/mail.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The form</b><br>
-Choose a sticker, a file, an idea or a correction.<br>
-The form shows which details to include.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/lock.svg" width="44" alt=""></picture></td><td colspan="2"><b>Who can see your find?</b><br>
-You do not need an account.<br>
-Only the map owner can see your submission before review.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/mail.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Форма</b><br>
+Выберите стикер, файл, идею или исправление.<br>
+Форма подскажет, что приложить.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/lock.svg" width="44" alt=""></picture></td><td colspan="2"><b>Кто увидит находку?</b><br>
+Аккаунт не нужен.<br>
+До конца проверки находку видит только владелец карты.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en"><img src=".github/readme/links/jump-map-en.avif" width="449" alt="Open the map"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru"><img src=".github/readme/links/jump-map-ru.avif" width="449" alt="Открыть карту"></a>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Important</b><br>
-You can also open a GitHub issue.<br>
-<b>An issue and its attachments are public immediately.</b></td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Важно</b><br>
+Можно также открыть обсуждение в разделе Issues на GitHub.<br>
+<b>Текст и вложения сразу увидят все.</b></td></tr>
 </table>
 
 <a id="corrections"></a>
 
-<h2 align="center">Add a contribution, correct a name or request removal</h2>
+<h2 align="center">Как добавить находку, исправить имя или убрать его</h2>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Select a correction on the submission form.</b><br>
-You do not need an account.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2"><b>Name</b><br>
-To correct a name, send the page link and the spelling you prefer.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/idea.svg" width="44" alt=""></picture></td><td colspan="2"><b>Contribution</b><br>
-To add a contribution, describe what you did and include a dated source.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Removal</b><br>
-To remove your name, photo or entry, send the link and specify what to remove.<br>
-You need no reason.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>В форме отправки выберите исправление.</b><br>
+Регистрация не нужна.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2"><b>Имя</b><br>
+Чтобы исправить имя, пришлите ссылку на страницу и укажите, как написать имя.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/idea.svg" width="44" alt=""></picture></td><td colspan="2"><b>Вклад</b><br>
+Чтобы добавить находку, расскажите о своей работе и приложите источник с датой.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Удаление</b><br>
+Чтобы убрать имя, фото или всю запись, пришлите ссылку и укажите, что удалить.<br>
+Причину объяснять не нужно.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=add"><img src=".github/readme/links/jump-correct-en.avif" width="449" alt="Select a correction on the submission form."></a>
-<a href="pages/sticker-hunters.md"><img src=".github/readme/links/jump-hunters-en.avif" width="449" alt="Sticker hunt contributors"></a>
-<a href="pages/puzzle-solvers.md"><img src=".github/readme/links/jump-solvers-en.avif" width="449" alt="ARG contributors"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=add"><img src=".github/readme/links/jump-correct-ru.avif" width="449" alt="В форме отправки выберите исправление."></a>
+<a href="pages/sticker-hunters.ru.md"><img src=".github/readme/links/jump-hunters-ru.avif" width="449" alt="Вклад в охоту на стикеры"></a>
+<a href="pages/puzzle-solvers.ru.md"><img src=".github/readme/links/jump-solvers-ru.avif" width="449" alt="Вклад в разгадку ARG"></a>
 </p>
 
 <picture><img src=".github/readme/links/divider-contributing-1.svg" width="100%" alt=""></picture>
 
-<h2 align="center">What to include</h2>
+<h2 align="center">Что прислать</h2>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/box.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Open the Collector’s Edition box.</b><br>
-Inside, a white sticker holds the black paper closed beside the PS4 disc case.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/warning.svg" width="44" alt=""></picture></td><td colspan="2"><b>Leave the paper sealed.</b><br>
-Send one photo that shows the sign and number.<br>
-If you no longer have the paper, check old photos or unboxing videos.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td colspan="2"><b>Sealed box</b><br>
-If the box is still sealed, you can leave it closed.<br>
-Please say if your box is still sealed.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/box.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Откройте коробку коллекционного издания.</b><br>
+Внутри рядом с диском PS4 белый стикер скрепляет чёрную бумагу.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/warning.svg" width="44" alt=""></picture></td><td colspan="2"><b>Бумагу вскрывать не нужно.</b><br>
+Пришлите одно фото, где видны знак и номер.<br>
+Если бумаги уже нет, поищите старые фото или видео распаковки.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td colspan="2"><b>Запечатанная коробка</b><br>
+Если коробка ещё запечатана, можете оставить её закрытой.<br>
+Сообщите об этом.</td></tr>
 </table>
 
-<p align="center"><b>Choose where to send the photo.</b></p>
+<p align="center"><b>Выберите, куда отправить снимок.</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src=".github/readme/links/card-website-en.avif" width="32%" alt="Website. No account needed."></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-en.avif" width="32%" alt="Playdead Unofficial on Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src=".github/readme/links/card-github-en.avif" width="32%" alt="GitHub. Attachments are public."></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=stickers&amp;at=hunt"><img src=".github/readme/links/card-website-ru.avif" width="32%" alt="Сайт без регистрации"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-ru.avif" width="32%" alt="Сервер Playdead Unofficial в Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src=".github/readme/links/card-github-ru.avif" width="32%" alt="GitHub. Вложения видны всем."></a>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The form</b><br>
-You do not need an account on the website.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Форма</b><br>
+Сайт принимает фото без регистрации.</td></tr>
 <tr><td align="center"><picture><img src=".github/readme/icons/archive.svg" width="44" alt=""></picture></td><td colspan="2"><b>GitHub</b><br>
-Anyone can see attachments on GitHub.<br>
-The GitHub link opens the archive of twinysam (Santi) and Raezores.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt=""></picture></td><td colspan="2"><b>Personal details</b><br>
-Keep addresses and personal details out of the picture.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2"><b>Name</b><br>
-With your permission, your name will appear in the history of the hunt on the website, in the books and on GitHub.</td></tr>
+Вложения на GitHub видны всем.<br>
+Ссылка на GitHub ведёт в архив поисков twinysam (Santi) и Raezores.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt=""></picture></td><td colspan="2"><b>Личные данные</b><br>
+Оставьте адреса и личные данные за кадром.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2"><b>Имя</b><br>
+Если хотите, ваше имя войдёт в историю поисков на сайте, в книгах и на GitHub.</td></tr>
 </table>
 
 <p align="center">
-<a href="pages/sticker-hunt.md#send"><img src=".github/readme/links/jump-hunt-en.avif" width="449" alt="I have a sticker"></a>
-<a href="pages/sticker-hunt.md#credits"><img src=".github/readme/links/jump-credits-en.avif" width="449" alt="Video credits"></a>
-<a href="pages/thanks.md#channels"><img src=".github/readme/links/jump-channels-en.avif" width="449" alt="Videos by date"></a>
+<a href="pages/sticker-hunt.ru.md#send"><img src=".github/readme/links/jump-hunt-ru.avif" width="449" alt="У меня есть стикер"></a>
+<a href="pages/sticker-hunt.ru.md#credits"><img src=".github/readme/links/jump-credits-ru.avif" width="449" alt="Для авторов роликов"></a>
+<a href="pages/thanks.ru.md#channels"><img src=".github/readme/links/jump-channels-ru.avif" width="449" alt="Ролики по датам"></a>
 </p>
 
-<h3 align="center">Other finds</h3>
+<h3 align="center">Другие находки</h3>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Describe your find.</b><br>
-How did you find it?<br>
-What could it mean?</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Give the source.</b><br>
-Include a link, a location in the game, the game version or the name of the person who noticed it.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td colspan="2"><b>Give the publication date or the date of the first sighting.</b><br>
-If you can only estimate the year, say so.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/step-4.svg" width="44" alt="4"></picture></td><td colspan="2"><b>Name a related find or section on the map.</b><br>
-If the find needs its own section, explain why.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/step-5.svg" width="44" alt="5"></picture></td><td colspan="2"><b>Attach pictures, documents, archives, audio or video.</b><br>
-The form accepts up to 20 files, 25 MB each and 100 MB in total.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Опишите находку.</b><br>
+Как вы её нашли?<br>
+Что она может означать?</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Укажите источник.</b><br>
+Подойдёт ссылка, место в игре, версия игры или имя автора находки.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td colspan="2"><b>Укажите дату публикации или день, когда находку впервые заметили.</b><br>
+Если помните год лишь примерно, так и напишите.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-4.svg" width="44" alt="4"></picture></td><td colspan="2"><b>Назовите связанную находку или раздел карты.</b><br>
+Если нужен новый раздел, объясните почему.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-5.svg" width="44" alt="5"></picture></td><td colspan="2"><b>Приложите изображения, документы, архивы, звук или видео.</b><br>
+Форма принимает до 20 файлов, до 25 МБ каждый и до 100 МБ в сумме.</td></tr>
 </table>
 
-<h2 align="center">What to omit</h2>
+<h2 align="center">Чего присылать не нужно</h2>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/eye.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Personal details</b><br>
-Omit contact details, addresses and account numbers.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/disc.svg" width="44" alt=""></picture></td><td colspan="2"><b>Game files</b><br>
-Do not send complete game files or material you cannot share.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/computer.svg" width="44" alt=""></picture></td><td colspan="2"><b>Programs</b><br>
-Do not send programs.<br>
-The map owner does not run programs from submissions.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/eye.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Личные данные</b><br>
+Уберите контактные данные, адреса и номера учётных записей.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/disc.svg" width="44" alt=""></picture></td><td colspan="2"><b>Файлы игры</b><br>
+Не присылайте целые файлы игры и материалы, которыми вы не вправе делиться.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/computer.svg" width="44" alt=""></picture></td><td colspan="2"><b>Программы</b><br>
+Не присылайте программы.<br>
+Владелец карты их не запускает.</td></tr>
 </table>
 
-<h2 align="center">After you submit the form</h2>
+<h2 align="center">Что происходит после отправки формы</h2>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Save your submission number and personal link.</b><br>
-The link shows the status on any device.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>The map owner reviews the text and files and checks the source and date.</b></td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td colspan="2"><b>If the owner accepts the find, the map shows its date and links to related finds.</b><br>
-Only relevant material becomes public.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/link.svg" width="44" alt=""></picture></td><td colspan="2"><b>Your link shows whether the find is under review, on the map or declined.</b><br>
-It also shows the reason for a refusal when available.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>The owner declines duplicates and incorrect claims.</b><br>
-The map may include a refuted idea so that players can see what others have already tested.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Сохраните номер находки и личную ссылку.</b><br>
+По ней с любого устройства можно следить за проверкой.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Владелец карты прочитает текст, просмотрит файлы, сверит источник и дату.</b></td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td colspan="2"><b>Если владелец примет находку, на карте появятся её дата и связи с другими находками.</b><br>
+В открытый доступ попадут только необходимые материалы.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/link.svg" width="44" alt=""></picture></td><td colspan="2"><b>По ссылке видно, проверяют ли находку, добавили её на карту или отклонили.</b><br>
+Если владелец указал причину отказа, вы тоже её увидите.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>Владелец отклоняет повторы и неверные сведения.</b><br>
+Опровергнутую догадку можно оставить на карте, чтобы игроки видели, что уже проверили.</td></tr>
 </table>
 
 <p align="center">
-<a href="README.md"><img src=".github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <a href="#top"><img src=".github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/ru?tab=readme-ov-file#top"><img src=".github/readme/links/nav-home-ru.avif" height="34" alt="Главная"></a> <a href="#top"><img src=".github/readme/links/nav-top-ru.avif" height="34" alt="Наверх"></a>
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-current-medium.avif"><img src=".github/readme/links/language-en-current-wide.avif" width="33.33%" alt="English"></picture><a href="CONTRIBUTING.da.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="CONTRIBUTING.ru.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map?tab=contributing-ov-file#top"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-medium.avif"><img src=".github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/da?tab=contributing-ov-file#top"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-current-medium.avif"><img src=".github/readme/links/language-ru-current-wide.avif" width="33.33%" alt="Русский"></picture>
 </p>
