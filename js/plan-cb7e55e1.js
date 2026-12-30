@@ -1,1 +1,0 @@
-import"./app-a93af11f.js";var r={ties:"table",ways:"table",story:"table",stickers:"table",theories:"table",messages:"table",files:"table",news:"table",more:"table",open:"table",refuted:"table",solved:"table",materials:"table",terminal:"table",people:"table",about:"table",compare:"table"};export{r as default};
