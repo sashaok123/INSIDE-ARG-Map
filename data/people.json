@@ -758,9 +758,9 @@
       "da": "GLADBLAD: skjult morsetekst på en væg"
     },
     "new_6": {
-      "en": "Printing on playdead.com stopped working",
-      "ru": "Печать на playdead.com перестала работать",
-      "da": "Udskrivningen på playdead.com holdt op med at virke"
+      "en": "The word check on playdead.com stopped working",
+      "ru": "Проверка слов на playdead.com перестала работать",
+      "da": "Ordtjekket på playdead.com holdt op med at virke"
     },
     "new_8": {
       "en": "Thumbnail of the Terminal41 stream on YouTube: colours, signs and relief",
@@ -1354,7 +1354,7 @@
     },
     "z384": {
       "en": "Lamp 2 after the room reloads",
-      "ru": "Лампа 2 при перезагрузке комнаты",
+      "ru": "Лампа 2 при загрузке комнаты",
       "da": "Lampe 2, når rummet indlæses igen"
     },
     "z388": {
