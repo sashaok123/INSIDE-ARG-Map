@@ -1,0 +1,30 @@
+﻿/* Load this sheet from css/. Both OFL notices travel with the local fonts. */
+@font-face {
+  font-family: "Desk Literata";
+  src: url("../fonts/literata.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 740;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Desk Literata";
+  src: url("../fonts/literata-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Archive Mono";
+  src: url("../fonts/ptmono.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+:root {
+  --paper-serif: "Desk Literata", Georgia, serif;
+  --paper-mono: "Archive Mono", "Courier New", monospace;
+  --paper-title: 700 45px/54px var(--paper-serif);
+  --paper-copy: 400 27px/39px var(--paper-serif);
+  --paper-caption: italic 400 21px/28px var(--paper-serif);
+  --paper-date: 400 20px/28px var(--paper-mono);
+}
