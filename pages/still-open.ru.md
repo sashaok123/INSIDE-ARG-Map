@@ -16,7 +16,7 @@
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Загадки</b><br>
 Для каждой здесь есть совет, что проверить дальше.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Вопрос</b><br>
-В разделе «Не выяснено» есть ещё 72 вопроса.<br>
+В разделе «Не выяснено» есть ещё 70 вопросов.<br>
 В нём собраны детали и догадки, которые ещё нужно проверить.</td></tr>
 </table>
 

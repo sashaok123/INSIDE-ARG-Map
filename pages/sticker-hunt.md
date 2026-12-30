@@ -214,7 +214,6 @@ A Reddit reply led to U47, two sealed copies.</td></tr>
 
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L18"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Sticker 021"></a></td><td width="880" colspan="2" valign="middle"><b>Sticker 021</b></td></tr>
-<tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L53"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Sticker 223"></a></td><td colspan="2" valign="middle"><b>Sticker 223</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L68"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Sticker 324"></a></td><td colspan="2" valign="middle"><b>Sticker 324</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L223"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Two sealed copies (U47)"></a></td><td colspan="2" valign="middle"><b>Two sealed copies (U47)</b></td></tr>
 </table>
