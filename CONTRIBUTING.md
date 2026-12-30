@@ -75,7 +75,7 @@
 Сайт принимает фото без регистрации.</td></tr>
 <tr><td align="center"><picture><img src="https://github.com/sashaok123/INSIDE-ARG-Map/raw/main/.github/readme/icons/archive.svg" width="44" alt=""></picture></td><td colspan="2"><b>GitHub</b><br>
 Вложения на GitHub видны всем.<br>
-Ссылка на GitHub ведёт в архив поисков twinysam (Santi) и Raezores.</td></tr>
+Ссылка на GitHub ведёт в архив поисков Santi и Raezores.</td></tr>
 <tr><td align="center"><picture><img src="https://github.com/sashaok123/INSIDE-ARG-Map/raw/main/.github/readme/icons/photo.svg" width="44" alt=""></picture></td><td colspan="2"><b>Личные данные</b><br>
 Оставьте адреса и личные данные за кадром.</td></tr>
 <tr><td align="center"><picture><img src="https://github.com/sashaok123/INSIDE-ARG-Map/raw/main/.github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2"><b>Имя</b><br>

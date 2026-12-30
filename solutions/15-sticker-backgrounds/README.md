@@ -73,7 +73,7 @@ On 14 December 2019 Phoenix reported a slash and the number 59.<br>
 On 5 January 2020 Zet described the sticker on the paper bag.<br>
 The dot, dash or slash in the middle can change even when the background repeats.<br>
 On 20 March 2020 rono explained this distinction.</td></tr>
-<tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · Twinysam’s catalogue"></a></td><td colspan="2" valign="middle"><b>The nine crops come from Twinysam’s catalogue.</b><br>
+<tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · Santi’s catalogue"></a></td><td colspan="2" valign="middle"><b>The nine crops come from Santi’s catalogue.</b><br>
 Each shows the centre in grey, 450 by 450 pixels, with the number outside the crop.<br>
 The number was on the right in 059 and 182.<br>
 The photos are rotated 90° clockwise so that the number is at the bottom.</td></tr>
@@ -83,7 +83,7 @@ The photos are rotated 90° clockwise so that the number is at the bottom.</td><
 <picture><img src="../../.github/readme/people-discord-kobutsu.avif" width="24" align="absmiddle" alt="kobutsu"></picture>&nbsp;<b>kobutsu</b> &nbsp;<sub>15 December 2019</sub><br>
 <picture><img src="../../.github/readme/people-discord-dragonslayer875.avif" width="24" align="absmiddle" alt="dragonslayer875"></picture>&nbsp;<b>dragonslayer875</b> &nbsp;<sub>26 January 2020</sub><br>
 On 14 December 2019 kobutsu shared photos from <b>Dareitus</b> and identified 171 the next day.<br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Twinysam"></picture>&nbsp;<b>Twinysam</b> credits 328 to <b>mepo_pines</b> via dragonslayer875.<br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> credits 328 to <b>mepo_pines</b> via dragonslayer875.<br>
 The catalogue dates 132 from <picture><img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> to 2 January 2020.<br>
 No separate post for that photo was found.</td></tr>
 </table>
@@ -217,10 +217,10 @@ That day aperson1 listed several possibilities, including <code>dat/534brn953f9r
 On 6 April Raezores compared typefaces.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, Panda/Conor"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/702049047107731526"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, Panda/Conor"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, twinysam"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="Panda/Conor"></picture>&nbsp;<b>Panda/Conor</b> &nbsp;<sub>21 April 2020</sub><br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21 April 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, Santi"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="Panda/Conor"></picture>&nbsp;<b>Panda/Conor</b> &nbsp;<sub>21 April 2020</sub><br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21 April 2020</sub><br>
 On 21 April 2020 <b>Panda/Conor</b> posted the full address from a public file listing.<br>
-Twinysam recognised the sticker address.<br>
+Santi recognised the sticker address.<br>
 The path is <code>dat/534brn9653f9j​8mmd</code>.</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/readings.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · the two readings · materials/readings.txt"></a></td><td colspan="2" valign="middle"><b>By hand.</b><br>
 Open the two readings.<br>
@@ -286,11 +286,11 @@ On 11 January 2020 PitchBright asked on Steam whether anyone had bought the Coll
 On 19 January ucchon replied that they could not buy it.<br>
 That reply contains no photo.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702050186318446692"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, aperson1"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/702050242710863875"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, twinysam"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/702050596823498764"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, twinysam"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>21 April 2020</sub><br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21 April 2020</sub><br>
-On 21 April 2020 aperson1 asked how Twinysam recognised the address.<br>
-Twinysam pointed to the letters across the nine photos and said the exact characters had been uncertain.<br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702050242710863875"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, Santi"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702050596823498764"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, Santi"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>21 April 2020</sub><br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21 April 2020</sub><br>
+On 21 April 2020 aperson1 asked how Santi recognised the address.<br>
+Santi pointed to the letters across the nine photos and said the exact characters had been uncertain.<br>
 The posts give no way to read every character from the photos alone.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/673252225396637720/796102161288658984"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 5 January 2021, ghaith"></a><br>
 <a href="https://discord.com/channels/460626942190813184/673252225396637720/796102311578435614"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 5 January 2021, Raezores"></a><br>
@@ -421,8 +421,8 @@ Original · <picture><img src="../../media/faces/29114da1bc81723e.avif" width="2
 <table>
 <thead><tr><th valign="middle">Link</th><th colspan="2" valign="middle">By · What it is</th></tr></thead>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · Catalogue of the stickers"></a></td><td width="880" colspan="2" valign="middle"><b>Catalogue of the stickers</b><br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Twinysam"></picture>&nbsp;<b>Twinysam</b><br>
-Twinysam listed the photos, numbers and patterns.</td></tr>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b><br>
+Santi listed the photos, numbers and patterns.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · GIMP"></a></td><td colspan="2" valign="middle"><b>GIMP</b><br>
 Adjust the levels and make a square with nine layers.</td></tr>
 </table>

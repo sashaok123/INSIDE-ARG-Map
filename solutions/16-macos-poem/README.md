@@ -202,10 +202,10 @@ Original · <picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="2
 First list<br>
 Original · <picture><img src="../../media/faces/2e7da4591d4f451d.avif" width="24" align="absmiddle" alt="shikshake"></picture>&nbsp;<b>shikshake</b> &nbsp;<sub>25 June 2020</sub></td></tr>
 <tr><td align="center" valign="middle"><a href="materials/members/2020-06-25_Twinysam_bits.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/members/2020-06-25_Twinysam_bits.txt"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/725545548081528862"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, twinysam"></a></td><td colspan="2" valign="middle"><b><code>materials/members/​2020-06-25_​Twinysam_bits.txt</code></b><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/725545548081528862"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Santi"></a></td><td colspan="2" valign="middle"><b><code>materials/members/​2020-06-25_​Twinysam_bits.txt</code></b><br>
 Zeros and ones<br>
-Original by Twinysam<br>
-<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>25 June 2020</sub></td></tr>
+Original by Santi<br>
+<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>25 June 2020</sub></td></tr>
 <tr><td align="center" valign="middle"><a href="materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/members/2020-06-25_Bob_blib_macos_printer_codes_corrected.txt"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/725644061469442049"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2020, Bob_blib"></a></td><td colspan="2" valign="middle"><b><code>materials/members/​2020-06-25_Bob_​blib_macos_​printer_codes_​corrected.txt</code></b><br>
 Corrected list<br>

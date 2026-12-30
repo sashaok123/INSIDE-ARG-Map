@@ -25,7 +25,7 @@ https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
 Discord · Playdead Unofficial 서버에서 팀과 대화하세요.
 https://discord.gg/dS7uYDNzrw
 
-GitHub · twinysam과 Raezores가 관리하는 스티커 찾기 기록에 제보를 추가할 수 있습니다. 글과 첨부 파일은 즉시 공개됩니다.
+GitHub · Santi과 Raezores가 관리하는 스티커 찾기 기록에 제보를 추가할 수 있습니다. 글과 첨부 파일은 즉시 공개됩니다.
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
 상자를 미개봉 상태로 보관하고 싶으시면 열지 않으셔도 됩니다. 저희에게 그 사실만 알려 주세요.
@@ -48,7 +48,7 @@ https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
 Discord · Playdead Unofficial 서버에서 팀과 대화하세요.
 https://discord.gg/dS7uYDNzrw
 
-GitHub · twinysam과 Raezores가 관리하는 스티커 찾기 기록에 제보를 추가할 수 있습니다. 글과 첨부 파일은 즉시 공개됩니다.
+GitHub · Santi과 Raezores가 관리하는 스티커 찾기 기록에 제보를 추가할 수 있습니다. 글과 첨부 파일은 즉시 공개됩니다.
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
 상자를 미개봉 상태로 보관하고 싶으시면 열지 않으셔도 됩니다. 저희에게 그 사실만 알려 주세요.

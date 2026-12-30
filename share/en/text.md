@@ -25,7 +25,7 @@ https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
 Discord · Talk to the team on Playdead Unofficial.
 https://discord.gg/dS7uYDNzrw
 
-GitHub · Add your find to the archive of the hunt, which twinysam and Raezores maintain. Your post and attachments are public.
+GitHub · Add your find to the archive of the hunt, which Santi and Raezores maintain. Your post and attachments are public.
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
 If you want to keep the box sealed, leave it closed. A short note is enough.
@@ -48,7 +48,7 @@ https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
 Discord · Talk to the team on Playdead Unofficial.
 https://discord.gg/dS7uYDNzrw
 
-GitHub · Add your find to the archive of the hunt, which twinysam and Raezores maintain. Your post and attachments are public.
+GitHub · Add your find to the archive of the hunt, which Santi and Raezores maintain. Your post and attachments are public.
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
 If you want to keep the box sealed, leave it closed. A short note is enough.

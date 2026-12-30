@@ -18,7 +18,7 @@ Others contacted an owner or checked a number.</p>
 
 <p align="center">
 <a href="#raezores"><img src="../.github/readme/contributors/raezores.avif" width="102" alt="Raezores"></a>
-<a href="#twinysam"><img src="../.github/readme/contributors/twinysam.avif" width="102" alt="twinysam"></a>
+<a href="#twinysam"><img src="../.github/readme/contributors/twinysam.avif" width="102" alt="Santi"></a>
 <a href="#darkmatter"><img src="../.github/readme/contributors/darkmatter.avif" width="102" alt="DarkMatter"></a>
 <a href="#kappa"><img src="../.github/readme/contributors/kappa.avif" width="102" alt="Kappa"></a>
 <a href="#channel_oddheader"><img src="../.github/readme/contributors/channel_oddheader.avif" width="102" alt="Oddheader"></a>
@@ -157,7 +157,7 @@ Others contacted an owner or checked a number.</p>
 <h2 align="center">GitHub</h2>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="twinysam/INSIDE-ARG"></a></td><td width="52" align="center" valign="middle"><picture><img src="../.github/readme/icons/archive.svg" width="24" alt=""></picture></td><td width="828" colspan="2" valign="middle">Raezores and twinysam (Santi) keep the archive of the hunt.<br>
+<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="twinysam/INSIDE-ARG"></a></td><td width="52" align="center" valign="middle"><picture><img src="../.github/readme/icons/archive.svg" width="24" alt=""></picture></td><td width="828" colspan="2" valign="middle">Raezores and Santi keep the archive of the hunt.<br>
 It contains sticker photos, reports of losses, open leads and puzzle guides.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · Raezores"></a><br>
 <a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · The photo of •300 on eBay"></a></td><td align="center" valign="middle"><a id="raezores"></a><a id="github-raezores"></a><picture><img src="../.github/readme/people-github-raezores.avif" width="24" alt="Raezores"></picture></td><td colspan="2" valign="middle"><b>Raezores</b></td></tr>
@@ -166,8 +166,8 @@ Raezores records their replies in the list.<br>
 Raezores contributed to 51 of 84 entries with photos, 38 of 49 for lost stickers and 49 of 52 without a number.<br>
 This includes first reports, joint finds, later updates and •300 on eBay.<br>
 The archive includes 54 merged pull requests from Raezores.</td></tr>
-<tr><td rowspan="2" valign="middle" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/commits/master"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · twinysam"></a></td><td align="center" valign="middle"><a id="twinysam"></a><a id="github-twinysam"></a><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" alt="twinysam"></picture></td><td colspan="2" valign="middle"><b>twinysam</b></td></tr>
-<tr><td colspan="3" valign="middle">twinysam created the archive and opened it to everyone.<br>
+<tr><td rowspan="2" valign="middle" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/commits/master"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · Santi"></a></td><td align="center" valign="middle"><a id="twinysam"></a><a id="github-twinysam"></a><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" alt="Santi"></picture></td><td colspan="2" valign="middle"><b>Santi</b></td></tr>
+<tr><td colspan="3" valign="middle">Santi created the archive and opened it to everyone.<br>
 He adds new finds to the archive.<br>
 He recognised the web address in the drawing on the stickers.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/commit/5f1fa6f8db746519d9e83f524a2eb54baeb2aab6"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · DarkMatter · change"></a></td><td align="center" valign="middle"><a id="darkmatter"></a><a id="github-darkmatter"></a><picture><img src="../.github/readme/people-github-darkmatter.avif" width="24" alt="DarkMatter"></picture></td><td colspan="2" valign="middle"><b>DarkMatter</b></td></tr>
@@ -187,7 +187,7 @@ It shows the known signs and the empty places.</td></tr>
 <a href="thanks.md#channel-oddheader"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Oddheader’s videos by year"></a></td><td width="52" align="center" valign="middle"><a id="channel_oddheader"></a><a id="youtube-channel_oddheader"></a><picture><img src="../.github/readme/people-youtube-channel_oddheader.avif" width="24" alt="Oddheader"></picture></td><td width="828" colspan="2" valign="middle"><b>Oddheader</b> · Randall Rigdon Jr.</td></tr>
 <tr><td colspan="3" valign="middle">Oddheader drew new people to the search with each of three videos about INSIDE.<br>
 In 2020 Panda joined the search and found a web address in the site index.<br>
-twinysam recognised it from the drawing on the stickers.<br>
+Santi recognised it from the drawing on the stickers.<br>
 In 2025 viewers shared photos of 476 and 072.<br>
 A photo of 317 followed the next day.<br>
 In 2026 viewers reported dots on 369 and 427 without photos.</td></tr>
@@ -199,7 +199,7 @@ It mentions the sign in each Collector’s Edition at 36:42.</td></tr>
 At 36:42 the video explains that each Collector’s Edition came with one sign.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://youtu.be/vqVAYCsGkYU"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="Video · 차대오"></a></td><td align="center" valign="middle"><a id="channel_cha_dae_o"></a><a id="youtube-channel_cha_dae_o"></a><picture><img src="../.github/readme/people-youtube-channel_cha_dae_o.avif" width="24" alt="차대오"></picture></td><td colspan="2" valign="middle"><b>차대오</b> · Korean channel</td></tr>
 <tr><td colspan="3" valign="middle">차대오 explained in Korean why players still sought the packaging of the Collector’s Edition years later.<br>
-The video description credits twinysam and Raezores.</td></tr>
+The video description credits Santi and Raezores.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://youtu.be/QTe-skl9fU0"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="Video · BisonteSagaz"></a></td><td align="center" valign="middle"><a id="channel_bisontesagaz"></a><a id="youtube-channel_bisontesagaz"></a><picture><img src="../.github/readme/people-youtube-channel_bisontesagaz.avif" width="24" alt="BisonteSagaz"></picture></td><td colspan="2" valign="middle"><b>BisonteSagaz</b></td></tr>
 <tr><td colspan="3" valign="middle">BisonteSagaz discussed the Collector’s Edition in Spanish.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://youtu.be/xBwwjfUk-_M"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="Video · Nível Oculto"></a></td><td align="center" valign="middle"><a id="channel_nivel_oculto"></a><a id="youtube-channel_nivel_oculto"></a><picture><img src="../.github/readme/people-youtube-channel_nivel_oculto.avif" width="24" alt="Nível Oculto"></picture></td><td colspan="2" valign="middle"><b>Nível Oculto</b></td></tr>
@@ -296,7 +296,7 @@ gsBASE corrected the sticker number from 547 to 597.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/702000204542640158"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Panda"></a></td><td align="center" valign="middle"><a id="panda"></a><a id="discord-panda"></a><picture><img src="../.github/readme/people-discord-panda.avif" width="24" alt="Panda"></picture></td><td colspan="2" valign="middle"><b>Panda</b></td></tr>
 <tr><td colspan="3" valign="middle">Panda joined the search after Oddheader’s 2020 video.<br>
 Panda found a web address in the site index.<br>
-twinysam recognised it from the drawing on the stickers.</td></tr>
+Santi recognised it from the drawing on the stickers.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · DarkMatter"></a></td><td align="center" valign="middle"><a id="discord-darkmatter"></a><picture><img src="../.github/readme/people-discord-darkmatter.avif" width="24" alt="DarkMatter"></picture></td><td colspan="2" valign="middle"><b>DarkMatter</b></td></tr>
 <tr><td colspan="3" valign="middle">DarkMatter tested how long a repeating sequence of sticker signs could be.<br>
 With sticker 252 excluded, the shortest sequence that fits has 108 places.</td></tr>
@@ -542,7 +542,7 @@ The archive also uses the name wquach.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/pull/41"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · Alberto-X"></a></td><td align="center" valign="middle"><a id="alberto_x"></a><a id="discord-alberto_x"></a><picture><img src="../.github/readme/people-discord-alberto_x.avif" width="24" alt="Alberto-X"></picture></td><td colspan="2" valign="middle"><b>Alberto-X</b></td></tr>
 <tr><td colspan="3" valign="middle">On 3 January 2026, Alberto-X submitted pull request 41 on GitHub to add stickers 072, 317 and 476.<br>
 ColinFrick and TheNinjaDefuse found the stickers.<br>
-twinysam used some of the information in his own update.<br>
+Santi used some of the information in his own update.<br>
 The pull request was not merged.</td></tr>
 </table>
 

@@ -25,7 +25,7 @@ https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
 Discord · Habla con el equipo en el servidor Playdead Unofficial.
 https://discord.gg/dS7uYDNzrw
 
-GitHub · Añade tu hallazgo al archivo de la búsqueda que mantienen twinysam y Raezores. La publicación y los archivos adjuntos son públicos desde el primer momento.
+GitHub · Añade tu hallazgo al archivo de la búsqueda que mantienen Santi y Raezores. La publicación y los archivos adjuntos son públicos desde el primer momento.
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
 Si prefieres conservar la caja precintada, no la abras. Basta con que nos lo digas.
@@ -48,7 +48,7 @@ https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
 Discord · Habla con el equipo en el servidor Playdead Unofficial.
 https://discord.gg/dS7uYDNzrw
 
-GitHub · Añade tu hallazgo al archivo de la búsqueda que mantienen twinysam y Raezores. La publicación y los archivos adjuntos son públicos desde el primer momento.
+GitHub · Añade tu hallazgo al archivo de la búsqueda que mantienen Santi y Raezores. La publicación y los archivos adjuntos son públicos desde el primer momento.
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
 Si prefieres conservar la caja precintada, no la abras. Basta con que nos lo digas.

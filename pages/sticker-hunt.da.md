@@ -22,7 +22,7 @@ Der mangler fotos til 42 pladser.</td></tr>
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&amp;at=hunt"><img src="../.github/readme/links/jump-check-da.avif" width="449" alt="Tjek mit nummer"></a>
 <a href="#history"><img src="../.github/readme/links/jump-history-da.avif" width="449" alt="Sådan begyndte jagten"></a>
 <a href="#send"><img src="../.github/readme/links/jump-send-da.avif" width="449" alt="Jeg har et klistermærke"></a>
-<a href="#credits"><img src="../.github/readme/links/jump-credits-da.avif" width="449" alt="Hvem kan du takke i videoen?"></a>
+<a href="#credits"><img src="../.github/readme/links/jump-credits-da.avif" width="449" alt="Hvem skal nævnes i videoen?"></a>
 </p>
 
 <a id="places"></a>
@@ -40,8 +40,8 @@ Stregerne på mærke 178 og 179 fik plads 70 og 71.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 26. marts 2021 til 11. december 2021 · Hvorfor en række med 108 pladser?"></a></td><td colspan="2" valign="middle"><sub>26. marts 2021 til 11. december 2021</sub> · <b>Hvorfor en række med 108 pladser?</b><br>
 I marts nævnte en spiller 108 som den korteste mulige gentagelse.<br>
 I december viste DarkMatter hvorfor.<br>
-Hvis to forskellige tegn endte på samme plads, var rækken udelukket.<br>
-Den korteste række, der passede, havde 108 pladser, men længere rækker passede også.</td></tr>
+Hvis to forskellige tegn endte på samme plads, var den længde udelukket.<br>
+Den korteste række, der passede, havde 108 pladser, men nogle længere rækker passede også.</td></tr>
 </table>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-repeats-da-light.avif"><img src="../.github/readme/hunt-repeats-da-dark.avif" width="100%" alt="Der er fotos af forskellige mærker til 16 pladser. Tegnene stemmer i alle 18 tilfælde."></picture>
@@ -115,7 +115,7 @@ På 193 var der en prik.</td></tr>
 </table>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/787431236343431179"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Den 12. december 2020 skrev Twinysam, at spillerne havde fundet 62 klistermærker."></a></td><td width="880" colspan="2" valign="middle">Den 12. december 2020 skrev Twinysam, at spillerne havde fundet 62 klistermærker.<br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/787431236343431179"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Den 12. december 2020 skrev Santi, at spillerne havde fundet 62 klistermærker."></a></td><td width="880" colspan="2" valign="middle">Den 12. december 2020 skrev Santi, at spillerne havde fundet 62 klistermærker.<br>
 Tidslinjen viser også 62 numre på 53 pladser ved udgangen af 2020.</td></tr>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L33"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · På holdets liste står •097 under januar 2020."></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/671007784543977543"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · HTML_Earth · •097 · 2020"></a><br>
@@ -135,7 +135,7 @@ De søgte på eBay, Reddit og Facebook og skrev til ejere.<br>
 Marts gav 9 nye pladser, april 10, maj 4 og juni 3.<br>
 Fra marts til juni var Raezores den første til at oplyse 13 af de 31 nye numre med deres tegn.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/731514384890986566"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 4. juli 2020 til 30. januar 2021 · Klistermærke 002 og fem måneders ventetid"></a></td><td colspan="2" valign="middle"><sub>4. juli 2020 til 30. januar 2021</sub> · <b>Klistermærke 002 og fem måneders ventetid</b><br>
-I juli delte Raezores et foto fra en gruppe på Facebook.<br>
+I juli delte Raezores et foto af klistermærke 002 fra en gruppe på Facebook.<br>
 Nummer 002 er stadig det laveste blandt de 84 klistermærker med foto.<br>
 Juli og august gav to nye pladser hver.<br>
 Efter 19. august kom den næste nye plads først den 30. januar 2021.</td></tr>
@@ -232,11 +232,11 @@ Et svar på Reddit gav post U47 om to forseglede eksemplarer.</td></tr>
 <picture><source media="(prefers-color-scheme: light)" srcset="../.github/readme/hunt-pieces-da-light.avif"><img src="../.github/readme/hunt-pieces-da-dark.avif" width="100%" alt="Ni brikker og en webadresse"></picture>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 26. januar 2020 til 20. marts 2020 · Ni baggrunde dannede ét billede"></a></td><td width="880" colspan="2" valign="middle"><sub>26. januar 2020 til 20. marts 2020</sub> · <b>Ni baggrunde dannede ét billede</b><br>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 26. januar 2020 til 20. marts 2020 · Ni mærkers baggrund blev ét billede"></a></td><td width="880" colspan="2" valign="middle"><sub>26. januar 2020 til 20. marts 2020</sub> · <b>Ni mærkers baggrund blev ét billede</b><br>
 Den 26. januar delte dragonslayer875 fotos af 328, og Athelas så samme mønster på 059 og 248.<br>
 Med otte brikker genkendte gsBASE printeren.<br>
 Natten til 20. marts 2020 bekræftede aperson1 den niende brik på Boognishs foto af 066.<br>
-Den 21. april genkendte twinysam (Santi) adressen, som Panda fandt.</td></tr>
+Den 21. april genkendte Santi adressen, som Panda fandt.</td></tr>
 </table>
 
 <details>
@@ -278,7 +278,7 @@ Den 21. april genkendte twinysam (Santi) adressen, som Panda fandt.</td></tr>
 <tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 21. april 2020 · Oddheaders video fra 20. april 2020"></a></td><td width="880" colspan="2" valign="middle"><sub>21. april 2020</sub> · <b>Oddheaders video fra 20. april 2020</b><br>
 Oddheaders video fik Panda med i jagten.<br>
 Den 21. april fandt Panda en adresse i et indeks.<br>
-twinysam genkendte den fra mærkernes baggrunde.</td></tr>
+Santi genkendte den fra mærkernes baggrunde.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://www.youtube.com/watch?v=ec_8HLCboDI"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="YouTube · Video fra 2020"></a></td><td colspan="2" valign="middle"><b>Video fra 2020</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275526716194818/702000204542640158"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Panda kom med i jagten"></a></td><td colspan="2" valign="middle"><b>Panda kom med i jagten</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Adressen"></a></td><td colspan="2" valign="middle"><b>Adressen</b></td></tr>
@@ -418,11 +418,11 @@ Holdet har fundet en mulig ejer.</td></tr>
 
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L126"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · 17. december 2019 · Et tidligt tab på Discord"></a></td><td width="880" colspan="2" valign="middle"><sub>17. december 2019</sub> · <b>Et tidligt tab på Discord</b><br>
-Holdet fandt samme eksemplar på Discord og Twitter.<br>
+Holdet sporede ét eksemplar på både Discord og Twitter.<br>
 Ejeren bekræftede, at mærket var væk.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L180"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · 10. august 2023 · Et spørgsmål til køberen"></a></td><td colspan="2" valign="middle"><sub>10. august 2023</sub> · <b>Et spørgsmål til køberen</b><br>
 Efter salget på eBay gav sælgeren køberen holdets spørgsmål om klistermærket.<br>
-Nummeret kom ikke på listen.</td></tr>
+Holdet fik aldrig nummeret.</td></tr>
 </table>
 
 <a id="search"></a>
@@ -484,7 +484,7 @@ De noterede, hvem der skrev til ejeren, og gemte også svar om mistede mærker.<
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690178214978519151"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · En note om en ejer"></a></td><td colspan="2" valign="middle"><b>En note om en ejer</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Sådan førte Raezores listen"></a></td><td colspan="2" valign="middle"><b>Sådan førte Raezores listen</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · 2020. Det åbne arkiv på GitHub"></a></td><td colspan="2" valign="middle"><b>Det åbne arkiv på GitHub</b> <sub>2020</sub><br>
-Den 21. april åbnede twinysam arkivet for alle.<br>
+Den 21. april åbnede Santi arkivet for alle.<br>
 Fra en gåde kan man følge sporene til et foto, en gemt fil eller den oprindelige besked.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Arkivet"></a></td><td colspan="2" valign="middle"><b>Arkivet</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Listen over mærker"></a></td><td colspan="2" valign="middle"><b>Listen over mærker</b></td></tr>
@@ -528,7 +528,7 @@ Skriv gerne, hvis æsken er forseglet.</td></tr>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Hjemmesiden og GitHub</b><br>
 Du kan bruge hjemmesiden uden login.<br>
 Alle kan se vedhæftede filer på GitHub.<br>
-Linket på GitHub fører til arkivet hos twinysam og Raezores.</td></tr>
+Linket på GitHub fører til arkivet hos Santi og Raezores.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Dit navn</b><br>
 Sørg for, at billedet ikke viser adresser eller personlige oplysninger.<br>
 Hvis du vil, kommer dit navn med i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
@@ -556,7 +556,7 @@ Har du mistet dit eget mærke, så skriv det, så spillerne kan holde op med at 
 
 <a id="credits"></a>
 
-<h2 align="center">Hvem kan du takke i videoen?</h2>
+<h2 align="center">Hvem skal nævnes i videoen?</h2>
 
 <details>
 <summary><b>En besked til dine seere</b></summary>
@@ -574,11 +574,11 @@ Har du mistet dit eget mærke, så skriv det, så spillerne kan holde op med at 
 
 </details>
 
-<p align="center"><b>Fortæller du historien, så nævn gerne de spillere, hvis arbejde du viser.</b><br>
+<p align="center"><b>Fortæller du om disse fund, så nævn gerne de spillere, hvis arbejde du viser.</b><br>
 Linkene fører til deres indlæg.<br>
 Du kan kopiere denne linje til videobeskrivelsen.</p>
 
-> Thanks to the INSIDE ARG community, Raezores for the sticker hunt, twinysam (Santi) for the archive (`https://github.com/twinysam/INSIDE-ARG`) and Kappa for the map and book (`https://sashaok123.github.io/INSIDE-ARG-Map/`).
+> Thanks to the INSIDE ARG community, Raezores for the sticker hunt, Santi for the archive (`https://github.com/twinysam/INSIDE-ARG`) and Kappa for the map and book (`https://sashaok123.github.io/INSIDE-ARG-Map/`).
 
 <h3 align="center">Printeren på pc og agernet</h3>
 
@@ -606,10 +606,10 @@ De to indlæg fra Sean er bevaret i svar fra khbat og gsBASE på Steam.</td></tr
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690392081583177739"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Billedet på mærkerne"></a></td><td width="880" colspan="2" valign="middle"><b>Boognish viste mærke 066.</b><br>
 Det gav aperson1 den niende brik.<br>
-Panda fandt en webadresse, som twinysam genkendte fra billedet.</td></tr>
+Panda fandt en webadresse, som Santi genkendte fra billedet.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/690395145245425724"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Ni brikker samlet"></a></td><td colspan="2" valign="middle"><b>Ni brikker samlet</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Pandas fund"></a></td><td colspan="2" valign="middle"><b>Pandas fund</b></td></tr>
-<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Svaret fra twinysam"></a></td><td colspan="2" valign="middle"><b>Svaret fra twinysam</b></td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Svaret fra Santi"></a></td><td colspan="2" valign="middle"><b>Svaret fra Santi</b></td></tr>
 </table>
 
 <h3 align="center">Jagten på klistermærkerne</h3>
@@ -617,7 +617,7 @@ Panda fandt en webadresse, som twinysam genkendte fra billedet.</td></tr>
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Jagten på klistermærkerne"></a></td><td width="880" colspan="2" valign="middle"><b>Pitch Bright oprettede en fælles liste.</b><br>
 Raezores fandt ejere og gemte deres svar.<br>
-På twinysams liste kan man se, hvem der hjalp med at finde mærkerne.</td></tr>
+På Santis liste kan man se, hvem der hjalp med at finde mærkerne.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/663425393503764481"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Den fælles liste"></a></td><td colspan="2" valign="middle"><b>Den fælles liste</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/raezores-research.md"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="GitHub · Søgemetoder"></a></td><td colspan="2" valign="middle"><b>Søgemetoder</b></td></tr>
 <tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&amp;at=hunt&amp;part=people"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="sashaok123.github.io · Personer"></a></td><td colspan="2" valign="middle"><b>Personer</b></td></tr>

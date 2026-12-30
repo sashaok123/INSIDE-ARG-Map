@@ -25,7 +25,7 @@ https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
 Discord · Playdead Unofficialサーバーでチームと直接お話しください。
 https://discord.gg/dS7uYDNzrw
 
-GitHub · twinysamとRaezoresが管理するシール探しの記録に発見を追加できます。投稿と添付ファイルはすぐに公開されます。
+GitHub · SantiとRaezoresが管理するシール探しの記録に発見を追加できます。投稿と添付ファイルはすぐに公開されます。
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
 箱を未開封のまま保管したい方は、開けずにその旨をお知らせください。
@@ -48,7 +48,7 @@ https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
 Discord · Playdead Unofficialサーバーでチームと直接お話しください。
 https://discord.gg/dS7uYDNzrw
 
-GitHub · twinysamとRaezoresが管理するシール探しの記録に発見を追加できます。投稿と添付ファイルはすぐに公開されます。
+GitHub · SantiとRaezoresが管理するシール探しの記録に発見を追加できます。投稿と添付ファイルはすぐに公開されます。
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
 箱を未開封のまま保管したい方は、開けずにその旨をお知らせください。

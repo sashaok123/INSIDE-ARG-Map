@@ -17,7 +17,7 @@ Nogle delte et foto, andre fandt en ejer eller tjekkede et nummer.</p>
 
 <p align="center">
 <a href="#raezores"><img src="../.github/readme/contributors/raezores.avif" width="102" alt="Raezores"></a>
-<a href="#twinysam"><img src="../.github/readme/contributors/twinysam.avif" width="102" alt="twinysam"></a>
+<a href="#twinysam"><img src="../.github/readme/contributors/twinysam.avif" width="102" alt="Santi"></a>
 <a href="#darkmatter"><img src="../.github/readme/contributors/darkmatter.avif" width="102" alt="DarkMatter"></a>
 <a href="#kappa"><img src="../.github/readme/contributors/kappa.avif" width="102" alt="Kappa"></a>
 <a href="#channel_oddheader"><img src="../.github/readme/contributors/channel_oddheader.avif" width="102" alt="Oddheader"></a>
@@ -156,7 +156,7 @@ Nogle delte et foto, andre fandt en ejer eller tjekkede et nummer.</p>
 <h2 align="center">GitHub</h2>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="twinysam/INSIDE-ARG"></a></td><td width="52" align="center" valign="middle"><picture><img src="../.github/readme/icons/archive.svg" width="24" alt=""></picture></td><td width="828" colspan="2" valign="middle">Raezores og twinysam (Santi) fører arkivet over jagten.<br>
+<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="twinysam/INSIDE-ARG"></a></td><td width="52" align="center" valign="middle"><picture><img src="../.github/readme/icons/archive.svg" width="24" alt=""></picture></td><td width="828" colspan="2" valign="middle">Raezores og Santi fører arkivet over jagten.<br>
 Det rummer fotos af mærker, meldinger om tab, åbne spor og vejledninger til gåderne.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Raezores"></a><br>
 <a href="https://discord.com/channels/460626942190813184/1552078195631726612/1585993041804795984"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord · Fotoet af •300 på eBay"></a></td><td align="center" valign="middle"><a id="raezores"></a><a id="github-raezores"></a><picture><img src="../.github/readme/people-github-raezores.avif" width="24" alt="Raezores"></picture></td><td colspan="2" valign="middle"><b>Raezores</b></td></tr>
@@ -165,8 +165,8 @@ Raezores føjer deres svar til listen.<br>
 Raezores bidrog til 51 af 84 poster med foto, 38 af 49 om mistede klistermærker og 49 af 52 uden nummer.<br>
 Det omfatter de første meldinger, fælles fund, senere oplysninger og •300 fra eBay.<br>
 Arkivet indeholder 54 flettede pull requests fra Raezores.</td></tr>
-<tr><td rowspan="2" valign="middle" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/commits/master"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · twinysam"></a></td><td align="center" valign="middle"><a id="twinysam"></a><a id="github-twinysam"></a><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" alt="twinysam"></picture></td><td colspan="2" valign="middle"><b>twinysam</b></td></tr>
-<tr><td colspan="3" valign="middle">twinysam oprettede arkivet og åbnede det for alle.<br>
+<tr><td rowspan="2" valign="middle" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/commits/master"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Santi"></a></td><td align="center" valign="middle"><a id="twinysam"></a><a id="github-twinysam"></a><picture><img src="../.github/readme/people-github-twinysam.avif" width="24" alt="Santi"></picture></td><td colspan="2" valign="middle"><b>Santi</b></td></tr>
+<tr><td colspan="3" valign="middle">Santi oprettede arkivet og åbnede det for alle.<br>
 Han føjer nye fund til arkivet.<br>
 Han genkendte webadressen i tegningen på mærkerne.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/commit/5f1fa6f8db746519d9e83f524a2eb54baeb2aab6"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · DarkMatter · ændring"></a></td><td align="center" valign="middle"><a id="darkmatter"></a><a id="github-darkmatter"></a><picture><img src="../.github/readme/people-github-darkmatter.avif" width="24" alt="DarkMatter"></picture></td><td colspan="2" valign="middle"><b>DarkMatter</b></td></tr>
@@ -186,7 +186,7 @@ Den viser de kendte tegn og de tomme pladser.</td></tr>
 <a href="thanks.da.md#channel-oddheader"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Oddheaders videoer efter år"></a></td><td width="52" align="center" valign="middle"><a id="channel_oddheader"></a><a id="youtube-channel_oddheader"></a><picture><img src="../.github/readme/people-youtube-channel_oddheader.avif" width="24" alt="Oddheader"></picture></td><td width="828" colspan="2" valign="middle"><b>Oddheader</b> · Randall Rigdon Jr.</td></tr>
 <tr><td colspan="3" valign="middle">Oddheader fik nye deltagere med i jagten med hver af sine tre videoer om INSIDE.<br>
 I 2020 sluttede Panda sig til jagten og fandt en webadresse i filoversigten på hjemmesiden.<br>
-twinysam genkendte den fra tegningen på mærkerne.<br>
+Santi genkendte den fra tegningen på mærkerne.<br>
 I 2025 delte seere billeder af mærke 476 og 072.<br>
 Dagen efter kom der et foto af mærke 317.<br>
 I 2026 meldte seere om prikker på mærke 369 og 427 uden at sende fotos.</td></tr>
@@ -198,7 +198,7 @@ Ved 36:42 omtales tegnet i hvert eksemplar af samlerudgaven.</td></tr>
 Ved 36:42 fortæller videoen, at hver samlerudgave indeholdt ét tegn.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://youtu.be/vqVAYCsGkYU"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="Video · 차대오"></a></td><td align="center" valign="middle"><a id="channel_cha_dae_o"></a><a id="youtube-channel_cha_dae_o"></a><picture><img src="../.github/readme/people-youtube-channel_cha_dae_o.avif" width="24" alt="차대오"></picture></td><td colspan="2" valign="middle"><b>차대오</b> · Koreansk kanal</td></tr>
 <tr><td colspan="3" valign="middle">차대오 forklarede på koreansk, hvorfor spillerne stadig ledte efter samlerudgavens indpakning flere år senere.<br>
-Videobeskrivelsen nævner twinysam og Raezores.</td></tr>
+Videobeskrivelsen nævner Santi og Raezores.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://youtu.be/QTe-skl9fU0"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="Video · BisonteSagaz"></a></td><td align="center" valign="middle"><a id="channel_bisontesagaz"></a><a id="youtube-channel_bisontesagaz"></a><picture><img src="../.github/readme/people-youtube-channel_bisontesagaz.avif" width="24" alt="BisonteSagaz"></picture></td><td colspan="2" valign="middle"><b>BisonteSagaz</b></td></tr>
 <tr><td colspan="3" valign="middle">BisonteSagaz fortalte om samlerudgaven på spansk.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://youtu.be/xBwwjfUk-_M"><img src="../.github/readme/links/link-inline-video-en.avif" height="28" alt="Video · Nível Oculto"></a></td><td align="center" valign="middle"><a id="channel_nivel_oculto"></a><a id="youtube-channel_nivel_oculto"></a><picture><img src="../.github/readme/people-youtube-channel_nivel_oculto.avif" width="24" alt="Nível Oculto"></picture></td><td colspan="2" valign="middle"><b>Nível Oculto</b></td></tr>
@@ -295,7 +295,7 @@ gsBASE rettede nummeret på mærket fra 547 til 597.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://discord.com/channels/460626942190813184/461275526716194818/702000204542640158"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Panda"></a></td><td align="center" valign="middle"><a id="panda"></a><a id="discord-panda"></a><picture><img src="../.github/readme/people-discord-panda.avif" width="24" alt="Panda"></picture></td><td colspan="2" valign="middle"><b>Panda</b></td></tr>
 <tr><td colspan="3" valign="middle">Panda sluttede sig til jagten efter Oddheaders video i 2020.<br>
 Panda fandt en webadresse i filoversigten på hjemmesiden.<br>
-twinysam genkendte den fra tegningen på mærkerne.</td></tr>
+Santi genkendte den fra tegningen på mærkerne.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · DarkMatter"></a></td><td align="center" valign="middle"><a id="discord-darkmatter"></a><picture><img src="../.github/readme/people-discord-darkmatter.avif" width="24" alt="DarkMatter"></picture></td><td colspan="2" valign="middle"><b>DarkMatter</b></td></tr>
 <tr><td colspan="3" valign="middle">DarkMatter undersøgte, hvor lang en række af tegn på mærkerne kunne være, hvis den gentog sig.<br>
 Uden mærke 252 har den korteste række, der passer, 108 pladser.</td></tr>
@@ -541,7 +541,7 @@ I arkivet står også navnet wquach.</td></tr>
 <tr><td rowspan="2" valign="middle" align="center"><a href="https://github.com/twinysam/INSIDE-ARG/pull/41"><img src="../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Alberto-X"></a></td><td align="center" valign="middle"><a id="alberto_x"></a><a id="discord-alberto_x"></a><picture><img src="../.github/readme/people-discord-alberto_x.avif" width="24" alt="Alberto-X"></picture></td><td colspan="2" valign="middle"><b>Alberto-X</b></td></tr>
 <tr><td colspan="3" valign="middle">Den 3. januar 2026 foreslog Alberto-X at tilføje mærkerne 072, 317 og 476 i pull request 41 på GitHub.<br>
 ColinFrick og TheNinjaDefuse fandt mærkerne.<br>
-twinysam brugte nogle af oplysningerne i sin egen opdatering.<br>
+Santi brugte nogle af oplysningerne i sin egen opdatering.<br>
 Selve forslaget blev ikke flettet ind.</td></tr>
 </table>
 

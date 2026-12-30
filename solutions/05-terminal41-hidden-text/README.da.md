@@ -66,8 +66,8 @@ Scriptet virker uden netforbindelse.</td></tr>
 Den 24. juni 2018 skrev <b>khbat</b> siderne ned i den rækkefølge, browseren åbnede dem.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/460626942190813186/460644907132911616"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2018, TranceFormation"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/167f8301db70f2b0.avif" width="24" align="absmiddle" alt="TranceFormation"></picture>&nbsp;<b>TranceFormation</b> &nbsp;<sub>25. juni 2018</sub><br>
 Den 25. juni viste TranceFormation, at <code>meta</code> angav næste side.</td></tr>
-<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, twinysam"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21. april 2020</sub><br>
-Filen samler 19 gemte sider fra det arkiv, som Twinysam delte den 21. april 2020.</td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, Santi"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21. april 2020</sub><br>
+Filen samler 19 gemte sider fra det arkiv, som Santi delte den 21. april 2020.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mellem to sæt <code>===</code> står sidens navn.</b><br>
 Den sidste side findes i to udgaver.</td></tr>
 </table>
@@ -232,10 +232,10 @@ I de gemte indlæg fra Discord og Steam er der intet svar om mappens indhold.</t
 <table>
 <thead><tr><th valign="middle">Fil</th><th colspan="2" valign="middle">Hvad det er · Hvor den kommer fra</th></tr></thead>
 <tr><td width="132" align="center" valign="middle"><a href="materials/loading.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/loading.txt"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, twinysam"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/loading.​txt</code></b><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, Santi"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/loading.​txt</code></b><br>
 Kildeteksten til 19 gemte sider med begge udgaver af den sidste side<br>
-Genskabt til kortet efter Twinysam<br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21. april 2020</sub></td></tr>
+Genskabt til kortet efter Santi<br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21. april 2020</sub></td></tr>
 <tr><td align="center" valign="middle"><a href="materials/directories.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/directories.txt"></a><br>
 <a href="https://discord.com/channels/460626942190813184/460626942190813186/460650890559356938"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2018, Discord-indlæg uden navn"></a></td><td colspan="2" valign="middle"><b><code>materials/​directories.txt</code></b><br>
 To stier og de to siders fælles titel<br>
@@ -280,8 +280,8 @@ Original af Panda<br>
 <table>
 <thead><tr><th valign="middle">Link</th><th colspan="2" valign="middle">Af · Hvad det er</th></tr></thead>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/tree/master/terminal41.link"><img src="../../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Arkiv over terminal41.link"></a></td><td width="880" colspan="2" valign="middle"><b>Arkiv over terminal41.link</b><br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Twinysam"></picture>&nbsp;<b>Twinysam</b><br>
-Twinysam gemte kopier af siderne i denne gåde.</td></tr>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b><br>
+Santi gemte kopier af siderne i denne gåde.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://gist.github.com/ciaran/e9b40b2595a5995e8ca4a2009038f951"><img src="../../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · To indlæsningssider"></a></td><td colspan="2" valign="middle"><b>To indlæsningssider</b><br>
 <picture><img src="../../media/faces/2c7af0588b315636.avif" width="24" align="absmiddle" alt="ciarán"></picture>&nbsp;<b>ciarán</b><br>
 ciarán delte kildeteksten med HI_ og HIDDE.</td></tr>

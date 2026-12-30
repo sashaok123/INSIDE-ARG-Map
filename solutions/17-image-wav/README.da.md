@@ -152,10 +152,10 @@ Programmet tjekker hvert punkt i PNG-filen.</td></tr>
 
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1487124807127404586"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 27. marts 2026, DarkMatter"></a><br>
-<a href="https://discord.com/channels/460626942190813184/463106924708233216/1487177410792263780"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 27. marts 2026, twinysam"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27. marts 2026</sub><br>
-<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>27. marts 2026</sub><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1487177410792263780"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 27. marts 2026, Santi"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27. marts 2026</sub><br>
+<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>27. marts 2026</sub><br>
 Det første tal på 710 var en tællefejl.<br>
-Den 27. marts 2026 viste Twinysam resultatet fra <code>audio-detective.py</code>.<br>
+Den 27. marts 2026 viste Santi resultatet fra <code>audio-detective.py</code>.<br>
 Kildekoden mangler i de gemte indlæg.</td></tr>
 </table>
 
