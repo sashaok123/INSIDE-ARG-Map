@@ -314,7 +314,8 @@
 <table>
 <tr><td width="72" align="center" valign="middle"><picture><img src="https://github.com/sashaok123/INSIDE-ARG-Map/raw/main/.github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>О проекте</b><br>
 Студия Playdead создала INSIDE и владеет правами на игру и её графику.<br>
-Это проект поклонников игры, Playdead и iam8bit к нему отношения не имеют.</td></tr>
+Это проект поклонников игры, Playdead и iam8bit к нему отношения не имеют.<br>
+<a href="LICENSE.md">Лицензия</a>: код MIT, тексты проекта CC BY 4.0.</td></tr>
 </table>
 
 <p align="center">
