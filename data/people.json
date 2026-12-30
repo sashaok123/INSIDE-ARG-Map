@@ -93,9 +93,9 @@
       "da": "Fordsjh Gjfhdfdjfhd Ujhdfr B02, \"Ford-koden\""
     },
     "sticker_backgrounds": {
-      "en": "Nine sticker backgrounds form an address",
-      "ru": "Девять фонов стикеров складываются в адрес",
-      "da": "Ni klistermærkers baggrunde danner en adresse"
+      "en": "Nine sticker backgrounds reveal a printer and a page path",
+      "ru": "На девяти фрагментах фона со стикеров видны принтер и путь к странице",
+      "da": "Ni baggrunde fra klistermærker viser en printer og stien til en side"
     },
     "sticker_symbols": {
       "en": "Sticker symbols in a 9 by 12 grid",
@@ -128,9 +128,9 @@
       "da": "Game of Life: Acorn, trin 41"
     },
     "xbox_strings": {
-      "en": "Xbox printer: 48 strings",
-      "ru": "Принтер на Xbox: 48 строк",
-      "da": "Printeren på Xbox: 48 tegnrækker"
+      "en": "The Xbox printer has 47 distinct strings. One appears twice in the circle",
+      "ru": "У принтера Xbox 47 разных строк. В круге одна повторяется",
+      "da": "Xbox-printeren har 47 forskellige tegnrækker. Én optræder to gange i cirklen"
     },
     "xbox_circle": {
       "en": "A circle made of the Xbox printer strings",
@@ -178,19 +178,19 @@
       "da": "Printeren på macOS: 16 tegnrækker"
     },
     "pity_this": {
-      "en": "PITY THIS: the words on laboratory window 03",
-      "ru": "PITY THIS: слова на окне 03 в лаборатории",
-      "da": "PITY THIS: ordene på vindue 03 i laboratoriet"
+      "en": "The numbers on laboratory window 03 spell PITY THIS",
+      "ru": "Числа на окне 03 в лаборатории дают PITY THIS",
+      "da": "Tallene på vindue 03 i laboratoriet giver PITY THIS"
     },
     "busy_monster": {
-      "en": "BUSY MONSTER: the words on laboratory window 04",
-      "ru": "BUSY MONSTER: слова на окне 04 в лаборатории",
-      "da": "BUSY MONSTER: ordene på vindue 04 i laboratoriet"
+      "en": "The numbers on laboratory window 04 spell BUSY MONSTER",
+      "ru": "Числа на окне 04 в лаборатории дают BUSY MONSTER",
+      "da": "Tallene på vindue 04 i laboratoriet giver BUSY MONSTER"
     },
     "manun_kind": {
-      "en": "MANUN KIND: the word on laboratory window 4",
-      "ru": "MANUN KIND: слово на окне 4 в лаборатории",
-      "da": "MANUN KIND: ordet på vindue 4 i laboratoriet"
+      "en": "The numbers on laboratory window 4 spell MANUN KIND",
+      "ru": "Числа на окне 4 в лаборатории дают MANUN KIND",
+      "da": "Tallene på vindue 4 i laboratoriet giver MANUN KIND"
     },
     "cummings_poem": {
       "en": "The poem \"pity this busy monster, manunkind\"",
@@ -203,9 +203,9 @@
       "da": "Tegnrækkerne fra printeren på macOS lagt oven på et digt af E. E. Cummings"
     },
     "contributors": {
-      "en": "Names in the list of contributors on terminal41.link",
-      "ru": "Имена в списке участников на terminal41.link",
-      "da": "Navnene på listen over bidragydere på terminal41.link"
+      "en": "Name hashes in the contributor list on terminal41.link",
+      "ru": "Хеши имён в списке участников на terminal41.link",
+      "da": "Hashværdier af navne på listen over bidragydere på terminal41.link"
     },
     "contributors_unknown": {
       "en": "Four unknown names in the list of contributors on terminal41.link",
@@ -838,8 +838,8 @@
       "da": "Døden, der kun tager hovedet"
     },
     "new_27": {
-      "en": "A small globe with the Huddle inside",
-      "ru": "Маленький глобус с Huddle внутри",
+      "en": "A small glass sphere with the Huddle inside",
+      "ru": "Маленький стеклянный шар с Huddle внутри",
       "da": "En lille glaskugle med Huddle i"
     },
     "new_28": {
@@ -878,9 +878,9 @@
       "da": "Hvad der bliver husket efter den normale slutning"
     },
     "new_37": {
-      "en": "The words \"the end\" on a cut sheet of frames",
-      "ru": "Слова «the end» на вырезанном листе с кадрами",
-      "da": "Ordene \"the end\" på et udskåret ark med billeder"
+      "en": "The words “the end” in the frames for four disabled screens",
+      "ru": "Слова «the end» в кадрах для четырёх выключенных экранов",
+      "da": "Ordene »the end« i billederne til fire slukkede skærme"
     },
     "new_38": {
       "en": "The model of the last beach in the laboratory",
@@ -958,9 +958,9 @@
       "da": "John Fords bog The Cipher og kapitel 43"
     },
     "z81": {
-      "en": "Ford, 42 and 108 as a nod to the TV series Lost",
-      "ru": "Ford, 42 и 108 как отсылка к сериалу «Остаться в живых»",
-      "da": "Ford, 42 og 108 som en hilsen til tv-serien Lost"
+      "en": "Could Ford, 42 and 108 refer to the TV series Lost?",
+      "ru": "Могут ли Ford, 42 и 108 отсылать к сериалу «Остаться в живых»?",
+      "da": "Kan Ford, 42 og 108 henvise til tv-serien Lost?"
     },
     "z83": {
       "en": "Harrison Ford, the film \"42\" and Life magazine",
@@ -1018,9 +1018,9 @@
       "da": "En antenne, der svajer, i videoen fra Playdeads nye spil"
     },
     "z166": {
-      "en": "Clock clicks in the Rover video on YouTube",
-      "ru": "Щелчки часов в ролике с вездеходом на YouTube",
-      "da": "Klik fra et ur i Rover-videoen på YouTube"
+      "en": "Clicks that sound like a clock in the Rover video on YouTube",
+      "ru": "Щелчки, похожие на тиканье часов, в ролике с вездеходом на YouTube",
+      "da": "Klik, der lyder som et ur, i Rover-videoen på YouTube"
     },
     "z172": {
       "en": "Small signs on a screen with four columns from the files of INSIDE",
@@ -1053,9 +1053,9 @@
       "da": "Tegnene på klistermærkerne som morsekode"
     },
     "z187": {
-      "en": "Sticker number 000",
-      "ru": "Стикер с номером 000",
-      "da": "Klistermærke nummer 000"
+      "en": "Is there a sticker numbered 000?",
+      "ru": "Есть ли стикер с номером 000?",
+      "da": "Findes der et klistermærke med nummeret 000?"
     },
     "z188": {
       "en": "Idea: an unbroken run of dashes from sticker 328 to 347",
@@ -1168,9 +1168,9 @@
       "da": "Klistermærkerne som terninger eller sudoku"
     },
     "z217": {
-      "en": "Trying all variants of the sticker grid by computer",
-      "ru": "Перебор всех вариантов сетки стикеров на компьютере",
-      "da": "At lade en computer prøve alle varianter af gitteret med klistermærker"
+      "en": "Could a computer try every version of the sticker grid?",
+      "ru": "Можно ли перебрать на компьютере все варианты сетки стикеров?",
+      "da": "Kan en computer prøve alle varianter af gitteret med klistermærker?"
     },
     "z218": {
       "en": "Idea: the last 27 sticker symbols are Braille",
@@ -1228,9 +1228,9 @@
       "da": "De blege mærker omkring tegnet på et klistermærke"
     },
     "z284": {
-      "en": "41 art cards instead of 40 in a Collector's Edition",
-      "ru": "41 карточка вместо 40 в коллекционном издании",
-      "da": "41 kunstkort i stedet for 40 i en samlerudgave"
+      "en": "otanim received 41 art cards instead of 40",
+      "ru": "В экземпляре otanim оказалась 41 карточка вместо 40",
+      "da": "otanim fik 41 kunstkort i stedet for 40"
     },
     "z292": {
       "en": "The letter M and the split windows on an art card",
@@ -1283,9 +1283,9 @@
       "da": "Hvor ledningerne under lampetavlen fører hen"
     },
     "z364": {
-      "en": "The cut Kaypro computer over the bunker lever",
-      "ru": "Вырезанный компьютер Kaypro над рычагом бункера",
-      "da": "Kaypro-computeren over håndtaget i bunkeren, der er klippet ud"
+      "en": "A picture of a Kaypro screen above the bunker lever",
+      "ru": "Изображение экрана Kaypro над рычагом в бункере",
+      "da": "Et billede af en Kaypro-skærm over håndtaget i bunkeren"
     },
     "z366": {
       "en": "The search for a second code for the bunker door",
@@ -1293,9 +1293,9 @@
       "da": "Jagten på endnu en kode til bunkerdøren"
     },
     "z367": {
-      "en": "A code in the names of the achievements",
-      "ru": "Код в названиях достижений",
-      "da": "En kode i navnene på achievements"
+      "en": "Is there a code in the achievement names?",
+      "ru": "Есть ли код в названиях достижений?",
+      "da": "Er der en kode i navnene på achievements?"
     },
     "z368": {
       "en": "The wires of the helmet in the last room of the bunker",
@@ -1308,14 +1308,14 @@
       "da": "En scene, der er klippet ud: Drengens hoved eksploderer ved kæmpekuglen"
     },
     "z370": {
-      "en": "Why 14 codes open the bunker door",
-      "ru": "Почему дверь бункера открывают 14 кодов",
-      "da": "Hvorfor 14 koder åbner bunkerdøren"
+      "en": "Why the bunker code has 14 starting points",
+      "ru": "Почему код бункера можно начинать с любого из 14 движений",
+      "da": "Derfor kan bunkerkoden begynde med en hvilken som helst af de 14 bevægelser"
     },
     "z372": {
-      "en": "A special order of unplugging the secret orbs",
-      "ru": "Особый порядок отключения тайных сфер",
-      "da": "En særlig rækkefølge, når man kobler de hemmelige kugler fra"
+      "en": "Does it matter in which order you unplug the secret orbs?",
+      "ru": "Важен ли порядок отключения тайных сфер?",
+      "da": "Har det betydning, i hvilken rækkefølge man kobler de hemmelige kugler fra?"
     },
     "z373": {
       "en": "The worn words ENTER CODE SEQUENCE on the lamp board",
@@ -1363,9 +1363,9 @@
       "da": "Uret på billedet til achievementet Office Space"
     },
     "z391": {
-      "en": "The bunker code in a special mode of the game",
-      "ru": "Код бункера в особом режиме игры",
-      "da": "Bunkerkoden i en særlig tilstand af spillet"
+      "en": "Would the lever accept another code if the screen above it were on?",
+      "ru": "Принял бы рычаг другой код, если бы экран над ним работал?",
+      "da": "Ville håndtaget godtage en anden kode, hvis skærmen over det var tændt?"
     },
     "z392": {
       "en": "The name alienRoom for the last room of the bunker",
@@ -1383,9 +1383,9 @@
       "da": "Fire firkanter ved siden af ordene ENTER CODE SEQUENCE"
     },
     "z396": {
-      "en": "Four sound clues and a different fifth recording",
-      "ru": "Четыре звуковые подсказки и пятая запись с другим кодом",
-      "da": "En anden kode på det femte lydspor"
+      "en": "Four active sound cues and a fifth that is disabled",
+      "ru": "Четыре звуковые подсказки включены, пятая отключена",
+      "da": "Fire lydsignaler er aktive, og det femte er slået fra"
     },
     "z404": {
       "en": "The number 23 on a hidden counter",
@@ -1568,9 +1568,9 @@
       "da": "Ansigt med maske på bagsiden af iam8bits pins"
     },
     "z813": {
-      "en": "Name and address of the email sender: 23 + 19 = 42 characters",
-      "ru": "Имя и адрес отправителя писем: 23 + 19 = 42 знака",
-      "da": "Navn og adresse på e-mailens afsender: 23 + 19 = 42 tegn"
+      "en": "The sender’s name and the part of the address before @ add up to 42 characters",
+      "ru": "В имени отправителя и части адреса до @ вместе 42 знака",
+      "da": "Afsenderens navn og den del af adressen, der står før @, giver tilsammen 42 tegn"
     },
     "z823": {
       "en": "Noise layer over the video on the Playdead site",
@@ -5987,13 +5987,13 @@
             {
               "text": {
                 "en": [
-                  "DarkMatter thought that printing worked again, then marked it as a false alarm."
+                  "DarkMatter thought printCheck worked again, then marked the report as a false alarm."
                 ],
                 "ru": [
-                  "Сообщение DarkMatter о том, что печать снова работает, оказалось ложной тревогой."
+                  "Сначала DarkMatter пишет, что printCheck снова работает. Затем в сообщении появляется пометка о ложной тревоге."
                 ],
                 "da": [
-                  "DarkMatter troede, at udskrivningen virkede igen, men markerede det så som falsk alarm."
+                  "DarkMatter troede, at printCheck virkede igen, men markerede så beskeden som falsk alarm."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/463106924708233216/1570605726680883283",
@@ -6620,13 +6620,13 @@
             {
               "text": {
                 "en": [
-                  "DarkMatter saw the same answer in 2026, and only with an empty field."
+                  "In 2026, DarkMatter saw the same message with the email field empty."
                 ],
                 "ru": [
-                  "У DarkMatter в 2026 году ответ тот же, и только при пустом поле."
+                  "В 2026 году DarkMatter видит то же сообщение при пустом поле электронной почты."
                 ],
                 "da": [
-                  "DarkMatter så det samme svar i 2026, og kun ved et tomt felt."
+                  "I 2026 så DarkMatter den samme besked med et tomt e-mailfelt."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/463106924708233216/1570791000937340979",
@@ -24110,13 +24110,13 @@
             {
               "text": {
                 "en": [
-                  "ghaith reports that the print function has stopped working."
+                  "ghaith reports that the word check has stopped working."
                 ],
                 "ru": [
-                  "Сообщение ghaith о том, что печать перестала работать."
+                  "ghaith сообщает, что проверка слов перестала работать."
                 ],
                 "da": [
-                  "ghaith fortæller, at udskrivningen er holdt op med at virke."
+                  "ghaith fortæller, at ordtjekket er holdt op med at virke."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/463106924708233216/1564631019347382273",
@@ -36289,13 +36289,13 @@
             {
               "text": {
                 "en": [
-                  "ripecentipede showed that the full name does not have the length of the field."
+                  "ripecentipede counted 25 bytes for Anthony T. Setrinamairé in UTF-8, including the final zero. The author field is 26 bytes long."
                 ],
                 "ru": [
-                  "Полное имя не совпадает с полем по длине (ripecentipede)."
+                  "По подсчёту ripecentipede, имя Anthony T. Setrinamairé занимает в UTF-8 25 байт с нулём в конце. Длина поля автора — 26 байт."
                 ],
                 "da": [
-                  "ripecentipede viste, at det fulde navn ikke har samme længde som feltet."
+                  "ripecentipede talte 25 byte for Anthony T. Setrinamairé i UTF-8 med det afsluttende nul. Feltet til navnet er på 26 byte."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/1533502540136845442",
@@ -45944,13 +45944,13 @@
             {
               "text": {
                 "en": [
-                  "Narbam found printing still down on 23 November 2026."
+                  "On 23 November 2026, Narbam reported that the word check on the site still failed."
                 ],
                 "ru": [
-                  "23 ноября 2026 года печать по-прежнему не работала (Narbam)."
+                  "23 ноября 2026 года Narbam пишет, что проверка слов на сайте по-прежнему не работает."
                 ],
                 "da": [
-                  "Narbam så, at udskrivningen stadig var nede den 23. november 2026."
+                  "Den 23. november 2026 skrev Narbam, at ordtjekket på siden stadig ikke virkede."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275526716194818/1574425978657050677",

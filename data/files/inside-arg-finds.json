@@ -32,12 +32,12 @@
    "kind": "source",
    "state": "source",
    "question": [
-    "Where in the game INSIDE does the ARG begin, and do its versions differ?",
-    "С чего в самой игре INSIDE начинается ARG и отличаются ли её версии?"
+    "Where does the ARG begin in INSIDE, and how do the game versions differ?",
+    "С чего начинается ARG в INSIDE и чем отличаются версии игры?"
    ],
    "answer": [
-    "It all starts inside the game: at the printer, on the laboratory windows and in a hidden sound file. Versions for different platforms have printer codes of their own. The versions also differ in small things, but none of these has become a step of the puzzle. On Android the printer prints nothing.",
-    "Начинается всё прямо в игре: с принтера, окон лаборатории и скрытого звука. На каждой платформе у принтера свои коды. Версии отличаются и мелочами, но шагом загадки ни одна из них не стала. А на Android принтер вообще ничего не печатает."
+    "The ARG begins in the game with the printer, the laboratory windows and a hidden sound file. PC and PS4 share the same printer codes. Cr4nkSt4r compared the PC, Switch and mobile versions. Apart from the printer codes, the differences seemed minor. Kappa reports that the printer on Android seems to print nothing.",
+    "В игре ARG начинается с принтера, окон лаборатории и скрытого звука. На ПК и PS4 коды принтера совпадают. Cr4nkSt4r сравнивает версии для ПК, Switch и мобильных устройств. Кроме кодов принтера, различия кажутся незначительными. По наблюдению Kappa, на Android принтер, похоже, ничего не печатает."
    ],
    "text": "INSIDE (2016)",
    "next": [],
@@ -254,8 +254,8 @@
     "Что спрятано в шуме звука image.wav?"
    ],
    "answer": [
-    "DarkMatter recovered a 610 by 376 pixel picture from image.wav. No second picture has been reported in the archived discussion. The numbers of the sound wave are the red, green and blue values of its pixels. The sound with the hidden picture plays in the room with the giant orb, before the boy reaches the Huddle. The other game sounds were tested too, and no second picture was found.",
-    "DarkMatter восстанавливает из image.wav изображение размером 610 × 376 пикселей. В архивном обсуждении нет сообщения о второй картинке. Числа звуковой волны задают красный, зелёный и синий цвет каждого пикселя. Звук со скрытой картинкой играет в комнате с большой сферой, прежде чем мальчик доберётся до Сгустка. Остальные звуки игры тоже проверили, но второй картинки не нашли."
+    "DarkMatter recovered a 610 × 376 pixel picture from image.wav. The waveform gives the red, green and blue values of each pixel. Meower reports that the sound plays very quietly in the room with the giant orb, before the boy reaches the Huddle. Kappa tested other game sounds and reported no new codes. The archived discussion mentions no second picture.",
+    "DarkMatter восстанавливает из image.wav картинку размером 610 × 376 пикселей. Значения звуковой волны задают красный, зелёный и синий цвет каждого пикселя. По словам Meower, звук едва слышен в комнате с большой сферой, прежде чем мальчик доберётся до Сгустка. Kappa сообщает, что проверки других звуков игры не дали новых кодов. В архивном обсуждении нет сообщения о второй картинке."
    ],
    "text": "andreas\\superSecret\\image.wav",
    "next": [],
@@ -1064,8 +1064,8 @@
     "Что изображено на стикерах коллекционного издания INSIDE?"
    ],
    "answer": [
-    "Orders opened on 6 March 2018. Buyers received the boxes in December 2019. A white sticker seals the black wrapping. It bears a number, a slash, dash or dot and part of a faint picture. The highest known number is -597 in the iam8bit video. The next highest is 478. Whether iam8bit kept -597 is unknown. The print run is unconfirmed. iam8bit announced the edition on 6 March 2018. Zet reported a limit of 2,000 physical copies of the PS4 game.",
-    "Заказы открылись 6 марта 2018 года. Покупатели получили коробки в декабре 2019 года. На белом стикере, скрепляющем чёрную обёртку, видны номер, косая черта, тире или точка и часть бледного рисунка. Самый большой номер виден в видео iam8bit (-597), следующий по величине 478. Остался ли -597 у iam8bit, неизвестно. Тираж не подтверждён. Число 2000 на карточке относится к игре для PS4, которую продавали и отдельно."
+    "iam8bit announced the edition and opened orders on 6 March 2018. Buyers received boxes in December 2019. A white sticker seals the black wrapping. It shows a number, a slash, dash or dot and part of a faint picture. The highest known number is -597 in the iam8bit video, followed by 478. Did iam8bit keep -597? Zet reports a limit of 2,000 copies of the PS4 game on disc. The number of collector’s boxes remains unconfirmed.",
+    "6 марта 2018 года iam8bit объявила об издании и открыла заказы. В декабре 2019 года покупатели получили коробки. Чёрную обёртку скрепляет белый стикер. На нём номер, косая черта, тире или точка и часть бледного рисунка. Самый большой известный номер — -597 из видео iam8bit, следующий — 478. Остался ли -597 у iam8bit? По словам Zet, тираж игры на диске для PS4 ограничили 2000 экземплярами. Тираж коллекционного издания не подтверждён."
    ],
    "text": "Collector's Edition (2019)\n/\n059",
    "next": [],
@@ -1267,8 +1267,8 @@
    "id": "sticker_backgrounds",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/sticker_backgrounds.html",
    "title": [
-    "Nine sticker backgrounds form an address",
-    "Девять фонов стикеров складываются в адрес"
+    "Nine sticker backgrounds reveal a printer and a page path",
+    "На девяти фрагментах фона со стикеров видны принтер и путь к странице"
    ],
    "section": "stickers",
    "kind": "result",
@@ -1278,8 +1278,8 @@
     "Что получится, если сложить девять едва заметных картинок со стикеров?"
    ],
    "answer": [
-    "A printer with the text dat/534brn9653f9j8mmd, and that's the address of a page on terminal41.link. The nine pieces repeat every 9 numbers. Members named them A to I, and in the finished picture they stand as IAB, CDE, FGH.",
-    "Принтер с надписью dat/534brn9653f9j8mmd, а это адрес страницы на terminal41.link. Фрагментов девять, и повторяются они через каждые 9 номеров. Игроки обозначили их буквами от A до I. На готовой картинке порядок такой: IAB, CDE, FGH."
+    "A printer with the text dat/534brn9653f9j8mmd, the path to a page on terminal41.link. The nine pieces repeat every 9 numbers. Members named them A to I, and in the finished picture they stand as IAB, CDE, FGH.",
+    "Принтер с надписью dat/534brn9653f9j8mmd, это путь к странице на terminal41.link. Фрагментов девять, и повторяются они через каждые 9 номеров. Игроки обозначили их буквами от A до I. На готовой картинке порядок такой: IAB, CDE, FGH."
    ],
    "text": "dat/534brn9653f9j8mmd",
    "next": [],
@@ -1595,12 +1595,12 @@
    "kind": "page",
    "state": "page",
    "question": [
-    "What does playdead.com answer when the printer button is pressed with an empty field?",
-    "Что отвечает playdead.com, если нажать кнопку с принтером при пустом поле?"
+    "What did the browser show when a visitor clicked the printer icon on playdead.com with the email field empty?",
+    "Что показывал браузер, если на playdead.com нажать значок принтера и оставить поле электронной почты пустым?"
    ],
    "answer": [
-    "The page writes three lines: the gateway is established, the encryption is approved, and no message was received. It is a normal answer of the site script and not a code. It still appeared in November 2026, although printing itself no longer worked.",
-    "Страница пишет три строки: связь установлена, шифрование одобрено, сообщение не получено. Это обычный ответ скрипта сайта, кода в нём нет. В ноябре 2026 года он ещё появлялся, хотя сама печать уже не работала."
+    "The browser prepared three lines for printing. They said the gateway was open, encryption was approved and no message had arrived. The script supplied this text without sending a word for the server to check. In November 2026, DarkMatter still saw the message with the field empty, even though the word check failed.",
+    "Браузер готовил три строки для печати. В них говорилось, что связь установлена, шифрование одобрено и сообщение не получено. Скрипт подставлял готовый текст без запроса на проверку слова. В ноябре 2026 года DarkMatter всё ещё видит это сообщение при пустом поле, хотя проверка слов уже не работает."
    ],
    "text": "LIMBO INSIDE\n/-comms gateway established............/\n/-..................encryption approved/\n/-..................no message received/\nyour email address\n© 2023 Playdead. All rights reserved.\nCopenhagen, Denmark - Privacy Policy",
    "next": [],
@@ -1628,8 +1628,8 @@
      "date": "2026-11-13",
      "role": "confirmed",
      "who": "DarkMatter",
-     "en": "DarkMatter found that this answer still appears with an empty field, although the print server no longer works.",
-     "ru": "Проверка DarkMatter: при пустом поле этот ответ всё ещё появляется, хотя сервер печати уже не работает.",
+     "en": "DarkMatter still saw the message with the email field empty. Cr4nkSt4r still reported server error 500.",
+     "ru": "DarkMatter по-прежнему видит сообщение при пустом поле электронной почты. Cr4nkSt4r сообщает о той же ошибке сервера 500.",
      "link": "https://discord.com/channels/460626942190813184/463106924708233216/1570791000937340979"
     }
    ]
@@ -2137,8 +2137,8 @@
    "id": "xbox_strings",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/xbox_strings.html",
    "title": [
-    "Xbox printer: 48 strings",
-    "Принтер на Xbox: 48 строк"
+    "The Xbox printer has 47 distinct strings. One appears twice in the circle",
+    "У принтера Xbox 47 разных строк. В круге одна повторяется"
    ],
    "section": "printer",
    "kind": "code",
@@ -2148,8 +2148,8 @@
     "Какие строки печатает принтер на Xbox?"
    ],
    "answer": [
-    "The Xbox printer has 47 different strings. 35 long strings of 36 signs and 12 short ones. The circle uses one long string twice. Counting that repeat gives 48 strings. The long ones form a circle, the short ones are still unread. The set was first seen on 25 June 2018 and probably came with an update. A check of the game files for this map: the later Windows version from the Xbox store holds the 41 PC strings instead.",
-    "У принтера на Xbox 47 разных строк. 35 длинных по 36 знаков и 12 коротких. В круге одну длинную строку использовали дважды. С повтором получается 48 строк. Из длинных складывается круг, короткие пока не прочитаны. Впервые этот набор увидели 25 июня 2018 года, вероятно, он пришёл с обновлением. Проверка файлов игры для этой карты: в более поздней версии для Windows из магазина Xbox лежит 41 строка с ПК."
+    "The Xbox printer has 47 different strings. 35 long strings of 36 signs and 12 short ones. The circle uses one long string twice. Counting that repeat gives 48 strings. The long ones form a circle, the short ones are still unread. On 25 June 2018, Pitch Bright reported a 36-character string. An update may have introduced the new strings. A check of the game files for this map: the later Windows version from the Xbox store holds the 41 PC strings instead.",
+    "У принтера на Xbox 47 разных строк. 35 длинных по 36 знаков и 12 коротких. В круге одну длинную строку использовали дважды. С повтором получается 48 строк. Из длинных складывается круг, короткие пока не прочитаны. 25 июня 2018 года Pitch Bright сообщает о строке из 36 знаков. Новые строки могли появиться с обновлением. Проверка файлов игры для этой карты: в более поздней версии для Windows из магазина Xbox лежит 41 строка с ПК."
    ],
    "text": "--------------////////--------------\n--------------////////--------------\n-----------///---..-..///---------/-\n---------///-//////////////------/--\n-------//-../---//-//--//////---/-/-\n-------//...--.......--.--.//-------\n------/...-...---.--...-.-.../------\n-----/...--..-....---.......-./-----\n-----/......-.///////////-/-///-----\n----/------//////////////-------/-/-\n----/.-.....--.-/////-//////-///----\n----/.......-.......--.-...-.../----\n---/-----//..--...-..--..//---------\n---/..-..--...-.//--/////////////---\n---/..-...-.--.-..-..-.....--.--/---\n---/...-.--....--.--...-.......//---\n---/........--.../////-/--////-//---\n--/---/..--..//--/--/////-////------\n--/..-.-.--....--.--....-......../--\n--/...--.-......-.-///////////////--\n--/...-.---.-..-..///--////--/--//--\n--/..........-......-..-.-..-.-.//--\n-/...--..--.-..-...-.--....-..--.//-\n-/....---......-..--....--.....////-\n-/....--.--.--.--.-../-////---/////-\n-/....--.-.....--..-..//--/////////-\n-/..........-......./-//-////--////-\n-/....................-.--.--.--///-\n/.....--.--...-...--....-...////////\n/.....--..-..-.....-.--...-//---////\n/.....-..-..----.....--.///-/-//////\n/......-.-..--.-......-...---./-////\n/......-..-...-.-..-.....///////////\n/...........--.......-...-..-/-/////\n/...........-.........-.--/-//-/////\n/............-........./-//-//-/////\n---.-.--------.-.--.----.---\n-..-.--..----..-....\n.-.--.....-.-.-------..-.-\n.-.-.-.------------\n.-..---....--.-.---\n.-..-.-.-.--\n.-..-.-.-.-...............\n..-.------..-.-\n..-.-.--.-....--\n..-.-.-.-.-...\n...-.-.-.-.......\n.......--------\n48 strings",
    "next": [],
@@ -2427,8 +2427,8 @@
     "Почему в круге Xbox стоит знак ! там, где в слове нужна буква S?"
    ],
    "answer": [
-    "Members think it is a typo by the studio. In Braille the sign ! differs from S by one dot, and the site accepts the word with a normal S. In 2026 DarkMatter still found the sign suspicious and suggested a possible typo.",
-    "Игроки считают, что это опечатка студии. В шрифте Брайля ! и S отличаются одной точкой, а сайт принимает слово с обычной S. Playdead опечатку не подтверждала, и в 2026 году знак всё ещё казался подозрительным (DarkMatter)."
+    "Players thought the ! might be a typo. In Braille, ! and S differ by one dot. In 2018, playdead.com accepted NEWPLANETDISCOVERED with an S. In 2026, DarkMatter recalled that interpretation but still found the sign suspicious.",
+    "По мнению игроков, восклицательный знак мог быть опечаткой. В шрифте Брайля ! и S отличаются одной точкой. В 2018 году playdead.com принимал NEWPLANETDISCOVERED с буквой S. В 2026 году DarkMatter вспоминает эту догадку, но знак по-прежнему вызывает сомнения."
    ],
    "text": "?",
    "next": [
@@ -2871,12 +2871,12 @@
    "kind": "code",
    "state": "solved",
    "question": [
-    "What does the Switch printer print once the controllers are disconnected in the right order?",
-    "Что напечатает принтер на Switch, если отключать контроллеры в правильном порядке?"
+    "What does the Switch printer print after you disconnect and reconnect the Joy-Con controllers in the correct order?",
+    "Что напечатает принтер на Switch, если отключать и снова подключать Joy-Con в правильном порядке?"
    ],
    "answer": [
-    "A new string in Morse code, and each controller colour has its own: blue R2G2B6, red R3G1B1, grey R3G3B3, pink R5G1B5, green R1G4B1, yellow R3G3B0. An invented purple gave the string of pink, so mechler supposed that the game takes the closest colour. The game code that Kira posted in 2026 holds eight strings, and only six of them are different.",
-    "Новую строку азбукой Морзе, свою для каждого цвета контроллера: синий R2G2B6, красный R3G1B1, серый R3G3B3, розовый R5G1B5, зелёный R1G4B1, жёлтый R3G3B0. Придуманный фиолетовый дал строку розового, и появилась догадка, что игра берёт ближайший цвет (mechler). В коде игры, выложенном в 2026 году (Kira), восемь строк, но разных среди них только шесть."
+    "The new Morse sequence contains two codes. The table by mechler links them to Joy-Con colours. Blue gives R2G2B6, red R3G1B1, grey R3G3B3, pink R5G1B5, green R1G4B1 and yellow R3G3B0. TheMysticalBard tried a custom purple and got the pink code. Could the game choose the closest colour, as mechler suggested? In 2026, Kira posted game code with eight entries, six of them distinct.",
+    "В новой строке азбукой Морзе два кода. В таблице mechler у синего Joy-Con код R2G2B6, у красного R3G1B1, у серого R3G3B3, у розового R5G1B5, у зелёного R1G4B1, у жёлтого R3G3B0. TheMysticalBard задаёт фиолетовый цвет и получает код розового. По догадке mechler, игра выбирает ближайший цвет. В 2026 году Kira показывает код игры с восемью строками, из них шесть разных."
    ],
    "text": "■□■■□■□□■□■□■■□■■□■■□□■■□■■□■□□■□■□■■□■■□■■□□■■□■□■□■□□■■□■□■□■□■\n■□■■□■□□■□■□■□■■□■■□□■■□■■□■□□■□■■□■■□■■□■■□□■■□■□■□■□□■□■■□■■□■■□■■\n■□■■□■□□■□■□■□■■□■■□□■■□■■□■□□■□■□■□■■□■■□□■■□■□■□■□□■□■□■□■■□■■\n■□■■□■□□■□■□■□■□■□□■■□■■□■□□■□■■□■■□■■□■■□□■■□■□■□■□□■□■□■□■□■\n■□■■□■□□■□■■□■■□■■□■■□□■■□■■□■□□■□■□■□■□■■□□■■□■□■□■□□■□■■□■■□■■□■■\n■□■■□■□□■□■□■□■■□■■□□■■□■■□■□□■□■□■□■■□■■□□■■□■□■□■□□■■□■■□■■□■■□■■",
    "next": [],
@@ -3080,8 +3080,8 @@
    "id": "pity_this",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/pity_this.html",
    "title": [
-    "PITY THIS: the words on laboratory window 03",
-    "PITY THIS: слова на окне 03 в лаборатории"
+    "The numbers on laboratory window 03 spell PITY THIS",
+    "Числа на окне 03 в лаборатории дают PITY THIS"
    ],
    "section": "game_world",
    "kind": "result",
@@ -3132,8 +3132,8 @@
    "id": "busy_monster",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/busy_monster.html",
    "title": [
-    "BUSY MONSTER: the words on laboratory window 04",
-    "BUSY MONSTER: слова на окне 04 в лаборатории"
+    "The numbers on laboratory window 04 spell BUSY MONSTER",
+    "Числа на окне 04 в лаборатории дают BUSY MONSTER"
    ],
    "section": "game_world",
    "kind": "result",
@@ -3184,15 +3184,15 @@
    "id": "manun_kind",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/manun_kind.html",
    "title": [
-    "MANUN KIND: the word on laboratory window 4",
-    "MANUN KIND: слово на окне 4 в лаборатории"
+    "The numbers on laboratory window 4 spell MANUN KIND",
+    "Числа на окне 4 в лаборатории дают MANUN KIND"
    ],
    "section": "game_world",
    "kind": "result",
    "state": "solved",
    "question": [
-    "Is MANUN KIND on laboratory window 4 a misspelling of \"mankind\"?",
-    "MANUN KIND на окне 4: это опечатка в слове «mankind»?"
+    "The numbers on laboratory window 4 spell MANUN KIND. Is that a misspelling of “mankind”?",
+    "Числа на окне 4 в лаборатории дают MANUN KIND. Это опечатка в слове «mankind»?"
    ],
    "answer": [
     "No. It is \"manunkind\", a word from the poem \"pity this busy monster, manunkind\" by E. E. Cummings. i_hate_drm first read it as \"man unkind\" and corrected this in the same post.",
@@ -3243,8 +3243,8 @@
    "kind": "source",
    "state": "source",
    "question": [
-    "Where do the words on the three laboratory windows come from, and what are they for?",
-    "Откуда слова на трёх окнах лаборатории и что они дают?"
+    "Where do the words decoded from the numbers on three laboratory windows come from? What do they help solve?",
+    "Откуда взяты слова, которые дают числа на трёх окнах лаборатории? Что они помогают разгадать?"
    ],
    "answer": [
     "They are the first line of the poem \"pity this busy monster, manunkind\" by E. E. Cummings. The poem also turned out to be a key. Lay the dashes and dots from the macOS printer over it, and the dots fall on the letters of \"hibernation in progress reboot pending\".",
@@ -3388,8 +3388,8 @@
    "id": "contributors",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/contributors.html",
    "title": [
-    "Names in the list of contributors on terminal41.link",
-    "Имена в списке участников на terminal41.link"
+    "Name hashes in the contributor list on terminal41.link",
+    "Хеши имён в списке участников на terminal41.link"
    ],
    "section": "saf_dat",
    "kind": "result",
@@ -3568,8 +3568,8 @@
     "Что даёт 42-й шаг игры «Жизнь» на картинке со вторым жёлудем?"
    ],
    "answer": [
-    "It shows which pixels to invert. Take the pattern Acorn after 42 steps, lay it over the picture, and the words FOR_ CIPHER come out while the damaged pixels are corrected. The number to use is written on the picture itself: 42.",
-    "Он показывает, какие точки поменять на обратные. Берём фигуру «Жёлудь» после 42 шагов, накладываем на картинку, и проступают слова FOR_ CIPHER, а испорченные точки исправляются. Нужное число написано прямо на картинке: 42."
+    "The picture shows the number 42. Run the Acorn pattern in Conway’s Game of Life for 42 steps. Lay the result over the picture and invert the pixels under the live cells. This restores parts of the picture and reveals FOR_ CIPHER. The fourth letter is still unclear.",
+    "На картинке стоит число 42. В игре «Жизнь» Конвея сделайте 42 шага с фигурой «Жёлудь». Наложите результат на картинку и обратите цвета точек под живыми клетками. Часть рисунка восстановится, и проступит надпись FOR_ CIPHER. Четвёртую букву по-прежнему трудно разобрать."
    ],
    "text": "Game of Life\nseed acorn, generation 42",
    "next": [],
@@ -3727,8 +3727,8 @@
    "kind": "find",
    "state": "open",
    "question": [
-    "Who is AnSet, the author named in the damaged picture?",
-    "Кто такой AnSet, записанный автором повреждённой картинки?"
+    "Who does AnSet refer to in the author field of the damaged image?",
+    "Кого обозначает AnSet в поле автора повреждённой картинки?"
    ],
    "answer": [
     "The damaged picture credits AnSet. The letters could be short for Anthony Setrinamairé, the sender of the emails. The author field has room for 26 bytes. Andreas Normand Grøntved, the name in the printer image, fits that space with the final zero. A longer name may once have stood there. Who signed the original picture?",
@@ -3803,8 +3803,8 @@
     "Правда ли, что AnSet это сокращение от Anthony T. Setrinamairé?"
    ],
    "answer": [
-    "EropKol supposed so in December 2025, because the first letters of both names give AnSet, and DarkMatter found it promising. Anthony T. Setrinamairé is the name behind the address that sent the emails in zeros and ones. But in August 2026 ripecentipede showed that the full name does not fit the length of the author field, while Andreas Normand Grøntved does. Playdead has not confirmed any reading.",
-    "Такая догадка появилась в декабре 2025 года (EropKol): из начальных букв имени и фамилии как раз выходит AnSet. DarkMatter видит в этом шаг вперёд. А с именем Anthony T. Setrinamairé связан адрес, с которого приходили письма из нулей и единиц. Но в августе 2026 года выяснилось (ripecentipede), что полное имя не сходится с длиной поля автора, а вот Andreas Normand Grøntved подходит. Playdead ни одну версию не подтвердила."
+    "In December 2025, EropKol suggested that AnSet combined the start of Anthony with the start of Setrinamairé. DarkMatter found this promising. The address that sent the binary emails appeared to be linked to Anthony T. Setrinamairé. In August 2026, ripecentipede compared the names in UTF-8, including the final zero. Anthony T. Setrinamairé takes 25 bytes. Andreas Normand Grøntved takes 26, exactly the field length. That alone cannot identify the author.",
+    "В декабре 2025 года EropKol предлагает прочесть AnSet как начало имени Anthony и фамилии Setrinamairé. DarkMatter видит в этом шаг вперёд. С адресом отправителя писем из нулей и единиц связывали имя Anthony T. Setrinamairé. В августе 2026 года ripecentipede сравнивает длину имён в UTF-8 с нулём в конце. Anthony T. Setrinamairé занимает 25 байт, Andreas Normand Grøntved — 26, ровно столько, сколько занимает поле. Одна длина не указывает на автора."
    ],
    "text": "Anthony T. Setrinamairé",
    "next": [
@@ -3851,8 +3851,8 @@
      "date": "2026-08-02",
      "role": "clue",
      "who": "ripecentipede",
-     "en": "ripecentipede found that the full name Anthony T. Setrinamairé does not fit the length of the author field.",
-     "ru": "Полное имя Anthony T. Setrinamairé не подходит к полю автора по длине (ripecentipede).",
+     "en": "ripecentipede counted 25 bytes for Anthony T. Setrinamairé in UTF-8, including the final zero. The author field is 26 bytes long.",
+     "ru": "По подсчёту ripecentipede, имя Anthony T. Setrinamairé занимает в UTF-8 25 байт с нулём в конце. Длина поля автора — 26 байт.",
      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1533502540136845442"
     },
     {
@@ -4917,8 +4917,8 @@
      "date": "2026-10-27",
      "role": "site_change",
      "who": "ghaith",
-     "en": "ghaith reported that the print function had stopped working. Their screenshot shows server error 500, also for the known word LIFEDETECTED.",
-     "ru": "Печать перестала работать. На снимке экрана от ghaith сервер отвечает ошибкой 500 даже на известное слово LIFEDETECTED.",
+     "en": "ghaith reported that the word check had stopped working. The screenshot shows that the server returned error 500 three times for LIFEDETECTED. The site had accepted this word before.",
+     "ru": "ghaith сообщает, что проверка слов перестала работать. На снимке видно, что при проверке LIFEDETECTED сервер трижды вернул ошибку 500. Раньше сайт принимал это слово.",
      "link": "https://discord.com/channels/460626942190813184/463106924708233216/1564631019347382273"
     },
     {
@@ -12821,12 +12821,12 @@
    "kind": "find",
    "state": "answered",
    "question": [
-    "Does printing on playdead.com still work?",
-    "Работает ли ещё печать на playdead.com?"
+    "What happened to the word check on playdead.com?",
+    "Что случилось с проверкой слов на playdead.com?"
    ],
    "answer": [
-    "No. Playdead removed the printer button on 26 March 2020, but words could still be sent with the browser command printCheck. On 27 October 2026 that stopped too: the server returns error 500 even for LIFEDETECTED. Playdead gave no reason.",
-    "Нет. 26 марта 2020 года Playdead убрала кнопку с принтером, но слово ещё можно было отправить командой printCheck в консоли браузера. 27 октября 2026 года перестало работать и это: сервер отвечает ошибкой 500 даже на LIFEDETECTED. Причину студия не назвала."
+    "On 26 March 2020, TranceFormation noticed that the printer button was gone. Visitors could still check words with printCheck in the browser console. On 27 October 2026, ghaith showed that the server returned error 500 even for LIFEDETECTED, a word it had accepted before. The cause remains unknown.",
+    "26 марта 2020 года TranceFormation сообщает, что кнопка с принтером исчезла. Слова ещё можно было проверить командой printCheck в консоли браузера. На снимке ghaith от 27 октября 2026 года сервер возвращает ошибку 500 даже для LIFEDETECTED. Раньше он принимал это слово. Причина сбоя неизвестна."
    ],
    "text": "",
    "next": [
@@ -12865,16 +12865,16 @@
      "date": "2026-10-27",
      "role": "site_change",
      "who": "ghaith",
-     "en": "ghaith reported that the print function had stopped working. Their screenshot shows server error 500, also for the known word LIFEDETECTED.",
-     "ru": "Печать перестала работать. На снимке экрана от ghaith сервер отвечает ошибкой 500 даже на известное слово LIFEDETECTED.",
+     "en": "ghaith reported that the word check had stopped working. The screenshot shows that the server returned error 500 three times for LIFEDETECTED. The site had accepted this word before.",
+     "ru": "ghaith сообщает, что проверка слов перестала работать. На снимке видно, что при проверке LIFEDETECTED сервер трижды вернул ошибку 500. Раньше сайт принимал это слово.",
      "link": "https://discord.com/channels/460626942190813184/463106924708233216/1564631019347382273"
     },
     {
      "date": "2026-11-13",
      "role": "refuted",
      "who": "DarkMatter",
-     "en": "DarkMatter thought that printing worked again, then marked it as a false alarm.",
-     "ru": "Сообщение DarkMatter о том, что печать снова работает, оказалось ложной тревогой.",
+     "en": "DarkMatter thought printCheck worked again, then marked the report as a false alarm.",
+     "ru": "Сначала DarkMatter пишет, что printCheck снова работает. Затем в сообщении появляется пометка о ложной тревоге.",
      "link": "https://discord.com/channels/460626942190813184/463106924708233216/1570605726680883283"
     },
     {
@@ -14017,15 +14017,15 @@
    "id": "new_27",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/new_27.html",
    "title": [
-    "A small globe with the Huddle inside",
-    "Маленький глобус с Huddle внутри"
+    "A small glass sphere with the Huddle inside",
+    "Маленький стеклянный шар с Huddle внутри"
    ],
    "section": "game_world",
    "kind": "find",
    "state": "answered",
    "question": [
-    "What is the globe with a tiny Huddle in the files of the secret bunker?",
-    "Что за глобус с крошечным Huddle лежит в файлах тайного бункера?"
+    "What is the glass sphere with a tiny Huddle inside in the files for the secret bunker?",
+    "Что за стеклянный шар с крошечным Huddle внутри есть в файлах тайного бункера?"
    ],
    "answer": [
     "All seven versions have an inactive globe in the red room of the bunker. Its name suggests the water tank that holds the Huddle, the mass of bodies at the end of INSIDE. The five supports alone cannot establish which tank the globe represents.",
@@ -14563,8 +14563,8 @@
    "id": "new_37",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/new_37.html",
    "title": [
-    "The words \"the end\" on a cut sheet of frames",
-    "Слова «the end» на вырезанном листе с кадрами"
+    "The words “the end” in the frames for four disabled screens",
+    "Слова «the end» в кадрах для четырёх выключенных экранов"
    ],
    "section": "bunker",
    "kind": "find",
@@ -15959,8 +15959,8 @@
    "id": "z81",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z81.html",
    "title": [
-    "Ford, 42 and 108 as a nod to the TV series Lost",
-    "Ford, 42 и 108 как отсылка к сериалу «Остаться в живых»"
+    "Could Ford, 42 and 108 refer to the TV series Lost?",
+    "Могут ли Ford, 42 и 108 отсылать к сериалу «Остаться в живых»?"
    ],
    "section": "trailer",
    "kind": "find",
@@ -17046,8 +17046,8 @@
    "id": "z166",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z166.html",
    "title": [
-    "Clock clicks in the Rover video on YouTube",
-    "Щелчки часов в ролике с вездеходом на YouTube"
+    "Clicks that sound like a clock in the Rover video on YouTube",
+    "Щелчки, похожие на тиканье часов, в ролике с вездеходом на YouTube"
    ],
    "section": "transmission",
    "kind": "find",
@@ -17687,8 +17687,8 @@
    "id": "z187",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z187.html",
    "title": [
-    "Sticker number 000",
-    "Стикер с номером 000"
+    "Is there a sticker numbered 000?",
+    "Есть ли стикер с номером 000?"
    ],
    "section": "stickers",
    "kind": "find",
@@ -19952,8 +19952,8 @@
    "id": "z217",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z217.html",
    "title": [
-    "Trying all variants of the sticker grid by computer",
-    "Перебор всех вариантов сетки стикеров на компьютере"
+    "Could a computer try every version of the sticker grid?",
+    "Можно ли перебрать на компьютере все варианты сетки стикеров?"
    ],
    "section": "stickers",
    "kind": "find",
@@ -20915,8 +20915,8 @@
    "id": "z284",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z284.html",
    "title": [
-    "41 art cards instead of 40 in a Collector's Edition",
-    "41 карточка вместо 40 в коллекционном издании"
+    "otanim received 41 art cards instead of 40",
+    "В экземпляре otanim оказалась 41 карточка вместо 40"
    ],
    "section": "stickers",
    "kind": "find",
@@ -22352,8 +22352,8 @@
    "id": "z364",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z364.html",
    "title": [
-    "The cut Kaypro computer over the bunker lever",
-    "Вырезанный компьютер Kaypro над рычагом бункера"
+    "A picture of a Kaypro screen above the bunker lever",
+    "Изображение экрана Kaypro над рычагом в бункере"
    ],
    "section": "bunker",
    "kind": "find",
@@ -22620,8 +22620,8 @@
    "id": "z367",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z367.html",
    "title": [
-    "A code in the names of the achievements",
-    "Код в названиях достижений"
+    "Is there a code in the achievement names?",
+    "Есть ли код в названиях достижений?"
    ],
    "section": "bunker",
    "kind": "find",
@@ -22981,8 +22981,8 @@
    "id": "z370",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z370.html",
    "title": [
-    "Why 14 codes open the bunker door",
-    "Почему дверь бункера открывают 14 кодов"
+    "Why the bunker code has 14 starting points",
+    "Почему код бункера можно начинать с любого из 14 движений"
    ],
    "section": "bunker",
    "kind": "find",
@@ -23135,8 +23135,8 @@
    "id": "z372",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z372.html",
    "title": [
-    "A special order of unplugging the secret orbs",
-    "Особый порядок отключения тайных сфер"
+    "Does it matter in which order you unplug the secret orbs?",
+    "Важен ли порядок отключения тайных сфер?"
    ],
    "section": "bunker",
    "kind": "find",
@@ -24060,8 +24060,8 @@
    "kind": "find",
    "state": "answered",
    "question": [
-    "Why does the last lit lamp on the board go out after a visit to the bunker?",
-    "Почему последняя лампа на щите гаснет после похода в бункер?"
+    "Does the bunker door have to open for lamp 2 to go dark?",
+    "Обязательно ли открывать дверь бункера, чтобы погасла лампа 2?"
    ],
    "answer": [
     "Pitch Bright saw only lamp 2 stay lit after the giant orb. When the room loaded again, all 13 lamps were dark even before the bunker door opened. In a test by kela, the lamp went out when the door opened. Dal saw it go out after the boy died. Lamp 2 and the lever respond to different conditions.",
@@ -24279,15 +24279,15 @@
    "id": "z391",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z391.html",
    "title": [
-    "The bunker code in a special mode of the game",
-    "Код бункера в особом режиме игры"
+    "Would the lever accept another code if the screen above it were on?",
+    "Принял бы рычаг другой код, если бы экран над ним работал?"
    ],
    "section": "bunker",
    "kind": "find",
    "state": "refuted",
    "question": [
-    "Could the bunker lever accept another code in a special mode of the game?",
-    "Может ли рычаг бункера принять другой код в особом режиме игры?"
+    "Would the bunker lever accept a different code if the screen above it were on?",
+    "Примет ли рычаг в бункере другой код, если включить экран над ним?"
    ],
    "answer": [
     "No. The level data hold one code for the lever (EropKol), and the script of the cut console accepts only the same 14 moves (Meower). The program of the lever names one more password, left, left, up, right (Penta). In grky's opinion it is probably only a default value, and the level holds the real code. Raezores asked because the big test of 2023 ran in the normal mode, without the console over the lever.",
@@ -24669,15 +24669,15 @@
    "id": "z396",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z396.html",
    "title": [
-    "Four sound clues and a different fifth recording",
-    "Четыре звуковые подсказки и пятая запись с другим кодом"
+    "Four active sound cues and a fifth that is disabled",
+    "Четыре звуковые подсказки включены, пятая отключена"
    ],
    "section": "bunker",
    "kind": "find",
    "state": "open",
    "question": [
-    "Why does the disabled fifth recording contain LLURRRRRRRRRRR instead of the bunker code?",
-    "Почему в отключённой пятой записи вместо кода бункера звучит LLURRRRRRRRRRR?"
+    "Why does the disabled fifth sound cue specify LLURRRRRRRRRRR instead of the bunker code?",
+    "Почему для отключённой пятой подсказки задано LLURRRRRRRRRRR вместо кода бункера?"
    ],
    "answer": [
     "EropKol called this hint the broken one, and it is switched off. grky thought LLUR was probably the default value. The four active hints give URLLLUURLRRRUU. EropKol found no second code for the bunker door. The door has no other code, and no place in the game was found that accepts the wrong one.",
@@ -24729,7 +24729,7 @@
      "role": "attempt",
      "who": "ghaith",
      "en": "ghaith switched it on instead of the normal hint and recorded the sound.",
-     "ru": "Участник с ником ghaith включил пятую запись вместо обычной и записал звук.",
+     "ru": "ghaith отключает обычную подсказку, включает пятую и записывает звук.",
      "link": "https://discord.com/channels/460626942190813184/460626942190813186/1494110374847578335"
     },
     {
@@ -28797,15 +28797,15 @@
    "id": "z813",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/z813.html",
    "title": [
-    "Name and address of the email sender: 23 + 19 = 42 characters",
-    "Имя и адрес отправителя писем: 23 + 19 = 42 знака"
+    "The sender’s name and the part of the address before @ add up to 42 characters",
+    "В имени отправителя и части адреса до @ вместе 42 знака"
    ],
    "section": "website",
    "kind": "find",
    "state": "open",
    "question": [
-    "Is it a coincidence that Anthony's name and address have 23 and 19 characters, 42 together?",
-    "Случайно ли в имени Anthony 23 знака, а в адресе 19, то есть вместе 42?"
+    "Is it a coincidence that the 23 characters in Anthony T. Setrinamairé and the 19 before @ in the email address total 42?",
+    "В имени Anthony T. Setrinamairé 23 знака. В почтовом адресе до @ ещё 19. Случайно ли в сумме получается 42?"
    ],
    "answer": [
     "The count is right: \"Anthony T. Setrinamairé\" has 23 characters, and the address has 19 before the @ sign. The number 42 occurs in the puzzle more than once, but this match has led nowhere so far. DarkMatter also does not expect a meaning.",
@@ -28848,8 +28848,8 @@
      "date": "2020-02-01",
      "role": "clue",
      "who": "Pitch Bright",
-     "en": "The strange letters of the address make 19.",
-     "ru": "Странных букв в адресе 19.",
+     "en": "There are 19 letters before @ in the email address.",
+     "ru": "До @ в почтовом адресе 19 букв.",
      "link": "https://discord.com/channels/460626942190813184/461275582970462209/673010738675056640"
     },
     {
