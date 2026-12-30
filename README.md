@@ -191,7 +191,7 @@ On 28 February CRUSADER2 identified two INSIDE illustrations missing from the fa
 <tr>
 <td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="204" alt="2025 · The boy on the beach in Kappa’s mod of 5 November 2026"></a></td>
 <td width="685" colspan="2" valign="middle">On 25 October ghaith showed two cut scenes. In one, the Huddle releases the boy on the beach. In the other, the boy’s head explodes.<br>
-The picture comes from Kappa’s mod of 5 November 2026.<br>
+The image from Kappa’s mod of November 5, 2026, shows the disabled beach scene.<br>
 On 22 December Oddheader featured INSIDE in a video. On 23 and 24 December TheNinjaDefuse and ColinFrick filled three gaps in the pattern with stickers 476, 072 and 317.</td>
 </tr>
 <tr>

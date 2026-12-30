@@ -12644,7 +12644,7 @@ Drengen så ud til at se på sig selv gennem ruden.
 <details>
 <summary><b>Flere bidrag (44)</b></summary>
 
-<a id="puzzle-cover_clock"></a><h4>Uret på PS4-coveret viser 12.12</h4>
+<a id="puzzle-cover_clock"></a><h4>Urene på PS4-omslaget og på kontoret</h4>
 <table>
 <tr><td width=132 align=center>
 

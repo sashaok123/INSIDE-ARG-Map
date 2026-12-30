@@ -12715,7 +12715,7 @@ twinysam включил часть этих сведений в свою пра�
 <details>
 <summary><b>Ещё 44 записи</b></summary>
 
-<a id="puzzle-cover_clock"></a><h4>Часы на обложке издания для PS4: 12:12</h4>
+<a id="puzzle-cover_clock"></a><h4>Часы на обложке PS4 и в кабинете</h4>
 <table>
 <tr><td width=132 align=center>
 

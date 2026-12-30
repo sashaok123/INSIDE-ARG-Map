@@ -321,11 +321,11 @@ Keep the camera and light in place.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=cover-detail-clock"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="The clock at 12:12 on the PS4 cover"></a></td><td width="880" colspan="2" valign="middle"><b>The clock at 12:12 on the PS4 cover</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=cover-detail-clock"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="The clocks on the PS4 cover and in the office"></a></td><td width="880" colspan="2" valign="middle"><b>The clocks on the PS4 cover and in the office</b></td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=cover-detail-clock"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. The clock at 12:12 on the PS4 cover"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=cover-detail-clock"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. The clocks on the PS4 cover and in the office"></a>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-1.svg" width="100%" alt=""></picture>

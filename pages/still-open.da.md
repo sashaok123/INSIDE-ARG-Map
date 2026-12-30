@@ -322,11 +322,11 @@ Lad kameraet og lyskilden stå samme sted.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=cover-detail-clock"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Uret på PS4-coveret viser 12.12"></a></td><td width="880" colspan="2" valign="middle"><b>Uret på PS4-coveret viser 12.12</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=cover-detail-clock"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Urene på PS4-omslaget og på kontoret"></a></td><td width="880" colspan="2" valign="middle"><b>Urene på PS4-omslaget og på kontoret</b></td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=cover-detail-clock"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Uret på PS4-coveret viser 12.12"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=cover-detail-clock"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Urene på PS4-omslaget og på kontoret"></a>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-1.svg" width="100%" alt=""></picture>

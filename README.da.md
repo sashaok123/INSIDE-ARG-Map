@@ -192,7 +192,7 @@ Den 28. februar pegede CRUSADER2 på to tegninger fra INSIDE i en artikel i App 
 <tr>
 <td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="204" alt="2025 · Drengen på stranden i Kappas mod fra 5. november 2026"></a></td>
 <td width="685" colspan="2" valign="middle">Den 25. oktober viste ghaith to scener, som ikke kom med i spillet. I den ene slipper Huddle drengen fri på stranden. I den anden eksploderer drengens hoved.<br>
-Billedet er fra Kappas mod fra den 5. november 2026.<br>
+Billedet fra Kappas mod fra 5. november 2026 viser den deaktiverede scene på stranden.<br>
 Den 22. december viste Oddheader INSIDE i en video. Den 23. og 24. december udfyldte TheNinjaDefuse og ColinFrick tre huller i rækken med mærkerne 476, 072 og 317.</td>
 </tr>
 <tr>
