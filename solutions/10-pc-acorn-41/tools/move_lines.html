@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- Move the 32 long lines of the PC printer by hand until they show a picture. MADE for the INSIDE ARG map on 25 December 2026. In July 2018 the members did this with layers in GIMP. One file, no internet needed: open it in a browser. -->
-<html lang="en">
+<html lang="en" data-menu-page="printer">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>Move the printer lines</title>
@@ -133,7 +133,7 @@ function move(to) {
 }
 
 const rowAt = y => Math.floor((y - list.getBoundingClientRect().top) / list.offsetHeight * 32)
-list.onpointerdown = event => { held = rowAt(event.clientY); dragging = true; list.setPointerCapture(event.pointerId); draw() }
+list.onpointerdown = event => { if (event.button) return; held = rowAt(event.clientY); dragging = true; list.setPointerCapture(event.pointerId); draw() }
 list.onpointermove = event => { if (dragging) move(rowAt(event.clientY)) }
 list.onpointerup = list.onpointercancel = () => { dragging = false }
 list.onkeydown = event => {
@@ -161,4 +161,5 @@ for (const [name, press] of Object.entries(BUTTONS)) {
 }
 order = mixed(ACORN)
 draw()
+if (/^https?:$/.test(location.protocol)) import('../../../js/standalone-37c20ee9.js').catch(() => {})
 </script>

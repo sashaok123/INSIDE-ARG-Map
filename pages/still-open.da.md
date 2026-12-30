@@ -16,7 +16,7 @@
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Gåderne</b><br>
 Ved hver gåde kan du se, hvad du selv kan prøve.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Spørgsmålet</b><br>
-På kortet er der også 72 andre åbne spørgsmål under “Uafklaret”.<br>
+På kortet er der også 70 andre åbne spørgsmål under “Uafklaret”.<br>
 Det er detaljer og idéer, som spillerne stadig undersøger.</td></tr>
 </table>
 
