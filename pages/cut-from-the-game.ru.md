@@ -82,7 +82,7 @@
 
 <div align="center">
 
-## Этаж под бункером
+## Бункер под кукурузным полем: модификация Kappa
 
 </div>
 
@@ -93,12 +93,12 @@
 
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&amp;item=bunker_lift"><img src="../.github/readme/links/link-inline-item-ru.avif" height="28" alt="Лифт под кукурузным полем"></a></td><td width="880" colspan="2" valign="middle"><b>Лифт под кукурузным полем</b><br>
-В бункере есть скрытый лифт и четыре экрана. Лифт и экраны отключены.<br>
-Кабина стоит в шахте под тоннелем.</td></tr>
+В файлах бункера есть кабина лифта и четыре экрана. В игре они отключены.<br>
+Шахту и этаж с экранами Kappa построил в своей модификации.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=files&amp;item=bunker_screens"><img src="../.github/readme/links/link-inline-item-ru.avif" height="28" alt="Четыре экрана глубоко под бункером"></a><br>
 <a href="#the-end"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Слова «the end»"></a></td><td colspan="2" valign="middle"><b>Четыре экрана глубоко под бункером</b><br>
 <b>Слова «the end»</b><br>
-Если верить меткам в файлах, ехать на нём метров 25 вниз, а внизу стоят четыре экрана для вырезанного листа с кадрами.</td></tr>
+Метки в файлах задают путь кабины длиной около 25 метров. Возле нижней метки находятся четыре отключённых экрана.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/location.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Комната</b><br>
 Ни стен, ни пола для комнаты в файлах нет.<br>
 Комната на картинке взята из мода <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b>.</td></tr>
@@ -245,14 +245,14 @@ Huddle называют ком из тел, частью которого мал
 <table>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/computer.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Кабинет</b><br>
 В вышедшей игре Huddle вылетает в окно вместе с директором.<br>
-В файлах есть другой вариант.<br>
-Директор закрывает голову руками, и она взрывается.</td></tr>
+В файлах остались две неиспользованные анимации директора.<br>
+В модификации Kappa директор закрывает голову руками, и она взрывается.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Моды</b><br>
 24 апреля 2026 года <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> запустил эту сцену в игре.<br>
 В тот же день анимация заработала благодаря отдельному скрипту (<picture><img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b>).<br>
 Момент взрыва в моде Kappa выбрал сам.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Столовая</b><br>
-В вырезанной сцене в столовой у работников рядом с Huddle взрываются головы.<br>
+В модификации Kappa у работников рядом с Huddle взрываются головы. В игре это правило отключено.<br>
 29 сентября 2026 года <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> воссоздал сцену отдельно, а 27 октября показал её в игре.</td></tr>
 </table>
 

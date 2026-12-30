@@ -81,7 +81,7 @@ Måske er de titlen på en slutning, der blev klippet ud, eller slutteksten i en
 
 <div align="center">
 
-## Etagen under bunkeren
+## Bunkeren under majsmarken: et mod af Kappa
 
 </div>
 
@@ -92,12 +92,12 @@ Måske er de titlen på en slutning, der blev klippet ud, eller slutteksten i en
 
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&amp;item=bunker_lift"><img src="../.github/readme/links/link-inline-item-da.avif" height="28" alt="Elevatoren under majsmarken"></a></td><td width="880" colspan="2" valign="middle"><b>Elevatoren under majsmarken</b><br>
-I bunkeren er der en skjult elevator og fire skærme. Både elevatoren og skærmene er slået fra.<br>
-Elevatoren står i en skakt under tunnelen.</td></tr>
+Filerne til bunkeren indeholder en elevatorstol og fire skærme. Alle fem er slået fra i spillet.<br>
+Kappa byggede skakten og etagen med skærmene i sit mod.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=files&amp;item=bunker_screens"><img src="../.github/readme/links/link-inline-item-da.avif" height="28" alt="Fire skærme dybt under bunkeren"></a><br>
 <a href="#the-end"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Ordene &quot;the end&quot;"></a></td><td colspan="2" valign="middle"><b>Fire skærme dybt under bunkeren</b><br>
 <b>Ordene &quot;the end&quot;</b><br>
-Dens markeringer fører cirka 25 meter ned, og dernede står fire skærme til det udskårne ark med billeder.</td></tr>
+Markeringerne i filerne viser, at elevatoren kan køre cirka 25 meter. Fire deaktiverede skærme står ved den nederste markering.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/location.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Rummet</b><br>
 Filerne har hverken vægge eller gulv til et rum på det sted.<br>
 Rummet på billedet kommer fra <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappas</b> mod.</td></tr>
@@ -243,13 +243,13 @@ I <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="abs
 <table>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/computer.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Kontoret</b><br>
 I det udgivne spil tager Huddle direktøren med ud ad vinduet.<br>
-I en anden version i filerne holder direktøren sig for hovedet, og det eksploderer.</td></tr>
+Filerne indeholder to ubrugte animationer af direktøren. I Kappas mod holder direktøren sig for hovedet, og det eksploderer.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mods</b><br>
 Den 24. april 2026 fik <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> scenen til at køre i spillet.<br>
 Samme dag startede <picture><img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> animationen med et særskilt script.<br>
 Kappa valgte selv tidspunktet for eksplosionen i sit mod.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Kantinen</b><br>
-I en ubrugt scene i kantinen eksploderer hovederne på de ansatte tæt på Huddle.<br>
+I Kappas mod eksploderer hovederne på de ansatte tæt på Huddle. Reglen er slået fra i det udgivne spil.<br>
 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> genskabte scenen uden for spillet den 29. september 2026 og viste den i spillet den 27. oktober.</td></tr>
 </table>
 

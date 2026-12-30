@@ -12632,7 +12632,7 @@ The boy seemed to look at himself through the window.
 <details>
 <summary><b>More contributions (44)</b></summary>
 
-<a id="puzzle-cover_clock"></a><h4>The clock at 12:12 on the PS4 cover</h4>
+<a id="puzzle-cover_clock"></a><h4>The clocks on the PS4 cover and in the office</h4>
 <table>
 <tr><td width=132 align=center>
 

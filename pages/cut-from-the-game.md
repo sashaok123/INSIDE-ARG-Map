@@ -80,7 +80,7 @@ They may be the title of a cut ending, or the end title of an old film that was 
 
 <div align="center">
 
-## The floor below the bunker
+## The bunker under the cornfield: a mod by Kappa
 
 </div>
 
@@ -91,12 +91,12 @@ They may be the title of a cut ending, or the end title of an old film that was 
 
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=bunker_lift"><img src="../.github/readme/links/link-inline-item-en.avif" height="28" alt="The elevator under the cornfield"></a></td><td width="880" colspan="2" valign="middle"><b>The elevator under the cornfield</b><br>
-The bunker contains a hidden elevator and four screens. All five are switched off.<br>
-Its markers lead about 25 metres down.</td></tr>
+The bunker files contain an elevator car and four screens. The game disables all five.<br>
+Kappa built the shaft and the floor with the screens in a mod.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=files&amp;item=bunker_screens"><img src="../.github/readme/links/link-inline-item-en.avif" height="28" alt="Four screens deep under the bunker"></a><br>
 <a href="#the-end"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="The words &quot;the end&quot;"></a></td><td colspan="2" valign="middle"><b>Four screens deep under the bunker</b><br>
 <b>The words &quot;the end&quot;</b><br>
-At the lower end stand four screens for the cut sheet of frames.</td></tr>
+The markers in the files show a travel distance of about 25 meters. Four disabled screens stand near the lower marker.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/location.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The room</b><br>
 The files have no walls and no floor for a room there.<br>
 The room in the picture comes from <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b>'s mod.</td></tr>
@@ -242,13 +242,13 @@ In <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="ab
 <table>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/computer.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The office</b><br>
 In the released game the Huddle takes the CEO through the window.<br>
-In a different ending in the files, the CEO covers his head and it bursts.</td></tr>
+The files contain two unused animations of the CEO. In Kappa’s mod, the CEO covers his head and it explodes.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/controller.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Mods</b><br>
 On 24 April 2026 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> ran the scene in the game.<br>
 <picture><img src="../media/faces/4d9bb52582b5b43a.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> used a separate script to start the animation that day.<br>
 Kappa chose the timing for the mod.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The cafeteria</b><br>
-In an unused scene the heads of workers near the Huddle burst in the cafeteria.<br>
+In Kappa’s mod, the heads of workers near the Huddle explode. The released game disables this rule.<br>
 <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> rendered the scene on 29 September 2026 and showed it in the game on 27 October.</td></tr>
 </table>
 
