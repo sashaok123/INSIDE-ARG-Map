@@ -1,143 +1,143 @@
 <a id="top"></a>
 
 <p align="center">
-<picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-current-medium.avif"><img src=".github/readme/links/language-en-current-wide.avif" width="33.33%" alt="English"></picture><a href="CONTRIBUTING.da.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="CONTRIBUTING.ru.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map?tab=contributing-ov-file#top"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-medium.avif"><img src=".github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-current-medium.avif"><img src=".github/readme/links/language-da-current-wide.avif" width="33.33%" alt="Dansk"></picture><a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/ru?tab=contributing-ov-file#top"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
 </p>
 
 <p align="center">
-<a href="README.md"><img src=".github/readme/links/nav-home-en.avif" height="34" alt="Home"></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/da?tab=readme-ov-file#top"><img src=".github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a>
 </p>
 
-<h1 align="center">Add a find to the map</h1>
+<h1 align="center">Send et fund til kortet</h1>
 
-<p align="center"><b>Select <b>Send a find</b> on the map.</b></p>
+<p align="center"><b>Vælg <b>Send et fund</b> på kortet.</b></p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/mail.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The form</b><br>
-Choose a sticker, a file, an idea or a correction.<br>
-The form shows which details to include.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/lock.svg" width="44" alt=""></picture></td><td colspan="2"><b>Who can see your find?</b><br>
-You do not need an account.<br>
-Only the map owner can see your submission before review.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/mail.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Formularen</b><br>
+Vælg et klistermærke, en fil, en idé eller en rettelse.<br>
+Formularen viser, hvad du skal sende.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/lock.svg" width="44" alt=""></picture></td><td colspan="2"><b>Hvem kan se dit fund?</b><br>
+Du behøver ikke at have en konto.<br>
+Kun kortets ejer kan se dit fund, indtil det er tjekket.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en"><img src=".github/readme/links/jump-map-en.avif" width="449" alt="Open the map"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da"><img src=".github/readme/links/jump-map-da.avif" width="449" alt="Åbn kortet"></a>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Important</b><br>
-You can also open a GitHub issue.<br>
-<b>An issue and its attachments are public immediately.</b></td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vigtigt</b><br>
+Du kan også oprette et issue på GitHub.<br>
+<b>Alle kan straks se dit issue og de vedhæftede filer.</b></td></tr>
 </table>
 
 <a id="corrections"></a>
 
-<h2 align="center">Add a contribution, correct a name or request removal</h2>
+<h2 align="center">Tilføj et bidrag, ret et navn eller bed om at få det fjernet</h2>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Select a correction on the submission form.</b><br>
-You do not need an account.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2"><b>Name</b><br>
-To correct a name, send the page link and the spelling you prefer.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/idea.svg" width="44" alt=""></picture></td><td colspan="2"><b>Contribution</b><br>
-To add a contribution, describe what you did and include a dated source.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Removal</b><br>
-To remove your name, photo or entry, send the link and specify what to remove.<br>
-You need no reason.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/pen.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Vælg en rettelse i formularen.</b><br>
+Du behøver ikke en konto.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/people.svg" width="44" alt=""></picture></td><td colspan="2"><b>Navn</b><br>
+Vil du rette et navn, så send et link til siden og den ønskede stavemåde.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/idea.svg" width="44" alt=""></picture></td><td colspan="2"><b>Bidrag</b><br>
+Vil du tilføje et bidrag, så beskriv dit arbejde og vedlæg en kilde med dato.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2"><b>Fjernelse</b><br>
+Vil du have et navn, et foto eller hele bidraget fjernet, så send linket og skriv, hvad der skal fjernes.<br>
+Du behøver ikke give en grund.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=add"><img src=".github/readme/links/jump-correct-en.avif" width="449" alt="Select a correction on the submission form."></a>
-<a href="pages/sticker-hunters.md"><img src=".github/readme/links/jump-hunters-en.avif" width="449" alt="Sticker hunt contributors"></a>
-<a href="pages/puzzle-solvers.md"><img src=".github/readme/links/jump-solvers-en.avif" width="449" alt="ARG contributors"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=add"><img src=".github/readme/links/jump-correct-da.avif" width="449" alt="Vælg en rettelse i formularen."></a>
+<a href="pages/sticker-hunters.da.md"><img src=".github/readme/links/jump-hunters-da.avif" width="449" alt="Bidrag til klistermærkejagten"></a>
+<a href="pages/puzzle-solvers.da.md"><img src=".github/readme/links/jump-solvers-da.avif" width="449" alt="Bidrag til ARG’ens løsning"></a>
 </p>
 
 <picture><img src=".github/readme/links/divider-contributing-1.svg" width="100%" alt=""></picture>
 
-<h2 align="center">What to include</h2>
+<h2 align="center">Hvad skal du sende?</h2>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/box.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Open the Collector’s Edition box.</b><br>
-Inside, a white sticker holds the black paper closed beside the PS4 disc case.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/warning.svg" width="44" alt=""></picture></td><td colspan="2"><b>Leave the paper sealed.</b><br>
-Send one photo that shows the sign and number.<br>
-If you no longer have the paper, check old photos or unboxing videos.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td colspan="2"><b>Sealed box</b><br>
-If the box is still sealed, you can leave it closed.<br>
-Please say if your box is still sealed.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/box.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Åbn æsken med samlerudgaven.</b><br>
+Inde i æsken holder et hvidt klistermærke det sorte papir lukket ved siden af PS4-spillet.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/warning.svg" width="44" alt=""></picture></td><td colspan="2"><b>Lad papiret være lukket.</b><br>
+Send ét foto, der viser tegnet og nummeret.<br>
+Har du ikke længere papiret, så se efter gamle fotos eller en video fra udpakningen.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/sticker.svg" width="44" alt=""></picture></td><td colspan="2"><b>Forseglet æske</b><br>
+Er æsken stadig forseglet, kan du lade den være lukket.<br>
+Skriv gerne, hvis æsken er forseglet.</td></tr>
 </table>
 
-<p align="center"><b>Choose where to send the photo.</b></p>
+<p align="center"><b>Vælg, hvor du vil sende billedet.</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src=".github/readme/links/card-website-en.avif" width="32%" alt="Website. No account needed."></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-en.avif" width="32%" alt="Playdead Unofficial on Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src=".github/readme/links/card-github-en.avif" width="32%" alt="GitHub. Attachments are public."></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&amp;at=hunt"><img src=".github/readme/links/card-website-da.avif" width="32%" alt="Hjemmeside uden login"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-ru.avif" width="32%" alt="Playdead Unofficial på Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src=".github/readme/links/card-github-ru.avif" width="32%" alt="GitHub. Alle kan se de vedhæftede filer."></a>
 </p>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>The form</b><br>
-You do not need an account on the website.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Formularen</b><br>
+Du kan bruge hjemmesiden uden login.</td></tr>
 <tr><td align="center"><picture><img src=".github/readme/icons/archive.svg" width="44" alt=""></picture></td><td colspan="2"><b>GitHub</b><br>
-Anyone can see attachments on GitHub.<br>
-The GitHub link opens the archive of twinysam (Santi) and Raezores.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt=""></picture></td><td colspan="2"><b>Personal details</b><br>
-Keep addresses and personal details out of the picture.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2"><b>Name</b><br>
-With your permission, your name will appear in the history of the hunt on the website, in the books and on GitHub.</td></tr>
+Alle kan se vedhæftede filer på GitHub.<br>
+Linket på GitHub fører til arkivet hos twinysam (Santi) og Raezores.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/photo.svg" width="44" alt=""></picture></td><td colspan="2"><b>Personlige oplysninger</b><br>
+Sørg for, at billedet ikke viser adresser eller personlige oplysninger.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2"><b>Navn</b><br>
+Hvis du vil, kommer dit navn med i jagtens historie på hjemmesiden, i bøgerne og på GitHub.</td></tr>
 </table>
 
 <p align="center">
-<a href="pages/sticker-hunt.md#send"><img src=".github/readme/links/jump-hunt-en.avif" width="449" alt="I have a sticker"></a>
-<a href="pages/sticker-hunt.md#credits"><img src=".github/readme/links/jump-credits-en.avif" width="449" alt="Video credits"></a>
-<a href="pages/thanks.md#channels"><img src=".github/readme/links/jump-channels-en.avif" width="449" alt="Videos by date"></a>
+<a href="pages/sticker-hunt.da.md#send"><img src=".github/readme/links/jump-hunt-da.avif" width="449" alt="Jeg har et klistermærke"></a>
+<a href="pages/sticker-hunt.da.md#credits"><img src=".github/readme/links/jump-credits-da.avif" width="449" alt="Til videoskabere"></a>
+<a href="pages/thanks.da.md#channels"><img src=".github/readme/links/jump-channels-da.avif" width="449" alt="Videoer efter dato"></a>
 </p>
 
-<h3 align="center">Other finds</h3>
+<h3 align="center">Andre fund</h3>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Describe your find.</b><br>
-How did you find it?<br>
-What could it mean?</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Give the source.</b><br>
-Include a link, a location in the game, the game version or the name of the person who noticed it.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td colspan="2"><b>Give the publication date or the date of the first sighting.</b><br>
-If you can only estimate the year, say so.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/step-4.svg" width="44" alt="4"></picture></td><td colspan="2"><b>Name a related find or section on the map.</b><br>
-If the find needs its own section, explain why.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/step-5.svg" width="44" alt="5"></picture></td><td colspan="2"><b>Attach pictures, documents, archives, audio or video.</b><br>
-The form accepts up to 20 files, 25 MB each and 100 MB in total.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Beskriv dit fund.</b><br>
+Hvordan fandt du det?<br>
+Hvad kan det betyde?</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Angiv kilden.</b><br>
+Det kan være et link, et sted i spillet, en spilversion eller navnet på den, der gjorde fundet.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td colspan="2"><b>Angiv datoen for udgivelsen eller den dag, nogen først så det.</b><br>
+Hvis du kun kan gætte på årstallet, så skriv det.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-4.svg" width="44" alt="4"></picture></td><td colspan="2"><b>Nævn et beslægtet fund eller et afsnit på kortet.</b><br>
+Forklar hvorfor, hvis der er brug for et nyt afsnit.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-5.svg" width="44" alt="5"></picture></td><td colspan="2"><b>Vedhæft billeder, dokumenter, arkiver, lyd eller video.</b><br>
+Du kan sende op til 20 filer på højst 25 MB hver og 100 MB i alt.</td></tr>
 </table>
 
-<h2 align="center">What to omit</h2>
+<h2 align="center">Hvad skal du udelade?</h2>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/eye.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Personal details</b><br>
-Omit contact details, addresses and account numbers.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/disc.svg" width="44" alt=""></picture></td><td colspan="2"><b>Game files</b><br>
-Do not send complete game files or material you cannot share.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/computer.svg" width="44" alt=""></picture></td><td colspan="2"><b>Programs</b><br>
-Do not send programs.<br>
-The map owner does not run programs from submissions.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/eye.svg" width="44" alt=""></picture></td><td width="940" colspan="2"><b>Personlige oplysninger</b><br>
+Fjern kontaktoplysninger, adresser og kontonumre.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/disc.svg" width="44" alt=""></picture></td><td colspan="2"><b>Spilfiler</b><br>
+Send ikke hele spilfiler eller materiale, som du ikke må dele.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/computer.svg" width="44" alt=""></picture></td><td colspan="2"><b>Programmer</b><br>
+Send ikke programmer.<br>
+Kortets ejer kører ikke indsendte programmer.</td></tr>
 </table>
 
-<h2 align="center">After you submit the form</h2>
+<h2 align="center">Når du har sendt formularen</h2>
 
 <table>
-<tr><td width="72" align="center"><picture><img src=".github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Save your submission number and personal link.</b><br>
-The link shows the status on any device.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>The map owner reviews the text and files and checks the source and date.</b></td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td colspan="2"><b>If the owner accepts the find, the map shows its date and links to related finds.</b><br>
-Only relevant material becomes public.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/link.svg" width="44" alt=""></picture></td><td colspan="2"><b>Your link shows whether the find is under review, on the map or declined.</b><br>
-It also shows the reason for a refusal when available.</td></tr>
-<tr><td align="center"><picture><img src=".github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>The owner declines duplicates and incorrect claims.</b><br>
-The map may include a refuted idea so that players can see what others have already tested.</td></tr>
+<tr><td width="72" align="center"><picture><img src=".github/readme/icons/step-1.svg" width="44" alt="1"></picture></td><td width="940" colspan="2"><b>Gem nummeret på dit fund og dit personlige link.</b><br>
+Med linket kan du følge sagen på alle enheder.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-2.svg" width="44" alt="2"></picture></td><td colspan="2"><b>Kortets ejer læser teksten, ser på filerne og tjekker kilden og datoen.</b></td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td colspan="2"><b>Hvis ejeren godkender fundet, viser kortet datoen og forbindelserne til andre fund.</b><br>
+Kun det nødvendige materiale bliver offentligt.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/link.svg" width="44" alt=""></picture></td><td colspan="2"><b>Linket viser, om dit fund er under behandling, på kortet eller afvist.</b><br>
+Du kan også se grunden til et afslag, hvis ejeren har angivet den.</td></tr>
+<tr><td align="center"><picture><img src=".github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2"><b>Ejeren afviser gentagelser og forkerte oplysninger.</b><br>
+En afvist idé kan stadig stå på kortet, så spillerne kan se, hvad andre allerede har undersøgt.</td></tr>
 </table>
 
 <p align="center">
-<a href="README.md"><img src=".github/readme/links/nav-home-en.avif" height="34" alt="Home"></a> <a href="#top"><img src=".github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/da?tab=readme-ov-file#top"><img src=".github/readme/links/nav-home-da.avif" height="34" alt="Forside"></a> <a href="#top"><img src=".github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-current-medium.avif"><img src=".github/readme/links/language-en-current-wide.avif" width="33.33%" alt="English"></picture><a href="CONTRIBUTING.da.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="CONTRIBUTING.ru.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map?tab=contributing-ov-file#top"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-medium.avif"><img src=".github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-current-medium.avif"><img src=".github/readme/links/language-da-current-wide.avif" width="33.33%" alt="Dansk"></picture><a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/ru?tab=contributing-ov-file#top"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
 </p>

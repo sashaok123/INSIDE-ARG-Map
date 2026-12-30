@@ -1,318 +1,318 @@
 <a id="top"></a>
 
 <p align="center">
-<picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-current-medium.avif"><img src=".github/readme/links/language-en-current-wide.avif" width="33.33%" alt="English"></picture><a href="README.da.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="README.ru.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map?tab=readme-ov-file#top"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-medium.avif"><img src=".github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-current-medium.avif"><img src=".github/readme/links/language-da-current-wide.avif" width="33.33%" alt="Dansk"></picture><a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/ru?tab=readme-ov-file#top"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/hero-en-still.avif"><img src=".github/readme/hero-en.avif" width="100%" alt="INSIDE ARG Map. Printer strings form an acorn and the number 41."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/hero-da-still.avif"><img src=".github/readme/hero-da.avif" width="100%" alt="INSIDE ARG Map. Printerens tegnrækker danner et agern og tallet 41."></picture>
 </p>
 
-<p align="center"><b>This map shows how players have investigated the puzzles in Playdead’s INSIDE since 2016.</b></p>
+<p align="center"><b>Kortet viser, hvordan spillere siden 2016 har arbejdet med gåderne i Playdeads INSIDE.</b></p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow"><img src=".github/readme/links/card-map-en.avif" width="32%" alt="Open the map"></a> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=add"><img src=".github/readme/links/card-send-en.avif" width="32%" alt="Send a find"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-en.avif" width="32%" alt="Join Playdead Unofficial on Discord"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow"><img src=".github/readme/links/card-map-da.avif" width="32%" alt="Åbn kortet"></a> <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=add"><img src=".github/readme/links/card-send-da.avif" width="32%" alt="Send et fund"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-ru.avif" width="32%" alt="Gå til Playdead Unofficial på Discord"></a>
 </p>
 
 <a id="hunt"></a>
 
-<h3><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/head-hunt-en-light.avif"><img src=".github/readme/head-hunt-en-dark.avif" width="100%" alt="Sticker hunt"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/head-hunt-da-light.avif"><img src=".github/readme/head-hunt-da-dark.avif" width="100%" alt="Jagten på klistermærker"></picture></h3>
 
-<p align="center"><b>Inside the box of the INSIDE Collector’s Edition is a paper bag. The sticker on it bears a number and one sign: a slash, a dash or a dot.</b></p>
+<p align="center"><b>I æsken med samlerudgaven af INSIDE ligger en papirpose. Klistermærket på den har et nummer og ét tegn: en skråstreg, en streg eller en prik.</b></p>
 
-<p align="center">Photos are still missing for 42 of the 108 places in the row of signs.</p>
+<p align="center">Der mangler stadig fotos til 42 af de 108 pladser i rækken af tegn.</p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Important</b><br>
-Leave the black paper closed and take one photo showing both the sign and the number.<br>
-If the box is sealed, a short note is enough.</td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Vigtigt</b><br>
+Lad det sorte papir være lukket, og tag ét foto, der viser både tegn og nummer.<br>
+Er æsken forseglet, så skriv det blot.</td></tr>
 </table>
 
 <p align="center">
-<a href="pages/sticker-hunt.md#send"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/hunt-box-en-light.avif"><img src=".github/readme/hunt-box-en-dark.avif" width="49%" alt="Where to find the sticker beside the disc"></picture></a>
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=stickers&amp;at=hunt"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/hunt-wall-en-light.avif"><img src=".github/readme/hunt-wall-en-dark.avif" width="49%" alt="Check your number on the sticker wall"></picture></a>
+<a href="pages/sticker-hunt.da.md#send"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/hunt-box-da-light.avif"><img src=".github/readme/hunt-box-da-dark.avif" width="49%" alt="Find mærket ved siden af disken"></picture></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&amp;at=hunt"><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/hunt-wall-da-light.avif"><img src=".github/readme/hunt-wall-da-dark.avif" width="49%" alt="Tjek dit nummer på væggen med klistermærker"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&amp;at=hunt"><img src=".github/readme/links/card-website-en.avif" width="32%" alt="Website. No account needed."></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-en.avif" width="32%" alt="Playdead Unofficial on Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src=".github/readme/links/card-github-en.avif" width="32%" alt="GitHub. Attachments are public."></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&amp;at=hunt"><img src=".github/readme/links/card-website-da.avif" width="32%" alt="Hjemmeside uden login"></a> <a href="https://discord.gg/dS7uYDNzrw"><img src=".github/readme/links/card-discord-ru.avif" width="32%" alt="Playdead Unofficial på Discord"></a> <a href="https://github.com/twinysam/INSIDE-ARG/issues/new"><img src=".github/readme/links/card-github-ru.avif" width="32%" alt="GitHub. Alle kan se de vedhæftede filer."></a>
 </p>
 
 <a id="credits"></a>
 
 <p align="center">
-<a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/main/share"><img src=".github/readme/links/jump-posters-en.avif" width="449" alt="Posters in 12 languages"></a>
-<a href="pages/sticker-hunt.md#history"><img src=".github/readme/links/jump-history-en.avif" width="449" alt="How the hunt began"></a>
-<a href="pages/sticker-hunt.md#credits"><img src=".github/readme/links/jump-credits-en.avif" width="449" alt="Video credits"></a>
-<a href="#hunters"><img src=".github/readme/links/jump-hunters-en.avif" width="449" alt="Who helped the hunt"></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/main/share"><img src=".github/readme/links/jump-posters-da.avif" width="449" alt="Plakater på 12 sprog"></a>
+<a href="pages/sticker-hunt.da.md#history"><img src=".github/readme/links/jump-history-da.avif" width="449" alt="Sådan begyndte jagten"></a>
+<a href="pages/sticker-hunt.da.md#credits"><img src=".github/readme/links/jump-credits-da.avif" width="449" alt="Hvem kan du takke i videoen?"></a>
+<a href="#hunters"><img src=".github/readme/links/jump-hunters-da.avif" width="449" alt="Hvem hjalp med jagten?"></a>
 </p>
 
 <picture><img src=".github/readme/links/divider-readme-1.svg" width="100%" alt=""></picture>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/game.svg" width="44" alt="The game"></picture></td><td width="940" colspan="2" valign="middle"><b>The game</b><br>
-Playdead, a Danish studio, released INSIDE in 2016.<br>
-A boy runs through a forest, a farm and a city to a laboratory.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/printer.svg" width="44" alt="The puzzle"></picture></td><td colspan="2" valign="middle"><b>The puzzle</b><br>
-A printer there starts a puzzle that continues on a secret website, in a YouTube stream and on stickers from the Collector’s Edition.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/arg.svg" width="44" alt="What does ARG mean?"></picture></td><td colspan="2" valign="middle"><b>What does ARG mean?</b><br>
-This is an alternate reality game, or ARG.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/map.svg" width="44" alt="The map"></picture></td><td colspan="2" valign="middle"><b>The map</b><br>
-The map shows what players found, how the finds connect and which questions remain.</td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/game.svg" width="44" alt="Spillet"></picture></td><td width="940" colspan="2" valign="middle"><b>Spillet</b><br>
+Det danske studie Playdead udgav INSIDE i 2016.<br>
+En dreng løber gennem en skov, en gård og en by til et laboratorium.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/printer.svg" width="44" alt="Gåden"></picture></td><td colspan="2" valign="middle"><b>Gåden</b><br>
+En printer i laboratoriet er begyndelsen på en gåde.<br>
+Den fortsætter på en hemmelig hjemmeside, i en YouTube-stream og på klistermærker fra samlerudgaven.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/arg.svg" width="44" alt="Hvad betyder ARG?"></picture></td><td colspan="2" valign="middle"><b>Hvad betyder ARG?</b><br>
+Sådan en gåde kaldes en ARG, et alternate reality game.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/map.svg" width="44" alt="Kortet"></picture></td><td colspan="2" valign="middle"><b>Kortet</b><br>
+Kortet viser, hvad spillerne fandt, hvordan fundene hænger sammen, og hvilke spørgsmål der står åbne.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://vimeo.com/1258030671"><img src=".github/readme/video.avif" width="100%" alt="Watch the one-minute film about the map on Vimeo"></a>
+<a href="https://vimeo.com/1258030671"><img src=".github/readme/video-da.avif" width="100%" alt="Se filmen om kortet på Vimeo på ét minut"></a>
 </p>
 
 <a id="inside"></a>
 
-<h3><picture><img src=".github/readme/head-inside-en.avif" width="100%" alt="What is on the map"></picture></h3>
+<h3><picture><img src=".github/readme/head-inside-da.avif" width="100%" alt="Det finder du på kortet"></picture></h3>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow"><img src=".github/readme/wide-map-en.avif" width="100%" alt="Open all groups on the interactive map"></a>
-<br><sub>Map on 25 December 2026.<br>
-The count below is for the current version.</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow"><img src=".github/readme/wide-map-da.avif" width="100%" alt="Åbn alle grupper på kortet"></a>
+<br><sub>Kortet den 25. december 2026.<br>
+Tallene under billedet gælder den aktuelle version.</sub>
 </p>
 
-<p align="center"><b>The map shows 319 finds in 12 groups.</b></p>
+<p align="center"><b>Kortet viser 319 fund i 12 grupper.</b></p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Threads"></picture></td><td width="940" colspan="2" valign="middle"><b>Threads</b><br>
-A thick red thread connects the groups.<br>
-Thin threads link finds within each group.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Yellow question mark"></picture></td><td colspan="2" valign="middle"><b>Yellow question mark</b><br>
-A yellow question mark indicates an unsolved puzzle.</td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Tråde"></picture></td><td width="940" colspan="2" valign="middle"><b>Tråde</b><br>
+En tyk rød tråd viser, hvordan den ene gruppe førte til den næste.<br>
+Tynde tråde forbinder fundene i hver gruppe.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Gult spørgsmålstegn"></picture></td><td colspan="2" valign="middle"><b>Gult spørgsmålstegn</b><br>
+Et gult spørgsmålstegn markerer en uløst gåde.</td></tr>
 </table>
 
 <details>
-<summary><b>What the labels on the 319 cards mean</b></summary>
+<summary><b>Hvad markeringerne på de 319 kort betyder</b></summary>
 
 <table>
-<tr><td width="230" valign="middle"><b>Solved · 113</b></td><td width="685" valign="middle">Another player repeated the result, a site accepted the answer or the game shows it.</td></tr>
-<tr><td width="230" valign="middle"><b>Has an answer · 35</b></td><td width="685" valign="middle">There is evidence for an answer, but part of it still needs proof.</td></tr>
-<tr><td width="230" valign="middle"><b>Not solved · 30</b></td><td width="685" valign="middle">The puzzle is still open.</td></tr>
-<tr><td width="230" valign="middle"><b>Not decided · 72</b></td><td width="685" valign="middle">The evidence neither confirms nor rules out an idea or detail.</td></tr>
-<tr><td width="230" valign="middle"><b>Refuted · 30</b></td><td width="685" valign="middle">The evidence shows why the idea was wrong.</td></tr>
-<tr><td width="230" valign="middle"><b>Closed · 7</b></td><td width="685" valign="middle">A check is no longer possible.</td></tr>
+<tr><td width="230" valign="middle"><b>Løst · 113</b></td><td width="685" valign="middle">En anden spiller fik samme resultat, en hjemmeside godkendte svaret, eller svaret kan ses i spillet.</td></tr>
+<tr><td width="230" valign="middle"><b>Har et svar · 35</b></td><td width="685" valign="middle">En del af svaret mangler stadig bevis.</td></tr>
+<tr><td width="230" valign="middle"><b>Uløst · 30</b></td><td width="685" valign="middle">Gåden er stadig uløst.</td></tr>
+<tr><td width="230" valign="middle"><b>Uafklaret · 72</b></td><td width="685" valign="middle">En idé eller en detalje er hverken bekræftet eller afkræftet.</td></tr>
+<tr><td width="230" valign="middle"><b>Afvist · 30</b></td><td width="685" valign="middle">Der er belæg for, at idéen var forkert.</td></tr>
+<tr><td width="230" valign="middle"><b>Lukket · 7</b></td><td width="685" valign="middle">Det er ikke længere muligt at efterprøve idéen.</td></tr>
 </table>
 
-<p><sub>The other 32 cards describe 28 pages, two sources and two objects.</sub></p>
+<p><sub>De øvrige 32 kort beskriver 28 sider, to kilder og to genstande.</sub></p>
 
 </details>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=acorn-number-41"><img src=".github/readme/wide-find-en.avif" width="100%" alt="Open the find with the acorn and 41"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=acorn-number-41"><img src=".github/readme/wide-find-da.avif" width="100%" alt="Åbn fundet med agernet og tallet 41"></a>
 </p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/card.svg" width="44" alt="The find card"></picture></td><td width="940" colspan="2" valign="middle"><b>The find card</b><br>
-Select a find to see what led to it.<br>
-The card shows what players found, who reported it and which sources support it.</td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/card.svg" width="44" alt="Fundkort"></picture></td><td width="940" colspan="2" valign="middle"><b>Fundkort</b><br>
+Tryk på et fund for at se, hvad der førte til det.<br>
+På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=acorn-number-41"><img src=".github/readme/wide-steps-en.avif" width="100%" alt="See how players assembled the acorn from printer lines"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=acorn-number-41"><img src=".github/readme/wide-steps-da.avif" width="100%" alt="Se, hvordan spillerne dannede agernet af printerens linjer"></a>
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;look=map"><img src=".github/readme/wide-looks-en.avif" width="100%" alt="Compare both map styles"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;look=map"><img src=".github/readme/wide-looks-da.avif" width="100%" alt="Sammenlign kortets to visninger"></a>
 </p>
 
 <a id="pages"></a>
 
-<h3><picture><img src=".github/readme/head-pages-en.avif" width="100%" alt="Read more here"></picture></h3>
+<h3><picture><img src=".github/readme/head-pages-da.avif" width="100%" alt="Læs mere her"></picture></h3>
 
 <p align="center">
-<a href="pages/solved-puzzles.md"><img src=".github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a>
-<a href="pages/cut-from-the-game.md"><img src=".github/readme/links/jump-cut-en.avif" width="449" alt="Cut from the game"></a>
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/data/files/inside-arg-book-en.pdf"><img src=".github/readme/links/jump-book-en.avif" width="449" alt="The book (PDF)"></a><br><sub>PDF · 821 pages · 85.4 MB</sub>
+<a href="pages/solved-puzzles.da.md"><img src=".github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a>
+<a href="pages/cut-from-the-game.da.md"><img src=".github/readme/links/jump-cut-da.avif" width="449" alt="Klippet ud af spillet"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/data/files/inside-arg-book-da.pdf"><img src=".github/readme/links/jump-book-da.avif" width="449" alt="Bogen (PDF)"></a><br><sub>PDF · 827 sider · 84,8 MB</sub>
 </p>
 
 <a id="years"></a>
 
-<h3><picture><img src=".github/readme/head-years-en.avif" width="100%" alt="What happened"></picture></h3>
+<h3><picture><img src=".github/readme/head-years-da.avif" width="100%" alt="Det er der sket"></picture></h3>
 
 <table>
 <tr>
-<td width="230" align="center" valign="middle"><p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="204" alt="2016 · The poem on the windows"></a></p>
-<a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src=".github/readme/links/link-inline-youtube-en.avif" height="28" alt="ZZZZZZach’s YouTube comment about the lever"></a></td>
-<td width="685" colspan="2" valign="middle">On release day ZZZZZZach left a YouTube comment listing the 14 lever moves that open the bunker door.<br>
-In July players read the numbers on the laboratory windows: they stand for letters and give the first line of a poem by E. E. Cummings.<br>
-Then attention turned to the printer, which prints strings of dots, dashes and slashes.</td>
+<td width="230" align="center" valign="middle"><p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="204" alt="2016 · Digtet på ruderne"></a></p>
+<a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src=".github/readme/links/link-inline-youtube-da.avif" height="28" alt="ZZZZZZachs kommentar om håndtaget på YouTube"></a></td>
+<td width="685" colspan="2" valign="middle">På udgivelsesdagen beskrev ZZZZZZach i en kommentar på YouTube, hvilke 14 bevægelser med håndtaget der åbner bunkerdøren.<br>
+I juli tydede spillerne tallene på vinduerne i laboratoriet: De står for bogstaver og giver den første linje i et digt af E. E. Cummings.<br>
+Derefter tog spillerne fat på printeren, som udskriver rækker af prikker, streger og skråstreger.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=pc-ps4-printer-41-strings"><img src=".github/readme/year-2017.avif" width="204" alt="2017 · The 41 strings from the printer"></a></td>
-<td width="685" colspan="2" valign="middle">On 17 February AsinoEsel shared a video of 126 printouts from the PC version of INSIDE.<br>
-On 18 February i_hate_drm and AsinoEsel counted 41 different strings of symbols. Each appeared at least twice.</td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=pc-ps4-printer-41-strings"><img src=".github/readme/year-2017.avif" width="204" alt="2017 · De 41 tegnfølger fra printeren"></a></td>
+<td width="685" colspan="2" valign="middle">Den 17. februar viste AsinoEsel en video med 126 udskrifter fra pc-udgaven af INSIDE.<br>
+Den 18. februar talte i_hate_drm og AsinoEsel 41 forskellige tegnfølger. De så hver af dem mindst to gange.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="204" alt="2018 · The terminal page"></a></td>
-<td width="685" colspan="2" valign="middle">The title of a YouTube stream led to terminal41.link, a website that looked like an old terminal.<br>
-In July the long strings that the printer gives on PC turned out to be a picture: an acorn with the number 41.</td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="204" alt="2018 · Terminalsiden"></a></td>
+<td width="685" colspan="2" valign="middle">Titlen på en YouTube-stream førte til terminal41.link, en hjemmeside, der lignede en gammel terminal.<br>
+I juli viste det sig, at de lange tegnrækker fra printeren i pc-versionen danner et billede: et agern med tallet 41.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="204" alt="2019 · The picture at gate/98"></a></td>
-<td width="685" colspan="2" valign="middle">The studio's website, playdead.com, had a field for code words.<br>
-In April it accepted a guess, LIFEDETECTED.<br>
-Together with two words from the printers it brought up a picture with a hidden voice.<br>
-The voice named the page gate/98 on terminal41.link.<br>
-The big picture there looks like noise, but it hid a planet and one more address.</td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="204" alt="2019 · Billedet på gate/98"></a></td>
+<td width="685" colspan="2" valign="middle">Studiets hjemmeside, playdead.com, havde et felt til kodeord.<br>
+I april gættede spillerne et af dem, LIFEDETECTED.<br>
+Sammen med to ord fra printerne gav det et billede med en skjult stemme.<br>
+Stemmen nævnte siden gate/98 på terminal41.link.<br>
+Her lå et stort billede fuldt af støj, og i støjen gemte der sig en planet og endnu en adresse.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Nine sticker backgrounds"></a></td>
-<td width="685" colspan="2" valign="middle">The stickers from the Collector's Edition have faint pieces of a picture in the background.<br>
-There are nine different ones, and together they show an address on terminal41.link.<br>
-It led to a question: shut the terminal down, yes or no?<br>
-On 21 April the answer was yes, and the site went offline.</td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Ni mærkebaggrunde"></a></td>
+<td width="685" colspan="2" valign="middle">På klistermærkerne fra samlerudgaven er der blege stykker af et billede i baggrunden.<br>
+Der er ni forskellige, og tilsammen viser de en adresse på terminal41.link.<br>
+Den førte til et spørgsmål: Skal terminalen lukkes ned, ja eller nej?<br>
+Den 21. april blev svaret ja, og hjemmesiden lukkede.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="204" alt="2021 · Step 41 in the Game of Life"></a></td>
-<td width="685" colspan="2" valign="middle">In June it became clear how LIFEDETECTED comes from the acorn.<br>
-Acorn is also the name of a start pattern in Conway's Game of Life, where cells live and die by simple rules.<br>
-Its 41st step, laid over the picture from the printer, spells LIFE DETECTED.</td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="204" alt="2021 · Trin 41 i Livets spil"></a></td>
+<td width="685" colspan="2" valign="middle">I juni fandt spillerne ud af, hvordan LIFEDETECTED hænger sammen med agernet.<br>
+Acorn, altså agern, er også navnet på et startmønster i Conways Game of Life, hvor celler lever og dør efter enkle regler.<br>
+Lægger man mønsterets 41. trin oven på billedet fra printeren, står der LIFE DETECTED.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · The Huddle beside the safe"></a></td>
-<td width="685" colspan="2" valign="middle">On 25 January Raezores posted two eBay links in the Discord channel #solving-arg. In a photo from the seller’s listing, Raezores spotted a dash. A member whose account was later deleted read the number as 178.<br>
-On 29 January Raezores shared clearer photos from the seller in the same channel. Stickers 178 and 179 both show a dash.<br>
-On 30 January ghaith showed the Huddle beside a safe. A script by ghaith lets the player switch between the boy and the Huddle.</td>
+<td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · Huddle ved pengeskabet"></a></td>
+<td width="685" colspan="2" valign="middle">Den 25. januar delte Raezores to eBay-links i Discord-kanalen #solving-arg. Raezores så en streg på et foto i sælgerens annonce. En deltager med en nu slettet konto læste nummeret som 178.<br>
+Den 29. januar delte Raezores tydeligere billeder fra sælgeren i samme kanal. Mærke 178 og 179 har begge en streg.<br>
+Den 30. januar viste ghaith Huddle ved et pengeskab. Med et lille program fra ghaith kan spilleren skifte mellem drengen og Huddle.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="204" alt="2023 · The boy at the bunker lever"></a></td>
-<td width="685" colspan="2" valign="middle">On 25 January DarkMatter shared a map of the puzzles in INSIDE.<br>
-On 21 October Raezores and BigDusty started at opposite ends of a list of codes for the bunker lever.<br>
-By 12 November they had tested all 20 parts of the list. They found no second code of 14 moves.</td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="204" alt="2023 · Drengen ved håndtaget i bunkeren"></a></td>
+<td width="685" colspan="2" valign="middle">Den 25. januar viste DarkMatter en oversigt over gåderne i INSIDE.<br>
+Den 21. oktober begyndte Raezores og BigDusty i hver sin ende af en liste med koder til håndtaget i bunkeren.<br>
+Den 12. november var de færdige med alle 20 dele. De fandt ingen anden kode på 14 bevægelser.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="204" alt="2024 · The boy above a round machine"></a></td>
-<td width="685" colspan="2" valign="middle">On 5 January Heresyourfries showed sticker 393, which brought the count to 60 known symbols out of 108.<br>
-On 28 February CRUSADER2 identified two INSIDE illustrations missing from the fan museum. TenRan432 added both from an App Store article. Picture: Playdead.</td>
+<td width="230" align="center" valign="middle"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="204" alt="2024 · Drengen over en rund maskine"></a></td>
+<td width="685" colspan="2" valign="middle">Den 5. januar viste Heresyourfries mærke 393, så spillerne nu kendte 60 af de 108 tegn.<br>
+Den 28. februar pegede CRUSADER2 på to tegninger fra INSIDE i en artikel i App Store. Begge manglede på fansenes museum. TenRan432 tilføjede dem. Tegning af Playdead.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="204" alt="2025 · The boy on the beach in Kappa’s mod of 5 November 2026"></a></td>
-<td width="685" colspan="2" valign="middle">On 25 October ghaith showed two cut scenes. In one, the Huddle releases the boy on the beach. In the other, the boy’s head explodes.<br>
-The image from Kappa’s mod of November 5, 2026, shows the disabled beach scene.<br>
-On 22 December Oddheader featured INSIDE in a video. On 23 and 24 December TheNinjaDefuse and ColinFrick filled three gaps in the pattern with stickers 476, 072 and 317.</td>
+<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="204" alt="2025 · Drengen på stranden i Kappas mod fra 5. november 2026"></a></td>
+<td width="685" colspan="2" valign="middle">Den 25. oktober viste ghaith to scener, som ikke kom med i spillet. I den ene slipper Huddle drengen fri på stranden. I den anden eksploderer drengens hoved.<br>
+Billedet fra Kappas mod fra 5. november 2026 viser den deaktiverede scene på stranden.<br>
+Den 22. december viste Oddheader INSIDE i en video. Den 23. og 24. december udfyldte TheNinjaDefuse og ColinFrick tre huller i rækken med mærkerne 476, 072 og 317.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="204" alt="2026 · The printer on Android"></a></p>
-<a href="https://www.youtube.com/watch?v=ZqYhhptmhmo"><img src=".github/readme/links/link-inline-video-en.avif" height="28" alt="Oddheader’s 2026 video about INSIDE"></a></td>
-<td width="685" colspan="2" valign="middle">In April Kappa found a frame of a Rick Astley music video in the noise of gate/98.<br>
-In September Oddheader published a film about the open mysteries, and in one week 329 people joined the Discord server.<br>
-INSIDE came to Android on 20 November.<br>
-Tape covers the printer slot, and no paper comes out.<br>
-On 24 November Kappa showed two acorns, one on the printer and one under it.<br>
-Both use the same model in the game files.<br>
-Why does its name, Acorn43, end in 43?</td>
+<td width="230" align="center" valign="middle"><p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="204" alt="2026 · Printeren på Android"></a></p>
+<a href="https://www.youtube.com/watch?v=ZqYhhptmhmo"><img src=".github/readme/links/link-inline-video-en.avif" height="28" alt="Oddheaders video om INSIDE fra 2026"></a></td>
+<td width="685" colspan="2" valign="middle">I april fandt Kappa et billede fra en musikvideo med Rick Astley i støjen på gate/98.<br>
+I september udgav Oddheader en video om de åbne gåder, og på en uge kom der 329 nye med på Discord-serveren.<br>
+Den 20. november udkom INSIDE til Android.<br>
+Tape dækker printerens åbning, og der kommer intet papir ud.<br>
+Den 24. november viste Kappa to agern, ét på printeren og ét under den.<br>
+Hvorfor ender navnet på deres fælles model, Acorn43, på 43?</td>
 </tr>
 </table>
 
 <a id="open"></a>
 
-<h3><picture><img src=".github/readme/head-open-en.avif" width="100%" alt="Not solved yet"></picture></h3>
+<h3><picture><img src=".github/readme/head-open-da.avif" width="100%" alt="Ikke løst endnu"></picture></h3>
 
-<p align="center"><b>What does the row of signs on the stickers mean?</b><br>
-Players have yet to read it.</p>
+<p align="center"><b>Hvad betyder tegnene på klistermærkerne?</b><br>
+Spillerne har endnu ikke tydet rækken.</p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/photo.svg" width="44" alt="Photos"></picture></td><td width="940" colspan="2" valign="middle"><b>Photos</b><br>
-Photos of 84 stickers cover 66 of 108 places.<br>
-Photos are still missing for 42 places.</td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/photo.svg" width="44" alt="Fotos"></picture></td><td width="940" colspan="2" valign="middle"><b>Fotos</b><br>
+Fotos af 84 klistermærker dækker 66 af 108 pladser.<br>
+Der mangler fotos til 42 pladser.</td></tr>
 </table>
 
 <p align="center">
-<a href="pages/stickers.md#missing"><img src=".github/readme/links/jump-numbers-en.avif" width="449" alt="Missing numbers"></a>
-<a href="pages/still-open.md"><img src=".github/readme/links/jump-open-en.avif" width="449" alt="Not solved yet"></a>
+<a href="pages/stickers.da.md#missing"><img src=".github/readme/links/jump-numbers-da.avif" width="449" alt="Hvilke numre mangler?"></a>
+<a href="pages/still-open.da.md"><img src=".github/readme/links/jump-open-da.avif" width="449" alt="Ikke løst endnu"></a>
 </p>
 
 <a id="send"></a>
 
-<h3><picture><img src=".github/readme/head-send-en.avif" width="100%" alt="Send a find"></picture></h3>
+<h3><picture><img src=".github/readme/head-send-da.avif" width="100%" alt="Send et fund"></picture></h3>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/review.svg" width="44" alt="Review"></picture></td><td width="940" colspan="2" valign="middle"><b>Review</b><br>
-You can send a file, an idea or a correction through the map without an account.<br>
-Only the map owner sees the submission before review.<br>
-If the owner accepts it, you can choose to show your name.</td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/review.svg" width="44" alt="Gennemgang"></picture></td><td width="940" colspan="2" valign="middle"><b>Gennemgang</b><br>
+Du kan sende en fil, en idé eller en rettelse via kortet uden en konto.<br>
+Kun kortets ejer ser dit fund, indtil det er tjekket.<br>
+Hvis ejeren godkender fundet, kan du vælge at vise dit navn.</td></tr>
 </table>
 
 <p align="center">
-<a href="CONTRIBUTING.md"><img src=".github/readme/links/jump-contribute-en.avif" width="449" alt="How to send a find"></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/da?tab=contributing-ov-file#top"><img src=".github/readme/links/jump-contribute-da.avif" width="449" alt="Sådan sender du et fund"></a>
 </p>
 
 <a id="made"></a>
 
-<h3><picture><img src=".github/readme/made/en/readme-head.avif" width="100%" alt="How the project was made"></picture></h3>
+<h3><picture><img src=".github/readme/made/da/readme-head.avif" width="100%" alt="Sådan er projektet lavet"></picture></h3>
 
 <p align="center">
-<picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/men.avif"><img src=".github/readme/made/en/me.avif" width="100%" alt="Kappa created this project and leads it. He chose what to study, looked for material, set the tasks, checked the finds and decided what went in. The programs and AI models below were tools in that work."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/men.avif"><img src=".github/readme/made/da/me.avif" width="100%" alt="Kappa har skabt projektet og leder det. Han valgte, hvad der skulle undersøges, fandt materialet, stillede opgaverne, kontrollerede fundene og besluttede, hvad der skulle med. Programmerne og AI-modellerne herunder var værktøjer i det arbejde."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/pairn.avif"><img src=".github/readme/made/en/pair.avif" width="100%" alt="Claude. Building the website, the GitHub pages and the books. Analysis of the text from every source: chats, articles, comments, archived websites and game files. Search for links between finds, people and dates. Code for programs and mods, scripts for Blender. ChatGPT (Codex). Checking the texts in three languages against the sources. Testing the website on different screens. Some parts of the code and corrections to the scenes."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/pairn.avif"><img src=".github/readme/made/da/pair.avif" width="100%" alt="Claude. Opbygning af hjemmesiden, siderne på GitHub og bøgerne. Analyse af teksten fra alle kilder: samtaler, artikler, kommentarer, arkiverede hjemmesider og spilfiler. Søgning efter forbindelser mellem fund, personer og datoer. Kode til programmer og mods, scripts til Blender. ChatGPT (Codex). Kontrol af teksterne på tre sprog mod kilderne. Test af hjemmesiden på forskellige skærme. Enkelte dele af koden og rettelser i scenerne."></picture>
 </p>
 
-<h3 align="center"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/h2n.avif"><img src=".github/readme/made/en/h2.avif" width="100%" alt="Game files and code"></picture></h3>
+<h3 align="center"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/h2n.avif"><img src=".github/readme/made/da/h2.avif" width="100%" alt="Spillets filer og kode"></picture></h3>
 
 <p align="center">
-<picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/tools0_0n.avif"><img src=".github/readme/made/en/tools0_0.avif" width="100%" alt="AssetRipper. Rebuilds a Unity project from the game files. Used to study disabled objects, lamps and groups outside the frame, including those in the bunker. UABEA. Opens Unity asset files. It shows the textures, models and sounds from the different versions of the game."></picture>
-<picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/tools0_2n.avif"><img src=".github/readme/made/en/tools0_2.avif" width="100%" alt="AssetStudio. Exports models with their skeletons and animations. The characters were moved to Blender for the first cut scenes. ILSpy and dnSpyEx. Decompile C# from the PC and Mac versions. The printer, the console, the orbs and the march were studied in more than 3,500 code files."></picture>
-<picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/tools0_4n.avif"><img src=".github/readme/made/en/tools0_4.avif" width="100%" alt="Il2CppDumper. Restores function names in the iPhone and Switch versions. They helped to check where the printer gets its letters and the rrlrll code. Process Monitor. A log of file access at launch, about 146,000 events. It showed which files the game really reads."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/tools0_0n.avif"><img src=".github/readme/made/da/tools0_0.avif" width="100%" alt="AssetRipper. Genskaber et Unity-projekt ud fra spillets filer. Brugt til at undersøge slukkede objekter, lamper og grupper uden for billedet, også i bunkeren. UABEA. Åbner Unitys asset-filer. Det viser teksturer, modeller og lyde fra spillets forskellige udgaver."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/tools0_2n.avif"><img src=".github/readme/made/da/tools0_2.avif" width="100%" alt="AssetStudio. Eksporterer modeller med skelet og animationer. Figurerne blev flyttet til Blender til de første fraklippede scener. ILSpy og dnSpyEx. Dekompilerer C# fra pc- og Mac-udgaverne. Printeren, pulten, kuglerne og marchen er undersøgt i over 3.500 kodefiler."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/tools0_4n.avif"><img src=".github/readme/made/da/tools0_4.avif" width="100%" alt="Il2CppDumper. Genskaber funktionsnavne i udgaverne til iPhone og Switch. De hjalp med at kontrollere, hvor printeren får sine bogstaver og koden rrlrll fra. Process Monitor. En log over filadgang ved opstart med omkring 146.000 hændelser. Den viste, hvilke filer spillet faktisk læser."></picture>
 </p>
 
-<h3 align="center"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/group3n.avif"><img src=".github/readme/made/en/group3.avif" width="100%" alt="Mods, filming and sound"></picture></h3>
+<h3 align="center"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/group3n.avif"><img src=".github/readme/made/da/group3.avif" width="100%" alt="Mods, optagelser og lyd"></picture></h3>
 
 <p align="center">
-<picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/tools1_0n.avif"><img src=".github/readme/made/en/tools1_0.avif" width="100%" alt="InsideDevTool. An in-game editor by RedMatterGG. Added to it: a level atlas, a view of invisible zones, scene recording and filming with several cameras. Cheat Engine. Finds memory addresses and runs Lua scripts. Used for the free camera, the scene with the director’s head and the shoelace animation."></picture>
-<picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/tools1_2n.avif"><img src=".github/readme/made/en/tools1_2.avif" width="100%" alt="InsideMuter. A program made for this project. It mutes the game in the speakers but keeps its sound in the recording. FFmpeg. Editing and encoding. Views from several cameras were joined in one frame, and the videos compressed to H.265 and H.264."></picture>
-<picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/tools1_4n.avif"><img src=".github/readme/made/en/tools1_4.avif" width="100%" alt="vgmstream. Decodes sounds from Wwise banks. The sounds were matched to game events and used in the cut scenes. Whisper. Speech recognition. Voice messages were turned into text and added to the chat search."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/tools1_0n.avif"><img src=".github/readme/made/da/tools1_0.avif" width="100%" alt="InsideDevTool. En editor inde i spillet, lavet af RedMatterGG. Tilføjet: et atlas over banerne, visning af usynlige zoner, optagelse af scener og film med flere kameraer. Cheat Engine. Finder adresser i hukommelsen og kører Lua-scripts. Brugt til det frie kamera, scenen med direktørens hoved og animationen med snørebåndet."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/tools1_2n.avif"><img src=".github/readme/made/da/tools1_2.avif" width="100%" alt="InsideMuter. Et program lavet til projektet. Det slår spillets lyd fra i højttalerne, men beholder den i optagelsen. FFmpeg. Klipning og kodning. Vinkler fra flere kameraer er samlet i ét billede, og videoerne er komprimeret til H.265 og H.264."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/tools1_4n.avif"><img src=".github/readme/made/da/tools1_4.avif" width="100%" alt="vgmstream. Afkoder lyde fra Wwise-banker. Lydene er koblet til spillets hændelser og brugt i de fraklippede scener. Whisper. Talegenkendelse. Talebeskeder er skrevet ud som tekst og kan findes i søgningen."></picture>
 </p>
 
-<h3 align="center"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/group4n.avif"><img src=".github/readme/made/en/group4.avif" width="100%" alt="Graphics"></picture></h3>
+<h3 align="center"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/group4n.avif"><img src=".github/readme/made/da/group4.avif" width="100%" alt="Grafik"></picture></h3>
 
 <p align="center">
-<picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/tools2_0n.avif"><img src=".github/readme/made/en/tools2_0.avif" width="100%" alt="Blender. Ray tracing on the graphics card with OptiX. Light and fog follow the game’s shaders. Used for the films and the rooms of the website. rust-blender-mcp. Lets an AI model work in an open Blender. Used to place objects, lights and cameras in the website’s scenes."></picture>
-<picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/tools2_2n.avif"><img src=".github/readme/made/en/tools2_2.avif" width="100%" alt="inside_extract. A program made for this project. It moves a level to Blender: meshes, materials, lights and coordinates. av1gpu and Jpegli. Picture encoding: AVIF on the graphics card for the website, JPEG for the books. Dark areas were checked separately."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/tools2_0n.avif"><img src=".github/readme/made/da/tools2_0.avif" width="100%" alt="Blender. Raytracing på grafikkortet med OptiX. Lys og tåge følger spillets shadere. Brugt til filmene og hjemmesidens rum. rust-blender-mcp. Lader en AI-model arbejde i et åbent Blender. Brugt til at placere ting, lys og kameraer i hjemmesidens scener."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/tools2_2n.avif"><img src=".github/readme/made/da/tools2_2.avif" width="100%" alt="inside_extract. Et program lavet til projektet. Det flytter en bane til Blender: meshes, materialer, lyskilder og koordinater. av1gpu og Jpegli. Kodning af billeder: AVIF på grafikkortet til hjemmesiden og JPEG til bøgerne. Mørke områder er kontrolleret for sig."></picture>
 </p>
 
-<h3 align="center"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/group5n.avif"><img src=".github/readme/made/en/group5.avif" width="100%" alt="Archive and publishing"></picture></h3>
+<h3 align="center"><picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/group5n.avif"><img src=".github/readme/made/da/group5.avif" width="100%" alt="Arkiv og udgivelse"></picture></h3>
 
 <p align="center">
-<picture><source media="(max-width: 700px)" srcset=".github/readme/made/en/tools3_0n.avif"><img src=".github/readme/made/en/tools3_0.avif" width="100%" alt="Wayback Machine. Copies of old pages. They restored the steps of terminal41.link and earlier versions of playdead.com. Git and GitHub. Version history and publishing. The website, the books and 20 solved puzzles with steps and scripts are there."></picture>
+<picture><source media="(max-width: 700px)" srcset=".github/readme/made/da/tools3_0n.avif"><img src=".github/readme/made/da/tools3_0.avif" width="100%" alt="Wayback Machine. Kopier af gamle sider. Trinene på terminal41.link og tidligere udgaver af playdead.com er genskabt. Git og GitHub. Versionshistorik og udgivelse. Her ligger hjemmesiden, bøgerne og 20 løste gåder med trin og scripts."></picture>
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=made"><img src=".github/readme/made/en/readme-site.avif" width="449" alt="Open on the website"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=made"><img src=".github/readme/made/da/readme-site.avif" width="449" alt="Åbn på hjemmesiden"></a>
 </p>
 
 <a id="thanks"></a>
 
-<h3><picture><img src=".github/readme/head-thanks-en.avif" width="100%" alt="Thanks"></picture></h3>
+<h3><picture><img src=".github/readme/head-thanks-da.avif" width="100%" alt="Tak"></picture></h3>
 
 <a id="hunters"></a>
 
-<a href="pages/sticker-hunters.md"><img src=".github/readme/thanks-hunt-en.avif" width="100%" alt="Sticker hunt contributors"></a>
+<a href="pages/sticker-hunters.da.md"><img src=".github/readme/thanks-hunt-da.avif" width="100%" alt="Bidrag til klistermærkejagten"></a>
 
 <a id="arg"></a>
 
-<a href="pages/puzzle-solvers.md"><img src=".github/readme/thanks-arg-en.avif" width="100%" alt="ARG contributors"></a>
+<a href="pages/puzzle-solvers.da.md"><img src=".github/readme/thanks-arg-da.avif" width="100%" alt="Bidrag til ARG’ens løsning"></a>
 
 <p align="center">
-<a href="pages/thanks.md"><img src=".github/readme/links/jump-sources-en.avif" width="449" alt="Sources"></a>
+<a href="pages/thanks.da.md"><img src=".github/readme/links/jump-sources-da.avif" width="449" alt="Kilder"></a>
 </p>
 
 <p align="center">
-<a href="#top"><img src=".github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+<a href="#top"><img src=".github/readme/links/nav-top-da.avif" height="34" alt="Til toppen"></a>
 </p>
 
 <a id="playdead"></a>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>About the project</b><br>
-Playdead created INSIDE and owns the game and its artwork.<br>
-This is a fan project with no connection to Playdead or iam8bit.</td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Om projektet</b><br>
+Playdead skabte INSIDE og ejer spillet og dets grafik.<br>
+Dette er et fanprojekt uden forbindelse til Playdead eller iam8bit.</td></tr>
 </table>
 
 <p align="center">
-<picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-current-medium.avif"><img src=".github/readme/links/language-en-current-wide.avif" width="33.33%" alt="English"></picture><a href="README.da.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-medium.avif"><img src=".github/readme/links/language-da-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="README.ru.md"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map?tab=readme-ov-file#top"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-en-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-en-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-en-medium.avif"><img src=".github/readme/links/language-en-wide.avif" width="33.33%" alt="English"></picture></a><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-da-current-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-da-current-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-da-current-medium.avif"><img src=".github/readme/links/language-da-current-wide.avif" width="33.33%" alt="Dansk"></picture><a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/ru?tab=readme-ov-file#top"><picture><source media="(max-width: 389px)" srcset=".github/readme/links/language-ru-compact.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/language-ru-phone.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/language-ru-medium.avif"><img src=".github/readme/links/language-ru-wide.avif" width="33.33%" alt="Русский"></picture></a>
 </p>
