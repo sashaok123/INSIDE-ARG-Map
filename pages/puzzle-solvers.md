@@ -1584,7 +1584,7 @@ A check of the game files for this map: three sheets of paper turn in the water 
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>June 26, 2020</sub><br>twinysam wrote the summary: the poem is the key to the macOS strings.
+<td width=880 colspan=2><b>twinysam</b> <sub>June 26, 2020</sub><br>twinysam explained that the poem was the key to the printer strings.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/462134171876196353)</i>
@@ -5417,7 +5417,7 @@ Mykonos posted the hidden message.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113)</i>
 
-<td colspan=2><b>twinysam</b> <sub>June 26, 2020</sub><br>twinysam announced that the macOS code was solved, explained how, and attached a picture of the overlay.
+<td colspan=2><b>twinysam</b> <sub>June 26, 2020</sub><br>twinysam explained how players solved the printer puzzle and attached a picture of the overlay.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725653987625402380)</i>
@@ -5877,7 +5877,7 @@ The server returned error 500.
 <td colspan=2><a id="glenn_gregory"></a><a id="xbox-glenn_gregory"></a><b>Glenn Gregory</b> <sub>January 3, 2019</sub><br>Glenn Gregory described Playdead’s work in Xbox Wire without directly quoting a studio employee.
 </table>
 
-<a id="puzzle-hibernation"></a><h4>Hibernation in progress. Reboot pending.</h4>
+<a id="puzzle-hibernation"></a><h4>The reboot phrase</h4>
 
 <code>HIBERNATIONINPROGRESSREBOOTPENDING</code>
 <table>
@@ -7615,7 +7615,7 @@ DAD3ANK thought the two looked similar.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/824780809100853288)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>March 25, 2021</sub><br>The Mac puzzle ended with REBOOT PENDING.<br>
+<td colspan=2><b>gsBASE</b> <sub>March 25, 2021</sub><br>The phrase ends with REBOOT PENDING.<br>
 gsBASE wondered whether players had to do something to restart the site.
 <tr><td align=center>
 
@@ -7626,7 +7626,7 @@ gsBASE wondered whether players had to do something to restart the site.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725866669934641174)</i>
 
-<td colspan=2><b>Mykonos</b> <sub>June 26, 2020</sub><br>Mykonos reported checking the Mac answer on both sites.<br>
+<td colspan=2><b>Mykonos</b> <sub>June 26, 2020</sub><br>Mykonos reported testing the phrase on both sites.<br>
 Mykonos reported no result.
 <tr><td align=center>
 
@@ -7670,7 +7670,7 @@ The lever checks only the code for the secret ending.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725866335770378252)</i>
 
-<td colspan=2><b>shikshake</b> <sub>June 26, 2020</sub><br>The answer to the question about the Mac phrase reported unsuccessful tests on both sites.
+<td colspan=2><b>shikshake</b> <sub>June 26, 2020</sub><br>The reply said that the phrase from the poem had not worked on either site.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1574425978657050677)</i>
@@ -8905,7 +8905,7 @@ There was no result.
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566801968035528724)</i>
 
 <td width=880 colspan=2><b>Pitch Bright</b> <sub>April 14, 2019</sub><br>Pitch Bright had tried the address without REPO three times and later asked why the same address had not worked before.<br>
-It did not open, the reason is not known.
+It did not open.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566796503092559875)</i>
@@ -10731,7 +10731,7 @@ In reverse order they give 128 before the word “unsolved”.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1118219120081641502)</i>
 
-<td colspan=2><b>Namekian</b> <sub>June 13, 2023</sub><br>Namekian asked if the ARG has a string of 108 characters, as with the macOS code.
+<td colspan=2><b>Namekian</b> <sub>June 13, 2023</sub><br>Namekian asked if the ARG included a text of 108 characters, recalling how the poem helped solve the printer puzzle.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1384174408314257498)</i>

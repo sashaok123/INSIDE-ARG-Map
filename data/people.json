@@ -373,9 +373,9 @@
       "da": "Statusside 008 til 012: seks koder fra Switch"
     },
     "hibernation": {
-      "en": "HIBERNATIONINPROGRESSREBOOTPENDING",
-      "ru": "HIBERNATIONINPROGRESSREBOOTPENDING",
-      "da": "HIBERNATIONINPROGRESSREBOOTPENDING"
+      "en": "The reboot phrase",
+      "ru": "Фраза о перезагрузке",
+      "da": "Sætningen om genstart"
     },
     "layer_020206": {
       "en": "Blue layer #020206 of the gate/98 picture",
@@ -4260,13 +4260,13 @@
             {
               "text": {
                 "en": [
-                  "Santi wrote the summary: the poem is the key to the macOS strings."
+                  "Santi explained that the poem was the key to the printer strings."
                 ],
                 "ru": [
-                  "В чате объявили: код macOS решён, ключом стало стихотворение (Santi)."
+                  "В сообщении Santi сказано, что ключом к строкам принтера стало стихотворение."
                 ],
                 "da": [
-                  "Santi skrev opsummeringen: Digtet er nøglen til tegnrækkerne fra macOS."
+                  "Santi skrev, at digtet var nøglen til printerens tegnrækker."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113",
@@ -4302,14 +4302,14 @@
             {
               "text": {
                 "en": [
-                  "Santi announced that the macOS code was solved, explained how, and attached a picture of the overlay."
+                  "Santi explained how players solved the printer puzzle and attached a picture of the overlay."
                 ],
                 "ru": [
-                  "В чате объявили, что код macOS решён.",
+                  "В чате сообщили, что загадку принтера решили.",
                   "К итогам Santi приложена картинка с наложением."
                 ],
                 "da": [
-                  "Santi fortalte, at koden fra macOS var løst, forklarede hvordan og vedhæftede et billede, hvor tegnrækkerne ligger oven på digtet."
+                  "Santi forklarede løsningen på printergåden og vedhæftede et billede af tegnrækkerne oven på digtet."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113",
@@ -12186,13 +12186,13 @@
             {
               "text": {
                 "en": [
-                  "Pitch Bright noted that the sound ends with a row of boxes, like the stream thumbnail and the gate/98 picture."
+                  "Pitch Bright compared the row of boxes near the end of the recording with similar shapes in a YouTube video and a new image."
                 ],
                 "ru": [
-                  "Сравнение от Pitch Bright: запись кончается рядом квадратов, как на заставке трансляции и на картинке gate/98."
+                  "Pitch Bright сравнил ряд прямоугольников ближе к концу записи с похожими фигурами в ролике на YouTube и на новой картинке."
                 ],
                 "da": [
-                  "Pitch Bright bemærkede, at lyden slutter med en række felter, ligesom streamens miniaturebillede og billedet fra gate/98."
+                  "Pitch Bright sammenlignede rækken af felter hen imod slutningen af optagelsen med lignende former i en video på YouTube og på et nyt billede."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/566763477297922058",
@@ -12373,16 +12373,16 @@
               "text": {
                 "en": [
                   "Pitch Bright had tried the address without REPO three times and later asked why the same address had not worked before.",
-                  "It did not open, the reason is not known."
+                  "It did not open."
                 ],
                 "ru": [
                   "У Pitch Bright было три попытки без REPO.",
                   "Позже в чате появился вопрос, почему тот же адрес раньше не работал.",
-                  "Адрес не открылся, причина неизвестна."
+                  "Адрес не открылся."
                 ],
                 "da": [
                   "Pitch Bright havde prøvet adressen uden REPO tre gange og spurgte senere, hvorfor den samme adresse ikke havde virket før.",
-                  "Den åbnede ikke, og man ved ikke hvorfor."
+                  "Den åbnede ikke."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/566801968035528724",
@@ -13989,14 +13989,14 @@
             {
               "text": {
                 "en": [
-                  "The Mac puzzle ended with REBOOT PENDING. gsBASE wondered whether players had to do something to restart the site."
+                  "The phrase ends with REBOOT PENDING. gsBASE wondered whether players had to do something to restart the site."
                 ],
                 "ru": [
-                  "В конце ответа к загадке для Mac стоят слова REBOOT PENDING.",
+                  "В конце фразы стоят слова REBOOT PENDING.",
                   "Для перезапуска сайта могло понадобиться действие игроков (gsBASE)."
                 ],
                 "da": [
-                  "Svaret på Mac-gåden sluttede med REBOOT PENDING. gsBASE spurgte, om spillerne skulle gøre noget for at genstarte siden."
+                  "Sætningen slutter med REBOOT PENDING. gsBASE spurgte, om spillerne skulle gøre noget for at få siden i gang igen."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/824780809100853288",
@@ -33928,15 +33928,15 @@
             {
               "text": {
                 "en": [
-                  "Mykonos reported checking the Mac answer on both sites.",
+                  "Mykonos reported testing the phrase on both sites.",
                   "Mykonos reported no result."
                 ],
                 "ru": [
-                  "Ответ из версии для Mac проверили на обоих сайтах (Mykonos).",
+                  "По словам Mykonos, фразу проверили на обоих сайтах.",
                   "По словам Mykonos, результата не было."
                 ],
                 "da": [
-                  "Mykonos undersøgte Mac-svaret på begge sider.",
+                  "Mykonos skrev, at sætningen var afprøvet på begge sider.",
                   "Mykonos fik intet resultat."
                 ]
               },
@@ -42507,14 +42507,13 @@
             {
               "text": {
                 "en": [
-                  "SSSZmeY opened the page gate/98 without the beep, so the address did not need it."
+                  "SSSZmeY posted the address of the gate/98 page and cited repo[/dat/breachlog] on the terminal41 home page as a clue."
                 ],
                 "ru": [
-                  "SSSZmeY удалось открыть страницу gate/98 и без сигнала.",
-                  "Значит, для адреса он не нужен."
+                  "SSSZmeY опубликовал адрес страницы gate/98 и назвал подсказкой запись repo[/dat/breachlog] на главной странице terminal41."
                 ],
                 "da": [
-                  "SSSZmeY åbnede siden gate/98 uden bippet, så adressen havde ikke brug for det."
+                  "SSSZmeY delte adressen på siden gate/98 og pegede på repo[/dat/breachlog] på forsiden af terminal41 som et spor."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/566713360221995030",
@@ -44528,13 +44527,13 @@
             {
               "text": {
                 "en": [
-                  "The answer to the question about the Mac phrase reported unsuccessful tests on both sites."
+                  "The reply said that the phrase from the poem had not worked on either site."
                 ],
                 "ru": [
-                  "Из ответа на вопрос о фразе с Mac стало ясно, что её ввод на обоих сайтах не дал результата."
+                  "В ответе говорилось, что фраза из стихотворения не подошла ни на одном из двух сайтов."
                 ],
                 "da": [
-                  "Ifølge svaret på spørgsmålet om teksten fra Mac gav det intet resultat at indtaste den på de to websteder."
+                  "Ifølge svaret virkede sætningen fra digtet ikke på nogen af de to sider."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/725866335770378252",
@@ -51605,14 +51604,14 @@
             {
               "text": {
                 "en": [
-                  "Namekian asked if the ARG has a string of 108 characters, as with the macOS code."
+                  "Namekian asked if the ARG included a text of 108 characters, recalling how the poem helped solve the printer puzzle."
                 ],
                 "ru": [
                   "Вопрос от Namekian: нет ли в ARG строки на 108 символов?",
-                  "С кодом macOS ведь помог готовый текст."
+                  "В загадке принтера уже помогло стихотворение."
                 ],
                 "da": [
-                  "Namekian spurgte, om ARG'en har en række på 108 tegn, ligesom med macOS-koden."
+                  "Namekian spurgte, om der var en tekst på 108 tegn i ARG’en. Et digt havde hjulpet med printergåden."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/1118219120081641502",
