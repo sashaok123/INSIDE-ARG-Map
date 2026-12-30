@@ -75,7 +75,7 @@ python scripts/nine_pieces.py
 На одном и том же фоне могут быть разные знаки.<br>
 В центре бывает точка, тире или косая черта.<br>
 Об этом есть запись rono от 20 марта 2020 года.</td></tr>
-<tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="Архив · каталога Twinysam"></a></td><td colspan="2" valign="middle"><b>Девять фрагментов взяты из каталога Twinysam.</b><br>
+<tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="Архив · каталога Santi"></a></td><td colspan="2" valign="middle"><b>Девять фрагментов взяты из каталога Santi.</b><br>
 На каждом видна середина стикера в оттенках серого, 450 на 450 пикселей.<br>
 Номер остался за краем фрагмента.<br>
 На снимках 059 и 182 номер был справа.<br>
@@ -87,7 +87,7 @@ python scripts/nine_pieces.py
 <picture><img src="../../.github/readme/people-discord-dragonslayer875.avif" width="24" align="absmiddle" alt="dragonslayer875"></picture>&nbsp;<b>dragonslayer875</b> &nbsp;<sub>26 января 2020</sub><br>
 14 декабря 2019 года в сообщении kobutsu появились снимки <b>Dareitus</b>.<br>
 На следующий день у kobutsu есть уточнение номера 171.<br>
-По каталогу <picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Twinysam"></picture>&nbsp;<b>Twinysam</b>, снимок 328 от <b>mepo_pines</b> попал в чат через dragonslayer875.<br>
+По каталогу <picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b>, снимок 328 от <b>mepo_pines</b> попал в чат через dragonslayer875.<br>
 Для снимка 132 от <picture><img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> в каталоге стоит дата 2 января 2020 года.<br>
 Отдельное сообщение с этим снимком не нашлось.</td></tr>
 </table>
@@ -216,10 +216,10 @@ H  242   184 208   900 900
 6 апреля в сообщении Raezores есть сравнение шрифтов.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, Panda/Conor"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/702049047107731526"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, Panda/Conor"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, twinysam"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="Panda/Conor"></picture>&nbsp;<b>Panda/Conor</b> &nbsp;<sub>21 апреля 2020</sub><br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21 апреля 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, Santi"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="Panda/Conor"></picture>&nbsp;<b>Panda/Conor</b> &nbsp;<sub>21 апреля 2020</sub><br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21 апреля 2020</sub><br>
 21 апреля 2020 года у <b>Panda/Conor</b> появился полный адрес из открытого списка файлов.<br>
-В ответе Twinysam есть подтверждение связи со стикерами.<br>
+В ответе Santi есть подтверждение связи со стикерами.<br>
 Полный путь записан как <code>dat/534brn9653f9j​8mmd</code>.</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/readings.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · два варианта · materials/readings.txt"></a></td><td colspan="2" valign="middle"><b>Вручную.</b><br>
 Откройте два варианта.<br>
@@ -283,11 +283,11 @@ H  242   184 208   900 900
 По ответу ucchon от 19 января, купить его не удалось.<br>
 Снимка в этом ответе нет.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702050186318446692"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, aperson1"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/702050242710863875"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, twinysam"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/702050596823498764"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, twinysam"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>21 апреля 2020</sub><br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21 апреля 2020</sub><br>
-21 апреля 2020 года aperson1 спрашивает, как Twinysam удалось узнать адрес.<br>
-В ответе Twinysam есть ссылка на буквы с девяти снимков и уточнение, что точные знаки оставались под вопросом.<br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702050242710863875"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, Santi"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702050596823498764"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, Santi"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>21 апреля 2020</sub><br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21 апреля 2020</sub><br>
+21 апреля 2020 года aperson1 спрашивает, как Santi удалось узнать адрес.<br>
+В ответе Santi есть ссылка на буквы с девяти снимков и уточнение, что точные знаки оставались под вопросом.<br>
 По сообщениям нельзя установить, как прочитать каждый знак только по снимкам.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/673252225396637720/796102161288658984"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 5 января 2021, ghaith"></a><br>
 <a href="https://discord.com/channels/460626942190813184/673252225396637720/796102311578435614"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 5 января 2021, Raezores"></a><br>
@@ -418,8 +418,8 @@ H  242   184 208   900 900
 <table>
 <thead><tr><th valign="middle">Ссылка</th><th colspan="2" valign="middle">Автор · Что это</th></tr></thead>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="Архив · Каталог стикеров"></a></td><td width="880" colspan="2" valign="middle"><b>Каталог стикеров</b><br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Twinysam"></picture>&nbsp;<b>Twinysam</b><br>
-В каталоге Twinysam есть снимки, номера и обозначения фонов.</td></tr>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b><br>
+В каталоге Santi есть снимки, номера и обозначения фонов.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · GIMP"></a></td><td colspan="2" valign="middle"><b>GIMP</b><br>
 Здесь можно настроить уровни и собрать квадрат из девяти слоёв.</td></tr>
 </table>

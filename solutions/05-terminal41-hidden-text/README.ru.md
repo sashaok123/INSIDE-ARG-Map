@@ -67,8 +67,8 @@ python scripts/hidden_text.py
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/460626942190813186/460644907132911616"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2018, TranceFormation"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/167f8301db70f2b0.avif" width="24" align="absmiddle" alt="TranceFormation"></picture>&nbsp;<b>TranceFormation</b> &nbsp;<sub>25 июня 2018</sub><br>
 25 июня в сообщении TranceFormation появилось пояснение.<br>
 В теге <code>meta</code> указана следующая страница.</td></tr>
-<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, twinysam"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21 апреля 2020</sub><br>
-Файл объединяет 19 страниц из архива Twinysam.<br>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, Santi"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21 апреля 2020</sub><br>
+Файл объединяет 19 страниц из архива Santi.<br>
 Ссылка на архив появилась в чате 21 апреля 2020 года.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Между знаками <code>===</code> стоит имя страницы.</b><br>
 Для последней сохранились две версии.</td></tr>
@@ -237,10 +237,10 @@ python scripts/hidden_text.py
 <table>
 <thead><tr><th valign="middle">Файл</th><th colspan="2" valign="middle">Что это · Откуда</th></tr></thead>
 <tr><td width="132" align="center" valign="middle"><a href="materials/loading.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/loading.txt"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, twinysam"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/loading.​txt</code></b><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 21 апреля 2020, Santi"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/loading.​txt</code></b><br>
 Код 19 сохранённых страниц, включая обе версии последней<br>
-Восстановлено для этой карты, основа: Twinysam<br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21 апреля 2020</sub></td></tr>
+Восстановлено для этой карты, основа: Santi<br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21 апреля 2020</sub></td></tr>
 <tr><td align="center" valign="middle"><a href="materials/directories.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/directories.txt"></a><br>
 <a href="https://discord.com/channels/460626942190813184/460626942190813186/460650890559356938"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 25 июня 2018, Сообщение в Discord без имени"></a></td><td colspan="2" valign="middle"><b><code>materials/​directories.txt</code></b><br>
 Два пути и общий заголовок страниц<br>
@@ -285,8 +285,8 @@ python scripts/hidden_text.py
 <table>
 <thead><tr><th valign="middle">Ссылка</th><th colspan="2" valign="middle">Автор · Что это</th></tr></thead>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/tree/master/terminal41.link"><img src="../../.github/readme/links/link-inline-archive-ru.avif" height="28" alt="Архив · Архив terminal41.link"></a></td><td width="880" colspan="2" valign="middle"><b>Архив terminal41.link</b><br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Twinysam"></picture>&nbsp;<b>Twinysam</b><br>
-В архиве Twinysam сохранились страницы для этой загадки.</td></tr>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b><br>
+В архиве Santi сохранились страницы для этой загадки.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://gist.github.com/ciaran/e9b40b2595a5995e8ca4a2009038f951"><img src="../../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Две страницы загрузки"></a></td><td colspan="2" valign="middle"><b>Две страницы загрузки</b><br>
 <picture><img src="../../media/faces/2c7af0588b315636.avif" width="24" align="absmiddle" alt="ciarán"></picture>&nbsp;<b>ciarán</b><br>
 В копиях от ciarán остались строки с HI_ и HIDDE.</td></tr>

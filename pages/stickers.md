@@ -37,7 +37,7 @@ Please say if your box is still sealed.</td></tr>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/network.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Website and GitHub</b><br>
 You can use the website without an account.<br>
 Anyone can see attachments on GitHub.<br>
-The GitHub link opens the archive of twinysam (Santi) and Raezores.</td></tr>
+The GitHub link opens the archive of Santi and Raezores.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/pen.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Your name</b><br>
 Keep addresses and personal details out of the picture.<br>
 With your permission, your name will appear in the history of the hunt on the website, in the books and on GitHub.</td></tr>
@@ -74,8 +74,8 @@ In December DarkMatter showed why.<br>
 If two different signs landed in the same place, that row length failed.<br>
 A row of 108 was the shortest that fit, though some longer rows fit too.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/937018844273336330"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · A photo shows the sign and the number together."></a></td><td colspan="2" valign="middle"><b>A photo shows the sign and the number together.</b><br>
-Divide the number by 108 to find the place.<br>
-The remainder gives the place, and zero means place 108.<br>
+To find the place, divide the number by 108 and take the remainder.<br>
+A remainder of zero means place 108.<br>
 The dashes on stickers 178 and 179 fill places 70 and 71.</td></tr>
 </table>
 
@@ -192,7 +192,7 @@ The table stops at 597, the highest number in a photo.</td></tr>
 <p align="center"><b>Check a number to see its place in the row.</b></p>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Players keep the photo list in the archive of twinysam."></a></td><td width="880" colspan="2" valign="middle">Players keep the photo list in the archive of <b>twinysam</b>.</td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1"><img src="../.github/readme/links/link-inline-archive-en.avif" height="28" alt="GitHub · Players keep the photo list in the archive of Santi."></a></td><td width="880" colspan="2" valign="middle">Players keep the photo list in the archive of <b>Santi</b>.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275526716194818/689150938384039977"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord · Raezores started searching for owners in 2020."></a></td><td colspan="2" valign="middle"><b>Raezores</b> started searching for owners in <sub>2020</sub>.</td></tr>
 </table>
 

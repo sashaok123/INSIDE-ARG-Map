@@ -75,7 +75,7 @@ Skriv gerne, hvis æsken er forseglet.</td></tr>
 Du kan bruge hjemmesiden uden login.</td></tr>
 <tr><td align="center"><picture><img src="https://github.com/sashaok123/INSIDE-ARG-Map/raw/main/.github/readme/icons/archive.svg" width="44" alt=""></picture></td><td colspan="2"><b>GitHub</b><br>
 Alle kan se vedhæftede filer på GitHub.<br>
-Linket på GitHub fører til arkivet hos twinysam (Santi) og Raezores.</td></tr>
+Linket på GitHub fører til arkivet hos Santi og Raezores.</td></tr>
 <tr><td align="center"><picture><img src="https://github.com/sashaok123/INSIDE-ARG-Map/raw/main/.github/readme/icons/photo.svg" width="44" alt=""></picture></td><td colspan="2"><b>Personlige oplysninger</b><br>
 Sørg for, at billedet ikke viser adresser eller personlige oplysninger.</td></tr>
 <tr><td align="center"><picture><img src="https://github.com/sashaok123/INSIDE-ARG-Map/raw/main/.github/readme/icons/book.svg" width="44" alt=""></picture></td><td colspan="2"><b>Navn</b><br>

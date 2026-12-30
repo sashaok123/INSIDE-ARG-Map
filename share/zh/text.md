@@ -25,7 +25,7 @@ https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
 Discord · 在 Playdead Unofficial 服务器上和我们交流。
 https://discord.gg/dS7uYDNzrw
 
-GitHub · 把你的发现加入 twinysam 和 Raezores 维护的贴纸搜寻档案。帖子和附件对所有人公开。
+GitHub · 把你的发现加入 Santi 和 Raezores 维护的贴纸搜寻档案。帖子和附件对所有人公开。
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
 如果你想让收藏版的盒子保持原封，就不用打开。告诉我们一声就好。
@@ -48,7 +48,7 @@ https://sashaok123.github.io/INSIDE-ARG-Map/#view=stickers&at=hunt
 Discord · 在 Playdead Unofficial 服务器上和我们交流。
 https://discord.gg/dS7uYDNzrw
 
-GitHub · 把你的发现加入 twinysam 和 Raezores 维护的贴纸搜寻档案。帖子和附件对所有人公开。
+GitHub · 把你的发现加入 Santi 和 Raezores 维护的贴纸搜寻档案。帖子和附件对所有人公开。
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
 如果你想让收藏版的盒子保持原封，就不用打开。告诉我们一声就好。

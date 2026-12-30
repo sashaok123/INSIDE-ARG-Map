@@ -301,12 +301,12 @@ Den 10. juni 2021 viste <b>4987372</b>, hvad tallet kunne bruges til.<br>
 Den 26. juni 2021 skrev PitchBright om <code>LIFE DETECTED</code> på det første agern.<br>
 Indlægget giver ingen læsning af 42.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/462637922944811028/857824267743657994"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2021, Santi"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/857841215688802354"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2021, twinysam"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/857841215688802354"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2021, Santi"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/857841714419728386"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 25. juni 2021, Pitch Bright"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>25. juni 2021</sub><br>
-<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>25. juni 2021</sub><br>
+<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>25. juni 2021</sub><br>
 <picture><img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b> &nbsp;<sub>25. juni 2021</sub><br>
 Den 25. juni 2021 pegede Santi på <code>FORD CIPHER</code>.<br>
-Twinysam spurgte, om spillerne havde gættet det.<br>
+Santi spurgte, om spillerne havde gættet det.<br>
 Pitch Bright kaldte det den læsning, spillerne var enige om.<br>
 Slutningen af første ord er utydelig.<br>
 Beskederne giver ingen sikker forklaring på, hvad ordene skal bruges til.</td></tr>

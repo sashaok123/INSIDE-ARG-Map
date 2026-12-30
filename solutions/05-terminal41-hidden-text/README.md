@@ -66,8 +66,8 @@ The script works offline.</td></tr>
 On 24 June 2018 <b>khbat</b> listed the pages in the order the browser opened them.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/460626942190813186/460644907132911616"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2018, TranceFormation"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/167f8301db70f2b0.avif" width="24" align="absmiddle" alt="TranceFormation"></picture>&nbsp;<b>TranceFormation</b> &nbsp;<sub>25 June 2018</sub><br>
 On 25 June TranceFormation pointed out that <code>meta</code> named the next page.</td></tr>
-<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, twinysam"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21 April 2020</sub><br>
-The file combines 19 saved pages from the archive that Twinysam shared on 21 April 2020.</td></tr>
+<tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, Santi"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21 April 2020</sub><br>
+The file combines 19 saved pages from the archive that Santi shared on 21 April 2020.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../../.github/readme/icons/file.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Each heading between <code>===</code> marks names one page.</b><br>
 The last page has two versions.</td></tr>
 </table>
@@ -231,10 +231,10 @@ The Discord and Steam exports contain no answer about its contents.</td></tr>
 <table>
 <thead><tr><th valign="middle">File</th><th colspan="2" valign="middle">What it is · Where it comes from</th></tr></thead>
 <tr><td width="132" align="center" valign="middle"><a href="materials/loading.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/loading.txt"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, twinysam"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/loading.​txt</code></b><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 21 April 2020, Santi"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/loading.​txt</code></b><br>
 The source of 19 saved pages, including both versions of the last page<br>
-Rebuilt for this map after Twinysam<br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21 April 2020</sub></td></tr>
+Rebuilt for this map after Santi<br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21 April 2020</sub></td></tr>
 <tr><td align="center" valign="middle"><a href="materials/directories.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/directories.txt"></a><br>
 <a href="https://discord.com/channels/460626942190813184/460626942190813186/460650890559356938"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 25 June 2018, Discord message without a name"></a></td><td colspan="2" valign="middle"><b><code>materials/​directories.txt</code></b><br>
 Two paths and the title both pages shared<br>
@@ -279,8 +279,8 @@ Original by Panda<br>
 <table>
 <thead><tr><th valign="middle">Link</th><th colspan="2" valign="middle">By · What it is</th></tr></thead>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/tree/master/terminal41.link"><img src="../../.github/readme/links/link-inline-archive-en.avif" height="28" alt="Archive · Archive of terminal41.link"></a></td><td width="880" colspan="2" valign="middle"><b>Archive of terminal41.link</b><br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Twinysam"></picture>&nbsp;<b>Twinysam</b><br>
-Twinysam kept copies of the pages used here.</td></tr>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b><br>
+Santi kept copies of the pages used here.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://gist.github.com/ciaran/e9b40b2595a5995e8ca4a2009038f951"><img src="../../.github/readme/links/link-inline-github-en.avif" height="28" alt="GitHub · Two loading pages"></a></td><td colspan="2" valign="middle"><b>Two loading pages</b><br>
 <picture><img src="../../media/faces/2c7af0588b315636.avif" width="24" align="absmiddle" alt="ciarán"></picture>&nbsp;<b>ciarán</b><br>
 ciarán shared the source of the two pages with HI_ and HIDDE.</td></tr>

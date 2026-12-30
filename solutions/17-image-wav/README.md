@@ -151,10 +151,10 @@ The script checks the original PNG one pixel at a time.</td></tr>
 
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/463106924708233216/1487124807127404586"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, DarkMatter"></a><br>
-<a href="https://discord.com/channels/460626942190813184/463106924708233216/1487177410792263780"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, twinysam"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 March 2026</sub><br>
-<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>27 March 2026</sub><br>
+<a href="https://discord.com/channels/460626942190813184/463106924708233216/1487177410792263780"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 27 March 2026, Santi"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../../media/faces/ed6235fbab268f3c.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>27 March 2026</sub><br>
+<picture><img src="../../.github/readme/people-github-twinysam.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>27 March 2026</sub><br>
 The first width of 710 was a miscount.<br>
-On 27 March 2026, Twinysam showed the output of <code>audio-detective.py</code>.<br>
+On 27 March 2026, Santi showed the output of <code>audio-detective.py</code>.<br>
 The saved messages have no source code for it.</td></tr>
 </table>
 

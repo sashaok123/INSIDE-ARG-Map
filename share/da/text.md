@@ -25,7 +25,7 @@ https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&at=hunt
 Discord · Tal med holdet på serveren Playdead Unofficial.
 https://discord.gg/dS7uYDNzrw
 
-GitHub · Føj dit fund til arkivet over jagten, som twinysam og Raezores vedligeholder. Alle kan straks se dit opslag og dine vedhæftede filer.
+GitHub · Føj dit fund til arkivet over jagten, som Santi og Raezores vedligeholder. Alle kan straks se dit opslag og dine vedhæftede filer.
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
 Er æsken stadig forseglet, kan du lade den være lukket. Skriv gerne, hvis æsken er forseglet.
@@ -48,7 +48,7 @@ https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=stickers&at=hunt
 Discord · Tal med holdet på serveren Playdead Unofficial.
 https://discord.gg/dS7uYDNzrw
 
-GitHub · Føj dit fund til arkivet over jagten, som twinysam og Raezores vedligeholder. Alle kan straks se dit opslag og dine vedhæftede filer.
+GitHub · Føj dit fund til arkivet over jagten, som Santi og Raezores vedligeholder. Alle kan straks se dit opslag og dine vedhæftede filer.
 https://github.com/twinysam/INSIDE-ARG/issues/new
 
 Er æsken stadig forseglet, kan du lade den være lukket. Skriv gerne, hvis æsken er forseglet.

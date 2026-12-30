@@ -73,7 +73,7 @@ Den 14. december 2019 beskrev Phoenix en skråstreg og tallet 59.<br>
 Den 5. januar 2020 viste Zet, hvor mærket sad på papirposen.<br>
 Prikken, stregen eller skråstregen i midten kan skifte, selv når baggrunden er den samme.<br>
 Den 20. marts 2020 forklarede rono forskellen.</td></tr>
-<tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Twinysams oversigt"></a></td><td colspan="2" valign="middle"><b>De ni udsnit kommer fra Twinysams oversigt.</b><br>
+<tr><td align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Santis oversigt"></a></td><td colspan="2" valign="middle"><b>De ni udsnit kommer fra Santis oversigt.</b><br>
 Hvert udsnit viser midten i gråtoner, 450 gange 450 punkter, uden nummeret.<br>
 På 059 og 182 stod nummeret til højre.<br>
 De to billeder er drejet 90° med uret, så nummeret står nederst.</td></tr>
@@ -83,7 +83,7 @@ De to billeder er drejet 90° med uret, så nummeret står nederst.</td></tr>
 <picture><img src="../../.github/readme/people-discord-kobutsu.avif" width="24" align="absmiddle" alt="kobutsu"></picture>&nbsp;<b>kobutsu</b> &nbsp;<sub>15. december 2019</sub><br>
 <picture><img src="../../.github/readme/people-discord-dragonslayer875.avif" width="24" align="absmiddle" alt="dragonslayer875"></picture>&nbsp;<b>dragonslayer875</b> &nbsp;<sub>26. januar 2020</sub><br>
 Den 14. december 2019 delte kobutsu fotos fra <b>Dareitus</b> og oplyste næste dag nummeret 171.<br>
-Ifølge <picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Twinysam"></picture>&nbsp;<b>Twinysam</b> kom 328 fra <b>mepo_pines</b> via dragonslayer875.<br>
+Ifølge <picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> kom 328 fra <b>mepo_pines</b> via dragonslayer875.<br>
 Oversigten angiver den 2. januar 2020 for foto 132 fra <picture><img src="../../media/faces/29114da1bc81723e.avif" width="24" align="absmiddle" alt="Pitch Bright"></picture>&nbsp;<b>Pitch Bright</b>.<br>
 Der er ikke fundet et særskilt indlæg med det foto.</td></tr>
 </table>
@@ -215,10 +215,10 @@ Samme dag foreslog aperson1 flere muligheder, blandt andet <code>dat/534brn953f9
 Den 6. april sammenlignede Raezores skrifttyper.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, Panda/Conor"></a><br>
 <a href="https://discord.com/channels/460626942190813184/461275582970462209/702049047107731526"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, Panda/Conor"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, twinysam"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="Panda/Conor"></picture>&nbsp;<b>Panda/Conor</b> &nbsp;<sub>21. april 2020</sub><br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21. april 2020</sub><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, Santi"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/initials/50.svg" width="24" align="absmiddle" alt="Panda/Conor"></picture>&nbsp;<b>Panda/Conor</b> &nbsp;<sub>21. april 2020</sub><br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21. april 2020</sub><br>
 Den 21. april 2020 viste <b>Panda/Conor</b> den fulde adresse fra en offentlig filliste.<br>
-Twinysam genkendte adressen fra mærkerne.<br>
+Santi genkendte adressen fra mærkerne.<br>
 Stien er <code>dat/534brn9653f9j​8mmd</code>.</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/readings.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · de to læsninger · materials/readings.txt"></a></td><td colspan="2" valign="middle"><b>I hånden.</b><br>
 Åbn de to læsninger.<br>
@@ -284,11 +284,11 @@ Den 11. januar 2020 spurgte PitchBright på Steam, om nogen havde købt samlerud
 Den 19. januar svarede ucchon, at det ikke var lykkedes at købe den.<br>
 Svaret indeholder intet foto.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/702050186318446692"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, aperson1"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/702050242710863875"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, twinysam"></a><br>
-<a href="https://discord.com/channels/460626942190813184/461275582970462209/702050596823498764"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, twinysam"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>21. april 2020</sub><br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="twinysam"></picture>&nbsp;<b>twinysam</b> &nbsp;<sub>21. april 2020</sub><br>
-Den 21. april 2020 spurgte aperson1, hvordan Twinysam genkendte adressen.<br>
-Twinysam henviste til bogstaverne på de ni fotos og forklarede, at de enkelte tegn havde været usikre.<br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702050242710863875"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, Santi"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/702050596823498764"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 21. april 2020, Santi"></a></td><td colspan="2" valign="middle"><picture><img src="../../media/faces/5dcaf663ebaca40a.avif" width="24" align="absmiddle" alt="aperson1"></picture>&nbsp;<b>aperson1</b> &nbsp;<sub>21. april 2020</sub><br>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b> &nbsp;<sub>21. april 2020</sub><br>
+Den 21. april 2020 spurgte aperson1, hvordan Santi genkendte adressen.<br>
+Santi henviste til bogstaverne på de ni fotos og forklarede, at de enkelte tegn havde været usikre.<br>
 Indlæggene viser ingen metode til at læse alle tegn ud fra billederne alene.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/673252225396637720/796102161288658984"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 5. januar 2021, ghaith"></a><br>
 <a href="https://discord.com/channels/460626942190813184/673252225396637720/796102311578435614"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 5. januar 2021, Raezores"></a><br>
@@ -419,8 +419,8 @@ Original · <picture><img src="../../media/faces/29114da1bc81723e.avif" width="2
 <table>
 <thead><tr><th valign="middle">Link</th><th colspan="2" valign="middle">Af · Hvad det er</th></tr></thead>
 <tr><td width="132" align="center" valign="middle"><a href="https://github.com/twinysam/INSIDE-ARG/blob/master/stickers.md"><img src="../../.github/readme/links/link-inline-archive-da.avif" height="28" alt="Arkiv · Oversigt over klistermærkerne"></a></td><td width="880" colspan="2" valign="middle"><b>Oversigt over klistermærkerne</b><br>
-<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Twinysam"></picture>&nbsp;<b>Twinysam</b><br>
-Twinysam samlede billeder, numre og mønstre.</td></tr>
+<picture><img src="../../media/faces/5833876bf81b9af0.avif" width="24" align="absmiddle" alt="Santi"></picture>&nbsp;<b>Santi</b><br>
+Santi samlede billeder, numre og mønstre.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://www.gimp.org/"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · GIMP"></a></td><td colspan="2" valign="middle"><b>GIMP</b><br>
 Justér niveauerne og dan en firkant med ni lag.</td></tr>
 </table>

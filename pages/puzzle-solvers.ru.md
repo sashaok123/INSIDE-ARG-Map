@@ -18,11 +18,11 @@
 <a id="places"></a>
 
 <p align="center">
-<a href="#raezores" title="Raezores исследует загадки INSIDE и вместе с twinysam ведёт архив находок со ссылками на источники."><img src="../.github/readme/contributors/raezores.avif" width="102" alt="Raezores"></a>
-<a href="#twinysam" title="twinysam открыл архив, чтобы игроки могли сверить находки с источниками."><img src="../.github/readme/contributors/twinysam.avif" width="102" alt="twinysam (Santi)"></a>
+<a href="#raezores" title="Raezores исследует загадки INSIDE и вместе с Santi ведёт архив находок со ссылками на источники."><img src="../.github/readme/contributors/raezores.avif" width="102" alt="Raezores"></a>
+<a href="#twinysam" title="Santi открыл архив, чтобы игроки могли сверить находки с источниками."><img src="../.github/readme/contributors/twinysam.avif" width="102" alt="Santi"></a>
 <a href="#darkmatter" title="На схеме DarkMatter видны связи между находками в ARG. В октябре на ней появились image.wav и клип Рика Эстли."><img src="../.github/readme/contributors/darkmatter.avif" width="102" alt="DarkMatter"></a>
 <a href="#kappa" title="Kappa нанёс загадки на карту и связал шаги с сообщениями игроков."><img src="../.github/readme/contributors/kappa.avif" width="102" alt="Kappa"></a>
-<a href="#channel_oddheader" title="В ролике Oddheader есть рассказ о тайном лифте и неразгаданных кодах INSIDE."><img src="../.github/readme/contributors/channel_oddheader.avif" width="102" alt="Oddheader"></a>
+<a href="#channel_oddheader" title="Oddheader рассказывает в ролике о тайном лифте и неразгаданных кодах INSIDE."><img src="../.github/readme/contributors/channel_oddheader.avif" width="102" alt="Oddheader"></a>
 <a href="#channel_cheezzy" title="Cheezzy изучил загадку принтера, написал сценарий и смонтировал ролик для StopGame."><img src="../.github/readme/contributors/channel_cheezzy.avif" width="102" alt="Cheezzy"></a>
 <a href="#channel_stopgame" title="На канале StopGame вышел ролик Cheezzy о том, как игроки три года разгадывали тайну принтера."><img src="../.github/readme/contributors/channel_stopgame.avif" width="102" alt="StopGame"></a>
 <a href="#pitch_bright" title="По 24 распечаткам с iPhone за разные часы Pitch Bright удалось прочитать MULTIPLEPROBESDISPATCHED."><img src="../.github/readme/contributors/pitch_bright.avif" width="102" alt="Pitch Bright"></a>
@@ -33,14 +33,14 @@
 <a href="#thingy" title="По догадке thingy, в пропущенном сообщении говорилось о признаке жизни."><img src="../.github/readme/contributors/thingy.avif" width="102" alt="thingy"></a>
 <a href="#mkl" title="После ввода LIFEDETECTED на playdead.com у MKL открылось окно просмотра перед печатью."><img src="../.github/readme/contributors/mkl.avif" width="102" alt="MKL"></a>
 <a href="#algorythm" title="С помощью TranceFormation у Algorythm получилось восстановить повреждённое изображение размером 42 на 42 пикселя."><img src="../.github/readme/contributors/algorythm.avif" width="102" alt="Algorythm"></a>
-<a href="#gsbase" title="От gsBASE пришла идея поискать на картинке gate/98 цвета контроллеров Switch."><img src="../.github/readme/contributors/gsbase.avif" width="102" alt="gsBASE"></a>
-<a href="#dad3ank" title="По идее DAD3ANK, две половины рисунка Xbox можно было соединить, перевернув одну из них."><img src="../.github/readme/contributors/dad3ank.avif" width="102" alt="DAD3ANK"></a>
+<a href="#gsbase" title="gsBASE предлагает поискать на картинке gate/98 цвета контроллеров Switch."><img src="../.github/readme/contributors/gsbase.avif" width="102" alt="gsBASE"></a>
+<a href="#dad3ank" title="DAD3ANK предлагает перевернуть одну половину рисунка Xbox, чтобы соединить её со второй."><img src="../.github/readme/contributors/dad3ank.avif" width="102" alt="DAD3ANK"></a>
 <a href="#dodo0303" title="В опыте Dodo0303 принтер выдал другую строку после перевода часов на iPhone."><img src="../.github/readme/contributors/dodo0303.avif" width="102" alt="Dodo0303"></a>
 <a href="#mykonos" title="Mykonos и shikshake сопоставили распечатки с Mac со стихотворением Каммингса. В сообщении Mykonos появился скрытый текст."><img src="../.github/readme/contributors/mykonos.avif" width="102" alt="Mykonos"></a>
 <a href="#eitheror" title="По идее EitherOr, знаки с принтера Mac можно было наложить на текст и прочитать буквы под точками."><img src="../.github/readme/contributors/eitheror.avif" width="102" alt="EitherOr"></a>
 <a href="#4987372" title="В 2021 году проверка 4987372 показала, как 41-е поколение фигуры «Жёлудь» в игре «Жизнь» объясняет уже известный ответ."><img src="../.github/readme/contributors/4987372.avif" width="102" alt="4987372"></a>
 <a href="#ghaith" title="27 марта 2026 года от ghaith пришёл звуковой файл image.wav со скрытой картинкой."><img src="../.github/readme/contributors/ghaith.avif" width="102" alt="ghaith"></a>
-<a href="#aperson1" title="От aperson1 пришла ссылка на страницу отключения терминала с буквой y в конце адреса."><img src="../.github/readme/contributors/aperson1.avif" width="102" alt="aperson1"></a>
+<a href="#aperson1" title="aperson1 присылает адрес страницы, которая отключает терминал, с буквой y в конце, то есть «да»."><img src="../.github/readme/contributors/aperson1.avif" width="102" alt="aperson1"></a>
 <a href="#panda" title="В списке файлов на terminal41.link Panda удалось найти адрес страницы 534brn."><img src="../.github/readme/contributors/panda.avif" width="102" alt="Panda"></a>
 <a href="#eropkol" title="После находки ripecentipede у EropKol получилось подтвердить первые буквы адреса страницы отключения терминала."><img src="../.github/readme/contributors/eropkol.avif" width="102" alt="EropKol"></a>
 <a href="#ripecentipede" title="После обработки картинки gate/98 у ripecentipede проступили буквы, похожие на часть адреса страницы отключения терминала."><img src="../.github/readme/contributors/ripecentipede.avif" width="102" alt="ripecentipede"></a>
@@ -51,12 +51,12 @@
 <a href="#i_hate_drm" title="С помощью квадрата Полибия i_hate_drm удалось прочитать на двух окнах лаборатории слова BUSY MONSTER и MANUN KIND."><img src="../.github/readme/contributors/i_hate_drm.avif" width="102" alt="i_hate_drm"></a>
 <a href="#atom" title="По числам в файлах игры Atøm удалось прочитать PITY THIS. Затем те же числа нашлись на окне 03 в лаборатории."><img src="../.github/readme/contributors/atom.avif" width="102" alt="Atøm"></a>
 <a href="#asinoesel" title="В общей таблице AsinoEsel у каждой из 41 строки принтера на ПК есть свой номер."><img src="../.github/readme/contributors/asinoesel.avif" width="102" alt="AsinoEsel"></a>
-<a href="#xzs" title="В файлах игры xzs удалось найти надпись азбукой Морзе и прочитать слово GLADBLAD."><img src="../.github/readme/contributors/xzs.avif" width="102" alt="xzs"></a>
-<a href="#tranceformation" title="В сообщениях TranceFormation описаны кнопка печати на playdead.com и два разных ответа сайта."><img src="../.github/readme/contributors/tranceformation.avif" width="102" alt="TranceFormation"></a>
+<a href="#xzs" title="xzs находит в файлах игры надпись азбукой Морзе и читает в ней слово GLADBLAD."><img src="../.github/readme/contributors/xzs.avif" width="102" alt="xzs"></a>
+<a href="#tranceformation" title="TranceFormation находит на playdead.com кнопку с принтером и описывает два разных ответа сайта."><img src="../.github/readme/contributors/tranceformation.avif" width="102" alt="TranceFormation"></a>
 <a href="#khbat" title="По сообщению khbat, в двух из трёх писем с playdead.com была картинка с принтером."><img src="../.github/readme/contributors/khbat.avif" width="102" alt="khbat"></a>
 <a href="#bigdusty" title="На видео BigDusty программа проверяла у двери бункера комбинации из 14 движений рычага."><img src="../.github/readme/contributors/bigdusty.avif" width="102" alt="BigDusty"></a>
-<a href="#bob_blib" title="На совмещённых сканах Bob_blib буквы на корешке обложки совпали с буквами на снимке Raezores."><img src="../.github/readme/contributors/bob_blib.avif" width="102" alt="Bob_blib"></a>
-<a href="#dragonslayer875" title="При проверке адреса dat/f у dragonslayer875 появилось сообщение о том, что модуль перешёл в спящий режим."><img src="../.github/readme/contributors/dragonslayer875.avif" width="102" alt="dragonslayer875"></a>
+<a href="#bob_blib" title="Bob_blib накладывает друг на друга сканы двух сторон обложки. Буквы на корешке совпали с буквами на снимке Raezores."><img src="../.github/readme/contributors/bob_blib.avif" width="102" alt="Bob_blib"></a>
+<a href="#dragonslayer875" title="dragonslayer875 проверяет адрес dat/f, и сайт отвечает, что модуль перешёл в спящий режим."><img src="../.github/readme/contributors/dragonslayer875.avif" width="102" alt="dragonslayer875"></a>
 <a href="#grky" title="В примере кода от grky игра включает WristSecret, если у игрока есть достижение 14."><img src="../.github/readme/contributors/grky.avif" width="102" alt="grky"></a>
 <a href="#mastan" title="По наблюдению MASTAN, двое часов в игре показывали время компьютера."><img src="../.github/readme/contributors/mastan.avif" width="102" alt="MASTAN"></a>
 <a href="#mechler" title="В списке mechler у каждого из шести цветов контроллеров Switch был свой код принтера."><img src="../.github/readme/contributors/mechler.avif" width="102" alt="mechler"></a>
@@ -64,36 +64,36 @@
 <a href="#cr4nkst4r" title="На снимке Cr4nkSt4r видно, что провод у большого щита с лампами обрывается за границей кадра."><img src="../.github/readme/contributors/cr4nkst4r.avif" width="102" alt="Cr4nkSt4r"></a>
 <a href="#chimera201" title="В инструкции chimera201 сказано, как получить письмо от playdead.com. Нужно ввести адрес электронной почты и нажать кнопку печати."><img src="../.github/readme/contributors/chimera201.avif" width="102" alt="chimera201"></a>
 <a href="#ian" title="В проверке Ian ни один из шести способов обозначить направления рычага знаками со стикеров не подошёл. Совпадений с 14 движениями кода бункера не было."><img src="../.github/readme/contributors/ian.avif" width="102" alt="Ian"></a>
-<a href="#meower" title="В ответе Meower для Ian сказано, что игра сверяет с кодом бункера 14 движений рычага подряд."><img src="../.github/readme/contributors/meower.avif" width="102" alt="Meower"></a>
-<a href="#shikshake" title="В общей таблице shikshake и Mykonos сопоставили строки принтера на Mac со стихотворением Каммингса."><img src="../.github/readme/contributors/shikshake.avif" width="102" alt="shikshake"></a>
-<a href="#kira" title="При проверке Kira в версии INSIDE для ПК не нашлось признаков обращения игры к микрофону."><img src="../.github/readme/contributors/kira.avif" width="102" alt="Kira"></a>
+<a href="#meower" title="Meower объясняет Ian, что игра сверяет с кодом бункера 14 движений рычага подряд."><img src="../.github/readme/contributors/meower.avif" width="102" alt="Meower"></a>
+<a href="#shikshake" title="shikshake и Mykonos сопоставили в общей таблице строки принтера на Mac со стихотворением Каммингса."><img src="../.github/readme/contributors/shikshake.avif" width="102" alt="shikshake"></a>
+<a href="#kira" title="Kira не находит признаков того, что INSIDE на ПК обращается к микрофону."><img src="../.github/readme/contributors/kira.avif" width="102" alt="Kira"></a>
 <a href="#ex32" title="По наблюдению Ex32, на странице viewgate_005 исчез рисунок внутри прямоугольника."><img src="../.github/readme/contributors/ex32.avif" width="102" alt="Ex32"></a>
-<a href="#mh" title="В сообщениях mh есть идея прочитать сигналы ламп как нули и единицы и получившийся текст предупреждения."><img src="../.github/readme/contributors/mh.avif" width="102" alt="mh"></a>
-<a href="#polariz" title="На снимке от Polariz виден терминал Морзе с тремя лампами в самой игре."><img src="../.github/readme/contributors/polariz.avif" width="102" alt="Polariz"></a>
+<a href="#mh" title="mh предлагает читать цветные огни на распечатке как нули и единицы и приводит получившееся предупреждение."><img src="../.github/readme/contributors/mh.avif" width="102" alt="mh"></a>
+<a href="#polariz" title="Polariz находит терминал Морзе с тремя лампами в самой игре и показывает снимок."><img src="../.github/readme/contributors/polariz.avif" width="102" alt="Polariz"></a>
 <a href="#puzzled_soup" title="По сообщению puzzled-soup, третья сфера с антенной оказалась сферой № 3 на свиноферме. При осмотре свинофермы ничего необычного не нашлось."><img src="../.github/readme/contributors/puzzled_soup.avif" width="102" alt="puzzled-soup"></a>
 <a href="#endlessendings" title="В списке endlessendings пять углов поворота (160°, −100°, 70°, −20°, 15°). Источник сигнала и способ запустить событие найти не удалось."><img src="../.github/readme/contributors/endlessendings.avif" width="102" alt="endlessendings"></a>
 <a href="#mossprophet" title="В списке bleh антенны есть у сфер 3, 5 и 13."><img src="../.github/readme/contributors/mossprophet.avif" width="102" alt="bleh"></a>
-<a href="#narbam" title="В опыте Narbam экраны погасли по одному после переноса зоны запуска лифта и изменения границы пола."><img src="../.github/readme/contributors/narbam.avif" width="102" alt="Narbam"></a>
+<a href="#narbam" title="Narbam переносит зону запуска лифта и опускает границу пола, и экраны гаснут по одному."><img src="../.github/readme/contributors/narbam.avif" width="102" alt="Narbam"></a>
 <a href="#channel_themysticalbard" title="В ролике TheMysticalBard видно, как заново подключить Joy-Con, чтобы получить второй код принтера на Switch."><img src="../.github/readme/contributors/channel_themysticalbard.avif" width="102" alt="TheMysticalBard"></a>
 <a href="#cowrus" title="Для сравнения строк от Cowrus пришла запись работы принтера на второй Xbox One."><img src="../.github/readme/contributors/cowrus.avif" width="102" alt="Cowrus"></a>
 <a href="#hellyone" title="На чужой записи со свободной камерой HellyOne удалось заметить маленького Huddle на макете пляжа ещё до падения."><img src="../.github/readme/contributors/hellyone.avif" width="102" alt="HellyOne"></a>
-<a href="#hi" title="Вместе со снимком распечатки от hi пришёл совет нажать кнопку принтера после ввода MULTIPLEPROBESDISPATCHED."><img src="../.github/readme/contributors/hi.avif" width="102" alt="hi"></a>
-<a href="#utku" title="Проверка utku показала, что после перевода часов устройства на 1:21 изменилось только время на часах в игре."><img src="../.github/readme/contributors/utku.avif" width="102" alt="utku"></a>
-<a href="#penta" title="Для проверки Raezores от Penta пришёл фрагмент кода игры, который сверяет движения рычага в бункере."><img src="../.github/readme/contributors/penta.avif" width="102" alt="Penta"></a>
+<a href="#hi" title="hi показывает распечатку и советует нажать кнопку принтера после ввода MULTIPLEPROBESDISPATCHED."><img src="../.github/readme/contributors/hi.avif" width="102" alt="hi"></a>
+<a href="#utku" title="utku переводит часы устройства на 1:21: меняется только время на часах в игре."><img src="../.github/readme/contributors/utku.avif" width="102" alt="utku"></a>
+<a href="#penta" title="Penta достаёт из игры код, который сверяет движения рычага в бункере, и делится им с Raezores."><img src="../.github/readme/contributors/penta.avif" width="102" alt="Penta"></a>
 <a href="#uncanny" title="В опыте Uncanny после прохождения игры без загрузки сохранений отключённые сферы оставались сломанными и при следующем прохождении."><img src="../.github/readme/contributors/uncanny.avif" width="102" alt="Uncanny"></a>
 <a href="#biscy" title="По словам Biscy, страницы с надписью [module hibernating] сообщали об ошибке 404."><img src="../.github/readme/contributors/biscy.avif" width="102" alt="Biscy"></a>
 <a href="#kamineko" title="По наблюдению Kamineko, фигура за стеклом лежит на кровати на заднем плане."><img src="../.github/readme/contributors/kamineko.avif" width="102" alt="Kamineko"></a>
 <a href="#pikol" title="На карте из файлов игры Pikol удалось найти терминал Морзе рядом с горящим ящиком."><img src="../.github/readme/contributors/pikol.avif" width="102" alt="Pikol"></a>
 <a href="#brett_makedonski" title="В ролике Brett Makedonski о тайной концовке есть код двери бункера и благодарность ZZZZZZach за решение."><img src="../.github/readme/contributors/brett_makedonski.avif" width="102" alt="Brett Makedonski"></a>
 <a href="#fqpl" title="По предположению fqpl, ввод кода двери бункера можно начать с другого движения той же последовательности."><img src="../.github/readme/contributors/fqpl.avif" width="102" alt="fqpl"></a>
-<a href="#balbright78" title="При сравнении двух кодов двери бункера у balbright78 получилась одна последовательность с разными начальными точками."><img src="../.github/readme/contributors/balbright78.avif" width="102" alt="balbright78"></a>
+<a href="#balbright78" title="balbright78 сравнивает два кода двери бункера: это одна и та же последовательность с разными начальными точками."><img src="../.github/readme/contributors/balbright78.avif" width="102" alt="balbright78"></a>
 <a href="#fortisq_studio" title="По сообщению Fortisq Studio, после четвёртого входа мальчика в это место надпись GLADBLAD проступает за две минуты."><img src="../.github/readme/contributors/fortisq_studio.avif" width="102" alt="Fortisq Studio"></a>
 <a href="#mat" title="По наблюдению Mat, предупреждение Comms overload на снимке появлялось после частых обращений к сайту."><img src="../.github/readme/contributors/mat.avif" width="102" alt="Mat"></a>
 <a href="#wakerra" title="На схеме Wakerra знаки со стикеров уложены в сетку 9 на 12 вместо 12 на 9."><img src="../.github/readme/contributors/wakerra.avif" width="102" alt="Wakerra"></a>
-<a href="#tenran432" title="От TenRan432 пришёл снимок с названием HuddleMissile."><img src="../.github/readme/contributors/tenran432.avif" width="102" alt="TenRan432"></a>
+<a href="#tenran432" title="TenRan432 показывает снимок, на котором видно название HuddleMissile."><img src="../.github/readme/contributors/tenran432.avif" width="102" alt="TenRan432"></a>
 <a href="#abho" title="По наблюдению abho, светлые пятна на обложке для PS4 напоминают косую черту, точку и тире."><img src="../.github/readme/contributors/abho.avif" width="102" alt="abho"></a>
-<a href="#garden6" title="В сообщении garden6 приведено имя elds_secretSecret_alienRoom из файлов INSIDE."><img src="../.github/readme/contributors/garden6.avif" width="102" alt="garden6"></a>
-<a href="#blue" title="В перевёрнутой надписи pe^!02un Blue удалось прочитать слово unsolved."><img src="../.github/readme/contributors/blue.avif" width="102" alt="Blue"></a>
+<a href="#garden6" title="garden6 приводит имя elds_secretSecret_alienRoom из файлов INSIDE."><img src="../.github/readme/contributors/garden6.avif" width="102" alt="garden6"></a>
+<a href="#blue" title="Blue переворачивает надпись pe^!02un вверх ногами и читает слово unsolved."><img src="../.github/readme/contributors/blue.avif" width="102" alt="Blue"></a>
 <a href="#47vr93" title="По идее 47VR93, знаки на стикерах могли указывать, какие буквы выбрать из текста длиной 108 знаков."><img src="../.github/readme/contributors/47vr93.avif" width="102" alt="47VR93"></a>
 <a href="#gamiddop107" title="Проверка gamiddop107 подтвердила подсчёт Kappa. На 28 сентября 2026 года последнее тире стояло на месте 75, а первая точка на месте 85."><img src="../.github/readme/contributors/gamiddop107.avif" width="102" alt="gamiddop107"></a>
 <a href="#kela" title="При проверке kela лампа 2 погасла, когда открылась дверь бункера."><img src="../.github/readme/contributors/kela.avif" width="102" alt="kela"></a>
@@ -104,7 +104,7 @@
 <a href="#iv" title="По сообщению iV, программа zlib распознала в saf_dat_col 12 заголовков сжатых данных DEFLATE. По одним заголовкам нельзя установить, уцелели ли сами данные."><img src="../.github/readme/contributors/iv.avif" width="102" alt="iV"></a>
 <a href="#annathered" title="От AnnaTheRed пришли сканы обеих сторон обложки INSIDE для PS4 с разрешением 600 точек на дюйм."><img src="../.github/readme/contributors/annathered.avif" width="102" alt="AnnaTheRed"></a>
 <a href="#fotops" title="В файлах игры Fortis Fortem Lucem удалось найти одну модель терминала Морзе. В самой игре поиск по трём лампам тогда не дал результата."><img src="../.github/readme/contributors/fotops.avif" width="102" alt="Fortis Fortem Lucem"></a>
-<a href="#layk" title="Для имён из чата, которых не было в списке на terminal41.link, у Layk есть расчёт хешей."><img src="../.github/readme/contributors/layk.avif" width="102" alt="Layk"></a>
+<a href="#layk" title="Layk сверяет имена из чата со списком на terminal41.link и вычисляет хеши для тех, кого в списке нет."><img src="../.github/readme/contributors/layk.avif" width="102" alt="Layk"></a>
 <a href="#neo" title="По предположению Neo, пары косых черт на местах 38–39 и 65–66 могли разделять слова."><img src="../.github/readme/contributors/neo.avif" width="102" alt="Neo"></a>
 <a href="#shabba" title="По наблюдению Shabba, после открытия люка в бункере и возвращения к большой сфере лампа 2 уже не горела."><img src="../.github/readme/contributors/shabba.avif" width="102" alt="Shabba"></a>
 <a href="#worm" title="В данных изображения со страницы 534brn Worm удалось найти дату 9 августа 2016 года."><img src="../.github/readme/contributors/worm.avif" width="102" alt="Worm"></a>
@@ -115,23 +115,23 @@
 <a href="#channel_nathe26" title="По записи принтера на Switch от Nathe26 игроки сверили порядок листов."><img src="../.github/readme/contributors/channel_nathe26.avif" width="102" alt="Nathe26"></a>
 <a href="#chasingthemoonlight" title="На записи chasingthemoonlight из версии INSIDE для Android видны заклеенный принтер и жёлудь."><img src="../.github/readme/contributors/chasingthemoonlight.avif" width="102" alt="chasingthemoonlight"></a>
 <a href="#cliffyprime" title="В опыте CliffyPrime со штекером, вытащенным наполовину, удалось пройти игру без смертей. На щите погасли все лампы."><img src="../.github/readme/contributors/cliffyprime.avif" width="102" alt="CliffyPrime"></a>
-<a href="#coda" title="При сравнении Coda строки принтера на Apple TV и iOS совпали."><img src="../.github/readme/contributors/coda.avif" width="102" alt="Coda"></a>
-<a href="#ghost_walker" title="В объяснении Ghost Walker три тона рычага в бункере позволяют повторить мелодию у сфер 4, 11 и 12."><img src="../.github/readme/contributors/ghost_walker.avif" width="102" alt="Ghost Walker"></a>
+<a href="#coda" title="Сравнение Coda показало: на Apple TV принтер печатает те же строки, что и на iOS."><img src="../.github/readme/contributors/coda.avif" width="102" alt="Coda"></a>
+<a href="#ghost_walker" title="Ghost Walker объясняет, что тремя тонами рычага в бункере можно повторить мелодию, которая звучит у сфер 4, 11 и 12."><img src="../.github/readme/contributors/ghost_walker.avif" width="102" alt="Ghost Walker"></a>
 <a href="#gredgeory" title="В дополнении к комментарию в Steam gredgeory называет GLADBLAD датским словом и предлагает перевод «счастливый лист»."><img src="../.github/readme/contributors/gredgeory.avif" width="102" alt="gredgeory"></a>
 <a href="#ihazzabucket" title="По наблюдению IHazzABucket, после отключения сферы перестали работать оба шлема, с помощью которых до неё добираются."><img src="../.github/readme/contributors/ihazzabucket.avif" width="102" alt="@IHazzABucket"></a>
 <a href="#jaja_steele" title="Программа Jaja Steele перебирала варианты третьей части ряда знаков на стикерах. Через девять часов проверка ещё шла."><img src="../.github/readme/contributors/jaja_steele.avif" width="102" alt="Jaja Steele"></a>
 <a href="#legendsofevil" title="По наблюдению legendsofevil, на одном из снимков в красной комнате бункера видна фигура, похожая на Huddle."><img src="../.github/readme/contributors/legendsofevil.avif" width="102" alt="legendsofevil"></a>
 <a href="#not_if" title="На снимке от not_if видны олени на берегу в последней сцене INSIDE."><img src="../.github/readme/contributors/not_if.avif" width="102" alt="not_if"></a>
 <a href="#oliver" title="По наблюдению oliver, первая строка принтера на macOS, похоже, не совпала ни с одной из известных строк."><img src="../.github/readme/contributors/oliver.avif" width="102" alt="oliver"></a>
-<a href="#pawamoy" title="По идее pawamoy, рисунок можно было поискать, если объединить по 2, 4 или 8 строк принтера длиной 32 знака."><img src="../.github/readme/contributors/pawamoy.avif" width="102" alt="pawamoy"></a>
+<a href="#pawamoy" title="pawamoy предлагает объединить по 2, 4 или 8 строк принтера длиной 32 знака и поискать в них рисунок."><img src="../.github/readme/contributors/pawamoy.avif" width="102" alt="pawamoy"></a>
 <a href="#pex" title="По версии pex, номер товара 8BIT-1324-02 на обложке мог также обозначать дату 13 февраля 2024 года."><img src="../.github/readme/contributors/pex.avif" width="102" alt="pex"></a>
 <a href="#playerone" title="По наблюдению PlayerOne, вместе с четвёртой сферой гаснет индикатор прибора рядом с ней."><img src="../.github/readme/contributors/playerone.avif" width="102" alt="PlayerOne"></a>
-<a href="#achtort" title="Для повторного замера расстояний между 13 лампами у последней сферы у achtort есть второй снимок с сеткой."><img src="../.github/readme/contributors/achtort.avif" width="102" alt="@achtort"></a>
+<a href="#achtort" title="achtort ещё раз измеряет расстояния между 13 лампами у последней сферы, на другом снимке с сеткой."><img src="../.github/readme/contributors/achtort.avif" width="102" alt="@achtort"></a>
 <a href="#blondmite38" title="По предположению BlondMite38, надпись A10N7 напоминает радиосигнал «Wow!»."><img src="../.github/readme/contributors/blondmite38.avif" width="102" alt="BlondMite38"></a>
 <a href="#cathect" title="На снимке Cathect у лифта на столе стоят устройства, похожие на гравитационные машины из LIMBO."><img src="../.github/readme/contributors/cathect.avif" width="102" alt="Cathect"></a>
 <a href="#channel_do_re_meme" title="На записи Do Re Meme видно, как работает принтер после обновления INSIDE для iOS."><img src="../.github/readme/contributors/channel_do_re_meme.avif" width="102" alt="Do Re Meme"></a>
 <a href="#channel_talhante_plays" title="В описании ролика Talhante Plays есть пять строк принтера, которые игроки в Steam сверили со своими."><img src="../.github/readme/contributors/channel_talhante_plays.avif" width="102" alt="Talhante Plays"></a>
-<a href="#channel_wmv" title="В описании записи принтера на Switch от wmv нули и единицы показывают порядок чёрных и белых листов."><img src="../.github/readme/contributors/channel_wmv.avif" width="102" alt="wmv"></a>
+<a href="#channel_wmv" title="wmv записывает принтер на Switch и показывает порядок чёрных и белых листов нулями и единицами."><img src="../.github/readme/contributors/channel_wmv.avif" width="102" alt="wmv"></a>
 <a href="#gamesbyian" title="При сверке снимков terminal41.link с архивом gamesbyian удалось найти названия папок 11, 23, 42 и 99. Их содержимое в архиве не сохранилось."><img src="../.github/readme/contributors/gamesbyian.avif" width="102" alt="gamesbyian"></a>
 <a href="#hofstee" title="В проверке hofstee принтер на Switch выдал R5G1B5 для розового Joy-Con и R1G4B1 для зелёного."><img src="../.github/readme/contributors/hofstee.avif" width="102" alt="hofstee"></a>
 <a href="#ineffablequalia" title="На снимке IneffableQualia сетка показывает расстояния между 13 огнями. В нотном редакторе из этих интервалов получилась мелодия."><img src="../.github/readme/contributors/ineffablequalia.avif" width="102" alt="IneffableQualia"></a>
@@ -141,7 +141,7 @@
 <a href="#man" title="При чтении вспышек разной длины как азбуки Морзе связного текста у Man не получилось."><img src="../.github/readme/contributors/man.avif" width="102" alt="Man"></a>
 <a href="#matttop94" title="На двух снимках MattTøp94 из файлов уровня видны предметы, похожие на шлемы управления."><img src="../.github/readme/contributors/matttop94.avif" width="102" alt="MattTøp94"></a>
 <a href="#moon" title="На снимках Moon ворота в шахте закрыты при показании 01. Когда мальчик встал на весы, показание сменилось на 00 и ворота открылись."><img src="../.github/readme/contributors/moon.avif" width="102" alt="Moon"></a>
-<a href="#noa" title="По просьбе hi на модели уровня под улицей NOA. удалось найти только дом, который появляется при гибели мальчика."><img src="../.github/readme/contributors/noa.avif" width="102" alt="NOA."></a>
+<a href="#noa" title="По просьбе hi NOA. осматривает модель уровня под улицей и находит только дом, который появляется при гибели мальчика."><img src="../.github/readme/contributors/noa.avif" width="102" alt="NOA."></a>
 <a href="#okeanpiscez" title="По наблюдению OkeanPiscez, на обратном пути фигуру за стеклом не всегда видно на прежнем месте."><img src="../.github/readme/contributors/okeanpiscez.avif" width="102" alt="OkeanPiscez"></a>
 <a href="#pandapricot" title="В записи pandapricot у каждой из трёх ламп сломанного прибора своя цифра. По этим цифрам можно проследить порядок вспышек."><img src="../.github/readme/contributors/pandapricot.avif" width="102" alt="pandapricot"></a>
 <a href="#probablynotbeard" title="Программа probablynotbEaRd вернула звуковым файлам известные имена и пути к папкам. Часть файлов осталась без имён."><img src="../.github/readme/contributors/probablynotbeard.avif" width="102" alt="probablynotbEaRd"></a>
@@ -149,12 +149,12 @@
 <a href="#spaceleviathan" title="В файлах игры spaceleviathan удалось найти материал со словом UBERSECRET в названии."><img src="../.github/readme/contributors/spaceleviathan.avif" width="102" alt="spaceleviathan"></a>
 <a href="#tacticallettuce" title="На просьбу TacticalLettuce о подсказке к загадке принтера служба поддержки Playdead ответила отказом."><img src="../.github/readme/contributors/tacticallettuce.avif" width="102" alt="TacticalLettuce"></a>
 <a href="#thelonetec" title="По версии TheLoneTec, сферы управляют людьми. В основе сравнения лежит падение мальчика в тайной концовке."><img src="../.github/readme/contributors/thelonetec.avif" width="102" alt="@TheLoneTec"></a>
-<a href="#channel_bisontesagaz" title="В ролике BisonteSagaz на испанском рассказано, как игроки изучали коды INSIDE."><img src="../.github/readme/contributors/channel_bisontesagaz.avif" width="102" alt="BisonteSagaz"></a>
-<a href="#channel_cha_dae_o" title="В ролике 차대오 по записи TheMysticalBard воссоздана смена распечатки при повторном подключении Joy-Con."><img src="../.github/readme/contributors/channel_cha_dae_o.avif" width="102" alt="차대오"></a>
+<a href="#channel_bisontesagaz" title="BisonteSagaz рассказывает в ролике на испанском, как игроки изучали коды INSIDE."><img src="../.github/readme/contributors/channel_bisontesagaz.avif" width="102" alt="BisonteSagaz"></a>
+<a href="#channel_cha_dae_o" title="차대오 показывает по записи TheMysticalBard, как меняется распечатка, если заново подключить Joy-Con."><img src="../.github/readme/contributors/channel_cha_dae_o.avif" width="102" alt="차대오"></a>
 <a href="#channel_funwithguru" title="В описании ролика FunWithGuru указана находка DarkMatter. В комментарии FunWithGuru есть сравнение фигуры с космонавтом на эскизах следующей игры Playdead."><img src="../.github/readme/contributors/channel_funwithguru.avif" width="102" alt="FunWithGuru"></a>
 <a href="#channel_iidos_gaming_den" title="В ролике Iido&#x27;s Gaming Den о загадке принтера есть ссылка на записи игроков."><img src="../.github/readme/contributors/channel_iidos_gaming_den.avif" width="102" alt="Iido&#x27;s Gaming Den"></a>
 <a href="#channel_lukasskane" title="В ролике LukassKane рассказано, как подсказки принтера привели игроков на сайт и к звуковой записи."><img src="../.github/readme/contributors/channel_lukasskane.avif" width="102" alt="LukassKane"></a>
-<a href="#channel_nivel_oculto" title="В ролике Nível Oculto на португальском рассказано о загадке принтера и закрытии сайта terminal41.link."><img src="../.github/readme/contributors/channel_nivel_oculto.avif" width="102" alt="Nível Oculto"></a>
+<a href="#channel_nivel_oculto" title="Nível Oculto рассказывает в ролике на португальском о загадке принтера и закрытии сайта terminal41.link."><img src="../.github/readme/contributors/channel_nivel_oculto.avif" width="102" alt="Nível Oculto"></a>
 <a href="#channel_snarp_fangle" title="В выпуске 126 подкаста Snarp Fangle Podcast Network обсуждают загадки, которые вывели игроков за пределы INSIDE."><img src="../.github/readme/contributors/channel_snarp_fangle.avif" width="102" alt="Snarp Fangle Podcast Network"></a>
 </p>
 
@@ -179,7 +179,7 @@
 
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=window-03-numbers-pity-this"><img src="../.github/readme/group-game_world.avif" width="100%" alt="Два ряда чисел на окне 03 в лаборатории. Открыть находку на карте."></a>
 
-<a id="puzzle-arg_flowchart"></a><h4>Схема находок DarkMatter</h4>
+<a id="puzzle-arg_flowchart"></a><h4>Схема ARG, автор DarkMatter</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -215,15 +215,15 @@
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1487177389405634745)</i>
 
-<td colspan=2><b>twinysam</b> <sub>27 марта 2026</sub><br>Появилась программа, которая отбирала звуки, похожие на картинки (twinysam).<br>
+<td colspan=2><b>Santi</b> <sub>27 марта 2026</sub><br>Появилась программа, которая отбирала звуки, похожие на картинки (Santi).<br>
 Волны из её списка проверили (DarkMatter).<br>
 Картинок не нашлось.<br>
-По мнению twinysam, это образцы эха для комнат и залов.
+По мнению Santi, это образцы эха для комнат и залов.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1487124807127404586)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>27 марта 2026</sub><br>У DarkMatter из троек звуковых значений в image.wav получились цвета картинки размером 610 на 376 пикселей.
+<td colspan=2><b>DarkMatter</b> <sub>27 марта 2026</sub><br>DarkMatter читает значения в image.wav тройками, как цвета, и получает картинку размером 610 на 376 пикселей.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1555253498181058563)</i>
@@ -247,7 +247,7 @@
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1532480487006928966)</i>
 
-<td colspan=2><b>EropKol</b> <sub>30 июля 2026</sub><br>Найти анимацию гибели персонажа не удалось.
+<td colspan=2><b>EropKol</b> <sub>30 июля 2026</sub><br>Анимацию гибели персонажа найти не удалось (EropKol).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1555241414785237003)</i>
@@ -294,7 +294,7 @@
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547950465523)</i>
 
-<td colspan=2><b>MASTAN</b> <sub>10 июля 2016</sub><br>По просьбе i_hate_drm в обсуждении появились снимки в 4K от MASTAN.
+<td colspan=2><b>MASTAN</b> <sub>10 июля 2016</sub><br>По просьбе i_hate_drm MASTAN выкладывает снимки в 4K.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1550858713433243681)</i>
@@ -324,13 +324,13 @@
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=3#c360670708781011813)</i>
 
-<td colspan=2><b>twinysam</b> <sub>28 июля 2016</sub><br>Цифры искали и на окне 03, а в Steam спросили, повезло ли кому-нибудь больше (twinysam).<br>
+<td colspan=2><b>Santi</b> <sub>28 июля 2016</sub><br>Цифры искали и на окне 03, а в Steam спросили, повезло ли кому-нибудь больше (Santi).<br>
 Ни одной цифры разобрать не вышло.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552689331599315128)</i>
 
-<td colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>Как помнилось EropKol, среди трёх прежних ответов был PITY THIS.
+<td colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>По воспоминанию EropKol, одним из трёх прежних ответов был, кажется, PITY THIS.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942102339864)</i>
@@ -345,7 +345,7 @@
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547941461181/)</i>
 
-<td width=880 colspan=2><a id="xzs"></a><a id="steam-xzs"></a><b>xzs</b> <sub>8 июля 2016</sub><br>В файлах игры xzs удалось найти надпись азбукой Морзе и прочитать слово GLADBLAD.
+<td width=880 colspan=2><a id="xzs"></a><a id="steam-xzs"></a><b>xzs</b> <sub>8 июля 2016</sub><br>xzs находит в файлах игры надпись азбукой Морзе и читает в ней слово GLADBLAD.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/572675720491528157/#c594068102506991599)</i>
@@ -408,7 +408,7 @@ GLADBLAD и HAPPYLEAF отправили через консоль браузе�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/803049385910992938)</i>
 
-<td colspan=2><b>Talhante Plays</b> <sub>24 января 2021</sub><br>По рассказу Talhante, художника TobberH спросили прямо, в Twitter, ещё за пять лет до этого.<br>
+<td colspan=2><b>Talhante Plays</b> <sub>24 января 2021</sub><br>По словам Talhante (24 января 2021 года), вопрос художнику TobberH в Twitter был задан лет за пять до того и остался без ответа.<br>
 Ответ так и не пришёл.
 <tr><td align=center>
 
@@ -421,15 +421,14 @@ GLADBLAD и HAPPYLEAF отправили через консоль браузе�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1551979620251869184)</i>
 
-<td colspan=2><b>Jacob ¶. Ford</b> <sub>22 сентября 2026</sub><br>В веб-архиве посмотрели старые копии форума gaming.gladblad.dk (Jacob ¶.<br>
-Ford).<br>
+<td colspan=2><b>Jacob ¶. Ford</b> <sub>22 сентября 2026</sub><br>В веб-архиве посмотрели старые копии форума gaming.gladblad.dk (Jacob ¶. Ford).<br>
 Форум закрылся между июлем 2016 и маем 2017 года.<br>
 Объяснения надписи там не нашлось.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=3#c366298942112616122)</i>
 
-<td colspan=2><b>arthur_x</b> <sub>17 июля 2016</sub><br>Нашёлся и сайт с тем же словом, gaming.gladblad.dk (arthur_x).
+<td colspan=2><b>arthur_x</b> <sub>17 июля 2016</sub><br>Нашёлся ещё один сайт со словом gladblad в адресе: gaming.gladblad.dk (arthur_x).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1553965941975683174)</i>
@@ -481,12 +480,12 @@ Ford).<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464646136095965185)</i>
 
-<td colspan=2><b>DAD3ANK</b> <sub>6 июля 2018</sub><br>На снимке с Switch часы в кабинете показывали 12:17, что совпало со временем съёмки.
+<td colspan=2><b>DAD3ANK</b> <sub>6 июля 2018</sub><br>На снимке DAD3ANK со Switch часы в кабинете показывают 12:17, это совпало со временем съёмки.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703106558133010462)</i>
 
-<td colspan=2><b>aperson1</b> <sub>24 апреля 2020</sub><br>В 12:12 стоило проверить тайную комнату и место с часовыми на обороте обложки.
+<td colspan=2><b>aperson1</b> <sub>24 апреля 2020</sub><br>aperson1 предлагает проверить в 12:12 тайную комнату и место с часовыми, которое изображено на обороте обложки.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703037880183947395)</i>
@@ -514,7 +513,7 @@ Ford).<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1556696467089920080)</i>
 
-<td colspan=2><b>utku</b> <sub>5 октября 2026</sub><br>При установке времени 1:21 на устройстве часы в игре перешли на это время, а других изменений utku заметить не удалось.
+<td colspan=2><b>utku</b> <sub>5 октября 2026</sub><br>utku ставит на устройстве время 1:21, и часы в игре переходят на него. Других изменений utku не замечает.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/656260786850889771)</i>
@@ -541,12 +540,12 @@ Ford).<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1553890798154817569)</i>
 
-<td width=880 colspan=2><a id="kira"></a><a id="discord-kira"></a><b>Kira</b> <sub>27 сентября 2026</sub><br>При проверке Kira в версии INSIDE для ПК не нашлось признаков обращения игры к микрофону.
+<td width=880 colspan=2><a id="kira"></a><a id="discord-kira"></a><b>Kira</b> <sub>27 сентября 2026</sub><br>Kira не находит признаков того, что INSIDE на ПК обращается к микрофону.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/462084390072352768)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>29 июня 2018</sub><br>По мнению Pitch Bright, странно, что человек лежит мёртвым так далеко от бункера, пока проявляется только что сделанный им снимок.
+<td colspan=2><b>Pitch Bright</b> <sub>29 июня 2018</sub><br>По мнению Pitch Bright, странно, что человек лежит мёртвым так далеко от бункера, а только что сделанное им фото ещё проявляется.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=11#c361798516960605505)</i>
@@ -574,7 +573,7 @@ Ford).<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1552382587543224401)</i>
 
-<td colspan=2><b>Reineke</b> <sub>23 сентября 2026</sub><br>Reineke о микрофоне: на ум приходит только фраза о перерождении мальчика, да и та вряд ли работает.
+<td colspan=2><b>Reineke</b> <sub>23 сентября 2026</sub><br>Reineke о микрофоне: на ум приходит только догадка ghaith, что после рождения мальчика нужно крикнуть в микрофон «that boy is reborn», да и та вряд ли работает.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1552175526762913853)</i>
@@ -593,7 +592,7 @@ Ford).<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1060560016748318771)</i>
 
-<td width=880 colspan=2><a id="polariz"></a><a id="discord-polariz"></a><b>Polariz</b> <sub>5 января 2023</sub><br>На снимке от Polariz виден терминал Морзе с тремя лампами в самой игре.
+<td width=880 colspan=2><a id="polariz"></a><a id="discord-polariz"></a><b>Polariz</b> <sub>5 января 2023</sub><br>Polariz находит терминал Морзе с тремя лампами в самой игре и показывает снимок.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/460933109227978753)</i>
@@ -627,7 +626,7 @@ Ford).<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/705265403013890089)</i>
 
-<td colspan=2><b>Bob_blib</b> <sub>30 апреля 2020</sub><br>Мигание терминала стоило сравнить с лампами двух машин в комнате с водой и лампой у лестницы.
+<td colspan=2><b>Bob_blib</b> <sub>30 апреля 2020</sub><br>Bob_blib спрашивает, мигает ли терминал так же, как лампы двух машин в комнате с водой и лампа у лестницы.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1173634240739541113)</i>
@@ -643,7 +642,7 @@ Ford).<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/705402255905390714)</i>
 
-<td colspan=2><b>Namekian</b> <sub>30 апреля 2020</sub><br>По сообщению в чате, паузы между вспышками составили 2 секунды слева, 5 справа и 3,5 снизу.
+<td colspan=2><b>Namekian</b> <sub>30 апреля 2020</sub><br>По замерам Namekian, паузы между вспышками ламп составляют 2 секунды слева, 5 справа и 3,5 снизу.
 </table>
 
 <a id="puzzle-z692"></a><h4>Вырезанная сцена: рождение мальчика на берегу</h4>
@@ -658,7 +657,7 @@ Ford).<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1487859056877240361)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>29 марта 2026</sub><br>Вопрос DarkMatter состоял в том, нужно ли для запуска мини-игры поднять playDeadTime с начального значения −1 хотя бы до 0.
+<td colspan=2><b>DarkMatter</b> <sub>29 марта 2026</sub><br>DarkMatter спрашивает, должно ли значение playDeadTime подняться с начального −1 хотя бы до 0, чтобы началась мини-игра.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1567488276863000737)</i>
@@ -675,7 +674,7 @@ Ford).<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/553270552370872320)</i>
 
-<td colspan=2><b>DAD3ANK</b> <sub>7 марта 2019</sub><br>На одном снимке удалось различить два названия, ReBorn_Beautiful и ReBorn_BeautifulGuide.
+<td colspan=2><b>DAD3ANK</b> <sub>7 марта 2019</sub><br>DAD3ANK различает на одном снимке два названия, ReBorn_Beautiful и ReBorn_BeautifulGuide.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1487961561267179550)</i>
@@ -703,7 +702,7 @@ Ford).<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/553278730756423690)</i>
 
-<td colspan=2><b>parhelion</b> <sub>7 марта 2019</sub><br>Попытка parhelion: ждать на берегу, однажды целых три часа, не тронув директора, обжёгши Huddle, пройдя игру без единой смерти.<br>
+<td colspan=2><b>parhelion</b> <sub>7 марта 2019</sub><br>На берегу ждали подолгу, однажды целых три часа (parhelion): не убив директора, с обожжённым Huddle, после прохождения без единой смерти.<br>
 Huddle менял форму, но мальчик не появился.
 <tr><td align=center>
 
@@ -730,7 +729,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Комментарий][p4]](https://www.youtube.com/watch?v=wKcqmFLOq-Y&amp;lc=UgjUDbjxaS6xjngCoAEC.8H2seYXFVtJ8H3uEdvVeSn)</i>
 
-<td colspan=2><b>@IHazzABucket</b> <sub>2 августа 2016</sub><br>На макете в лаборатории удалось разглядеть, как освещён пляж.
+<td colspan=2><b>@IHazzABucket</b> <sub>2 августа 2016</sub><br>IHazzABucket находит макет в лаборатории и замечает, как на нём освещён пляж.
 <tr><td align=center>
 
 <i>[![Комментарий][p4]](https://youtube.com/watch?v=GT9jAv-fo6E&amp;lc=UgiGRWNkhon-MngCoAEC)</i>
@@ -784,7 +783,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/768950467379068978)</i>
 
-<td width=880 colspan=2><a id="tenran432"></a><a id="discord-tenran432"></a><b>TenRan432</b> <sub>22 октября 2020</sub><br>От TenRan432 пришёл снимок с названием HuddleMissile.
+<td width=880 colspan=2><a id="tenran432"></a><a id="discord-tenran432"></a><b>TenRan432</b> <sub>22 октября 2020</sub><br>TenRan432 показывает снимок, на котором видно название HuddleMissile.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1254581261234606210)</i>
@@ -794,7 +793,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1554202519691993159)</i>
 
-<td colspan=2><b>twinysam</b> <sub>28 сентября 2026</sub><br>Итог от twinysam: работает только один код, остальные находки, скорее всего, остались от прежних версий.
+<td colspan=2><b>Santi</b> <sub>28 сентября 2026</sub><br>Итог от Santi: работает только один код, остальные находки, скорее всего, остались от прежних версий.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1056183820170317904)</i>
@@ -880,7 +879,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1227496592349724692)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>10 апреля 2024</sub><br>По памяти DarkMatter, вспышки света у поезда каждый раз разной длины, так что они, вероятно, случайные.
+<td colspan=2><b>DarkMatter</b> <sub>10 апреля 2024</sub><br>Насколько помнит DarkMatter, вспышки света у поезда каждый раз разной длины, так что они, вероятно, случайные.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/704329648535896066)</i>
@@ -890,7 +889,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/461924181026799626)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>28 июня 2018</sub><br>Не мигает ли лампа в игре азбукой Морзе (gsBASE)?
+<td colspan=2><b>gsBASE</b> <sub>28 июня 2018</sub><br>gsBASE спрашивает, не мигает ли какая-нибудь лампа в игре азбукой Морзе.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=32#c2592234299543117829)</i>
@@ -934,7 +933,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1557257467711463486)</i>
 
-<td colspan=2><b>Dal</b> <sub>7 октября 2026</sub><br>Вопрос Dal касался возможного зашифрованного послания в мигающих огнях игры.
+<td colspan=2><b>Dal</b> <sub>7 октября 2026</sub><br>Dal спрашивает, не скрыто ли в мигающих огнях игры зашифрованное послание.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/773246679905468439)</i>
@@ -969,7 +968,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1554202519691993159)</i>
 
-<td colspan=2><b>twinysam</b> <sub>28 сентября 2026</sub><br>Итог от twinysam: работает только один код, остальные находки, скорее всего, остались от прежних версий.
+<td colspan=2><b>Santi</b> <sub>28 сентября 2026</sub><br>Итог от Santi: работает только один код, остальные находки, скорее всего, остались от прежних версий.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1567488276863000737)</i>
@@ -998,18 +997,18 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/460935595041226752)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>25 июня 2018</sub><br>Штекер до половины проверили снова, а позже посмотрели ещё и на Huddle (TranceFormation).<br>
-Летят искры, больше ничего не меняется.
+<td colspan=2><b>TranceFormation</b> <sub>25 июня 2018</sub><br>Наполовину вытащенный штекер проверили снова, а позже посмотрели ещё и на Huddle (TranceFormation).<br>
+Летят частицы, больше ничего не меняется.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1163878407495487579)</i>
 
-<td colspan=2><b>grky</b> <sub>17 октября 2023</sub><br>По словам grky, упоминание третьей концовки было скорее шуткой.
+<td colspan=2><b>grky</b> <sub>17 октября 2023</sub><br>По словам grky, третья концовка была упомянута скорее в шутку.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554576372817723534)</i>
 
-<td colspan=2><b>endlessendings</b> <sub>29 сентября 2026</sub><br>В сцене на пляже триггер выключен, а что его включает и откуда приходит сигнал, endlessendings выяснить не удалось.
+<td colspan=2><b>endlessendings</b> <sub>29 сентября 2026</sub><br>endlessendings находит выключенную зону запуска сцены на пляже. Что её включает и откуда приходит сигнал, выяснить не удалось.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/625786201659539484)</i>
@@ -1019,7 +1018,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/460935508508409856)</i>
 
-<td colspan=2><b>Pikol</b> <sub>25 июня 2018</sub><br>При проверке по идее Pikol с наполовину вынутым штекером TranceFormation удалось заметить только частицы.
+<td colspan=2><b>Pikol</b> <sub>25 июня 2018</sub><br>Pikol предлагает проверить штекер, вынутый наполовину. TranceFormation замечает при этом только частицы.
 <tr><td align=center>
 
 <i>[![Reddit][p3]](https://www.reddit.com/r/PlaydeadsInside/comments/d8c4ea/third_hidden_ending_to_the_game/f19a136/)</i>
@@ -1071,7 +1070,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/672902984858075156)</i>
 
-<td colspan=2><b>Vin</b> <sub>31 января 2020</sub><br>В каждом названии искали число: бесконечность это лежащая восьмёрка, стая собак это четыре (Vin).<br>
+<td colspan=2><b>Vin</b> <sub>31 января 2020</sub><br>В каждом названии искали число: бесконечность даёт лежащую восьмёрку, стая собак четыре (Vin).<br>
 Число нашлось для части названий, но не для всех.
 <tr><td align=center>
 
@@ -1104,7 +1103,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1553915105652113419)</i>
 
-<td colspan=2><b>Kira</b> <sub>27 сентября 2026</sub><br>К чему подключён датчик оленей и отключён ли он?
+<td colspan=2><b>Kira</b> <sub>27 сентября 2026</sub><br>Kira спрашивает, к чему подключён датчик оленей и не отключён ли он.
 </table>
 
 <a id="puzzle-z444"></a><h4>Мелодия из 13 ламп у последней сферы</h4>
@@ -1113,7 +1112,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Комментарий][p4]](https://www.youtube.com/watch?v=ZqYhhptmhmo&amp;lc=UgyZ-ZscNWFSiZnKk_Z4AaABAg.Ab2J6eOUVR_Ab5L0mPLmCy)</i>
 
-<td width=880 colspan=2><a id="achtort"></a><a id="youtube-achtort"></a><b>@achtort</b> <sub>23 сентября 2026</sub><br>Для повторного замера расстояний между 13 лампами у последней сферы у achtort есть второй снимок с сеткой.
+<td width=880 colspan=2><a id="achtort"></a><a id="youtube-achtort"></a><b>@achtort</b> <sub>23 сентября 2026</sub><br>achtort ещё раз измеряет расстояния между 13 лампами у последней сферы, на другом снимке с сеткой.
 <tr><td align=center>
 
 <i>[![Reddit][p3]](https://www.reddit.com/r/PlaydeadsInside/comments/1wod041/)</i>
@@ -1135,7 +1134,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1570833700223197336)</i>
 
-<td colspan=2><b>kela</b> <sub>13 ноября 2026</sub><br>Появилась идея взять для ламп ноты одного лада (kela).
+<td colspan=2><b>kela</b> <sub>13 ноября 2026</sub><br>kela предлагает читать расположение ламп как ноты одного лада.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1557257467711463486)</i>
@@ -1201,7 +1200,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703433304317100062)</i>
 
-<td colspan=2><b>Bob_blib</b> <sub>25 апреля 2020</sub><br>По записи Bob_blib, A10N7 находится на станции, а вторая надпись на поезде.
+<td colspan=2><b>Bob_blib</b> <sub>25 апреля 2020</sub><br>По словам Bob_blib, A10N7 находится на станции, а вторая надпись на поезде.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942106503235)</i>
@@ -1321,7 +1320,7 @@ Huddle менял форму, но мальчик не появился.
 
 <i>[![Ролик][p5]](https://www.youtube.com/watch?v=QTe-skl9fU0)</i>
 
-<td width=880 colspan=2><a id="channel_bisontesagaz"></a><a id="youtube-channel_bisontesagaz"></a><b>BisonteSagaz</b> <sub>23 октября 2026</sub><br>В ролике BisonteSagaz на испанском рассказано, как игроки изучали коды INSIDE.
+<td width=880 colspan=2><a id="channel_bisontesagaz"></a><a id="youtube-channel_bisontesagaz"></a><b>BisonteSagaz</b> <sub>23 октября 2026</sub><br>BisonteSagaz рассказывает в ролике на испанском, как игроки изучали коды INSIDE.
 <tr><td align=center>
 
 <i>[![Комментарий][p4]](https://www.youtube.com/watch?v=2GRajK4IQSI&amp;lc=UgyKCF4Pdu53t0-zBS14AaABAg.AVko3uRVMrhAVl5CeEtzoB)</i>
@@ -1344,7 +1343,7 @@ Huddle менял форму, но мальчик не появился.
 
 <td colspan=2><b>Oddheader</b> <sub>20 апреля 2020</sub><br>После каждого из трёх роликов об INSIDE к поискам присоединялись новые люди.<br>
 В 2020 году поиски заинтересовали Panda, и вскоре Panda удалось найти адрес в каталоге сайта.<br>
-twinysam узнал его по рисунку на стикерах.<br>
+Santi узнал его по рисунку на стикерах.<br>
 В 2025 году зрители показали 476 и 072, а следом появился 317.<br>
 22 сентября 2026 года Byokugen сообщает о •369. 25 сентября Douleur873 сообщает о •427. Снимков нет.
 </table>
@@ -1358,7 +1357,7 @@ twinysam узнал его по рисунку на стикерах.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488682723521462455)</i>
 
-<td width=880 colspan=2><b>Raezores</b> <sub>31 марта 2026</sub><br>Оговорка Raezores: со словом Playdead совпадает неточно.
+<td width=880 colspan=2><b>Raezores</b> <sub>31 марта 2026</sub><br>Оговорка Raezores: со словом Playdead надпись совпадает неточно.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488680466180608172)</i>
@@ -1374,12 +1373,12 @@ twinysam узнал его по рисунку на стикерах.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488718788223307927)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>1 апреля 2026</sub><br>Для BigDusty стекло похоже на пятно Роршаха и связано с фигурой «Ноев ковчег» из игры «Жизнь».
+<td colspan=2><b>BigDusty</b> <sub>1 апреля 2026</sub><br>По словам BigDusty, стекло похоже на пятно Роршаха и связано с фигурой «Ноев ковчег» из игры «Жизнь».
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942106503235)</i>
 
-<td colspan=2><b>MASTAN</b> <sub>15 июля 2016</sub><br>В сообщении MASTAN есть и название файла SIGN_GirlLab_A, и текст с таблички.
+<td colspan=2><b>MASTAN</b> <sub>15 июля 2016</sub><br>MASTAN называет файл SIGN_GirlLab_A и переписывает текст с таблички.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/710532099236430010)</i>
@@ -1468,8 +1467,8 @@ twinysam узнал его по рисунку на стикерах.<br>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=5#c360670708792813014)</i>
 
-<td width=880 colspan=2><a id="steam-twinysam"></a><b>twinysam</b> <sub>31 июля 2016</sub><br>По наблюдению MASTAN, forGirlInWindow показывает тень окна у девочки в воде.<br>
-На перевёрнутом изображении удалось прочитать имя и номер (twinysam).
+<td width=880 colspan=2><a id="steam-twinysam"></a><b>Santi</b> <sub>31 июля 2016</sub><br>По наблюдению MASTAN, forGirlInWindow показывает тень окна у девочки в воде.<br>
+На перевёрнутом изображении удалось прочитать имя и номер (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/696805524108214353)</i>
@@ -1498,7 +1497,7 @@ twinysam узнал его по рисунку на стикерах.<br>
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942106503235)</i>
 
 <td colspan=2><b>MASTAN</b> <sub>15 июля 2016</sub><br>По наблюдению MASTAN, forGirlInWindow показывает тень окна у девочки в воде.<br>
-На перевёрнутом изображении удалось прочитать имя и номер (twinysam).
+На перевёрнутом изображении удалось прочитать имя и номер (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/696548073320480779)</i>
@@ -1517,12 +1516,12 @@ twinysam узнал его по рисунку на стикерах.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488684771675476141)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>31 марта 2026</sub><br>Вопрос Twinysam: почему сигнал назван стрелкой и где тогда первая?
+<td width=880 colspan=2><b>Santi</b> <sub>31 марта 2026</sub><br>Вопрос Santi: почему сигнал назван стрелкой и где тогда первая?
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488685143127228626)</i>
 
-<td colspan=2><b>ghaith</b> <sub>31 марта 2026</sub><br>В ответ на вопрос twinysam о первой стрелке в файлах нашлась SIGN_Arrow_Down (ghaith).<br>
+<td colspan=2><b>ghaith</b> <sub>31 марта 2026</sub><br>В ответ на вопрос Santi о первой стрелке в файлах нашлась SIGN_Arrow_Down (ghaith).<br>
 Парную картинку для SIGN_SecretArrow2 найти не удалось.
 <tr><td align=center>
 
@@ -1533,12 +1532,12 @@ twinysam узнал его по рисунку на стикерах.<br>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=29#c1319961868335672708)</i>
 
-<td colspan=2><b>AsinoEsel</b> <sub>25 апреля 2017</sub><br>Почему в имени файла упомянута стрелка, если рисунок похож на синусоиду?
+<td colspan=2><b>AsinoEsel</b> <sub>25 апреля 2017</sub><br>AsinoEsel спрашивает, почему в имени файла упомянута стрелка, если рисунок похож на синусоиду.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=28#c1319961868335577188)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>25 апреля 2017</sub><br>Последняя текстура в подборке напоминала график синуса или косинуса.
+<td colspan=2><b>TranceFormation</b> <sub>25 апреля 2017</sub><br>По мнению TranceFormation, последняя текстура в подборке напоминает график синуса или косинуса.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=29#c1319961868335708818)</i>
@@ -1563,7 +1562,7 @@ twinysam узнал его по рисунку на стикерах.<br>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=3#c360670708781011813)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>28 июля 2016</sub><br>Вопрос twinysam был о том, как прочитать числа на окне 03.
+<td width=880 colspan=2><b>Santi</b> <sub>28 июля 2016</sub><br>Santi спросил, как прочитать числа на окне 03.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552688785664507924)</i>
@@ -1573,7 +1572,7 @@ twinysam узнал его по рисунку на стикерах.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552689331599315128)</i>
 
-<td colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>Как помнилось EropKol, среди трёх прежних ответов был PITY THIS.
+<td colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>По воспоминанию EropKol, одним из трёх прежних ответов был, кажется, PITY THIS.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436756933303)</i>
@@ -1596,7 +1595,7 @@ twinysam узнал его по рисунку на стикерах.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>26 июня 2020</sub><br>В сообщении twinysam сказано, что ключом к строкам принтера стало стихотворение.
+<td width=880 colspan=2><b>Santi</b> <sub>26 июня 2020</sub><br>В сообщении Santi сказано, что ключом к строкам принтера стало стихотворение.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/462134171876196353)</i>
@@ -1628,9 +1627,9 @@ twinysam узнал его по рисунку на стикерах.<br>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=5#c360670708792813014)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>31 июля 2016</sub><br>По наблюдению MASTAN, тень окна видна у девочки в воде.<br>
-На стекле удалось прочитать ту же надпись (twinysam).<br>
-Вопрос twinysam касался теста с чернильными пятнами и Ноева ковчега.
+<td width=880 colspan=2><b>Santi</b> <sub>31 июля 2016</sub><br>По наблюдению MASTAN, тень окна видна у девочки в воде.<br>
+На стекле удалось прочитать ту же надпись (Santi).<br>
+Вопрос Santi касался теста с чернильными пятнами и Ноева ковчега.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1091436482922819715)</i>
@@ -1658,12 +1657,12 @@ twinysam узнал его по рисунку на стикерах.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1170046744990580837)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>3 ноября 2023</sub><br>В игре «Жизнь» последующие поколения фигуры «Ноев ковчег» напоминали пятно Роршаха.
+<td colspan=2><b>BigDusty</b> <sub>3 ноября 2023</sub><br>BigDusty замечает, что в игре «Жизнь» поздние поколения фигуры «Ноев ковчег» напоминают пятно Роршаха.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=5#c360670708792500880)</i>
 
-<td colspan=2><b>MASTAN</b> <sub>31 июля 2016</sub><br>В сообщении MASTAN можно сравнить окно с его текстурами из файлов игры.
+<td colspan=2><b>MASTAN</b> <sub>31 июля 2016</sub><br>MASTAN показывает окно и его текстуры из файлов игры.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1170101602552651848)</i>
@@ -1689,7 +1688,7 @@ twinysam узнал его по рисунку на стикерах.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1487129790233186415)</i>
 
-<td width=880 colspan=2><b>DarkMatter</b> <sub>27 марта 2026</sub><br>Из звукового файла image.wav у DarkMatter получилась картинка размером 610 на 376 пикселей.
+<td width=880 colspan=2><b>DarkMatter</b> <sub>27 марта 2026</sub><br>DarkMatter получает из звукового файла image.wav картинку размером 610 на 376 пикселей.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1487064026541330622)</i>
@@ -1743,7 +1742,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1574889127353131008)</i>
 
-<td colspan=2><b>utku</b> <sub>24 ноября 2026</sub><br>Версия о весе есть и в старом альбоме, о нём напоминает utku: 20, 3 и 20 дают 43.
+<td colspan=2><b>utku</b> <sub>24 ноября 2026</sub><br>Версия о весе нашлась и в старом альбоме об INSIDE на imgur (utku): 20, 3 и 20 дают 43.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/861706820505698354)</i>
@@ -1784,12 +1783,12 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1497270162489999560)</i>
 
-<td colspan=2><b>EropKol</b> <sub>24 апреля 2026</sub><br>Подтверждение от EropKol: судя по коду, похоже, так и есть.
+<td colspan=2><b>EropKol</b> <sub>24 апреля 2026</sub><br>Подтверждение от EropKol: судя по коду, верный ряд, похоже, и правда только открывает вопрос о подписке.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1497270059704516749)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>24 апреля 2026</sub><br>В тестовой версии после верной серии коротких и длинных нажатий появлялось предложение подписаться на уведомления?
+<td colspan=2><b>BigDusty</b> <sub>24 апреля 2026</sub><br>BigDusty спрашивает, предлагала ли тестовая версия подписаться на уведомления после верной серии коротких и длинных нажатий.
 </table>
 
 <a id="puzzle-z426"></a><h4>Микрофон и слова «that boy is reborn»</h4>
@@ -1823,7 +1822,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488617357705216182)</i>
 
-<td colspan=2><b>mikefjord</b> <sub>31 марта 2026</sub><br>mikefjord после проверки: не сработало.
+<td colspan=2><b>mikefjord</b> <sub>31 марта 2026</sub><br>Проверка mikefjord: с микрофоном ничего не сработало.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1552416564316348447)</i>
@@ -1892,7 +1891,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1575358890470674512)</i>
 
-<td colspan=2><b>Project 3 hopeium</b> <sub>26 ноября 2026</sub><br>Участник дал ссылку на запись в Reddit о каракулях на стене и спросил, известны ли они.
+<td colspan=2><b>Project 3 hopeium</b> <sub>26 ноября 2026</sub><br>В чате появились ссылка на запись с Reddit о каракулях на стене и вопрос, известны ли они.
 <tr><td align=center>
 
 <i>[![Reddit][p3]](https://www.reddit.com/r/PlaydeadsInside/comments/1y5lcto/i_found_this_weird_scribble_on_the_wall_on_the/19t71jtcygd35/)</i>
@@ -1935,17 +1934,17 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552688785664507924)</i>
 
-<td width=880 colspan=2><b>Kappa</b> <sub>24 сентября 2026</sub><br>Три записи LetterCode из вопроса о рычаге совпали с уже известными числами на окнах.
+<td width=880 colspan=2><b>Kappa</b> <sub>24 сентября 2026</sub><br>Kappa спросил, не движения ли рычага записаны в трёх строках LetterCode. Они совпали с уже известными числами на окнах.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552689331599315128)</i>
 
-<td colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>Как помнилось EropKol, среди трёх прежних ответов был BUSY MONSTER.
+<td colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>По воспоминанию EropKol, одним из трёх прежних ответов был, кажется, BUSY MONSTER.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942102086300)</i>
 
-<td colspan=2><b>i_hate_drm</b> <sub>14 июля 2016</sub><br>Вместе со снимком второго окна 04 появилась просьба проверить нечёткие цифры на стекле.
+<td colspan=2><b>i_hate_drm</b> <sub>14 июля 2016</sub><br>i_hate_drm показывает снимок второго окна 04 и просит помочь прочитать нечёткие цифры на стекле.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547950465523)</i>
@@ -1976,7 +1975,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/461482397746200586)</i>
 
-<td width=880 colspan=2><b>Pitch Bright</b> <sub>27 июня 2018</sub><br>Оговорка Pitch Bright: так обозначают и классы локомотивов.
+<td width=880 colspan=2><b>Pitch Bright</b> <sub>27 июня 2018</sub><br>Оговорка Pitch Bright: такими буквами и цифрами обозначают и классы локомотивов.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942105833461)</i>
@@ -2108,7 +2107,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/935655772740808724)</i>
 
-<td colspan=2><b>Blue</b> <sub>25 января 2022</sub><br>Догадка Blue: это соединение алюминия и брома.
+<td colspan=2><b>Blue</b> <sub>25 января 2022</sub><br>Догадка Blue: на доске записано соединение алюминия и брома.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/967938911018045440)</i>
@@ -2145,12 +2144,12 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1552506198128070679)</i>
 
-<td colspan=2><b>DollarThomas</b> <sub>24 сентября 2026</sub><br>По форме глобуса предположили, что его можно наклонять (DollarThomas).
+<td colspan=2><b>DollarThomas</b> <sub>24 сентября 2026</sub><br>По мнению DollarThomas, такой глобус можно наклонять.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1552505658761412684)</i>
 
-<td colspan=2><b>Shabba</b> <sub>24 сентября 2026</sub><br>Появилась идея повернуть картинку на 180 градусов и сравнить с глобусом, внутри которого видно маленькое Существо.
+<td colspan=2><b>Shabba</b> <sub>24 сентября 2026</sub><br>Shabba предлагает повернуть картинку на 180 градусов и сравнить её с глобусом, внутри которого виден маленький Huddle.
 </table>
 
 <a id="puzzle-z742"></a><h4>Знаки с буквой U</h4>
@@ -2181,7 +2180,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/587816271886942208)</i>
 
-<td colspan=2><b>Ex32</b> <sub>11 июня 2019</sub><br>Буквы U на знаках напоминали магниты.
+<td colspan=2><b>Ex32</b> <sub>11 июня 2019</sub><br>Буквы U на знаках напоминают Ex32 магниты.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1553981623693746277)</i>
@@ -2239,17 +2238,17 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/704206960722968678)</i>
 
-<td width=880 colspan=2><b>Algorythm</b> <sub>27 апреля 2020</sub><br>У Algorythm есть сомнения, что знаки U вообще что-то значат.
+<td width=880 colspan=2><b>Algorythm</b> <sub>27 апреля 2020</sub><br>У Algorythm возникли сомнения, что знаки U вообще что-то значат.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703433155230826537)</i>
 
-<td colspan=2><b>aperson1</b> <sub>25 апреля 2020</sub><br>Вопрос о значении цифр рядом с буквами помог уточнить расположение надписей на станции и в поезде.
+<td colspan=2><b>aperson1</b> <sub>25 апреля 2020</sub><br>aperson1 спрашивает, что за цифры стоят рядом с буквами. Bob_blib поясняет: это надписи со станции и с поезда.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942105833461)</i>
 
-<td colspan=2><b>Atøm</b> <sub>15 июля 2016</sub><br>На станции удалось прочитать A10N7, а на поезде L08.
+<td colspan=2><b>Atøm</b> <sub>15 июля 2016</sub><br>Atøm читает надпись на станции как A10N7, а на поезде как L08.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703431312203317290)</i>
@@ -2324,7 +2323,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=37#c1458455461473858651)</i>
 
-<td colspan=2><b>chimera201</b> <sub>19 июля 2017</sub><br>Если мальчик уходит далеко влево, цыплята каждый раз останавливаются на одном месте (chimera201).
+<td colspan=2><b>chimera201</b> <sub>19 июля 2017</sub><br>chimera201 замечает: если мальчик уходит далеко влево, цыплята каждый раз останавливаются на одном месте.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1558977737497120898)</i>
@@ -2334,7 +2333,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/755320571365163070)</i>
 
-<td colspan=2><b>bleh</b> <sub>15 сентября 2020</sub><br>Вопрос от bleh: тут что-то зависит от игрока или это чистое везение?
+<td colspan=2><b>bleh</b> <sub>15 сентября 2020</sub><br>Вопрос от bleh: спасение цыплёнка зависит от игрока или это чистое везение?
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/972204356847947846)</i>
@@ -2431,7 +2430,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552689331599315128)</i>
 
-<td width=880 colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>Как помнилось EropKol, среди трёх прежних ответов был BUSY MONSTER.
+<td width=880 colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>По воспоминанию EropKol, одним из трёх прежних ответов был, кажется, BUSY MONSTER.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123)</i>
@@ -2459,7 +2458,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552689331599315128)</i>
 
-<td width=880 colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>Как помнилось EropKol, среди трёх прежних ответов был MANUNKIND.
+<td width=880 colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>По воспоминанию EropKol, одним из трёх прежних ответов был, кажется, MANUNKIND.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123)</i>
@@ -2473,7 +2472,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/698000419334389761)</i>
 
-<td colspan=2><b>Bob_blib</b> <sub>10 апреля 2020</sub><br>В сообщении появились две группы цифр со стекла у комнаты с экранами.
+<td colspan=2><b>Bob_blib</b> <sub>10 апреля 2020</sub><br>Bob_blib выписывает две группы цифр со стекла у комнаты с экранами.
 </table>
 
 <a id="puzzle-manun_kind"></a><h4>MANUN KIND: слово на окне 4 в лаборатории</h4>
@@ -2482,7 +2481,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552689331599315128)</i>
 
-<td width=880 colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>Как помнилось EropKol, среди трёх прежних ответов был MANUNKIND.
+<td width=880 colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>По воспоминанию EropKol, одним из трёх прежних ответов был, кажется, MANUNKIND.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123)</i>
@@ -2495,7 +2494,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547950465523)</i>
 
-<td colspan=2><b>MASTAN</b> <sub>10 июля 2016</sub><br>В ответ на просьбу о снимках в 4К появились три ссылки, но открыть их не удалось.
+<td colspan=2><b>MASTAN</b> <sub>10 июля 2016</sub><br>В ответ на просьбу о снимках в 4K MASTAN присылает три ссылки, но открыть их не удалось.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547957395966)</i>
@@ -2520,7 +2519,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/764943279698608189)</i>
 
-<td colspan=2><b>thescentofpaper</b> <sub>11 октября 2020</sub><br>По памяти thescentofpaper, игрушка со снимка ghaith стоит у ракеты, после собак.
+<td colspan=2><b>thescentofpaper</b> <sub>11 октября 2020</sub><br>Насколько помнит thescentofpaper, игрушка со снимка ghaith стоит у ракеты, после собак.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=27#c135513901706216674)</i>
@@ -2621,22 +2620,22 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Ролик][p5]](https://www.youtube.com/watch?v=ec_8HLCboDI)</i>
 
-<td width=880 colspan=2><a id="channel_oddheader"></a><a id="youtube-channel_oddheader"></a><b>Oddheader</b> <sub>20 апреля 2020</sub><br>В ролике Oddheader есть рассказ о тайном лифте и неразгаданных кодах INSIDE.
+<td width=880 colspan=2><a id="channel_oddheader"></a><a id="youtube-channel_oddheader"></a><b>Oddheader</b> <sub>20 апреля 2020</sub><br>Oddheader рассказывает в ролике о тайном лифте и неразгаданных кодах INSIDE.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554481883507859517)</i>
 
-<td colspan=2><a id="narbam"></a><a id="discord-narbam"></a><b>Narbam</b> <sub>29 сентября 2026</sub><br>В опыте Narbam экраны погасли по одному после переноса зоны запуска лифта и изменения границы пола.
+<td colspan=2><a id="narbam"></a><a id="discord-narbam"></a><b>Narbam</b> <sub>29 сентября 2026</sub><br>Narbam переносит зону запуска лифта и опускает границу пола, и экраны гаснут по одному.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1171182502333919306)</i>
 
-<td colspan=2><b>Raezores</b> <sub>6 ноября 2023</sub><br>Десятая часть общей проверки рычага завершилась.
+<td colspan=2><b>Raezores</b> <sub>6 ноября 2023</sub><br>Raezores сообщает: десятая часть общей проверки рычага закончена.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1567227401132441732)</i>
 
-<td colspan=2><b>Kappa</b> <sub>3 ноября 2026</sub><br>Kappa выпустил рабочую версию этажа и предупредил, что Playdead его толкование не подтверждала.
+<td colspan=2><b>Kappa</b> <sub>3 ноября 2026</sub><br>Kappa выпустил рабочую версию нижнего этажа и предупредил, что Playdead его толкование не подтверждала.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/673003918099480577)</i>
@@ -2683,7 +2682,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=33#c1457328392101198183)</i>
 
-<td colspan=2><b>AsinoEsel</b> <sub>6 июля 2017</sub><br>Появилась идея осмотреть подземный проход с помощью RenderDoc.
+<td colspan=2><b>AsinoEsel</b> <sub>6 июля 2017</sub><br>AsinoEsel предлагает осмотреть подземный проход с помощью программы RenderDoc.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=36#c2217311444341894802)</i>
@@ -2727,7 +2726,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554576372817723534)</i>
 
-<td colspan=2><b>endlessendings</b> <sub>29 сентября 2026</sub><br>Из разбора endlessendings: выключенный лифт стоит почти у конечной точки, а что должно его запускать, в файлах не видно.
+<td colspan=2><b>endlessendings</b> <sub>29 сентября 2026</sub><br>По разбору endlessendings, выключенный лифт стоит почти у конечной точки, а того, что должно его запускать, в файлах не видно.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=57#c1727575977525944836)</i>
@@ -2738,7 +2737,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1553921219731005462)</i>
 
-<td colspan=2><b>Neo</b> <sub>28 сентября 2026</sub><br>Возник вопрос, осталась ли в игре зона запуска лифта.
+<td colspan=2><b>Neo</b> <sub>28 сентября 2026</sub><br>Neo спрашивает, осталась ли в игре зона, которая запускает лифт.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/765702210406449152)</i>
@@ -2773,7 +2772,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/3494256256413451650/)</i>
 
-<td colspan=2><a id="ghost_walker"></a><a id="steam-ghost_walker"></a><b>Ghost Walker</b> <sub>23 октября 2022</sub><br>В объяснении Ghost Walker три тона рычага в бункере позволяют повторить мелодию у сфер 4, 11 и 12.
+<td colspan=2><a id="ghost_walker"></a><a id="steam-ghost_walker"></a><b>Ghost Walker</b> <sub>23 октября 2022</sub><br>Ghost Walker объясняет, что тремя тонами рычага в бункере можно повторить мелодию, которая звучит у сфер 4, 11 и 12.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/718546563747545090)</i>
@@ -2854,12 +2853,12 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1173241026912190504)</i>
 
-<td colspan=2><a id="discord-raezores"></a><b>Raezores</b> <sub>12 ноября 2023</sub><br>По отчёту Raezores, проверка рычага не выявила второго кода для двери бункера.
+<td colspan=2><a id="discord-raezores"></a><b>Raezores</b> <sub>12 ноября 2023</sub><br>Raezores сообщает: игроки проверили рычаг, но второго кода для двери бункера не нашли.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1168241432021188648)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>29 октября 2023</sub><br>По данным DarkMatter, в 20 файлах среди комбинаций из 14 движений не хватало только 14 известных и 13 простых.
+<td colspan=2><b>DarkMatter</b> <sub>29 октября 2023</sub><br>DarkMatter просматривает 20 файлов с комбинациями из 14 движений: в них не хватает только 14 известных и 13 простых.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703149036118474823)</i>
@@ -2916,7 +2915,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/533797025997914143)</i>
 
-<td colspan=2><b>thingy</b> <sub>12 января 2019</sub><br>О WristSecret искали всё, что тогда было возможно найти (thingy).<br>
+<td colspan=2><b>thingy</b> <sub>12 января 2019</sub><br>О WristSecret искали всё, что тогда можно было найти (thingy).<br>
 Ничего не нашлось.<br>
 Возможно, это вырезали из игры.
 <tr><td align=center>
@@ -2965,7 +2964,7 @@ Huddle 20, собаки 3, блок 20.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1173372695208001626)</i>
 
-<td colspan=2><b>Penta</b> <sub>12 ноября 2023</sub><br>Две части кода с этим именем открыли и выложили в чат (Penta).<br>
+<td colspan=2><b>Penta</b> <sub>12 ноября 2023</sub><br>Две части кода с именем WristSecret открыли и выложили в чат (Penta).<br>
 Ничего полезного в них тогда не увидели.
 <tr><td align=center>
 
@@ -3028,12 +3027,12 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/657207877777489920)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>19 декабря 2019</sub><br>А у Pitch Bright вышло девять.
+<td colspan=2><b>Pitch Bright</b> <sub>19 декабря 2019</sub><br>У Pitch Bright проводов вышло девять.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1055604227663204383)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>22 декабря 2022</sub><br>Высоты на карте напоминали перепады высот между местами в игре.
+<td colspan=2><b>gsBASE</b> <sub>22 декабря 2022</sub><br>По наблюдению gsBASE, высоты на карте напоминали перепады высот между местами в игре.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1055603498869342248)</i>
@@ -3043,7 +3042,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1055481484917624853)</i>
 
-<td colspan=2><b>Polariz</b> <sub>22 декабря 2022</sub><br>Сравнение пяти толстых проводов с деталями внутри сферы подсказало возможную связь с антеннами.
+<td colspan=2><b>Polariz</b> <sub>22 декабря 2022</sub><br>Polariz сравнивает пять толстых проводов с деталями внутри сферы и предполагает, что они могут быть связаны с антеннами.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1582041700539306017)</i>
@@ -3068,7 +3067,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1555206965750272122)</i>
 
-<td width=880 colspan=2><a id="meower"></a><a id="discord-meower"></a><b>Meower</b> <sub>1 октября 2026</sub><br>В ответе Meower для Ian сказано, что игра сверяет с кодом бункера 14 движений рычага подряд.
+<td width=880 colspan=2><a id="meower"></a><a id="discord-meower"></a><b>Meower</b> <sub>1 октября 2026</sub><br>Meower объясняет Ian, что игра сверяет с кодом бункера 14 движений рычага подряд.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1488609019689046056)</i>
@@ -3101,7 +3100,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <td colspan=2><b>grky</b> <sub>13 ноября 2023</sub><br>Эти четыре движения предложили ввести (BigDusty).<br>
 Оказалось, это уже пробовали, а через неделю тот же пароль нашёлся и в другой программе игры (grky).<br>
-Скорее всего, это заготовка, которую авторы потом заменяют.
+Скорее всего, это заготовка, которую создатели уровней потом заменяют.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1553939193925738508)</i>
@@ -3111,7 +3110,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1555182507626856459)</i>
 
-<td colspan=2><b>Ian</b> <sub>1 октября 2026</sub><br>Мог ли пульт хранить отдельную последовательность для знаков на стикерах?
+<td colspan=2><b>Ian</b> <sub>1 октября 2026</sub><br>Ian спрашивает, не хранит ли пульт отдельную последовательность для знаков со стикеров.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1173355740510031973)</i>
@@ -3209,7 +3208,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1055481484917624853)</i>
 
-<td colspan=2><b>Polariz</b> <sub>22 декабря 2022</sub><br>Пять толстых проводов навели на мысль, что антенны могли быть у пяти сфер.
+<td colspan=2><b>Polariz</b> <sub>22 декабря 2022</sub><br>Пять толстых проводов наводят Polariz на мысль, что антенны могли быть у пяти сфер.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1557258333151301755)</i>
@@ -3233,7 +3232,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1556696467089920080)</i>
 
-<td width=880 colspan=2><a id="utku"></a><a id="discord-utku"></a><b>utku</b> <sub>5 октября 2026</sub><br>Проверка utku показала, что после перевода часов устройства на 1:21 изменилось только время на часах в игре.
+<td width=880 colspan=2><a id="utku"></a><a id="discord-utku"></a><b>utku</b> <sub>5 октября 2026</sub><br>utku переводит часы устройства на 1:21: меняется только время на часах в игре.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1103573745026740244)</i>
@@ -3243,22 +3242,22 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/663445129067233300)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>5 января 2020</sub><br>На Xbox после смены системного времени часы по-прежнему показывали время по Гринвичу.
+<td colspan=2><b>Pitch Bright</b> <sub>5 января 2020</sub><br>Pitch Bright меняет системное время на Xbox, но часы в игре по-прежнему показывают время по Гринвичу.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c366298942099422088)</i>
 
-<td colspan=2><b>MASTAN</b> <sub>13 июля 2016</sub><br>Двое часов в игре показывали то же время, что и компьютер.
+<td colspan=2><b>MASTAN</b> <sub>13 июля 2016</sub><br>MASTAN замечает, что двое часов в игре показывают то же время, что и компьютер.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464607739520352257)</i>
 
-<td colspan=2><b>mh</b> <sub>6 июля 2018</sub><br>После превращения в Существо на устройстве было 9:44, а на настенных часах 1:44.
+<td colspan=2><b>mh</b> <sub>6 июля 2018</sub><br>После превращения в Huddle ___mh___. видит на настенных часах в игре 1:44, а на своём устройстве 9:44.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1550656694781223047)</i>
 
-<td colspan=2><b>puzzled-soup</b> <sub>18 сентября 2026</sub><br>Те же часы есть на картинке достижения Office Space (puzzled-soup).
+<td colspan=2><b>puzzled-soup</b> <sub>18 сентября 2026</sub><br>Часы из игры есть и на картинке достижения Office Space (puzzled-soup).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/878014093599051776)</i>
@@ -3277,7 +3276,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1173357512993554503)</i>
 
-<td width=880 colspan=2><a id="penta"></a><a id="discord-penta"></a><b>Penta</b> <sub>12 ноября 2023</sub><br>Для проверки Raezores от Penta пришёл фрагмент кода игры, который сверяет движения рычага в бункере.
+<td width=880 colspan=2><a id="penta"></a><a id="discord-penta"></a><b>Penta</b> <sub>12 ноября 2023</sub><br>Penta достаёт из игры код, который сверяет движения рычага в бункере, и делится им с Raezores.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/sharedfiles/filedetails/?id=719831162&amp;ctp=4#comment_358417008722124046)</i>
@@ -3287,7 +3286,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Комментарий][p4]](https://www.youtube.com/watch?v=8JrxAhIRM3k&amp;lc=Ugik2DlJB2LzHXgCoAEC.8FlrnzXLDzU8Fo0fkomWu5)</i>
 
-<td colspan=2><a id="balbright78"></a><a id="youtube-balbright78"></a><b>balbright78</b> <sub>1 июля 2016</sub><br>При сравнении двух кодов двери бункера у balbright78 получилась одна последовательность с разными начальными точками.
+<td colspan=2><a id="balbright78"></a><a id="youtube-balbright78"></a><b>balbright78</b> <sub>1 июля 2016</sub><br>balbright78 сравнивает два кода двери бункера: это одна и та же последовательность с разными начальными точками.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1165628808859234386)</i>
@@ -3308,7 +3307,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1165631107434303608)</i>
 
-<td colspan=2><b>grky</b> <sub>22 октября 2023</sub><br>Ответ grky: все они из тех же 14.
+<td colspan=2><b>grky</b> <sub>22 октября 2023</sub><br>Ответ grky: все восемь входят в те же 14 сдвигов.
 <tr><td align=center>
 
 <i>[![Ролик][p5]](https://www.youtube.com/watch?v=v8jTtvgXbMQ)</i>
@@ -3345,7 +3344,7 @@ Kappa пояснил, что провода не работают.<br>
 <td colspan=2><a id="nutranger"></a><a id="youtube-nutranger"></a><b>@nutranger</b> <sub>3 июля 2016</sub><br>По наблюдению nutranger, две записи кода бункера начинались с разных мест одной и той же повторяющейся последовательности.
 </table>
 
-<a id="puzzle-new_35"></a><h4>Что остаётся после обычной концовки</h4>
+<a id="puzzle-new_35"></a><h4>Что игра запоминает после обычной концовки</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -3370,7 +3369,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1561287555557625868)</i>
 
-<td colspan=2><b>kela</b> <sub>18 октября 2026</sub><br>Проверка касалась состояния двери, люка, штекера и лампы на щите после выхода из участка.
+<td colspan=2><b>kela</b> <sub>18 октября 2026</sub><br>kela проверяет, что происходит с дверью, люком, штекером и лампой на щите после выхода из участка.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/sharedfiles/filedetails/?id=719831162&amp;ctp=4#comment_358417008722085987)</i>
@@ -3397,17 +3396,17 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/725548211774947349)</i>
 
-<td width=880 colspan=2><a id="garden6"></a><a id="discord-garden6"></a><b>garden6</b> <sub>25 июня 2020</sub><br>В сообщении garden6 приведено имя <code>elds_secretSecr​et_alienRoom</code> из файлов INSIDE.
+<td width=880 colspan=2><a id="garden6"></a><a id="discord-garden6"></a><b>garden6</b> <sub>25 июня 2020</sub><br>garden6 приводит имя <code>elds_secretSecr​et_alienRoom</code> из файлов INSIDE.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1488598547979960400)</i>
 
-<td colspan=2><b>twinysam</b> <sub>31 марта 2026</sub><br>Ответ Twinysam: alien может значить «чужой», а космического в комнате ничего нет.
+<td colspan=2><b>Santi</b> <sub>31 марта 2026</sub><br>Ответ Santi: alien может значить «чужой», а космического в комнате ничего нет.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1496518607167946962)</i>
 
-<td colspan=2><b>Kappa</b> <sub>22 апреля 2026</sub><br>В файлах звука комнаты Kappa нашёл два состояния, normal и angry.
+<td colspan=2><b>Kappa</b> <sub>22 апреля 2026</sub><br>В файлах звука комнаты Kappa нашёл два состояния: normal («обычное») и angry («злое»).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1564402396959080521)</i>
@@ -3422,7 +3421,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=35#c1457328846184831792)</i>
 
-<td colspan=2><b>chimera201</b> <sub>11 июля 2017</sub><br>В файлах игры у тайной комнаты нашлось название alien room (chimera201, сообщение 521 в Steam).
+<td colspan=2><b>chimera201</b> <sub>11 июля 2017</sub><br>chimera201 пишет в Steam (сообщение 521), что в файлах игры тайная комната называется alien room.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1490506411182919710)</i>
@@ -3461,7 +3460,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Комментарий][p4]](https://www.youtube.com/watch?v=zRJ2-tEb89U&amp;lc=UgjhhgcrEQG2b3gCoAEC.8FiXROlYtKV8FiYOw3mNVt)</i>
 
-<td colspan=2><b>petereggboy</b> <sub>29 июня 2016</sub><br>Подсказка указывала на дверь справа у второй сферы и на источник звука.
+<td colspan=2><b>petereggboy</b> <sub>29 июня 2016</sub><br>petereggboy указывает на дверь справа у второй сферы и объясняет, откуда идёт звук.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/763512619197005874)</i>
@@ -3512,7 +3511,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1054482561151291463)</i>
 
-<td colspan=2><b>twinysam</b> <sub>19 декабря 2022</sub><br>По мнению Twinysam, лампы показывают, где в игре спрятаны сферы, и второй смысл им не нужен.
+<td colspan=2><b>Santi</b> <sub>19 декабря 2022</sub><br>По мнению Santi, лампы показывают, где в игре спрятаны сферы, и второй смысл им не нужен.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1173672723227082814)</i>
@@ -3557,12 +3556,12 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1582055446263631882)</i>
 
-<td colspan=2><b>Cr4nkSt4r</b> <sub>14 декабря 2026</sub><br>Проверка сцены показала, что за границей кадра оборванный провод у большого экрана никуда не подключён.
+<td colspan=2><b>Cr4nkSt4r</b> <sub>14 декабря 2026</sub><br>Cr4nkSt4r проверяет сцену: за границей кадра оборванный провод у большого экрана никуда не подключён.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c366298942099258384)</i>
 
-<td colspan=2><b>Kamineko</b> <sub>13 июля 2016</sub><br>По версии Kamineko, четыре числа могли указывать на стихи из Библии.
+<td colspan=2><b>Kamineko</b> <sub>13 июля 2016</sub><br>По версии Kamineko, четыре числа на щите могли указывать на стихи из Библии.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1553512349325987961)</i>
@@ -3590,7 +3589,7 @@ Kappa пояснил, что провода не работают.<br>
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1054430834343546921)</i>
 
 <td colspan=2><b>Sirik</b> <sub>19 декабря 2022</sub><br>Номера сравнили с местами, где слышна мелодия (Sirik).<br>
-По замечанию twinysam, сами лампы указывают на места сфер.<br>
+По замечанию Santi, сами лампы указывают на места сфер.<br>
 По словам Sirik, четыре номера не совпали с этими местами.
 <tr><td align=center>
 
@@ -3647,12 +3646,12 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=28#c135514800409463950)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>18 апреля 2017</sub><br>В Steam появилась новость о том, что GDC опубликовала доклад о Huddle в формате PDF.
+<td colspan=2><b>TranceFormation</b> <sub>18 апреля 2017</sub><br>TranceFormation сообщает в Steam, что GDC опубликовала доклад о Huddle в формате PDF.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/705191276219465920)</i>
 
-<td colspan=2><b>Fortis Fortem Lucem</b> <sub>29 апреля 2020</sub><br>В красной комнате Fortis Fortem Lucem удалось заметить на верёвке третий снимок.
+<td colspan=2><b>Fortis Fortem Lucem</b> <sub>29 апреля 2020</sub><br>Fortis Fortem Lucem замечает в красной комнате третий снимок на верёвке.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1513143799092609125)</i>
@@ -3714,7 +3713,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554430551979597865)</i>
 
-<td colspan=2><b>Meower</b> <sub>29 сентября 2026</sub><br>Из ответа стало ясно, что в комнату из выпущенной игры вернулся вырезанный объект.
+<td colspan=2><b>Meower</b> <sub>29 сентября 2026</sub><br>Meower спрашивает, откуда взялась эта сцена. Kappa отвечает, что это комната из выпущенной игры, в которую вернули вырезанный объект.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1263997783757557770)</i>
@@ -3768,7 +3767,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/460879083178295317)</i>
 
-<td width=880 colspan=2><a id="noa"></a><a id="discord-noa"></a><b>NOA.</b> <sub>25 июня 2018</sub><br>По просьбе hi на модели уровня под улицей NOA. удалось найти только дом, который появляется при гибели мальчика.
+<td width=880 colspan=2><a id="noa"></a><a id="discord-noa"></a><b>NOA.</b> <sub>25 июня 2018</sub><br>По просьбе hi NOA. осматривает модель уровня под улицей и находит только дом, который появляется при гибели мальчика.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1570602231441653841)</i>
@@ -3808,7 +3807,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1570675356372045906)</i>
 
-<td colspan=2><b>Wakerra</b> <sub>13 ноября 2026</sub><br>В сообщении Wakerra есть ссылка на сравнение моделей клетки от utku.
+<td colspan=2><b>Wakerra</b> <sub>13 ноября 2026</sub><br>Wakerra делится сравнением двух моделей клетки от utku.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1562685251334045748)</i>
@@ -3876,22 +3875,22 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/763487178813997109)</i>
 
-<td width=880 colspan=2><b>Raezores</b> <sub>7 октября 2020</sub><br>Что будет, если отключить сферы в порядке достижений (Raezores)?
+<td width=880 colspan=2><b>Raezores</b> <sub>7 октября 2020</sub><br>Raezores спрашивает, что будет, если отключить сферы в порядке достижений.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/461281274233880587)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>26 июня 2018</sub><br>Влияет ли порядок отключения сфер на то, что печатает принтер (Pitch Bright)?
+<td colspan=2><b>Pitch Bright</b> <sub>26 июня 2018</sub><br>По догадке Pitch Bright, порядок отключения сфер может влиять на то, что печатает принтер.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463329205623455744)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>2 июля 2018</sub><br>Возник вопрос, проверяли ли принтер на Switch после отключения всех сфер.
+<td colspan=2><b>gsBASE</b> <sub>2 июля 2018</sub><br>gsBASE спрашивает, проверял ли кто-нибудь принтер на Switch после отключения всех сфер.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/763485544926806016)</i>
 
-<td colspan=2><b>ghaith</b> <sub>7 октября 2020</sub><br>Список достижений шёл в необычном порядке от 2, 5 и 10 до 14 и 15.
+<td colspan=2><b>ghaith</b> <sub>7 октября 2020</sub><br>В списке достижений номера стоят в необычном порядке: сначала 2, 5 и 10, в конце 14 и 15 (ghaith).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/763506515913998366)</i>
@@ -3901,12 +3900,12 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1173698500748390440)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>13 ноября 2023</sub><br>Запоминает ли игра порядок отключения сфер (BigDusty)?
+<td colspan=2><b>BigDusty</b> <sub>13 ноября 2023</sub><br>BigDusty спрашивает, запоминает ли игра порядок, в котором отключили сферы.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1173688002032185395)</i>
 
-<td colspan=2><b>grky</b> <sub>13 ноября 2023</sub><br>Порядок отключения сфер мог служить способом ввода кода на щите с лампами.
+<td colspan=2><b>grky</b> <sub>13 ноября 2023</sub><br>По догадке grky, порядок отключения сфер мог служить способом ввести код на щите с лампами.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1552887612010795139)</i>
@@ -3953,7 +3952,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554430551979597865)</i>
 
-<td colspan=2><b>Meower</b> <sub>29 сентября 2026</sub><br>Сцена лежала в файлах игры целиком или её пришлось собрать из отдельных частей?
+<td colspan=2><b>Meower</b> <sub>29 сентября 2026</sub><br>Meower спрашивает, лежала ли сцена в файлах игры целиком или её собрали из отдельных частей.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/861701534324097074)</i>
@@ -3993,7 +3992,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1488652095145115840)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>31 марта 2026</sub><br>Знаки на экране расшифровали: «=» вверх, «}» вправо, «/» влево (Twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>31 марта 2026</sub><br>Знаки на экране расшифровали: «=» вверх, «}» вправо, «/» влево (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1489019396339793940)</i>
@@ -4035,7 +4034,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1555182507626856459)</i>
 
-<td colspan=2><b>Ian</b> <sub>1 октября 2026</sub><br>От Ian поступил вопрос, не хранит ли пульт в бункере второй код, например ряд знаков со стикеров.
+<td colspan=2><b>Ian</b> <sub>1 октября 2026</sub><br>Ian спрашивает, не хранит ли пульт в бункере второй код, например ряд знаков со стикеров.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1555206965750272122)</i>
@@ -4110,7 +4109,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1562327215985790989)</i>
 
-<td colspan=2><b>Cr4nkSt4r</b> <sub>21 октября 2026</sub><br>Отсюда и предположение Cr4nkSt4r: сначала тайную концовку задумали сложнее.
+<td colspan=2><b>Cr4nkSt4r</b> <sub>21 октября 2026</sub><br>Предположение Cr4nkSt4r: сначала тайную концовку задумали сложнее.
 </table>
 
 <a id="puzzle-z369"></a><h4>Вырезанная сцена: у гигантской сферы взрывается голова мальчика</h4>
@@ -4130,7 +4129,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554453344930500699)</i>
 
-<td colspan=2><b>ghaith</b> <sub>29 сентября 2026</sub><br>Возможно, в прежней версии гигантская сфера оставалась открытой, даже если горели не все лампы.
+<td colspan=2><b>ghaith</b> <sub>29 сентября 2026</sub><br>По догадке ghaith, в прежней версии гигантская сфера могла оставаться открытой, даже если горели не все лампы.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1532479452683042886)</i>
@@ -4170,7 +4169,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554467927519133728)</i>
 
-<td colspan=2><b>Uncanny</b> <sub>29 сентября 2026</sub><br>К ссылке на ролик прилагалось описание того, как голова мальчика раздувалась перед взрывом.
+<td colspan=2><b>Uncanny</b> <sub>29 сентября 2026</sub><br>Uncanny присылает ссылку на ролик и описывает, как голова мальчика раздувается перед взрывом.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=38#c1471967615853395108)</i>
@@ -4234,7 +4233,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/738787405766590497)</i>
 
-<td colspan=2><b>Fish</b> <sub>31 июля 2020</sub><br>По мнению Fish, это военный термин: бункер был постом прослушивания за пределами своей территории.
+<td colspan=2><b>Fish</b> <sub>31 июля 2020</sub><br>По мнению Fish, на щите стоит военный термин: бункер был постом прослушивания за пределами своей территории.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464199963186823195)</i>
@@ -4269,7 +4268,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/549087764155596800)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>24 февраля 2019</sub><br>А по мнению TranceFormation, это обычный фильтр под старое кино.
+<td colspan=2><b>TranceFormation</b> <sub>24 февраля 2019</sub><br>А по мнению TranceFormation, помехи дал обычный фильтр под старое кино.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/731786692603805757)</i>
@@ -4279,7 +4278,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1454386307064266827)</i>
 
-<td colspan=2><b>pingwheel</b> <sub>27 декабря 2025</sub><br>pingwheel видит, как снизу появляются буквы, и спрашивает, что это за слово.
+<td colspan=2><b>pingwheel</b> <sub>27 декабря 2025</sub><br>Вопрос pingwheel: снизу появляются буквы, что это за слово?
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/731762204361359432)</i>
@@ -4321,7 +4320,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1557829673826779248)</i>
 
-<td colspan=2><b>DollarThomas</b> <sub>8 октября 2026</sub><br>Вопрос DollarThomas: а не хватает ли для этого одной открытой двери бункера?
+<td colspan=2><b>DollarThomas</b> <sub>8 октября 2026</sub><br>Вопрос DollarThomas: а не гаснут ли лампы просто из-за открытой двери бункера?
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=2#c360670708776685463)</i>
@@ -4352,12 +4351,12 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/657208541240885259)</i>
 
-<td width=880 colspan=2><b>Pitch Bright</b> <sub>19 декабря 2019</sub><br>Pitch Bright: этот знак считают схемой рычага в бункере.
+<td width=880 colspan=2><b>Pitch Bright</b> <sub>19 декабря 2019</sub><br>Pitch Bright: фигуру из четырёх квадратов считают схемой рычага в бункере.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1493005264721281176)</i>
 
-<td colspan=2><b>ghaith</b> <sub>12 апреля 2026</sub><br>Догадка ghaith: пока не было звуков, направления рычага показывали эти коробки.
+<td colspan=2><b>ghaith</b> <sub>12 апреля 2026</sub><br>Догадка ghaith: пока не было звуков, направления рычага показывали пульты с четырьмя квадратами.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703403786059776072)</i>
@@ -4377,7 +4376,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1554893623449886772)</i>
 
-<td colspan=2><b>Polariz</b> <sub>30 сентября 2026</sub><br>Ответ Polariz: это рычаг в бункере, и код надо ввести там.
+<td colspan=2><b>Polariz</b> <sub>30 сентября 2026</sub><br>Ответ Polariz: фигура изображает рычаг в бункере, и код надо ввести там.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1554718639771492463)</i>
@@ -4414,7 +4413,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/718546563747545090)</i>
 
-<td colspan=2><b>aperson1</b> <sub>5 июня 2020</sub><br>Когда мальчик прыгает по кукурузному полю, по металлическому звуку среди шороха можно найти люк.
+<td colspan=2><b>aperson1</b> <sub>5 июня 2020</sub><br>aperson1 подсказывает, как найти люк: если прыгать по кукурузному полю, среди шороха раздастся металлический звук.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/718567002389872711)</i>
@@ -4445,12 +4444,12 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1499514597231558867)</i>
 
-<td colspan=2><b>EropKol</b> <sub>30 апреля 2026</sub><br>Таких чемоданов в игре ровно два, и оба без скрипта (EropKol).
+<td colspan=2><b>EropKol</b> <sub>30 апреля 2026</sub><br>Тайных чемоданов в игре ровно два, и оба без скрипта (EropKol).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1499510073062588417)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>30 апреля 2026</sub><br>Тот ли это чемодан, что виден в комнате с переменным уровнем воды перед клеткой?
+<td colspan=2><b>BigDusty</b> <sub>30 апреля 2026</sub><br>BigDusty спрашивает, не тот ли это чемодан, что лежит в комнате с меняющимся уровнем воды перед клеткой.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554481153258291323)</i>
@@ -4532,7 +4531,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1553919803104690189)</i>
 
-<td colspan=2><b>Kira</b> <sub>28 сентября 2026</sub><br>Похоже, в игре нет места, которое приняло бы другую последовательность (Kira).
+<td colspan=2><b>Kira</b> <sub>28 сентября 2026</sub><br>Похоже, в игре нет места, которое приняло бы последовательность LLURRRRRRRRRRR (Kira).
 </table>
 
 <a id="puzzle-z367"></a><h4>Код в названиях достижений</h4>
@@ -4541,7 +4540,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1453596099892875396)</i>
 
-<td width=880 colspan=2><b>aperson1</b> <sub>25 декабря 2025</sub><br>По мнению aperson1, это совпадение: буквы частые, и их приходится переставлять.
+<td width=880 colspan=2><b>aperson1</b> <sub>25 декабря 2025</sub><br>По мнению aperson1, фраза USE KEY SHE NEEDS вышла случайно: буквы частые, и их приходится переставлять.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=22#c135510194254261041)</i>
@@ -4608,7 +4607,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=56#c1694923613863874823)</i>
 
-<td colspan=2><a id="steam-ssszmey"></a><b>SSSZmeY</b> <sub>8 июня 2018</sub><br>SSSZmeY: возле клетки есть окно из 32 частей, и часть из них закрыта.
+<td colspan=2><a id="steam-ssszmey"></a><b>SSSZmeY</b> <sub>8 июня 2018</sub><br>Замечание SSSZmeY: возле клетки есть окно из 32 секций, и некоторые из них закрыты.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/753859504785064007)</i>
@@ -4637,17 +4636,17 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1557271918330253363)</i>
 
-<td width=880 colspan=2><b>Cr4nkSt4r</b> <sub>7 октября 2026</sub><br>При первом подсчёте на модели шлема вышло тринадцать проводов (Cr4nkSt4r).
+<td width=880 colspan=2><b>Cr4nkSt4r</b> <sub>7 октября 2026</sub><br>По первому подсчёту Cr4nkSt4r, у модели шлема тринадцать проводов.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1557162192254672966)</i>
 
-<td colspan=2><b>puzzled-soup</b> <sub>6 октября 2026</sub><br>Первый подсчёт проводов у шлема в бункере дал 11, а повторный дал 12.
+<td colspan=2><b>puzzled-soup</b> <sub>6 октября 2026</sub><br>puzzled-soup считает провода у шлема в бункере: сначала выходит 11, а при повторном подсчёте 12.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1557165482921037944)</i>
 
-<td colspan=2><b>utku</b> <sub>6 октября 2026</sub><br>В ответ на ссылку с отметкой 5:16 в записи H-PdmGz8rus пришло сообщение о двенадцати проводах.
+<td colspan=2><b>utku</b> <sub>6 октября 2026</sub><br>utku присылает ссылку на отметку 5:16 в записи H-PdmGz8rus. puzzled-soup насчитывает там двенадцать проводов.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1582021628198391951)</i>
@@ -4713,8 +4712,8 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1498021628892807188)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>26 апреля 2026</sub><br>Kappa сравнил возможное прочтение с прежними находками на Terminal41.<br>
-У twinysam были сомнения, что «alnum» можно считать словом.
+<td width=880 colspan=2><b>Santi</b> <sub>26 апреля 2026</sub><br>Kappa сравнил возможное прочтение с прежними находками на Terminal41.<br>
+У Santi были сомнения, что «alnum» можно считать словом.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1091424814536851496)</i>
@@ -4726,7 +4725,7 @@ Kappa пояснил, что провода не работают.<br>
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1497939296248664196)</i>
 
 <td colspan=2><b>Kappa</b> <sub>26 апреля 2026</sub><br>Kappa сравнил возможное прочтение с прежними находками на Terminal41.<br>
-У twinysam были сомнения, что «alnum» можно считать словом.
+У Santi были сомнения, что «alnum» можно считать словом.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/804064492518244392)</i>
@@ -4757,7 +4756,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942105684452)</i>
 
-<td colspan=2><b>i_hate_drm</b> <sub>15 июля 2016</sub><br>В сообщении i_hate_drm есть догадка о надписи с обратной стороны стекла и предложение проверить B02.
+<td colspan=2><b>i_hate_drm</b> <sub>15 июля 2016</sub><br>i_hate_drm предлагает проверить B02 и спрашивает, не сделана ли надпись на обратной стороне стекла.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=13#c359547436759295134)</i>
@@ -4793,7 +4792,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/788129447009321021)</i>
 
-<td colspan=2><b>Namekian</b> <sub>14 декабря 2020</sub><br>Два верхних ряда букв на клавиатуре напоминали клавиши виртуального фортепиано.
+<td colspan=2><b>Namekian</b> <sub>14 декабря 2020</sub><br>Namekian замечает, что надпись Fordsjh набрана двумя верхними рядами букв на клавиатуре, а они похожи на клавиши виртуального фортепиано.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436759002501)</i>
@@ -4892,7 +4891,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1173684484504301588)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>13 ноября 2023</sub><br>По наблюдению DarkMatter, принтер выбирает строки наугад из списка, где любая из 41 строки может встретиться дважды.
+<td colspan=2><b>DarkMatter</b> <sub>13 ноября 2023</sub><br>DarkMatter замечает: принтер выбирает строки наугад из списка, где каждая из 41 строки может встретиться дважды.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1574708852778078218)</i>
@@ -4913,7 +4912,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=2#c360670708775376293)</i>
 
-<td colspan=2><b>i_hate_drm</b> <sub>27 июля 2016</sub><br>После вопроса о принтере в сообщении i_hate_drm появилось сравнение картинки из файлов игры с кадром из трейлера.
+<td colspan=2><b>i_hate_drm</b> <sub>27 июля 2016</sub><br>i_hate_drm спрашивает о принтере и узнаёт картинку из файлов игры на кадре из трейлера.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=2#c360670708775307099)</i>
@@ -4923,7 +4922,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=2#c360670708773973257)</i>
 
-<td colspan=2><a id="steam-channel_talhante_plays"></a><b>Talhante Plays</b> <sub>27 июля 2016</sub><br>По отметке Talhante в трейлере можно найти кадр с надписью на стекле.
+<td colspan=2><a id="steam-channel_talhante_plays"></a><b>Talhante Plays</b> <sub>27 июля 2016</sub><br>Talhante указывает, в какой момент трейлера видна надпись на стекле.
 </table>
 
 <a id="puzzle-multipleprobesdispatched"></a><h4>Отправлено несколько зондов</h4>
@@ -4939,7 +4938,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463121711760408578)</i>
 
-<td colspan=2><a id="hi"></a><a id="discord-hi"></a><b>hi</b> <sub>1 июля 2018</sub><br>Вместе со снимком распечатки от hi пришёл совет нажать кнопку принтера после ввода <code>MULTIPLEPROBESD​ISPATCHED</code>.
+<td colspan=2><a id="hi"></a><a id="discord-hi"></a><b>hi</b> <sub>1 июля 2018</sub><br>hi показывает распечатку и советует нажать кнопку принтера после ввода <code>MULTIPLEPROBESD​ISPATCHED</code>.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/462640480987906088)</i>
@@ -4988,7 +4987,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Ролик][p5]](https://www.youtube.com/watch?v=vqVAYCsGkYU)</i>
 
-<td colspan=2><a id="channel_cha_dae_o"></a><a id="youtube-channel_cha_dae_o"></a><b>차대오</b> <sub>21 декабря 2026</sub><br>В ролике 차대오 по записи TheMysticalBard воссоздана смена распечатки при повторном подключении Joy-Con.
+<td colspan=2><a id="channel_cha_dae_o"></a><a id="youtube-channel_cha_dae_o"></a><b>차대오</b> <sub>21 декабря 2026</sub><br>차대오 показывает по записи TheMysticalBard, как меняется распечатка, если заново подключить Joy-Con.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464746132569063435)</i>
@@ -5011,7 +5010,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1553635225790058530)</i>
 
-<td colspan=2><b>Kira</b> <sub>27 сентября 2026</sub><br>Кусок кода игры, в котором лежат эти строки (Kira).
+<td colspan=2><b>Kira</b> <sub>27 сентября 2026</sub><br>Кусок кода игры, в котором записаны строки принтера на Switch (Kira).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464747281862754306)</i>
@@ -5031,7 +5030,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/462975560910635017)</i>
 
-<td colspan=2><a id="dad3ank"></a><a id="discord-dad3ank"></a><b>DAD3ANK</b> <sub>1 июля 2018</sub><br>По идее DAD3ANK, две половины рисунка Xbox можно было соединить, перевернув одну из них.
+<td colspan=2><a id="dad3ank"></a><a id="discord-dad3ank"></a><b>DAD3ANK</b> <sub>1 июля 2018</sub><br>DAD3ANK предлагает перевернуть одну половину рисунка Xbox, чтобы соединить её со второй.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/462622076147073024)</i>
@@ -5080,7 +5079,7 @@ Kappa пояснил, что провода не работают.<br>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=22#c135510194251710478)</i>
 
-<td colspan=2><a id="pawamoy"></a><a id="steam-pawamoy"></a><b>pawamoy</b> <sub>27 февраля 2017</sub><br>По идее pawamoy, рисунок можно было поискать, если объединить по 2, 4 или 8 строк принтера длиной 32 знака.
+<td colspan=2><a id="pawamoy"></a><a id="steam-pawamoy"></a><b>pawamoy</b> <sub>27 февраля 2017</sub><br>pawamoy предлагает объединить по 2, 4 или 8 строк принтера длиной 32 знака и поискать в них рисунок.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/465923213243842560)</i>
@@ -5125,7 +5124,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=20#c135509472107081952)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>18 февраля 2017</sub><br>Первую строку ввели рычагом, перебрав все способы связать знаки со сторонами (TranceFormation).<br>
+<td colspan=2><b>TranceFormation</b> <sub>18 февраля 2017</sub><br>Первую строку ввели рычагом и перебрали все способы сопоставить знаки с его положениями (TranceFormation).<br>
 Рычаг не отозвался.
 <tr><td align=center>
 
@@ -5203,12 +5202,12 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/462637922944811028/857824122603307038)</i>
 
-<td colspan=2><b>twinysam</b> <sub>25 июня 2021</sub><br>Полное решение записано в канале итогов (twinysam).
+<td colspan=2><b>Santi</b> <sub>25 июня 2021</sub><br>Полное решение записано в канале итогов (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/692509772880019487)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>25 марта 2020</sub><br>Напоминание Pitch Bright: сама загадка ПК ещё не решена.
+<td colspan=2><b>Pitch Bright</b> <sub>25 марта 2020</sub><br>Напоминание Pitch Bright: сама загадка принтера на ПК ещё не решена.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/466123266788950016)</i>
@@ -5312,18 +5311,18 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/466698757635833869)</i>
 
-<td colspan=2><b>mechler</b> <sub>11 июля 2018</sub><br>Проверка mechler показала, что в двух рядах из коротких строк принтера не получается выровнять все косые черты по нижнему краю.
+<td colspan=2><b>mechler</b> <sub>11 июля 2018</sub><br>mechler складывает короткие строки принтера в два ряда. Выровнять в них все косые черты по нижнему краю не получается.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/468013411054125056)</i>
 
-<td colspan=2><b>SSSZmeY</b> <sub>15 июля 2018</sub><br>Рисунок сравнили с перфокартами и бумажными лентами (SSSZmeY).<br>
+<td colspan=2><b>SSSZmeY</b> <sub>15 июля 2018</sub><br>Рисунок сравнили с перфокартами и перфолентами (SSSZmeY).<br>
 В строке оказалось слишком много точек.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566426970196541450)</i>
 
-<td colspan=2><b>TheMysticalBard</b> <sub>13 апреля 2019</sub><br>Появилась идея подставить короткие строки принтера вместо точек.
+<td colspan=2><b>TheMysticalBard</b> <sub>13 апреля 2019</sub><br>TheMysticalBard предлагает подставить короткие строки принтера вместо точек.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/467379956473659404)</i>
@@ -5391,7 +5390,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/729542829973700651)</i>
 
-<td colspan=2><a id="coda"></a><a id="discord-coda"></a><b>Coda</b> <sub>6 июля 2020</sub><br>При сравнении Coda строки принтера на Apple TV и iOS совпали.
+<td colspan=2><a id="coda"></a><a id="discord-coda"></a><b>Coda</b> <sub>6 июля 2020</sub><br>Сравнение Coda показало: на Apple TV принтер печатает те же строки, что и на iOS.
 <tr><td align=center>
 
 <i>[![Ролик][p5]](https://www.youtube.com/watch?v=uYUBNme0pB4)</i>
@@ -5455,13 +5454,13 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725847363868033115)</i>
 
-<td colspan=2><a id="shikshake"></a><a id="discord-shikshake"></a><b>shikshake</b> <sub>25 июня 2020</sub><br>В общей таблице shikshake и Mykonos сопоставили строки принтера на Mac со стихотворением Каммингса.
+<td colspan=2><a id="shikshake"></a><a id="discord-shikshake"></a><b>shikshake</b> <sub>25 июня 2020</sub><br>shikshake и Mykonos сопоставили в общей таблице строки принтера на Mac со стихотворением Каммингса.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113)</i>
 
-<td colspan=2><b>twinysam</b> <sub>26 июня 2020</sub><br>В чате сообщили, что загадку принтера решили.<br>
-К итогам twinysam приложена картинка с наложением.
+<td colspan=2><b>Santi</b> <sub>26 июня 2020</sub><br>В чате сообщили, что загадку принтера решили.<br>
+К итогам Santi приложена картинка с наложением.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725653987625402380)</i>
@@ -5508,7 +5507,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/462637922944811028/857824217205833774)</i>
 
-<td colspan=2><b>twinysam</b> <sub>25 июня 2021</sub><br>Итог от twinysam: 41-е поколение поверх картинки даёт LIFE DETECTED.
+<td colspan=2><b>Santi</b> <sub>25 июня 2021</sub><br>Итог от Santi: 41-е поколение поверх картинки даёт LIFE DETECTED.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/857981966926217277)</i>
@@ -5547,7 +5546,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/466402982435749888)</i>
 
-<td colspan=2><b>DAD3ANK</b> <sub>11 июля 2018</sub><br>Сайт отклонил слово acorn без числа.
+<td colspan=2><b>DAD3ANK</b> <sub>11 июля 2018</sub><br>DAD3ANK вводит на сайте слово acorn без числа, и сайт его отклоняет.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/726328278566305843)</i>
@@ -5576,7 +5575,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566605104300556302)</i>
 
-<td colspan=2><b>SSSZmeY</b> <sub>13 апреля 2019</sub><br>Для загадки жёлудя у SSSZmeY появилась идея проверить 41-й шаг игры «Жизнь».
+<td colspan=2><b>SSSZmeY</b> <sub>13 апреля 2019</sub><br>SSSZmeY предлагает проверить для загадки жёлудя 41-й шаг игры «Жизнь».
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/471049244300541953)</i>
@@ -5631,7 +5630,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Ролик][p5]](https://www.youtube.com/watch?v=B_u_0o-c3vo)</i>
 
-<td colspan=2><a id="youtube-asinoesel"></a><b>AsinoEsel</b> <sub>17 февраля 2017</sub><br>В записи 126 распечаток игроки насчитали 41 разную строку.
+<td colspan=2><a id="youtube-asinoesel"></a><b>AsinoEsel</b> <sub>17 февраля 2017</sub><br>AsinoEsel снимает на видео 126 распечаток принтера, и игроки насчитывают в них 41 разную строку.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/461630252481773569)</i>
@@ -5643,7 +5642,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/616683439969796107)</i>
 
-<td colspan=2><b>Coda</b> <sub>29 августа 2019</sub><br>На просьбу Coda сравнить работу принтера в версии Epic Games пришёл ответ от LukeFZ с тремя проверками.
+<td colspan=2><b>Coda</b> <sub>29 августа 2019</sub><br>Coda просит сравнить работу принтера в версии из Epic Games, и LukeFZ запускает его там три раза.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=2#c360670708776595727)</i>
@@ -5664,12 +5663,12 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Ролик][p5]](https://www.youtube.com/watch?v=emTtsqvt8n8)</i>
 
-<td colspan=2><a id="youtube-pitch_bright"></a><b>Pitch Bright</b> <sub>25 июня 2018</sub><br>На записи принтера с Xbox в одной строке оказалось 36 листов по подсчёту johnnytweed.
+<td colspan=2><a id="youtube-pitch_bright"></a><b>Pitch Bright</b> <sub>25 июня 2018</sub><br>Под именем johnnytweed Pitch Bright записывает печать принтера на Xbox и насчитывает 36 листов в одной строке.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/461284747503730729)</i>
 
-<td colspan=2><b>thingy</b> <sub>26 июня 2018</sub><br>В ответ на просьбу убрать повторы выяснилось, что все 47 строк Xbox в файле разные.
+<td colspan=2><b>thingy</b> <sub>26 июня 2018</sub><br>thingy просит список строк Xbox без повторов, и Pitch Bright отвечает: все 47 строк в файле разные.
 </table>
 
 <a id="puzzle-switch_string"></a><h4>Принтер на Switch: 107 чёрных и пустых листов</h4>
@@ -5683,12 +5682,12 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Ролик][p5]](https://www.youtube.com/watch?v=rBTuc454mmw)</i>
 
-<td colspan=2><a id="channel_wmv"></a><a id="youtube-channel_wmv"></a><b>wmv</b> <sub>1 июля 2018</sub><br>В описании записи принтера на Switch от wmv нули и единицы показывают порядок чёрных и белых листов.
+<td colspan=2><a id="channel_wmv"></a><a id="youtube-channel_wmv"></a><b>wmv</b> <sub>1 июля 2018</sub><br>wmv записывает принтер на Switch и показывает порядок чёрных и белых листов нулями и единицами.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/462889195854364693)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>1 июля 2018</sub><br>По версии из обсуждения iOS, после перезапуска принтер мог выдавать другие строки.
+<td colspan=2><b>Pitch Bright</b> <sub>1 июля 2018</sub><br>Pitch Bright вспоминает версию из обсуждения iOS: после перезапуска принтер мог выдавать другие строки.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463851426980823070)</i>
@@ -5712,17 +5711,17 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725464055439032401)</i>
 
-<td colspan=2><b>Raezores</b> <sub>24 июня 2020</sub><br>В записях Raezores есть результаты двух проверок каждого из первых десяти видео принтера на macOS.
+<td colspan=2><b>Raezores</b> <sub>24 июня 2020</sub><br>Raezores дважды проверяет каждое из первых десяти видео принтера на macOS и записывает оба результата.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113)</i>
 
-<td colspan=2><b>twinysam</b> <sub>26 июня 2020</sub><br>Решение записано в канале итогов.
+<td colspan=2><b>Santi</b> <sub>26 июня 2020</sub><br>Решение записано в канале итогов.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725653987625402380)</i>
 
-<td colspan=2><b>thingy</b> <sub>25 июня 2020</sub><br>Знаками посчитали и пробелы и искали рисунок из текста (thingy).<br>
+<td colspan=2><b>thingy</b> <sub>25 июня 2020</sub><br>Пробелы тоже посчитали знаками и поискали рисунок, составленный из текста (thingy).<br>
 Рисунка не вышло.
 <tr><td align=center>
 
@@ -5756,7 +5755,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725528444762456227)</i>
 
-<td colspan=2><b>shikshake</b> <sub>25 июня 2020</sub><br>По сводке shikshake, в 100 записях принтера Mac у группы оказалось 16 разных строк.
+<td colspan=2><b>shikshake</b> <sub>25 июня 2020</sub><br>По сводке shikshake, группа собрала 100 записей принтера на Mac, и в них 16 разных строк.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725178095811821578)</i>
@@ -5845,7 +5844,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1579613599067021333)</i>
 
-<td width=880 colspan=2><b>Raezores</b> <sub>7 декабря 2026</sub><br>Появилось предложение оставить толкование среди неподтверждённых версий (Raezores).
+<td width=880 colspan=2><b>Raezores</b> <sub>7 декабря 2026</sub><br>Raezores предлагает отнести догадку о жёлуде и GLADBLAD к неподтверждённым версиям.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567185164543983616)</i>
@@ -5856,7 +5855,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463796726222815263)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>3 июля 2018</sub><br>Вопрос о Terminal42 со ссылкой на GitHub Gist вызвал обсуждение того, откуда взялся файл.
+<td colspan=2><b>TranceFormation</b> <sub>3 июля 2018</sub><br>TranceFormation спрашивает о Terminal42 и даёт ссылку на GitHub Gist, а в чате обсуждают, откуда взялся этот файл.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1581679412632363110)</i>
@@ -5876,12 +5875,12 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1574891797342195883)</i>
 
-<td width=880 colspan=2><b>Raezores</b> <sub>24 ноября 2026</sub><br>Вопрос Raezores: не сигнал ли это от Playdead, что загадка принтера закончена?
+<td width=880 colspan=2><b>Raezores</b> <sub>24 ноября 2026</sub><br>Вопрос Raezores: может быть, заклеенным принтером Playdead даёт понять, что загадка принтера закончена?
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1574893118010957876)</i>
 
-<td colspan=2><b>twinysam</b> <sub>24 ноября 2026</sub><br>Помимо стикеров остался вопрос о подсказке на обложке (twinysam).<br>
+<td colspan=2><b>Santi</b> <sub>24 ноября 2026</sub><br>Помимо стикеров остался вопрос о подсказке на обложке (Santi).<br>
 По другой версии, ответом служит сам жёлудь (BlocksShaded).
 <tr><td align=center>
 
@@ -5894,7 +5893,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/568289787186905100)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>18 апреля 2019</sub><br>Когда отсчёт на сайте закончился, возник вопрос о конце самой загадки (Pitch Bright).
+<td colspan=2><b>Pitch Bright</b> <sub>18 апреля 2019</sub><br>Когда отсчёт на сайте закончился, Pitch Bright предполагает, что вместе с ним могла закончиться и сама загадка.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1564631019347382273)</i>
@@ -5931,18 +5930,18 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1574453317235638428)</i>
 
-<td width=880 colspan=2><b>Raezores</b> <sub>23 ноября 2026</sub><br>Могли ли появиться новые задания принтера после исчезновения кнопки с сайта?
+<td width=880 colspan=2><b>Raezores</b> <sub>23 ноября 2026</sub><br>Мог ли принтер давать новые задания и после того, как с сайта исчезла кнопка?
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/462637922944811028/725867584209027113)</i>
 
-<td colspan=2><b>twinysam</b> <sub>26 июня 2020</sub><br>Вместе с размеченным стихотворением twinysam назвал трёх участников решения.<br>
+<td colspan=2><b>Santi</b> <sub>26 июня 2020</sub><br>Вместе с размеченным стихотворением Santi назвал трёх участников решения.<br>
 Это EitherOr, Mykonos и shikshake.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725869374686232607)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>26 июня 2020</sub><br>Возможно, перезагрузка зависит от игроков (twinysam).<br>
+<td colspan=2><b>Pitch Bright</b> <sub>26 июня 2020</sub><br>Возможно, перезагрузка зависит от игроков (Santi).<br>
 По версии Pitch Bright, сайт откроют снова.<br>
 Последнее сообщение сайта гласило «all systems hibernating» (Mykonos).
 <tr><td align=center>
@@ -5954,7 +5953,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725866669934641174)</i>
 
-<td colspan=2><b>Mykonos</b> <sub>26 июня 2020</sub><br>Проверка Mykonos: ни на сайте Playdead, ни в адресах terminal41 фраза ничего не даёт.
+<td colspan=2><b>Mykonos</b> <sub>26 июня 2020</sub><br>Проверка Mykonos: ни на сайте Playdead, ни в адресах terminal41 фраза ничего не дала.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725840196490494042)</i>
@@ -5981,7 +5980,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554996302037782630)</i>
 
-<td colspan=2><b>Kira</b> <sub>30 сентября 2026</sub><br>По предположению Kira, аренда прежнего сервера закончилась, а действующий домен terminal41.link никуда не вёл.
+<td colspan=2><b>Kira</b> <sub>30 сентября 2026</sub><br>По предположению Kira, аренда прежнего сервера закончилась. Домен terminal41.link ещё действовал, но никуда не вёл.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/729641379310993468)</i>
@@ -6053,13 +6052,13 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 Те же клетки можно прочитать как знаки препинания (Crauss).
 </table>
 
-<a id="puzzle-z56"></a><h4>Догадка: жёлудь это послание в космос, как послание Аресибо</h4>
+<a id="puzzle-z56"></a><h4>Догадка: жёлудь задуман как послание в космос, вроде послания Аресибо</h4>
 <table>
 <tr><td width=132 align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/852624012366446653)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>10 июня 2021</sub><br>По словам Twinysam, с посланием Аресибо было только внешнее сходство.
+<td width=880 colspan=2><b>Santi</b> <sub>10 июня 2021</sub><br>По словам Santi, с посланием Аресибо было только внешнее сходство.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/858396522400055296)</i>
@@ -6089,12 +6088,12 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1304676728698048593)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>9 ноября 2024</sub><br>В ответ встречный вопрос от Twinysam: а к каким словам?
+<td width=880 colspan=2><b>Santi</b> <sub>9 ноября 2024</sub><br>В ответ встречный вопрос от Santi: а к каким словам?
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1317707234557558805)</i>
 
-<td colspan=2><b>DAD3ANK</b> <sub>15 декабря 2024</sub><br>У DAD3ANK возник вопрос, стоит ли проверить надпись, которая начинается с Fordsjh.
+<td colspan=2><b>DAD3ANK</b> <sub>15 декабря 2024</sub><br>DAD3ANK спрашивает, стоит ли проверить надпись, которая начинается с Fordsjh.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1304669088798347364)</i>
@@ -6108,7 +6107,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/462637922944811028/857824217205833774)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>25 июня 2021</sub><br>В канале итогов появилась разгадка: 41-е поколение этой фигуры, наложенное на картинку, даёт LIFE DETECTED (twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>25 июня 2021</sub><br>В канале итогов появилась разгадка: 41-е поколение этой фигуры, наложенное на картинку, даёт LIFE DETECTED (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567452247286480939)</i>
@@ -6154,7 +6153,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>21 апреля 2020</sub><br>На девяти фонах стикеров складывается ещё один адрес Terminal41 (twinysam).<br>
+<td width=880 colspan=2><b>Santi</b> <sub>21 апреля 2020</sub><br>На девяти фонах стикеров складывается ещё один адрес Terminal41 (Santi).<br>
 Его полная запись нашлась в списке файлов (Panda).
 <tr><td align=center>
 
@@ -6172,7 +6171,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566797511411367945)</i>
 
-<td colspan=2><b>thingy</b> <sub>14 апреля 2019</sub><br>В сообщении была просьба сохранить совмещённое изображение целиком с прежним порогом отбора.
+<td colspan=2><b>thingy</b> <sub>14 апреля 2019</sub><br>thingy просит сохранить совмещённую картинку целиком, с тем же порогом отбора точек.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566796690384748554)</i>
@@ -6183,12 +6182,12 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566796424176467988)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>14 апреля 2019</sub><br>Начало пути REPO/ удалось прочитать ещё до публикации итогового изображения.
+<td colspan=2><b>gsBASE</b> <sub>14 апреля 2019</sub><br>gsBASE читает начало пути, REPO/, ещё до публикации итогового изображения.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932)</i>
 
-<td colspan=2><b>Panda</b> <sub>21 апреля 2020</sub><br>На девяти фонах стикеров складывается ещё один адрес Terminal41 (twinysam).<br>
+<td colspan=2><b>Panda</b> <sub>21 апреля 2020</sub><br>На девяти фонах стикеров складывается ещё один адрес Terminal41 (Santi).<br>
 Его полная запись нашлась в списке файлов (Panda).
 <tr><td align=center>
 
@@ -6205,7 +6204,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1483522499013640203)</i>
 
-<td width=880 colspan=2><b>DarkMatter</b> <sub>17 марта 2026</sub><br>Восклицательный знак по-прежнему вызывал сомнения (DarkMatter).
+<td width=880 colspan=2><b>DarkMatter</b> <sub>17 марта 2026</sub><br>DarkMatter по-прежнему считает восклицательный знак подозрительным.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/691425854063902760)</i>
@@ -6276,7 +6275,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/461282465840103424)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>26 июня 2018</sub><br>Возможно, без коротких строк Xbox не прочесть длинные (Pitch Bright).
+<td colspan=2><b>Pitch Bright</b> <sub>26 июня 2018</sub><br>По версии Pitch Bright, без коротких строк Xbox, возможно, не прочесть длинные.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/466047841199194123)</i>
@@ -6314,7 +6313,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/550449466608713745)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>27 февраля 2019</sub><br>Короткие строки принтера можно было наложить на участки рисунка жёлудя без красных черт.
+<td colspan=2><b>gsBASE</b> <sub>27 февраля 2019</sub><br>gsBASE предлагает наложить короткие строки принтера на те участки рисунка жёлудя, где нет красных черт.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/557303269966217219)</i>
@@ -6348,7 +6347,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=21#c135509472109389990)</i>
 
-<td colspan=2><b>MASTAN</b> <sub>19 февраля 2017</sub><br>Два часа без повторов ещё не исключали случайный порядок строк принтера.
+<td colspan=2><b>MASTAN</b> <sub>19 февраля 2017</sub><br>По мнению MASTAN, два часа без повторов ещё не исключают, что принтер печатает строки в случайном порядке.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/466698759737311232)</i>
@@ -6384,12 +6383,12 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/466033779408896021)</i>
 
-<td colspan=2><b>ftsh</b> <sub>10 июля 2018</sub><br>Вопрос о возможной ошибке помог выяснить, что для одной строки принтера было три записи.
+<td colspan=2><b>ftsh</b> <sub>10 июля 2018</sub><br>Вопрос ftsh о возможной ошибке помог выяснить, что одну строку принтера записали три раза.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703843585245577226)</i>
 
-<td colspan=2><b>Bob_blib</b> <sub>26 апреля 2020</sub><br>Убрать разрыв в рисунке жёлудя без смещения точек по бокам не удалось.
+<td colspan=2><b>Bob_blib</b> <sub>26 апреля 2020</sub><br>Bob_blib пробует убрать разрыв в рисунке жёлудя, но тогда точки по бокам сбиваются с места.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/466033624542740482)</i>
@@ -6399,7 +6398,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/727578857154281482)</i>
 
-<td colspan=2><b>Namekian</b> <sub>30 июня 2020</sub><br>Какие точки разрывают косые линии и почему одна точка стоит отдельно справа (Namekian)?
+<td colspan=2><b>Namekian</b> <sub>30 июня 2020</sub><br>Namekian не дают покоя точки, которые разрывают косые линии жёлудя, и одинокая точка справа.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/465971199500091403)</i>
@@ -6440,7 +6439,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/465287087869132820)</i>
 
-<td colspan=2><b>mechler</b> <sub>7 июля 2018</sub><br>Повторная проверка могла выявить ошибку при переносе строки с принтера в код.
+<td colspan=2><b>mechler</b> <sub>7 июля 2018</sub><br>mechler советует ещё раз проверить, верно ли строка принтера переведена в код: ошибка могла быть там.
 </table>
 
 <a id="puzzle-switch_rgb_codes"></a><h4>Шесть кодов цвета с принтера Switch, например R2G2B6</h4>
@@ -6450,7 +6449,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464888574651662366)</i>
 
 <td width=880 colspan=2><b>Pitch Bright</b> <sub>6 июля 2018</sub><br>Коды вводили на сайте в разном порядке (Pitch Bright и другие).<br>
-Все разумные порядки ничего не дали.
+Ни один разумный порядок ничего не дал.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464713370403078145)</i>
@@ -6473,7 +6472,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566801621208530944)</i>
 
-<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>Появилась идея ввести адрес с картинки со строчными буквами sys.
+<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>Algorythm выписывает адрес с картинки и предлагает набрать sys строчными буквами.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566787714188312587)</i>
@@ -6522,12 +6521,12 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463014996687978503)</i>
 
-<td colspan=2><b>DAD3ANK</b> <sub>1 июля 2018</sub><br>После вопроса об игре с одним Joy-Con началась проверка печати с каждым контроллером по отдельности.
+<td colspan=2><b>DAD3ANK</b> <sub>1 июля 2018</sub><br>DAD3ANK спрашивает, можно ли играть с одним Joy-Con. После этого игроки проверяют печать с каждым контроллером по отдельности.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463850111773048833)</i>
 
-<td colspan=2><b>Dodo0303</b> <sub>3 июля 2018</sub><br>При повторной проверке предстояло выяснить, мигают ли индикаторы контроллеров.
+<td colspan=2><b>Dodo0303</b> <sub>3 июля 2018</sub><br>Dodo0303 просит проверить ещё раз и посмотреть, мигают ли огоньки контроллеров.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1553635225790058530)</i>
@@ -6538,7 +6537,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463926929297375262)</i>
 
-<td colspan=2><b>mh</b> <sub>4 июля 2018</sub><br>С пустым полем страница печати открывалась, а после ввода <code>CONTROLLERCONNE​CTIONDISCONNECT​ED</code> не открылась.
+<td colspan=2><b>mh</b> <sub>4 июля 2018</sub><br>У ___mh___. страница печати открывается с пустым полем, но не открывается после ввода <code>CONTROLLERCONNE​CTIONDISCONNECT​ED</code>.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464725079574577163)</i>
@@ -6575,7 +6574,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464543520548716548)</i>
 
-<td width=880 colspan=2><b>Pitch Bright</b> <sub>5 июля 2018</sub><br>В предложенном порядке четырёх платформ первые две позиции оставались под вопросом.
+<td width=880 colspan=2><b>Pitch Bright</b> <sub>5 июля 2018</sub><br>Pitch Bright предлагает порядок четырёх платформ, но первые две позиции остаются под вопросом.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1575056605555462284)</i>
@@ -6610,12 +6609,12 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=51#c1696048879956071756)</i>
 
-<td width=880 colspan=2><a id="tranceformation"></a><a id="steam-tranceformation"></a><b>TranceFormation</b> <sub>4 июня 2018</sub><br>В сообщениях TranceFormation описаны кнопка печати на playdead.com и два разных ответа сайта.
+<td width=880 colspan=2><a id="tranceformation"></a><a id="steam-tranceformation"></a><b>TranceFormation</b> <sub>4 июня 2018</sub><br>TranceFormation находит на playdead.com кнопку с принтером и описывает два разных ответа сайта.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1570605726680883283)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>13 ноября 2026</sub><br>В исправленном сообщении уже не было утверждения, что принтер снова заработал.
+<td colspan=2><b>DarkMatter</b> <sub>13 ноября 2026</sub><br>DarkMatter отзывает первое сообщение о том, что принтер снова заработал.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/460744299714183178)</i>
@@ -6646,7 +6645,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=51#c1696048879956106569)</i>
 
-<td colspan=2><b>chimera201</b> <sub>4 июня 2018</sub><br>На снимке chimera201 виден результат нажатия кнопки печати после ввода адреса.
+<td colspan=2><b>chimera201</b> <sub>4 июня 2018</sub><br>chimera201 вводит адрес, нажимает кнопку печати и показывает снимок с результатом.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/462388266973265927)</i>
@@ -6662,7 +6661,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463121711760408578)</i>
 
-<td colspan=2><b>hi</b> <sub>1 июля 2018</sub><br>Подошло первое слово, <code>MULTIPLEPROBESD​ISPATCHED</code>, и сайт выдал распечатку.
+<td colspan=2><b>hi</b> <sub>1 июля 2018</sub><br>Подошло первое слово, <code>MULTIPLEPROBESD​ISPATCHED</code>, и сайт выдал распечатку (Pitch Bright, 1 июля 2018 года).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/673252225396637720/858636558444789760)</i>
@@ -6694,12 +6693,12 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702553792431915079)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>22 апреля 2020</sub><br>Мнение Pitch Bright: главный смысл письма, видимо, был в том, чтобы игроки начали искать Anthony.
+<td colspan=2><b>Pitch Bright</b> <sub>22 апреля 2020</sub><br>По мнению Pitch Bright, главный смысл письма, видимо, был в том, чтобы игроки начали искать Anthony.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/573153353769418774)</i>
 
-<td colspan=2><b>DAD3ANK</b> <sub>1 мая 2019</sub><br>Письмо Anthony было и от DAD3ANK, ответа ждали уже после отключения второго сайта.<br>
+<td colspan=2><b>DAD3ANK</b> <sub>1 мая 2019</sub><br>Ещё одно письмо Anthony пришло от DAD3ANK, ответа ждали уже после отключения второго сайта.<br>
 К 1 мая 2019 года ответа от Anthony всё ещё не было.
 <tr><td align=center>
 
@@ -6717,7 +6716,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=52#c1696048879956308450)</i>
 
-<td colspan=2><b>MASTAN</b> <sub>4 июня 2018</sub><br>Два письма различались последней строкой.
+<td colspan=2><b>MASTAN</b> <sub>4 июня 2018</sub><br>MASTAN сравнивает два письма: они различаются последней строкой.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=55#c1694923613858810814)</i>
@@ -6749,7 +6748,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463685169346510868)</i>
 
-<td width=880 colspan=2><a id="mh"></a><a id="discord-mh"></a><b>mh</b> <sub>3 июля 2018</sub><br>В сообщениях mh есть идея прочитать сигналы ламп как нули и единицы и получившийся текст предупреждения.
+<td width=880 colspan=2><a id="mh"></a><a id="discord-mh"></a><b>mh</b> <sub>3 июля 2018</sub><br>mh предлагает читать цветные огни на распечатке как нули и единицы и приводит получившееся предупреждение.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566709285548195841)</i>
@@ -6759,7 +6758,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463451174704775169)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>2 июля 2018</sub><br>Зелёные куски приняли за звук, а синие за паузы (TranceFormation).<br>
+<td colspan=2><b>TranceFormation</b> <sub>2 июля 2018</sub><br>Зелёные отрезки приняли за звук, а синие за паузы (TranceFormation).<br>
 Азбукой Морзе это читалось, но буквы не имели смысла.
 <tr><td align=center>
 
@@ -6780,7 +6779,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=53#c1696048879956542067)</i>
 
-<td colspan=2><b>AsinoEsel</b> <sub>4 июня 2018</sub><br>У AsinoEsel были такие же письма и догадка, что значит это слово: два запроса подряд перегружают систему.
+<td colspan=2><b>AsinoEsel</b> <sub>4 июня 2018</sub><br>AsinoEsel получает такие же письма и предполагает, что значит слово overload: два запроса подряд перегружают систему.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=53#c1696048879956649202)</i>
@@ -6792,12 +6791,12 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=52#c1696048879956287955)</i>
 
-<td colspan=2><b>MASTAN</b> <sub>4 июня 2018</sub><br>Текст ответа с пометкой overload удалось прочитать без автоматического распознавания.
+<td colspan=2><b>MASTAN</b> <sub>4 июня 2018</sub><br>MASTAN переписывает текст ответа с пометкой overload, не прибегая к программе распознавания текста.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=52#c1696048879956268862)</i>
 
-<td colspan=2><b>chimera201</b> <sub>4 июня 2018</sub><br>Письмо пришло после ввода адреса электронной почты и нажатия кнопки печати.
+<td colspan=2><b>chimera201</b> <sub>4 июня 2018</sub><br>Письмо пришло к chimera201 после ввода адреса электронной почты и нажатия кнопки печати.
 </table>
 
 <a id="puzzle-z913"></a><h4>Код 8BIT-1324-02 на обложке коллекционного издания</h4>
@@ -6816,7 +6815,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552112906647248959)</i>
 
-<td colspan=2><b>twinysam</b> <sub>23 сентября 2026</sub><br>По мнению Twinysam, код обычный, да и место для подсказки странное.
+<td colspan=2><b>Santi</b> <sub>23 сентября 2026</sub><br>По мнению Santi, код обычный, да и место для подсказки странное.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/700782556651716620)</i>
@@ -6853,7 +6852,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/484901096439939082)</i>
 
-<td colspan=2><b>DAD3ANK</b> <sub>31 августа 2018</sub><br>После просьбы уточнить вопрос и ответ Playdead появились три снимка переписки.
+<td colspan=2><b>DAD3ANK</b> <sub>31 августа 2018</sub><br>DAD3ANK просит уточнить, о чём спросили Playdead и что ответила студия. В ответ приходят три снимка переписки.
 </table>
 
 <details>
@@ -6871,7 +6870,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1546740596566130689)</i>
 
-<td colspan=2><b>twinysam</b> <sub>8 сентября 2026</sub><br>По мнению Twinysam, это классная пасхалка.<br>
+<td colspan=2><b>Santi</b> <sub>8 сентября 2026</sub><br>По мнению Santi, это классная пасхалка.<br>
 О связи с ARG ничего не известно.
 <tr><td align=center>
 
@@ -6883,7 +6882,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703430839622696990)</i>
 
-<td colspan=2><b>Ex32</b> <sub>25 апреля 2020</sub><br>По мнению Ex32, в игре такую маску носят люди в комнате, где идёт строй.
+<td colspan=2><b>Ex32</b> <sub>25 апреля 2020</sub><br>По мнению Ex32, в игре такую маску носят люди в комнате, где маршируют строем.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/681369989587927078)</i>
@@ -6958,7 +6957,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1559397294208716891)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>13 октября 2026</sub><br>В октябре 2026 года самой большой загадкой ARG по-прежнему оставались стикеры (twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>13 октября 2026</sub><br>В октябре 2026 года Santi по-прежнему называл стикеры самой большой нерешённой загадкой ARG.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1094001739650318478/1556336511111270451)</i>
@@ -6968,7 +6967,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1499081388509630658)</i>
 
-<td colspan=2><b>Kappa</b> <sub>29 апреля 2026</sub><br>Kappa спросил, разве стикеры не разгадали, когда нашли адрес сайта?
+<td colspan=2><b>Kappa</b> <sub>29 апреля 2026</sub><br>Kappa спросил, не решена ли загадка стикеров, раз адрес сайта уже нашли.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1499078147759669399)</i>
@@ -6997,13 +6996,13 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/752577698190327878)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>7 сентября 2020</sub><br>К вопросу об адресе прилагался снимок страницы входа (TenRan432).<br>
-По мнению twinysam, страница слишком обычная для подсказки.
+<td width=880 colspan=2><b>Santi</b> <sub>7 сентября 2020</sub><br>К вопросу об адресе прилагался снимок страницы входа (TenRan432).<br>
+По мнению Santi, страница слишком обычная для подсказки.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1556964096287711234)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>6 октября 2026</sub><br>К списку других мест с числом 23 добавилась оговорка о вероятном совпадении (DarkMatter).
+<td colspan=2><b>DarkMatter</b> <sub>6 октября 2026</sub><br>DarkMatter перечисляет другие места с числом 23 и предупреждает: скорее всего, это совпадения.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/461481581920649226)</i>
@@ -7014,7 +7013,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/752238909852876810)</i>
 
 <td colspan=2><b>TenRan432</b> <sub>6 сентября 2020</sub><br>К вопросу об адресе прилагался снимок страницы входа (TenRan432).<br>
-По мнению twinysam, страница слишком обычная для подсказки.
+По мнению Santi, страница слишком обычная для подсказки.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/673011402885169202)</i>
@@ -7047,7 +7046,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/692758877241999462)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>26 марта 2020</sub><br>Сообщение TranceFormation о том, что кнопки больше нет.
+<td colspan=2><b>TranceFormation</b> <sub>26 марта 2020</sub><br>Сообщение TranceFormation о том, что кнопки с принтером больше нет.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1570695617657962527)</i>
@@ -7062,7 +7061,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/673252225396637720/877633659648245870)</i>
 
-<td colspan=2><b>Blue</b> <sub>18 августа 2021</sub><br>После исчезновения кнопки на сайте остались файлы для печати.
+<td colspan=2><b>Blue</b> <sub>18 августа 2021</sub><br>Blue замечает, что кнопка принтера с сайта исчезла, а файлы для печати остались.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1560519530202009611)</i>
@@ -7122,7 +7121,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1558469046532440176)</i>
 
-<td colspan=2><b>BHKR</b> <sub>10 октября 2026</sub><br>По мнению BHKR, тайное сообщение здесь маловероятно: формат сжатый.
+<td colspan=2><b>BHKR</b> <sub>10 октября 2026</sub><br>По мнению BHKR, тайное сообщение в таком файле маловероятно: формат сжатый.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/673252225396637720/766965710097481728)</i>
@@ -7158,7 +7157,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464739960449400834)</i>
 
-<td colspan=2><b>Neuralzen</b> <sub>6 июля 2018</sub><br>Точки этих цветов выделили и наложили выделения друг на друга (Neuralzen).<br>
+<td colspan=2><b>Neuralzen</b> <sub>6 июля 2018</sub><br>Точки тех цветов, что названы в кодах, выделили и наложили выделения друг на друга (Neuralzen).<br>
 При точных цветах из кодов не осталось ни одной точки.
 <tr><td align=center>
 
@@ -7175,7 +7174,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566463283146784775)</i>
 
-<td colspan=2><b>DAD3ANK</b> <sub>13 апреля 2019</sub><br>В сообщении DAD3ANK виден лист, который сайт playdead.com выдал после ввода LIFEDETECTED.
+<td colspan=2><b>DAD3ANK</b> <sub>13 апреля 2019</sub><br>DAD3ANK показывает лист, который сайт playdead.com выдал после ввода LIFEDETECTED.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463435654169362481)</i>
@@ -7185,7 +7184,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464605366815162369)</i>
 
-<td colspan=2><b>mechler</b> <sub>6 июля 2018</sub><br>Поиск по присланной картинке binary_pdf_raw.png не дал совпадений.
+<td colspan=2><b>mechler</b> <sub>6 июля 2018</sub><br>mechler присылает картинку binary_pdf_raw.png. Поиск по ней не дал совпадений.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463685169346510868)</i>
@@ -7226,7 +7225,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463520751991914496)</i>
 
-<td width=880 colspan=2><b>Pitch Bright</b> <sub>3 июля 2018</sub><br>По одной версии, три цвета полоски обозначали точку, тире и косую черту.
+<td width=880 colspan=2><b>Pitch Bright</b> <sub>3 июля 2018</sub><br>По версии Pitch Bright, три цвета полоски могли обозначать точку, тире и косую черту.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566709285548195841)</i>
@@ -7278,7 +7277,7 @@ Controllers может обозначать Switch, а Cutout может обо�
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=52#c1696048879956308450)</i>
 
-<td colspan=2><b>MASTAN</b> <sub>4 июня 2018</sub><br>Текст двух полученных писем различался.
+<td colspan=2><b>MASTAN</b> <sub>4 июня 2018</sub><br>MASTAN замечает, что текст двух полученных писем различается.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=52#c1696048879956273567)</i>
@@ -7334,7 +7333,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566463283146784775)</i>
 
-<td colspan=2><b>DAD3ANK</b> <sub>13 апреля 2019</sub><br>Рисунок уже знали, когда одно слово LIFEDETECTED ввели отдельно (DAD3ANK).<br>
+<td colspan=2><b>DAD3ANK</b> <sub>13 апреля 2019</sub><br>Когда рисунок был уже известен, слово LIFEDETECTED ввели одно, без остальных (DAD3ANK).<br>
 Снова вышел старый лист.
 </table>
 
@@ -7344,7 +7343,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1533504854129905897)</i>
 
-<td width=880 colspan=2><b>EropKol</b> <sub>2 августа 2026</sub><br>ripecentipede и EropKol выяснили, что это имя подходит по длине к полю автора в повреждённой картинке 534brn.
+<td width=880 colspan=2><b>EropKol</b> <sub>2 августа 2026</sub><br>ripecentipede и EropKol выяснили, что имя Andreas Normand Grøntved подходит по длине к полю автора в повреждённой картинке 534brn.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/970182285506789407)</i>
@@ -7366,7 +7365,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=54#c1696048879956835641)</i>
 
-<td colspan=2><b>SSSZmeY</b> <sub>4 июня 2018</sub><br>Сравнение двух копий printer.jpg выявило дополнительные данные EXIF, два блока заполнителя и ещё несколько различий в байтах.
+<td colspan=2><b>SSSZmeY</b> <sub>4 июня 2018</sub><br>SSSZmeY сравнивает две копии printer.jpg и находит дополнительные данные EXIF, два блока заполнителя и ещё несколько различий в байтах.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/972257944798384168)</i>
@@ -7413,7 +7412,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=51#c1696048879956071756)</i>
 
-<td width=880 colspan=2><b>TranceFormation</b> <sub>4 июня 2018</sub><br>На сайте нашлась кнопка принтера, а в полученном PDF был необычный текст.
+<td width=880 colspan=2><b>TranceFormation</b> <sub>4 июня 2018</sub><br>TranceFormation рассказывает о кнопке принтера на сайте и о необычном тексте в полученном PDF.
 <tr><td align=center>
 
 <i>[![Steam][p2]](https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=53#c1696048879956529660)</i>
@@ -7450,12 +7449,12 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Архив][p7]](https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/raezores-research.md?plain=1#L147)</i>
 
-<td width=880 colspan=2><a id="raezores"></a><a id="github-raezores"></a><b>Raezores</b><br>Raezores исследует загадки INSIDE и вместе с twinysam ведёт архив находок со ссылками на источники.
+<td width=880 colspan=2><a id="raezores"></a><a id="github-raezores"></a><b>Raezores</b><br>Raezores исследует загадки INSIDE и вместе с Santi ведёт архив находок со ссылками на источники.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/701959239786299503)</i>
 
-<td colspan=2><a id="twinysam"></a><a id="github-twinysam"></a><b>twinysam</b> <sub>21 апреля 2020</sub><br>twinysam открыл архив, чтобы игроки могли сверить находки с источниками.
+<td colspan=2><a id="twinysam"></a><a id="github-twinysam"></a><b>Santi</b> <sub>21 апреля 2020</sub><br>Santi открыл архив, чтобы игроки могли сверить находки с источниками.
 <tr><td align=center>
 
 <i>[![Архив][p7]](https://github.com/twinysam/INSIDE-ARG/commit/d0b11cf8c6462c9592bc141ee6a4dddc0a029da6)</i>
@@ -7500,7 +7499,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/857839674226901053)</i>
 
-<td colspan=2><b>twinysam</b> <sub>25 июня 2021</sub><br>Решение 2021 года коротко, от Twinysam: жёлудь и число 41 нужно было подставить в игру «Жизнь».
+<td colspan=2><b>Santi</b> <sub>25 июня 2021</sub><br>Решение 2021 года коротко, от Santi: жёлудь и число 41 нужно было подставить в игру «Жизнь».
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702169099479941150)</i>
@@ -7516,7 +7515,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/466036602242727946)</i>
 
-<td colspan=2><b>ftsh</b> <sub>10 июля 2018</sub><br>Число 41 на жёлуде могло подтвердить, что в списке есть все строки принтера.
+<td colspan=2><b>ftsh</b> <sub>10 июля 2018</sub><br>По догадке ftsh, число 41 на жёлуде могло подтверждать, что в списке есть все строки принтера.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702169551931965522)</i>
@@ -7526,7 +7525,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/466036684971048961)</i>
 
-<td colspan=2><b>mechler</b> <sub>10 июля 2018</sub><br>Возможно, число 41 подсказывает, как использовать точки на желуде (mechler).
+<td colspan=2><b>mechler</b> <sub>10 июля 2018</sub><br>По версии mechler, число 41 может подсказывать, как использовать точки на жёлуде.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/465530715321139210)</i>
@@ -7543,8 +7542,8 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>21 апреля 2020</sub><br>В списке /dat/ стоял и адрес 534brn9653f9j8mmd.<br>
-Его сразу узнали: именно этот адрес игроки пытались собрать со стикеров коллекционного издания (twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>21 апреля 2020</sub><br>В списке /dat/ стоял и адрес 534brn9653f9j8mmd.<br>
+Его сразу узнали: именно этот адрес игроки пытались собрать со стикеров коллекционного издания (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1482390404585226260)</i>
@@ -7564,7 +7563,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1170404102082154641)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>4 ноября 2023</sub><br>У Twinysam возникло сомнение: на одном графике над вершиной три точки, на другом одна.
+<td width=880 colspan=2><b>Santi</b> <sub>4 ноября 2023</sub><br>У Santi возникло сомнение: на одном графике над вершиной три точки, на другом одна.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1083173743850950686/1083175503835451473)</i>
@@ -7617,13 +7616,13 @@ Setrinamairé и необычный набор букв в адресе.
 <td colspan=2><b>Lila Roxa</b> <sub>15 декабря 2019</sub><br>Изображение на одном из мониторов на обложке издания для PS4 напомнило Lila Roxa график.
 </table>
 
-<a id="puzzle-z115"></a><h4>Жёлудь как рисунок ключа RSA</h4>
+<a id="puzzle-z115"></a><h4>SSH и жёлудь как рисунок ключа RSA</h4>
 <table>
 <tr><td width=132 align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/857839674226901053)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>25 июня 2021</sub><br>Настоящее решение в пересказе Twinysam: жёлудь и число 41 нужно было подставить в игру «Жизнь».
+<td width=880 colspan=2><b>Santi</b> <sub>25 июня 2021</sub><br>Настоящее решение в пересказе Santi: жёлудь и число 41 нужно было подставить в игру «Жизнь».
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/465944117764161550)</i>
@@ -7658,7 +7657,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/704092892976644097)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>26 апреля 2020</sub><br>Вопрос Twinysam: куда могут привести новые ответы, если нет ни терминала, ни кнопки принтера?
+<td width=880 colspan=2><b>Santi</b> <sub>26 апреля 2020</sub><br>Вопрос Santi: куда могут привести новые ответы, если нет ни терминала, ни кнопки принтера?
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1071572172973293588)</i>
@@ -7722,7 +7721,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725866335770378252)</i>
 
-<td colspan=2><b>shikshake</b> <sub>26 июня 2020</sub><br>В ответе говорилось, что фраза из стихотворения не подошла ни на одном из двух сайтов.
+<td colspan=2><b>shikshake</b> <sub>26 июня 2020</sub><br>shikshake спрашивает, послание ли эта фраза или код, который нужно куда-то ввести. Mykonos отвечает, что фраза из стихотворения не подошла ни на одном из двух сайтов.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1574425978657050677)</i>
@@ -7752,7 +7751,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1170411441908625520)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>4 ноября 2023</sub><br>Объяснение Twinysam: на второй сайт ничто не указывает, а известные подсказки ведут на terminal41.
+<td width=880 colspan=2><b>Santi</b> <sub>4 ноября 2023</sub><br>Объяснение Santi: на второй сайт ничто не указывает, а известные подсказки ведут на terminal41.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1071572172973293588)</i>
@@ -7768,7 +7767,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463492380423618570)</i>
 
-<td colspan=2><b>Dodo0303</b> <sub>2 июля 2018</sub><br>Возник вопрос, остались ли на terminal41.link неизвестные страницы.
+<td colspan=2><b>Dodo0303</b> <sub>2 июля 2018</sub><br>Dodo0303 спрашивает, остались ли на terminal41.link неизвестные страницы.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1170819363650158773)</i>
@@ -7778,7 +7777,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463796726222815263)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>3 июля 2018</sub><br>В ссылке встретилось название terminal42, но существование отдельного сайта осталось под вопросом.
+<td colspan=2><b>TranceFormation</b> <sub>3 июля 2018</sub><br>В ссылке от TranceFormation встретилось название terminal42, но она не доказывала, что такой отдельный сайт был.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1170414395097096282)</i>
@@ -7792,12 +7791,12 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1568740748763865173)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>7 ноября 2026</sub><br>Из другого обсуждения пришла версия Nightshifter о том, что в тексте можно прочитать ARNT и GATE.
+<td width=880 colspan=2><b>Santi</b> <sub>7 ноября 2026</sub><br>В другом обсуждении Nightshifter предлагает прочитать в тексте ARNT и GATE.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1568755115504959559)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>7 ноября 2026</sub><br>Чтение GATE вызвало у DarkMatter сомнения, и ни один из вариантов не объясняет все знаки.
+<td colspan=2><b>DarkMatter</b> <sub>7 ноября 2026</sub><br>DarkMatter сомневается в прочтении GATE, и ни один из предложенных вариантов не объясняет все знаки.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/680085545216770055)</i>
@@ -7808,17 +7807,17 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/460635605420998656)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>25 июня 2018</sub><br>В скрытой строке со страницы __.html после начала слова HIDDEN стоят точки, тире и косые черты (gsBASE).
+<td colspan=2><b>gsBASE</b> <sub>25 июня 2018</sub><br>gsBASE выписывает скрытую строку со страницы __.html: после начала слова HIDDEN стоят точки, тире и косые черты.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/460639522493956107)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>25 июня 2018</sub><br>Азбукой Морзе получилось #TATEE, но это не слово (TranceFormation).
+<td colspan=2><b>TranceFormation</b> <sub>25 июня 2018</sub><br>По азбуке Морзе вышло #TATEE, но такого слова нет (TranceFormation).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463769554439372801)</i>
 
-<td colspan=2><b>mechler</b> <sub>3 июля 2018</sub><br>В исходном тексте не было переноса строки, который появился в чате.
+<td colspan=2><b>mechler</b> <sub>3 июля 2018</sub><br>mechler уточняет, что перенос строки появился только в чате, в исходном тексте страницы его нет.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/680062760213807109)</i>
@@ -7840,7 +7839,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1568740748763865173)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>7 ноября 2026</sub><br>Догадку принесли с другого сервера: если добавить одну косую черту, выйдет ARNT, имя основателя Playdead (через twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>7 ноября 2026</sub><br>Догадка с другого сервера в пересказе Santi: если добавить одну косую черту, выйдет ARNT, имя одного из основателей Playdead.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1568754793231421460)</i>
@@ -7872,12 +7871,12 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1067162960818090045)</i>
 
-<td width=880 colspan=2><b>DarkMatter</b> <sub>23 января 2023</sub><br>На странице 014 некоторые значения были на 0,000001 ниже, чем на странице 013 (DarkMatter).
+<td width=880 colspan=2><b>DarkMatter</b> <sub>23 января 2023</sub><br>DarkMatter замечает: на странице 014 некоторые проценты на 0,000001 ниже, чем на странице 013.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/462091098446102530)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>29 июня 2018</sub><br>Возник вопрос, уменьшались ли проценты сами по себе или зависели от действий игроков.
+<td colspan=2><b>Pitch Bright</b> <sub>29 июня 2018</sub><br>Pitch Bright спрашивает: проценты падают сами или из-за действий игроков?
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566526655934365709)</i>
@@ -7914,17 +7913,17 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/460960083350913055)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>26 июня 2018</sub><br>Раньше контакты выключателя были замкнуты, поэтому возник вопрос, не сбросилось ли его состояние.
+<td colspan=2><b>gsBASE</b> <sub>26 июня 2018</sub><br>gsBASE замечает, что раньше контакты выключателя были замкнуты. Не сбросилось ли его состояние?
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463490905479970822)</i>
 
-<td colspan=2><b>Dodo0303</b> <sub>2 июля 2018</sub><br>Отсюда и вопрос Dodo0303: как его соединили?
+<td colspan=2><b>Dodo0303</b> <sub>2 июля 2018</sub><br>Отсюда и вопрос Dodo0303: как провод соединили?
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1083173743850950686/1083175547363917925)</i>
 
-<td colspan=2><b>BHKR</b> <sub>8 марта 2023</sub><br>По мнению BHKR, это просто украшение, как полоса загрузки.
+<td colspan=2><b>BHKR</b> <sub>8 марта 2023</sub><br>По мнению BHKR, строка знаков служит просто украшением, как полоса загрузки.
 </table>
 
 <a id="puzzle-new_13"></a><h4>Папки без копий в архиве: all_sys_hibernate, 11, 23, 42, 99</h4>
@@ -7938,7 +7937,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702169099479941150)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>21 апреля 2020</sub><br>Каждая папка с номером могла соответствовать отдельному терминалу.
+<td colspan=2><b>Pitch Bright</b> <sub>21 апреля 2020</sub><br>По версии Pitch Bright, каждая папка с номером могла соответствовать отдельному терминалу.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702169214714380359)</i>
@@ -7988,7 +7987,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1170184343075967027)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>4 ноября 2023</sub><br>У BigDusty была уверенность, что fsd5t355gf превращается в 89B 7hg553, но правило для этого не нашлось.
+<td colspan=2><b>BigDusty</b> <sub>4 ноября 2023</sub><br>По убеждению BigDusty, fsd5t355gf превращается в 89B 7hg553, но правила для этого не нашлось.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1083173743850950686/1083174267652427786)</i>
@@ -8028,7 +8027,7 @@ Setrinamairé и необычный набор букв в адресе.
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/465249617034870785)</i>
 
-<td colspan=2><b>thingy</b> <sub>7 июля 2018</sub><br>На странице стоит новая метка PLANET.
+<td colspan=2><b>thingy</b> <sub>7 июля 2018</sub><br>На странице стоит новая метка PLANET (thingy).
 </table>
 
 <a id="puzzle-z143"></a><h4>Узор на зелёной картинке третьей игры Playdead</h4>
@@ -8128,7 +8127,7 @@ Kappa ответил, что уже проверил файл и нашёл то
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/463661746494767114)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>3 июля 2018</sub><br>Сообщение о нарушении связи появилось на странице 007.
+<td colspan=2><b>gsBASE</b> <sub>3 июля 2018</sub><br>gsBASE указывает: сообщение о нарушении связи появилось на странице 007.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464537273745145856)</i>
@@ -8190,7 +8189,7 @@ Kappa ответил, что уже проверил файл и нашёл то
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464867321727680533)</i>
 
-<td colspan=2><b>Dodo0303</b> <sub>6 июля 2018</sub><br>Возник вопрос, обновлялся ли терминал каждые 30 минут.
+<td colspan=2><b>Dodo0303</b> <sub>6 июля 2018</sub><br>Dodo0303 спрашивает, обновляется ли терминал каждые 30 минут.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/710725896436449301)</i>
@@ -8266,8 +8265,8 @@ Kappa ответил, что уже проверил файл и нашёл то
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/460638206229217280)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>25 июня 2018</sub><br>Прозвучал совет загрузить страницу ещё раз клавишей F5 (TranceFormation).<br>
-Код изменился, и скрытая строка появилась.
+<td colspan=2><b>TranceFormation</b> <sub>25 июня 2018</sub><br>В чате посоветовали обновить страницу клавишей F5 (TranceFormation).<br>
+Код страницы изменился, и скрытая строка появилась.
 </table>
 
 <a id="puzzle-z935"></a><h4>Скрытые знаки x и точки на странице terminateall</h4>
@@ -8276,7 +8275,7 @@ Kappa ответил, что уже проверил файл и нашёл то
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702155014977617942)</i>
 
-<td width=880 colspan=2><b>Pitch Bright</b> <sub>21 апреля 2020</sub><br>При проверке адреса terminateall у Pitch Bright появился ответ Not Found.
+<td width=880 colspan=2><b>Pitch Bright</b> <sub>21 апреля 2020</sub><br>Pitch Bright предлагает проверить адрес terminateall и получает ответ Not Found.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702166280664514590)</i>
@@ -8286,7 +8285,7 @@ Kappa ответил, что уже проверил файл и нашёл то
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702165502142971925)</i>
 
-<td colspan=2><b>garden6</b> <sub>21 апреля 2020</sub><br>Предложение сохранить чёрную картинку привело к проверке кода страницы, где чёрным оказался фон.
+<td colspan=2><b>garden6</b> <sub>21 апреля 2020</sub><br>garden6 советует сохранить чёрную картинку. Проверка кода страницы показала, что чёрный здесь просто фон.
 </table>
 
 <a id="puzzle-dirs_sys_dat"></a><h4>Папки sys и dat на terminal41.link</h4>
@@ -8327,12 +8326,12 @@ Kappa ответил, что уже проверил файл и нашёл то
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/568197572376920105)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>17 апреля 2019</sub><br>Появилась идея проверить оба написания exp, с точкой и без неё.
+<td colspan=2><b>TranceFormation</b> <sub>17 апреля 2019</sub><br>TranceFormation предлагает проверить exp в двух вариантах: с точкой и без неё.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/691131493619335198)</i>
 
-<td colspan=2><b>dragonslayer875</b> <sub>22 марта 2020</sub><br>На запрос dat/f сайт terminal41.link ответил, что модуль в спящем режиме.
+<td colspan=2><b>dragonslayer875</b> <sub>22 марта 2020</sub><br>dragonslayer875 проверяет адрес dat/f, и сайт terminal41.link отвечает, что модуль в спящем режиме.
 </table>
 
 <a id="puzzle-status_015"></a><h4>Страница состояния 015: метка LIFE</h4>
@@ -8363,7 +8362,7 @@ Kappa ответил, что уже проверил файл и нашёл то
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566787714188312587)</i>
 
-<td width=880 colspan=2><a id="gsbase"></a><a id="discord-gsbase"></a><b>gsBASE</b> <sub>14 апреля 2019</sub><br>От gsBASE пришла идея поискать на картинке gate/98 цвета контроллеров Switch.
+<td width=880 colspan=2><a id="gsbase"></a><a id="discord-gsbase"></a><b>gsBASE</b> <sub>14 апреля 2019</sub><br>gsBASE предлагает поискать на картинке gate/98 цвета контроллеров Switch.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566912050308186113)</i>
@@ -8410,7 +8409,7 @@ Kappa ответил, что уже проверил файл и нашёл то
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1452200897777238137)</i>
 
-<td colspan=2><b>aperson1</b> <sub>21 декабря 2025</sub><br>Ответ на предложение свериться с прежней сводкой показал место обеих строк в известном адресе.
+<td colspan=2><b>aperson1</b> <sub>21 декабря 2025</sub><br>aperson1 советует свериться с прежней сводкой, и grky в ответ показывает место обеих строк в уже известном адресе.
 </table>
 
 <a id="puzzle-hidden_voice"></a><h4>Голос, спрятанный в третьей распечатке</h4>
@@ -8483,7 +8482,7 @@ Kappa ответил, что уже проверил файл и нашёл то
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1497690221154930810)</i>
 
-<td colspan=2><b>Kappa</b> <sub>25 апреля 2026</sub><br>Вопрос Kappa касался возможного силуэта человека в центре картинки gate/98.
+<td colspan=2><b>Kappa</b> <sub>25 апреля 2026</sub><br>Kappa спросил, не силуэт ли человека виден в центре картинки gate/98.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566736395755061283)</i>
@@ -8499,7 +8498,7 @@ Pitch Bright переводит её в чёрно-белый вид. Верхн
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566736023514775572)</i>
 
-<td colspan=2><b>thingy</b> <sub>13 апреля 2019</sub><br>Наложение двух половин изображения друг на друга в разных режимах ничего нового не показало.
+<td colspan=2><b>thingy</b> <sub>13 апреля 2019</sub><br>Две половины картинки наложили друг на друга в разных режимах, но ничего нового не увидели (thingy).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566716624820764676)</i>
@@ -8521,7 +8520,7 @@ Pitch Bright переводит её в чёрно-белый вид. Верхн
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1453150177019040029)</i>
 
-<td width=880 colspan=2><b>Raezores</b> <sub>23 декабря 2025</sub><br>Вместе с более чёткими снимками принтера появилось руководство к нему.
+<td width=880 colspan=2><b>Raezores</b> <sub>23 декабря 2025</sub><br>Raezores находит более чёткие снимки принтера и руководство к нему.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/629680301504724998)</i>
@@ -8545,13 +8544,13 @@ Pitch Bright переводит её в чёрно-белый вид. Верхн
 <td colspan=2><a id="ash"></a><a id="discord-ash"></a><b>Ash.</b> <sub>23 декабря 2025</sub><br>На аватарке удалось опознать матричный принтер Oki Microline.
 </table>
 
-<a id="puzzle-z162"></a><h4>Видео с помехами от программиста Playdead</h4>
+<a id="puzzle-z162"></a><h4>Видео программиста Playdead с помехами</h4>
 <table>
 <tr><td width=132 align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/693158328825807060)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>27 марта 2020</sub><br>Проверка Twinysam: ровной сеткой знаки не стоят.
+<td width=880 colspan=2><b>Santi</b> <sub>27 марта 2020</sub><br>Проверка Santi: ровной сеткой знаки не стоят.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/693145777735991317)</i>
@@ -8575,8 +8574,8 @@ Pitch Bright переводит её в чёрно-белый вид. Верхн
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/709138786092843059)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>10 мая 2020</sub><br>На странице видео написано, что последний эфир был 6 декабря 2017 года.<br>
-В чат эти слова попали в 2020 году, от Twinysam.
+<td width=880 colspan=2><b>Santi</b> <sub>10 мая 2020</sub><br>На странице видео написано, что последний эфир был 6 декабря 2017 года.<br>
+В чат эти слова попали в 2020 году, от Santi.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1183163413678018682)</i>
@@ -8619,7 +8618,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/709136793924009994)</i>
 
-<td colspan=2><b>TenRan432</b> <sub>10 мая 2020</sub><br>По сообщению в чате, дата трансляции совпала с датой создания канала.
+<td colspan=2><b>TenRan432</b> <sub>10 мая 2020</sub><br>TenRan432 замечает, что трансляция прошла в тот же день, когда создали канал.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1581931260207562782)</i>
@@ -8642,7 +8641,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/673252225396637720/1519750082914812054)</i>
 
-<td colspan=2><b>wonderful</b> <sub>25 июня 2026</sub><br>Сообщение wonderful, июнь 2026 года: ожидающей трансляции на канале больше нет.
+<td colspan=2><b>wonderful</b> <sub>25 июня 2026</sub><br>Сообщение wonderful, июнь 2026 года: трансляции на канале больше нет среди ожидаемых эфиров.
 </table>
 
 <a id="puzzle-rick_astley"></a><h4>Рик Эстли в картинке gate/98</h4>
@@ -8651,7 +8650,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1498421988899946726)</i>
 
-<td width=880 colspan=2><b>DarkMatter</b> <sub>27 апреля 2026</sub><br>Силуэт на картинке gate/98 совпал с кадром, который удалось найти на отметке 2:21 в клипе Рика Эстли (DarkMatter).
+<td width=880 colspan=2><b>DarkMatter</b> <sub>27 апреля 2026</sub><br>DarkMatter находит в клипе Рика Эстли на отметке 2:21 кадр, который совпадает с силуэтом на картинке gate/98.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1497690221154930810)</i>
@@ -8716,7 +8715,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1170092569624068228)</i>
 
-<td colspan=2><b>grky</b> <sub>3 ноября 2023</sub><br>На снимке от grky видно: если изменить цвета, внизу проступает ряд знаков.
+<td colspan=2><b>grky</b> <sub>3 ноября 2023</sub><br>На картинке от grky видно: если изменить цвета, внизу заставки проступает ряд знаков.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1183015154045177946)</i>
@@ -8735,7 +8734,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566764561349214228)</i>
 
-<td colspan=2><b>Rozza</b> <sub>13 апреля 2019</sub><br>По подсчёту 2019 года, число 41 встречается в имени файла три раза.
+<td colspan=2><b>Rozza</b> <sub>13 апреля 2019</sub><br>Подсчёт Rozza в 2019 году показал, что число 41 встречается в имени файла три раза.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566716108162203661)</i>
@@ -8777,7 +8776,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1498374212765745234)</i>
 
-<td colspan=2><b>ripecentipede</b> <sub>27 апреля 2026</sub><br>По словам ripecentipede, копия стоит прямо над надписью <code>REPO/SYS/ACTIVA​TE_SHUTDOWN_PRO​T</code>.
+<td colspan=2><b>ripecentipede</b> <sub>27 апреля 2026</sub><br>По словам ripecentipede, копия прямоугольников стоит прямо над надписью <code>REPO/SYS/ACTIVA​TE_SHUTDOWN_PRO​T</code>.
 </table>
 
 <a id="puzzle-new_10"></a><h4>Одиннадцать чёрных слоёв картинки gate/98</h4>
@@ -8795,7 +8794,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1575233173280002118)</i>
 
-<td width=880 colspan=2><b>DarkMatter</b> <sub>25 ноября 2026</sub><br>В сообщении DarkMatter сопоставлены числа 2511 по углам рисунка Xbox и высоты столбиков 25112 под планетой на gate/98.
+<td width=880 colspan=2><b>DarkMatter</b> <sub>25 ноября 2026</sub><br>DarkMatter сравнивает числа 2511 по углам рисунка Xbox с высотами столбиков 25112 под планетой на gate/98.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566920219696562177)</i>
@@ -8825,7 +8824,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566786314532421632)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>14 апреля 2019</sub><br>При наложении двух цветовых слоёв друг на друга могло проявиться сообщение.
+<td colspan=2><b>gsBASE</b> <sub>14 апреля 2019</sub><br>gsBASE предлагает наложить два цветовых слоя друг на друга: вдруг проявится сообщение?
 </table>
 
 <a id="puzzle-layer_030101"></a><h4>Красный слой #030101 картинки gate/98</h4>
@@ -8846,7 +8845,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566796931200843797)</i>
 
-<td colspan=2><b>thingy</b> <sub>14 апреля 2019</sub><br>Адрес с www и путём /REPO/SYS/ прописными буквами не сработал.
+<td colspan=2><b>thingy</b> <sub>14 апреля 2019</sub><br>Адрес с www и путём /REPO/SYS/ прописными буквами не открылся (thingy).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566793654610690048)</i>
@@ -8875,7 +8874,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566794722853650432)</i>
 
-<td colspan=2><b>SSSZmeY</b> <sub>14 апреля 2019</sub><br>По предложению SSSZmeY, части изображения стоило наложить друг на друга, чтобы проверить, совпадут ли фигуры.
+<td colspan=2><b>SSSZmeY</b> <sub>14 апреля 2019</sub><br>SSSZmeY предлагает наложить части картинки друг на друга и проверить, совпадут ли фигуры.
 </table>
 
 <a id="puzzle-z150"></a><h4>Чёрная линия внизу картинки к третьей игре Playdead</h4>
@@ -8903,7 +8902,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566653232005251092)</i>
 
-<td colspan=2><b>Rozza</b> <sub>13 апреля 2019</sub><br>Во время проверки звучала замедленная запись сигнала.
+<td colspan=2><b>Rozza</b> <sub>13 апреля 2019</sub><br>Для проверки сигнал прослушали на сниженной скорости (Rozza).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566653927479574528)</i>
@@ -8941,7 +8940,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566881044129775617)</i>
 
-<td colspan=2><b>thingy</b> <sub>14 апреля 2019</sub><br>При отборе пикселей цвета (0, 0, 0) снова стал виден большой круг.
+<td colspan=2><b>thingy</b> <sub>14 апреля 2019</sub><br>Когда в картинке оставили только точки цвета (0, 0, 0), снова стал виден большой круг (thingy).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566881104448061442)</i>
@@ -9028,12 +9027,12 @@ YouTube сжимает заставку и выпускает копии раз�
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566878817616920586)</i>
 
 <td colspan=2><b>thingy</b> <sub>14 апреля 2019</sub><br>Такую программу написали и запустили для всех шести цветов (thingy).<br>
-020206 вышел почти пустым, хотя раньше в нём нашлись знаки (Rozza).
+Цвет 020206 вышел почти пустым, хотя раньше в нём нашлись знаки (Rozza).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566801621208530944)</i>
 
-<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>По примеру других страниц можно было написать sys строчными буквами.
+<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>Algorythm предлагает написать sys строчными буквами, как на других страницах.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566787714188312587)</i>
@@ -9044,7 +9043,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566801765631000597)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>14 апреля 2019</sub><br>Одной замены прописных букв на строчные в адресе оказалось недостаточно.
+<td colspan=2><b>TranceFormation</b> <sub>14 апреля 2019</sub><br>Адрес написали строчными буквами, но одного этого не хватило (TranceFormation).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/464878060681035776)</i>
@@ -9078,7 +9077,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566794858144989205)</i>
 
-<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>Черта через ноль отличает его от буквы O.
+<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>Ноль на картинке перечёркнут, и этим он отличается от буквы O (Algorythm).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566787714188312587)</i>
@@ -9115,7 +9114,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566618459354693632)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>13 апреля 2019</sub><br>В ответе gsBASE на вопрос о спектрограмме есть совет воспользоваться программой ARSS.
+<td colspan=2><b>gsBASE</b> <sub>13 апреля 2019</sub><br>На вопрос о спектрограмме gsBASE советует воспользоваться программой ARSS.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566477839227158528)</i>
@@ -9169,7 +9168,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566794722853650432)</i>
 
-<td colspan=2><b>SSSZmeY</b> <sub>14 апреля 2019</sub><br>По предложению SSSZmeY, части изображения стоило наложить друг на друга, чтобы проверить, совпадут ли фигуры.
+<td colspan=2><b>SSSZmeY</b> <sub>14 апреля 2019</sub><br>SSSZmeY предлагает наложить части картинки друг на друга и проверить, совпадут ли фигуры.
 </table>
 
 <a id="puzzle-layer_050105"></a><h4>Фиолетовый слой #050105 картинки gate/98</h4>
@@ -9207,7 +9206,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566794722853650432)</i>
 
-<td colspan=2><b>SSSZmeY</b> <sub>14 апреля 2019</sub><br>При наложении фрагментов картинки друг на друга могли проявиться фигуры.
+<td colspan=2><b>SSSZmeY</b> <sub>14 апреля 2019</sub><br>SSSZmeY предлагает наложить фрагменты картинки друг на друга: так могут проявиться фигуры.
 </table>
 
 <a id="puzzle-layer_030300"></a><h4>Жёлтый слой #030300 картинки gate/98</h4>
@@ -9222,7 +9221,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566801621208530944)</i>
 
-<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>Появилась идея написать sys строчными буквами, как в других адресах.
+<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>Algorythm предлагает написать sys строчными буквами, как в других адресах.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566787714188312587)</i>
@@ -9252,12 +9251,12 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/802655122290376764)</i>
 
-<td colspan=2><b>grky</b> <sub>23 января 2021</sub><br>Сообщение grky о странных полосах слева и о точках с тире справа вверху в ролике с вездеходом.
+<td colspan=2><b>grky</b> <sub>23 января 2021</sub><br>grky замечает в ролике с вездеходом странные полосы слева и точки с тире справа вверху.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/673252225396637720/1282106058499952702)</i>
 
-<td colspan=2><b>abho</b> <sub>7 сентября 2024</sub><br>Итог abho: автора считали частью ARG, но, похоже, это не так.
+<td colspan=2><b>abho</b> <sub>7 сентября 2024</sub><br>Итог abho: автора ролика считали связанным с ARG, но, похоже, это не так.
 </table>
 
 <a id="puzzle-z172"></a><h4>Мелкие знаки на экране с четырьмя столбиками из файлов INSIDE</h4>
@@ -9266,7 +9265,7 @@ YouTube сжимает заставку и выпускает копии раз�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1459822708417368310)</i>
 
-<td width=880 colspan=2><b>aperson1</b> <sub>11 января 2026</sub><br>Копия с чёткими пикселями от aperson1.
+<td width=880 colspan=2><b>aperson1</b> <sub>11 января 2026</sub><br>Появилась копия с чёткими пикселями (aperson1).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1459306138209095742)</i>
@@ -9321,7 +9320,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/673252225396637720/1282106058499952702)</i>
 
-<td colspan=2><b>abho</b> <sub>7 сентября 2024</sub><br>Итог abho: автор ролика, похоже, не часть ARG.
+<td colspan=2><b>abho</b> <sub>7 сентября 2024</sub><br>Итог abho: автор ролика, похоже, не имеет отношения к ARG.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/803300673248690257)</i>
@@ -9343,12 +9342,12 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702049528551047238)</i>
 
-<td width=880 colspan=2><a id="aperson1"></a><a id="discord-aperson1"></a><b>aperson1</b> <sub>21 апреля 2020</sub><br>От aperson1 пришла ссылка на страницу отключения терминала с буквой y в конце адреса.
+<td width=880 colspan=2><a id="aperson1"></a><a id="discord-aperson1"></a><b>aperson1</b> <sub>21 апреля 2020</sub><br>aperson1 присылает адрес страницы, которая отключает терминал, с буквой y в конце, то есть «да».
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/858075116365545544)</i>
 
-<td colspan=2><b>twinysam</b> <sub>25 июня 2021</sub><br>Уточнение Twinysam: сайт отключился сам, как только открыли адрес, и так было задумано.
+<td colspan=2><b>Santi</b> <sub>25 июня 2021</sub><br>По мнению Santi, переход по адресу запустил автоматическое отключение, как и задумали авторы.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1099009055382585414)</i>
@@ -9368,7 +9367,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/691131493619335198)</i>
 
-<td width=880 colspan=2><a id="dragonslayer875"></a><a id="discord-dragonslayer875"></a><b>dragonslayer875</b> <sub>22 марта 2020</sub><br>При проверке адреса dat/f у dragonslayer875 появилось сообщение о том, что модуль перешёл в спящий режим.
+<td width=880 colspan=2><a id="dragonslayer875"></a><a id="discord-dragonslayer875"></a><b>dragonslayer875</b> <sub>22 марта 2020</sub><br>dragonslayer875 проверяет адрес dat/f, и сайт отвечает, что модуль перешёл в спящий режим.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/679774199346233390)</i>
@@ -9396,7 +9395,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/653848446154965003)</i>
 
-<td colspan=2><b>shikshake</b> <sub>10 декабря 2019</sub><br>Возможно, браузер показал прежнюю копию страницы из кеша.
+<td colspan=2><b>shikshake</b> <sub>10 декабря 2019</sub><br>shikshake спрашивает, не показал ли браузер прежнюю копию страницы из кэша.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567802708719960085)</i>
@@ -9451,12 +9450,12 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Ролик][p5]](https://www.youtube.com/watch?v=xBwwjfUk-_M)</i>
 
-<td width=880 colspan=2><a id="channel_nivel_oculto"></a><a id="youtube-channel_nivel_oculto"></a><b>Nível Oculto</b> <sub>19 ноября 2026</sub><br>В ролике Nível Oculto на португальском рассказано о загадке принтера и закрытии сайта terminal41.link.
+<td width=880 colspan=2><a id="channel_nivel_oculto"></a><a id="youtube-channel_nivel_oculto"></a><b>Nível Oculto</b> <sub>19 ноября 2026</sub><br>Nível Oculto рассказывает в ролике на португальском о загадке принтера и закрытии сайта terminal41.link.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/858079014870712350)</i>
 
-<td colspan=2><b>twinysam</b> <sub>25 июня 2021</sub><br>Через год от Twinysam пришло подтверждение: сайт полностью отключён, удалено всё.
+<td colspan=2><b>Santi</b> <sub>25 июня 2021</sub><br>Через год от Santi пришло подтверждение: сайт полностью отключён, удалено всё.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702155189217394760)</i>
@@ -9483,7 +9482,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/727236089013731358)</i>
 
-<td colspan=2><b>dragonslayer875</b> <sub>29 июня 2020</sub><br>Стоило снова проверить самый первый адрес Terminal 41.
+<td colspan=2><b>dragonslayer875</b> <sub>29 июня 2020</sub><br>dragonslayer875 спрашивает, какой адрес Terminal 41 нашли первым: его стоило проверить ещё раз.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1554996302037782630)</i>
@@ -9511,7 +9510,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702240964898455682)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>21 апреля 2020</sub><br>На странице обнаружился код Google Analytics (Twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>21 апреля 2020</sub><br>На странице обнаружился код Google Analytics (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702240874817388603)</i>
@@ -9522,7 +9521,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/710720764487270525)</i>
 
-<td colspan=2><b>SMM_TASBOT</b> <sub>15 мая 2020</sub><br>По объяснению SMM_TASBOT, серверу со страницей terminateall гораздо проще удалить себя самому.
+<td colspan=2><b>SMM_TASBOT</b> <sub>15 мая 2020</sub><br>SMM_TASBOT не верит, что удаление сайта запускал счётчик Google Analytics: серверу гораздо проще удалить себя самому.
 </table>
 
 <a id="puzzle-terminate_41"></a><h4>Адрес terminate_terminal/41</h4>
@@ -9531,7 +9530,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702065504336085103)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>21 апреля 2020</sub><br>Последние строки страницы 534brn в записи Twinysam: sys/, terminate terminal/, 41/, [conf.].
+<td width=880 colspan=2><b>Santi</b> <sub>21 апреля 2020</sub><br>Последние строки страницы 534brn в записи Santi: sys/, terminate terminal/, 41/, [conf.].
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/462637922944811028/702164281168232458)</i>
@@ -9552,8 +9551,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702063713724661830)</i>
 
-<td colspan=2><b>Worm</b> <sub>21 апреля 2020</sub><br>В самом конце страницы 534brn стоят слова sys/ terminate terminal/ 41/ [conf.]<br>
-(Worm).
+<td colspan=2><b>Worm</b> <sub>21 апреля 2020</sub><br>В самом конце страницы 534brn стоят слова sys/ terminate terminal/ 41/ [conf.] (Worm).
 </table>
 
 <a id="puzzle-status_sd_dots"></a><h4>Точки в конце страницы printreqstatus_SD</h4>
@@ -9616,7 +9614,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566796690384748554)</i>
 
-<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>На шести слоях картинки Algorythm удалось прочесть адрес: <code>ACTIVATE_SHUTDO​WN_PROTOCOL/PRO​T6y723g90ty9r80​234</code>.
+<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>Адрес удалось прочесть по шести слоям картинки (Algorythm): <code>ACTIVATE_SHUTDO​WN_PROTOCOL/PRO​T6y723g90ty9r80​234</code>.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566835123585286155)</i>
@@ -9726,7 +9724,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/566810311630258206)</i>
 
-<td width=880 colspan=2><b>TranceFormation</b> <sub>14 апреля 2019</sub><br>Следом новое наблюдение TranceFormation: номера страниц идут от 10 до 01, как обратный отсчёт.
+<td width=880 colspan=2><b>TranceFormation</b> <sub>14 апреля 2019</sub><br>Наблюдение TranceFormation: номера в названиях страниц идут от 10 до 01, как обратный отсчёт.
 </table>
 
 </details>
@@ -9758,7 +9756,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567138976083738635)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>15 апреля 2019</sub><br>По серой дуге можно было измерить сдвиг нижних строк на рисунке жёлудя.
+<td colspan=2><b>Pitch Bright</b> <sub>15 апреля 2019</sub><br>По мысли Pitch Bright, серая дуга могла подсказать, насколько сдвинуты нижние строки на рисунке жёлудя.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567030356247707659)</i>
@@ -9822,7 +9820,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567501290892951554)</i>
 
-<td width=880 colspan=2><a id="layk"></a><a id="discord-layk"></a><b>Layk</b> <sub>16 апреля 2019</sub><br>Для имён из чата, которых не было в списке на terminal41.link, у Layk есть расчёт хешей.
+<td width=880 colspan=2><a id="layk"></a><a id="discord-layk"></a><b>Layk</b> <sub>16 апреля 2019</sub><br>Layk сверяет имена из чата со списком на terminal41.link и вычисляет хеши для тех, кого в списке нет.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567441637895045132)</i>
@@ -9855,7 +9853,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567062245708791819)</i>
 
-<td colspan=2><b>Juicy</b> <sub>14 апреля 2019</sub><br>Все строки страницы ввели на сайте с готовыми суммами (Juicy).<br>
+<td colspan=2><b>Juicy</b> <sub>14 апреля 2019</sub><br>Все строки страницы ввели на сайте с готовыми хешами (Juicy).<br>
 Нашлось около двадцати коротких имён, например Atom, Edge и sean.
 <tr><td align=center>
 
@@ -9885,7 +9883,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702226774704259144)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>21 апреля 2020</sub><br>Первая догадка: в список добавили кого-то, кого не хватало (Twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>21 апреля 2020</sub><br>Первая догадка: в список добавили кого-то, кого не хватало (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/568074633106948106)</i>
@@ -9941,7 +9939,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/462637922944811028/857824267743657994)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>25 июня 2021</sub><br>По записи twinysam, 42-й шаг игры «Жизнь» подходит к этой картинке и поддерживает чтение FORD CIPHER.
+<td width=880 colspan=2><b>Santi</b> <sub>25 июня 2021</sub><br>По записи Santi, 42-й шаг игры «Жизнь» подходит к этой картинке и говорит в пользу прочтения FORD CIPHER.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1067961964413857842)</i>
@@ -9952,12 +9950,12 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1091430001800400956)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>31 марта 2023</sub><br>Появилась идея ещё раз проверить расположение букв в таблице.
+<td colspan=2><b>TranceFormation</b> <sub>31 марта 2023</sub><br>TranceFormation предлагает ещё раз проверить, как буквы стоят в таблице.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1576244861625962658)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>28 ноября 2026</sub><br>По мнению BigDusty, запись почти наверняка означает FORD CIPHER, хотя доказать или опровергнуть это прочтение нельзя.
+<td colspan=2><b>BigDusty</b> <sub>28 ноября 2026</sub><br>По мнению BigDusty, на жёлуде почти наверняка написано FORD CIPHER, хотя доказать или опровергнуть это прочтение нельзя.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567230867496501258)</i>
@@ -9985,12 +9983,12 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/462637922944811028/857824267743657994)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>25 июня 2021</sub><br>В канале итогов появилась запись: 42-й шаг поддерживает чтение FORD CIPHER (twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>25 июня 2021</sub><br>В канале итогов появилась запись: 42-й шаг говорит в пользу прочтения FORD CIPHER (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1067960943809675315)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>26 января 2023</sub><br>Разбор DarkMatter: если поменять точки 42-го шага на обратные, появляются буквы, а остальная картинка исправляется.
+<td colspan=2><b>DarkMatter</b> <sub>26 января 2023</sub><br>Разбор DarkMatter: если поменять цвет точек 42-го шага на обратный, появляются буквы, а остальная картинка исправляется.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567235139969482752)</i>
@@ -10058,12 +10056,12 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567025941268922374)</i>
 
-<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>Появилась идея искать в файле группы косых черт, рядом с которыми встречались важные фрагменты.
+<td colspan=2><b>Algorythm</b> <sub>14 апреля 2019</sub><br>Algorythm предлагает искать в файле группы косых черт: рядом с ними уже встречались важные фрагменты.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1574866562987331685)</i>
 
-<td colspan=2><b>EropKol</b> <sub>24 ноября 2026</sub><br>В файле saf_dat_col длина ряда вопросительных знаков часто была кратна 43.
+<td colspan=2><b>EropKol</b> <sub>24 ноября 2026</sub><br>По наблюдению EropKol, длина ряда вопросительных знаков в saf_dat_col часто кратна 43.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567156767763726357)</i>
@@ -10150,7 +10148,7 @@ Playdead нарочно делает их почти случайными, эт�
 <td colspan=2><b>EropKol</b> <sub>24 ноября 2026</sub><br>На схеме EropKol в самом длинном ряду большого треугольника на saf_dat_col тоже 43 косые черты.
 </table>
 
-<a id="puzzle-saf_corrupted"></a><h4>Куски страницы saf_dat_col с битыми символами</h4>
+<a id="puzzle-saf_corrupted"></a><h4>Части страницы saf_dat_col с битыми символами</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -10177,12 +10175,12 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552662850957217853)</i>
 
-<td colspan=2><b>ghaith</b> <sub>24 сентября 2026</sub><br>Символы замены могли появиться при преобразовании текста в UTF-8.
+<td colspan=2><b>ghaith</b> <sub>24 сентября 2026</sub><br>По догадке ghaith, знаки замены могли появиться, когда текст преобразовали в UTF-8.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552663542463729665)</i>
 
-<td colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>Возможно, при переходе от ANSI к UTF-8 в файле saf_dat_col сохранилась большая часть данных.
+<td colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>По догадке EropKol, при переходе от ANSI к UTF-8 в saf_dat_col могла сохраниться большая часть данных.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1556262211016597579)</i>
@@ -10216,12 +10214,12 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552655980188143650)</i>
 
-<td colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>Разбор файла помог отличить повреждения в начале и конце от смены кодировки в середине.
+<td colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>Разбор EropKol показал: начало и конец файла повреждены, а в середине сменилась кодировка.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552651340453388349)</i>
 
-<td colspan=2><b>iV</b> <sub>24 сентября 2026</sub><br>По сообщению в чате, zlib распознала 12 заголовков DEFLATE, но это не подтверждало наличие целого потока.
+<td colspan=2><b>iV</b> <sub>24 сентября 2026</sub><br>По сообщению iV, zlib распознала 12 заголовков DEFLATE, но это не подтверждало наличие целого потока.
 </table>
 
 <a id="puzzle-saf_gvylm"></a><h4>Строка gvylmveqwr... со знаками плюс на странице saf_dat_col</h4>
@@ -10264,12 +10262,12 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552662850957217853)</i>
 
-<td colspan=2><b>ghaith</b> <sub>24 сентября 2026</sub><br>Знаки замены могли указывать на потерю байтов при преобразовании текста.
+<td colspan=2><b>ghaith</b> <sub>24 сентября 2026</sub><br>По догадке ghaith, знаки замены могли указывать на то, что при преобразовании текста потерялась часть байтов.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552655980188143650)</i>
 
-<td colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>Повреждённые края файла отличались от середины, хотя позже в сообщении появились уточнения об исключениях.
+<td colspan=2><b>EropKol</b> <sub>24 сентября 2026</sub><br>EropKol отличает повреждённые края файла от середины, а позже уточняет, что есть исключения.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552651340453388349)</i>
@@ -10396,7 +10394,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1502976545747107902)</i>
 
-<td colspan=2><b>EropKol</b> <sub>10 мая 2026</sub><br>Прошло четыре года, а неузнанными остаются те же пять строк (EropKol).
+<td colspan=2><b>EropKol</b> <sub>10 мая 2026</sub><br>Прошло четыре года, а без имени остаются те же пять строк (EropKol).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/567355712741834764)</i>
@@ -10465,17 +10463,17 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451)</i>
 
-<td colspan=2><a id="discord-twinysam"></a><b>twinysam</b> <sub>21 апреля 2020</sub><br>В ссылке от Panda twinysam узнал адрес с рисунка на стикерах.
+<td colspan=2><a id="discord-twinysam"></a><b>Santi</b> <sub>21 апреля 2020</sub><br>В ссылке от Panda Santi узнал адрес с рисунка на стикерах.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/462637922944811028/702164281168232458)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>21 апреля 2020</sub><br>Весь путь по порядку от Pitch Bright: стикеры, страница 534brn9653f9j8mmd, страница отключения.
+<td colspan=2><b>Pitch Bright</b> <sub>21 апреля 2020</sub><br>Весь путь по порядку (Pitch Bright): стикеры, страница 534brn9653f9j8mmd, страница отключения.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702209299908264006)</i>
 
-<td colspan=2><b>Algorythm</b> <sub>21 апреля 2020</sub><br>В коде страницы 534brn заметили странную строку <code>W5M0MpCehiHzreS​zNTczkc9d</code> (Twinysam).<br>
+<td colspan=2><b>Algorythm</b> <sub>21 апреля 2020</sub><br>В коде страницы 534brn заметили странную строку <code>W5M0MpCehiHzreS​zNTczkc9d</code> (Santi).<br>
 Это оказалась стандартная метка XMP, то есть сведений, которые программы записывают в файлы картинок (Algorythm).
 <tr><td align=center>
 
@@ -10496,7 +10494,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1493903368047820860)</i>
 
-<td width=880 colspan=2><a id="bob_blib"></a><a id="discord-bob_blib"></a><b>Bob_blib</b> <sub>15 апреля 2026</sub><br>На совмещённых сканах Bob_blib буквы на корешке обложки совпали с буквами на снимке Raezores.
+<td width=880 colspan=2><a id="bob_blib"></a><a id="discord-bob_blib"></a><b>Bob_blib</b> <sub>15 апреля 2026</sub><br>Bob_blib накладывает друг на друга сканы двух сторон обложки. Буквы на корешке совпали с буквами на снимке Raezores.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1493701201147986014)</i>
@@ -10507,17 +10505,17 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1493703751528349736)</i>
 
-<td colspan=2><b>twinysam</b> <sub>14 апреля 2026</sub><br>Объяснение от Twinysam: слово INSIDE легло само на себя в двух положениях.
+<td colspan=2><b>Santi</b> <sub>14 апреля 2026</sub><br>Объяснение от Santi: слово INSIDE легло само на себя в двух положениях.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1493703156947877961)</i>
 
-<td colspan=2><b>EropKol</b> <sub>14 апреля 2026</sub><br>В просьбе о более чётком снимке речь шла о планете на мониторе с обложки.
+<td colspan=2><b>EropKol</b> <sub>14 апреля 2026</sub><br>EropKol просит более чёткий снимок планеты на мониторе с обложки.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1552712505241903166)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>24 сентября 2026</sub><br>Похожая связь нашлась только одна: узор «Ноев ковчег» из игры «Жизнь» напоминает пятно Роршаха (BigDusty).
+<td colspan=2><b>BigDusty</b> <sub>24 сентября 2026</sub><br>Вспомнилась только одна похожая зеркальная картинка: узор «Ноев ковчег» из игры «Жизнь» напоминает пятно Роршаха (BigDusty).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1552484983665459212)</i>
@@ -10585,7 +10583,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/725870085549457409)</i>
 
-<td colspan=2><b>twinysam</b> <sub>26 июня 2020</sub><br>По мнению Twinysam, картинка была только первой частью загадки стикеров.
+<td colspan=2><b>Santi</b> <sub>26 июня 2020</sub><br>По мнению Santi, картинка была только первой частью загадки стикеров.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/919241904049238056)</i>
@@ -10607,12 +10605,12 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1188733642353168454)</i>
 
-<td colspan=2><b>aperson1</b> <sub>25 декабря 2023</sub><br>Ответ aperson1: в знаках есть закономерность, но какая, не выяснено.
+<td colspan=2><b>aperson1</b> <sub>25 декабря 2023</sub><br>Ответ aperson1: в знаках есть закономерность, но какая, пока неизвестно.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/663431072045858826)</i>
 
-<td colspan=2><b>dragonslayer875</b> <sub>5 января 2020</sub><br>У dragonslayer875 возникла идея сравнить знаки на стикерах с кодом принтера.
+<td colspan=2><b>dragonslayer875</b> <sub>5 января 2020</sub><br>dragonslayer875 предлагает сравнить знаки на стикерах с кодом принтера.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1554992781141868637)</i>
@@ -10622,7 +10620,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/792477748702478376)</i>
 
-<td colspan=2><b>garden6</b> <sub>26 декабря 2020</sub><br>В Discord от garden6 пришло сообщение о фигурке Huddle на отметке 7:22 в ролике Babylonian (L30).
+<td colspan=2><b>garden6</b> <sub>26 декабря 2020</sub><br>garden6 замечает фигурку Huddle на отметке 7:22 в ролике Babylonian и сообщает об этом в Discord (L30).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1554000377576296449)</i>
@@ -10634,7 +10632,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1552976178166501397)</i>
 
-<td colspan=2><b>A Fluffy Seal</b> <sub>25 сентября 2026</sub><br>Появилась идея начать нумерацию с 1, а клетку 0 перенести в конец сетки под номером 108.
+<td colspan=2><b>A Fluffy Seal</b> <sub>25 сентября 2026</sub><br>A Fluffy Seal предлагает начать нумерацию с 1, а клетку 0 перенести в конец сетки под номером 108.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1556286167178289203)</i>
@@ -10663,7 +10661,7 @@ Playdead нарочно делает их почти случайными, эт�
 
 <td colspan=2><a id="alberto_x"></a><a id="github-alberto_x"></a><b>Alberto-X</b> <sub>3 января 2026</sub><br>3 января 2026 года от Alberto-X пришла правка архива на GitHub со стикерами 072, 317 и 476 (запрос 41).<br>
 Сами стикеры нашли ColinFrick и TheNinjaDefuse.<br>
-twinysam включил часть этих сведений в свою правку.<br>
+Santi включил часть этих сведений в свою правку.<br>
 Сам запрос не приняли.
 <tr><td align=center>
 
@@ -10684,7 +10682,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/463845229267517441/463852830483021836/1574254128656424981)</i>
 
-<td colspan=2><a id="heritage"></a><a id="discord-heritage"></a><b>heritage</b><br>В Discord от heritage пришло сообщение об обращении к продавцу коллекционного издания на Xianyu (U65).
+<td colspan=2><a id="heritage"></a><a id="discord-heritage"></a><b>heritage</b><br>heritage пишет продавцу коллекционного издания на Xianyu и рассказывает об этом в Discord (U65).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552078195631726612/1556264311083638784)</i>
@@ -10712,7 +10710,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1560501524533092472)</i>
 
-<td colspan=2><a id="slam_diego"></a><a id="discord-slam_diego"></a><b>Slam Diego</b> <sub>16 октября 2026</sub><br>В сообщении Slam Diego в Discord есть ссылка на снимок фигурки Huddle в Bluesky (U58).
+<td colspan=2><a id="slam_diego"></a><a id="discord-slam_diego"></a><b>Slam Diego</b> <sub>16 октября 2026</sub><br>Slam Diego присылает в Discord ссылку на снимок фигурки Huddle в Bluesky (U58).
 <tr><td align=center>
 
 <i>[![Архив][p7]](https://github.com/twinysam/INSIDE-ARG/blob/5519a3029e38d9cf5e1f43648909099d51d50ccd/stickers.md?plain=1#L16)</i>
@@ -10731,12 +10729,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/858055785874456576)</i>
 
-<td width=880 colspan=2><a id="blue"></a><a id="discord-blue"></a><b>Blue</b> <sub>25 июня 2021</sub><br>В перевёрнутой надписи pe^!02un Blue удалось прочитать слово unsolved.
+<td width=880 colspan=2><a id="blue"></a><a id="discord-blue"></a><b>Blue</b> <sub>25 июня 2021</sub><br>Blue переворачивает надпись pe^!02un вверх ногами и читает слово unsolved.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702063751758741576)</i>
 
-<td colspan=2><b>twinysam</b> <sub>21 апреля 2020</sub><br>Знаки pe^!02un и точки после них выписаны со страницы (Twinysam).
+<td colspan=2><b>Santi</b> <sub>21 апреля 2020</sub><br>Знаки pe^!02un и точки после них выписаны со страницы (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1071569333177811005)</i>
@@ -10746,7 +10744,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1054966572533420042)</i>
 
-<td colspan=2><b>aperson1</b> <sub>21 декабря 2022</sub><br>При повторном чтении перевёрнутых знаков тоже получилось unsolved, «не решено» (aperson1).
+<td colspan=2><b>aperson1</b> <sub>21 декабря 2022</sub><br>aperson1 тоже читает перевёрнутые знаки как unsolved, «не решено».
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1492808173113839718)</i>
@@ -10762,12 +10760,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1559661664817778691)</i>
 
-<td colspan=2><b>Wakerra</b> <sub>13 октября 2026</sub><br>Уже была попытка ввести 128UNSOLVED в принтер?
+<td colspan=2><b>Wakerra</b> <sub>13 октября 2026</sub><br>Wakerra спрашивает, пробовал ли кто-нибудь ввести 128UNSOLVED в принтер.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702063713724661830)</i>
 
-<td colspan=2><b>Worm</b> <sub>21 апреля 2020</sub><br>В сообщении отдельно отмечена строка о завершении работы терминала в конце файла.
+<td colspan=2><b>Worm</b> <sub>21 апреля 2020</sub><br>Worm выделяет строку в конце файла, она говорит о завершении работы терминала.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1559660914297409618)</i>
@@ -10791,7 +10789,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1554000377576296449)</i>
 
-<td colspan=2><b>gamiddop107</b> <sub>28 сентября 2026</sub><br>В сообщении gamiddop107 собраны результаты сравнения знаков на стикерах со строками принтера.
+<td colspan=2><b>gamiddop107</b> <sub>28 сентября 2026</sub><br>gamiddop107 подводит итог прежним сравнениям знаков на стикерах со строками принтера.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1118219120081641502)</i>
@@ -10818,7 +10816,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1554010090422542439)</i>
 
-<td colspan=2><b>twinysam</b> <sub>28 сентября 2026</sub><br>Просьба twinysam: поменьше копировать тексты чат-ботов.
+<td colspan=2><b>Santi</b> <sub>28 сентября 2026</sub><br>Просьба Santi: поменьше копировать тексты чат-ботов.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1554007985095704727)</i>
@@ -10830,7 +10828,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1552976178166501397)</i>
 
-<td colspan=2><b>A Fluffy Seal</b> <sub>25 сентября 2026</sub><br>Перенос клетки 0 в конец сетки позволил бы пронумеровать клетки от 1 до 108.
+<td colspan=2><b>A Fluffy Seal</b> <sub>25 сентября 2026</sub><br>A Fluffy Seal предлагает перенести клетку 0 в конец сетки, чтобы номера шли от 1 до 108.
 </table>
 
 <a id="puzzle-z191"></a><h4>Точки на стикерах как проверка на ошибки</h4>
@@ -10844,7 +10842,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/936158834886574081)</i>
 
-<td colspan=2><b>twinysam</b> <sub>27 января 2022</sub><br>Возражение Twinysam: авторы вряд ли ждали, что столько стикеров потеряется.
+<td colspan=2><b>Santi</b> <sub>27 января 2022</sub><br>Возражение Santi: авторы вряд ли ждали, что столько стикеров потеряется.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1193605350167957616)</i>
@@ -10942,17 +10940,17 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702060111903850558)</i>
 
-<td colspan=2><b>twinysam</b> <sub>21 апреля 2020</sub><br>В данных изображения нашлась дата 16 декабря 2016 года.
+<td colspan=2><b>Santi</b> <sub>21 апреля 2020</sub><br>Santi заметил в данных картинки дату 16 декабря 2016 года.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702060275234504704)</i>
 
-<td colspan=2><b>Panda</b> <sub>21 апреля 2020</sub><br>В списке файлов сайта стояла другая дата, 16 декабря 2019 года.
+<td colspan=2><b>Panda</b> <sub>21 апреля 2020</sub><br>Panda напоминает: в списке файлов сайта стояла другая дата, 16 декабря 2019 года.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1452015556449272092)</i>
 
-<td colspan=2><b>EropKol</b> <sub>20 декабря 2025</sub><br>По версии EropKol, в августе сделали саму картинку.
+<td colspan=2><b>EropKol</b> <sub>20 декабря 2025</sub><br>По версии EropKol, дата в августе показывает, когда сделали саму картинку.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1533521217477415014)</i>
@@ -10978,7 +10976,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702055835370782734)</i>
 
-<td colspan=2><b>twinysam</b> <sub>21 апреля 2020</sub><br>Текст на странице оказался картинкой JPEG (Twinysam).
+<td colspan=2><b>Santi</b> <sub>21 апреля 2020</sub><br>Текст на странице оказался картинкой JPEG (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1574686722086666302)</i>
@@ -11031,12 +11029,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1553274158924701697)</i>
 
-<td colspan=2><b>Kappa</b> <sub>26 сентября 2026</sub><br>В ответ на вопрос о проверке всего ряда (XrayFella) Kappa дал ссылку на свою программу для рисования сетки.
+<td colspan=2><b>Kappa</b> <sub>26 сентября 2026</sub><br>В ответ на вопрос XrayFella, как проверить весь ряд, Kappa дал ссылку на свою программу для рисования сетки.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1168261447294406706)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>29 октября 2023</sub><br>Появилась идея закрасить неизвестные клетки случайными цветами и просмотреть варианты как кадры видео.
+<td colspan=2><b>BigDusty</b> <sub>29 октября 2023</sub><br>BigDusty предлагает закрасить неизвестные клетки сетки стикеров случайными цветами и просматривать варианты как кадры видео.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1554849186577391729)</i>
@@ -11047,7 +11045,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/935664140066902136)</i>
 
-<td colspan=2><b>Blue</b> <sub>25 января 2022</sub><br>Появилась идея проверить все варианты заполнения сетки стикеров (Blue).
+<td colspan=2><b>Blue</b> <sub>25 января 2022</sub><br>Blue предлагает проверить все варианты заполнения сетки стикеров.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1168262515537485945)</i>
@@ -11081,7 +11079,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702722413690880080)</i>
 
-<td colspan=2><b>twinysam</b> <sub>23 апреля 2020</sub><br>Дата и AnSet оказались частью данных EXIF изображения.
+<td colspan=2><b>Santi</b> <sub>23 апреля 2020</sub><br>Santi пояснил: дата и имя AnSet записаны в служебных данных картинки (EXIF).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702722229896609832)</i>
@@ -11101,7 +11099,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1452023817181593732)</i>
 
-<td colspan=2><b>grky</b> <sub>20 декабря 2025</sub><br>При обсуждении связи AnSet с именем отправителя grky не удалось вспомнить упоминаний этой версии на сервере до сообщения EropKol.
+<td colspan=2><b>grky</b> <sub>20 декабря 2025</sub><br>EropKol связывает AnSet с именем отправителя писем. grky не помнит, чтобы на сервере раньше говорили об этой версии.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1451742921614168124)</i>
@@ -11145,12 +11143,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1054998617796116582)</i>
 
-<td colspan=2><b>twinysam</b> <sub>21 декабря 2022</sub><br>Объяснение от Twinysam: задние окна пересекает передняя рама, и стекло есть не во всех.
+<td colspan=2><b>Santi</b> <sub>21 декабря 2022</sub><br>Объяснение от Santi: задние окна пересекает передняя рама, и стекло есть не во всех.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1055666108214018068)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>23 декабря 2022</sub><br>Очертания буквы M могли возникнуть при сжатии изображения.
+<td colspan=2><b>gsBASE</b> <sub>23 декабря 2022</sub><br>По мнению gsBASE, очертания буквы M могли возникнуть при сжатии изображения.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1055181799506055219)</i>
@@ -11165,7 +11163,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552078195631726612/1553080027418198067)</i>
 
-<td colspan=2><b>Neo</b> <sub>25 сентября 2026</sub><br>От Neo поступила идея проверить, нет ли скрытой подсказки на сканах открыток.
+<td colspan=2><b>Neo</b> <sub>25 сентября 2026</sub><br>Neo предлагает проверить, нет ли скрытой подсказки на сканах карточек с рисунками.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1055667696794079273)</i>
@@ -11246,8 +11244,8 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/756537451677352006)</i>
 
-<td colspan=2><b>twinysam</b> <sub>18 сентября 2020</sub><br>Возникла идея сетки 9 на 9 (Bob_blib).<br>
-Тогда стикеров было слишком мало, чтобы отличить узор от случайности (twinysam).
+<td colspan=2><b>Santi</b> <sub>18 сентября 2020</sub><br>Возникла идея сетки 9 на 9 (Bob_blib).<br>
+Тогда стикеров было слишком мало, чтобы отличить узор от случайности (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1557667957512077342)</i>
@@ -11258,7 +11256,7 @@ twinysam включил часть этих сведений в свою пра�
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/756478833481351198)</i>
 
 <td colspan=2><b>Bob_blib</b> <sub>18 сентября 2020</sub><br>Возникла идея сетки 9 на 9 (Bob_blib).<br>
-Тогда стикеров было слишком мало, чтобы отличить узор от случайности (twinysam).
+Тогда стикеров было слишком мало, чтобы отличить узор от случайности (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1557559847753359451)</i>
@@ -11278,7 +11276,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1568026374424498229)</i>
 
-<td width=880 colspan=2><b>Raezores</b> <sub>5 ноября 2026</sub><br>В сообщении Raezores возник вопрос, можно ли под микроскопом увидеть что-то ещё помимо рисунка на фоне.
+<td width=880 colspan=2><b>Raezores</b> <sub>5 ноября 2026</sub><br>Raezores спрашивает, можно ли под микроскопом разглядеть на фоне стикера ещё что-нибудь, кроме уже видимого рисунка.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1568870929788833823)</i>
@@ -11352,7 +11350,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1503578729014886531)</i>
 
-<td colspan=2><b>BHKR</b> <sub>12 мая 2026</sub><br>Ответ BHKR: подсчёт по частям может пригодиться, если две загадки связаны.
+<td colspan=2><b>BHKR</b> <sub>12 мая 2026</sub><br>Ответ BHKR: подсчёт по частям может пригодиться, если загадка знаков связана с загадкой фоновых картинок.
 </table>
 
 <a id="puzzle-z205"></a><h4>Поиски смысла в числе 108</h4>
@@ -11366,7 +11364,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1455940323803926599)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>31 декабря 2025</sub><br>По мнению DarkMatter, таблица Менделеева не подходила, поскольку у первой известной тогда точки был номер 85 при счёте с нуля.
+<td colspan=2><b>DarkMatter</b> <sub>31 декабря 2025</sub><br>По мнению DarkMatter, таблица Менделеева не подходит: первая известная тогда точка стояла под номером 85, если считать с нуля.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1298448681984593995)</i>
@@ -11392,12 +11390,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/937032424154615839)</i>
 
-<td width=880 colspan=2><b>Raezores</b> <sub>29 января 2022</sub><br>Новый подсчёт, уже по 69 стикерам (Raezores): 40 косых черт, 22 тире и 7 точек.
+<td width=880 colspan=2><b>Raezores</b> <sub>29 января 2022</sub><br>По новому подсчёту Raezores, на 69 стикерах 40 косых черт, 22 тире и 7 точек.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/824389563911766057)</i>
 
-<td colspan=2><b>twinysam</b> <sub>24 марта 2021</sub><br>Судя по ответу Twinysam, связи между картинками, знаками и номерами не видно.
+<td colspan=2><b>Santi</b> <sub>24 марта 2021</sub><br>Судя по ответу Santi, связи между картинками, знаками и номерами не видно.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1482108798544908368)</i>
@@ -11445,7 +11443,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/655930968342921227)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>16 декабря 2019</sub><br>В коробке оказалось 40 открыток, до 41 не хватало одной.
+<td colspan=2><b>Pitch Bright</b> <sub>16 декабря 2019</sub><br>В коробке оказалось 40 открыток. Pitch Bright замечает: до 41 не хватает одной.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552078195631726612/1556000562086940693)</i>
@@ -11524,7 +11522,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/670905344305922078)</i>
 
-<td colspan=2><b>TranceFormation</b> <sub>26 января 2020</sub><br>На фото с Reddit проступали очертания цифр 4 и 8.
+<td colspan=2><b>TranceFormation</b> <sub>26 января 2020</sub><br>TranceFormation замечает на фото с Reddit едва видные очертания цифр 4 и 8.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/670905138604539915)</i>
@@ -11571,17 +11569,17 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/700778264683085914)</i>
 
-<td width=880 colspan=2><b>Raezores</b> <sub>17 апреля 2020</sub><br>В ответ на просьбу о сканах обеих сторон обложки от AnnaTheRed пришли оба изображения.
+<td width=880 colspan=2><b>Raezores</b> <sub>17 апреля 2020</sub><br>Raezores просит отсканировать обложку с обеих сторон, и AnnaTheRed присылает оба изображения.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/692828527300444220)</i>
 
-<td colspan=2><b>twinysam</b> <sub>26 марта 2020</sub><br>В тёмной части нового снимка от Raezores отметили неясные фигуры (Twinysam).
+<td colspan=2><b>Santi</b> <sub>26 марта 2020</sub><br>В тёмной части нового снимка от Raezores отметили неясные фигуры (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/700778201068208312)</i>
 
-<td colspan=2><b>Pitch Bright</b> <sub>17 апреля 2020</sub><br>Оставалось выяснить, на какой стороне обложки могла быть подсказка.
+<td colspan=2><b>Pitch Bright</b> <sub>17 апреля 2020</sub><br>Pitch Bright напоминает: ещё не ясно, на какой стороне обложки искать подсказку.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/665042128597942305)</i>
@@ -11598,7 +11596,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/692828303966601287)</i>
 
-<td colspan=2><b>dragonslayer875</b> <sub>26 марта 2020</sub><br>По имени и дате в канале удалось найти прежний снимок обложки.
+<td colspan=2><b>dragonslayer875</b> <sub>26 марта 2020</sub><br>dragonslayer875 подсказывает имя и дату, и по ним в канале находится прежний снимок обложки.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/665042678257549322)</i>
@@ -11626,12 +11624,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1078344284182425600)</i>
 
-<td width=880 colspan=2><b>Raezores</b> <sub>23 февраля 2023</sub><br>У Raezores не было других идей о нумерации стикеров.
+<td width=880 colspan=2><b>Raezores</b> <sub>23 февраля 2023</sub><br>Raezores отвечает, что другие способы пронумеровать стикеры в голову не приходят.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/718654933343273031)</i>
 
-<td colspan=2><b>twinysam</b> <sub>6 июня 2020</sub><br>Сомнение Twinysam: а вдруг номера не дают верного порядка?
+<td colspan=2><b>Santi</b> <sub>6 июня 2020</sub><br>Сомнение Santi: а вдруг номера не дают верного порядка?
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1078331919562985503)</i>
@@ -11641,7 +11639,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/718577615614509148)</i>
 
-<td colspan=2><b>aperson1</b> <sub>5 июня 2020</sub><br>На известных стикерах не подошла ни одна из проверенных длин повтора, включая 32.
+<td colspan=2><b>aperson1</b> <sub>5 июня 2020</sub><br>aperson1 проверяет на известных стикерах разные длины повтора, но ни одна не подошла, включая 32.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1554179120932323429)</i>
@@ -11708,8 +11706,8 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>21 апреля 2020</sub><br>Списки файлов сайта оказались открыты.<br>
-В папке dat нашлась папка 534brn9653f9j8mmd (Panda), и в ней узнали адрес со стикеров (twinysam).<br>
+<td width=880 colspan=2><b>Santi</b> <sub>21 апреля 2020</sub><br>Списки файлов сайта оказались открыты.<br>
+В папке dat нашлась папка 534brn9653f9j8mmd (Panda), и в ней узнали адрес со стикеров (Santi).<br>
 В лучшем прежнем чтении были неверны три знака.
 <tr><td align=center>
 
@@ -11753,7 +11751,7 @@ twinysam включил часть этих сведений в свою пра�
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932)</i>
 
 <td colspan=2><b>Panda</b> <sub>21 апреля 2020</sub><br>Списки файлов сайта оказались открыты.<br>
-В папке dat нашлась папка 534brn9653f9j8mmd (Panda), и в ней узнали адрес со стикеров (twinysam).<br>
+В папке dat нашлась папка 534brn9653f9j8mmd (Panda), и в ней узнали адрес со стикеров (Santi).<br>
 В лучшем прежнем чтении были неверны три знака.
 <tr><td align=center>
 
@@ -11779,7 +11777,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/689917361708466197)</i>
 
-<td colspan=2><b>Biscy</b> <sub>18 марта 2020</sub><br>После обработки на снимке стикера 032 стал виден рисунок.
+<td colspan=2><b>Biscy</b> <sub>18 марта 2020</sub><br>На обработанном снимке от Biscy стал виден рисунок стикера 032.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/696756671778783293)</i>
@@ -11827,22 +11825,22 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702060111903850558)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>21 апреля 2020</sub><br>В данных картинки нашлась дата 16 декабря 2016 года (Twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>21 апреля 2020</sub><br>В данных картинки нашлась дата 16 декабря 2016 года (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/711139123494387752)</i>
 
-<td colspan=2><b>Rozza</b> <sub>16 мая 2020</sub><br>Запись 2016-08-09 означала 9 августа 2016 года.
+<td colspan=2><b>Rozza</b> <sub>16 мая 2020</sub><br>Rozza объясняет: запись 2016-08-09 означает 9 августа 2016 года.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/958451640598409356)</i>
 
-<td colspan=2><b>aperson1</b> <sub>29 марта 2022</sub><br>Время публикации рисунка не совпало с отметкой 14:12.
+<td colspan=2><b>aperson1</b> <sub>29 марта 2022</sub><br>aperson1 замечает: время публикации рисунка не совпадает с отметкой 14:12 в данных картинки.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702060275234504704)</i>
 
-<td colspan=2><b>Panda</b> <sub>21 апреля 2020</sub><br>По воспоминаниям Panda, в списке на сайте стояло 16 декабря 2019 года.
+<td colspan=2><b>Panda</b> <sub>21 апреля 2020</sub><br>По воспоминаниям Panda, в списке файлов сайта стояла дата 16 декабря 2019 года.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1533519945890136287)</i>
@@ -11852,12 +11850,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1533519056362147890)</i>
 
-<td colspan=2><b>ripecentipede</b> <sub>2 августа 2026</sub><br>Сравнение показало, что даты в EXIF и XMP различались.
+<td colspan=2><b>ripecentipede</b> <sub>2 августа 2026</sub><br>Сравнение ripecentipede показало, что даты в EXIF и XMP различаются.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/711139404374212620)</i>
 
-<td colspan=2><b>Bob_blib</b> <sub>16 мая 2020</sub><br>У трёх дат в данных EXIF совпало время 14:12:24.
+<td colspan=2><b>Bob_blib</b> <sub>16 мая 2020</sub><br>Bob_blib замечает, что у всех трёх дат в данных EXIF одно и то же время, 14:12:24.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/711139607659413574)</i>
@@ -11867,7 +11865,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/958390832841498704)</i>
 
-<td colspan=2><b>Polariz</b> <sub>29 марта 2022</sub><br>В тот же день Playdead выложила рисунок к INSIDE, запись нашлась у Polariz.
+<td colspan=2><b>Polariz</b> <sub>29 марта 2022</sub><br>Запись Playdead с концепт-артом INSIDE от 16 декабря 2016 года (находка Polariz).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/958452270490595328)</i>
@@ -11887,12 +11885,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/937034827805372416)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>29 января 2022</sub><br>Возражение Twinysam: части от A до I идут ровно от 001 до 009.
+<td width=880 colspan=2><b>Santi</b> <sub>29 января 2022</sub><br>Возражение Santi: части от A до I идут ровно от 001 до 009.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1553071429589663786)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>25 сентября 2026</sub><br>DarkMatter: стикер 000, вероятно, существует.
+<td colspan=2><b>DarkMatter</b> <sub>25 сентября 2026</sub><br>Мнение DarkMatter: стикер 000, вероятно, существует.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1553025406410555485)</i>
@@ -11909,7 +11907,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/667504911986065437)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>16 января 2020</sub><br>Мог ли на одном из экземпляров коллекционного издания стоять номер 000 (gsBASE)?
+<td colspan=2><b>gsBASE</b> <sub>16 января 2020</sub><br>gsBASE спрашивает, мог ли на одном из экземпляров коллекционного издания стоять номер 000.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/936155846738595851)</i>
@@ -11920,7 +11918,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1552976178166501397)</i>
 
-<td colspan=2><b>A Fluffy Seal</b> <sub>25 сентября 2026</sub><br>По предложенной схеме нумерация начиналась с 1, а ячейка 0 переходила в конец под номером 108.
+<td colspan=2><b>A Fluffy Seal</b> <sub>25 сентября 2026</sub><br>По схеме A Fluffy Seal нумерация начинается с 1, а клетка 0 переходит в конец под номером 108.
 </table>
 
 <a id="puzzle-z199"></a><h4>Знаки стикеров в квадратах 3 на 3</h4>
@@ -11929,7 +11927,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/823338251351490581)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>21 марта 2021</sub><br>Идея Twinysam: разложить знаки в три столбца, как части картинки на стикерах.
+<td width=880 colspan=2><b>Santi</b> <sub>21 марта 2021</sub><br>Идея Santi: разложить знаки в три столбца, как части картинки на стикерах.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1554007985095704727)</i>
@@ -11944,12 +11942,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/823337230747172884)</i>
 
-<td colspan=2><b>aperson1</b> <sub>21 марта 2021</sub><br>Пример показал, как сравнивать знаки в рядах по 18 мест.
+<td colspan=2><b>aperson1</b> <sub>21 марта 2021</sub><br>aperson1 показывает на примере, как сравнивать знаки стикеров в рядах по 18 мест.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1554000377576296449)</i>
 
-<td colspan=2><b>gamiddop107</b> <sub>28 сентября 2026</sub><br>Независимая проверка охватила 82 стикера и ряд из 108 мест.
+<td colspan=2><b>gamiddop107</b> <sub>28 сентября 2026</sub><br>Независимая проверка gamiddop107 охватила 82 стикера и ряд из 108 мест.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1434666591559225515)</i>
@@ -11974,7 +11972,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1482216457466019981)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>14 марта 2026</sub><br>Возражение Twinysam: студия не могла знать, в каком порядке решат загадки.
+<td width=880 colspan=2><b>Santi</b> <sub>14 марта 2026</sub><br>Возражение Santi: студия не могла знать, в каком порядке решат загадки.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1482199267241365624)</i>
@@ -11984,7 +11982,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1482378466220572703)</i>
 
-<td colspan=2><b>BigDusty</b> <sub>14 марта 2026</sub><br>Новые сведения изменили предположение BigDusty о том, что ответом служит название следующей игры.
+<td colspan=2><b>BigDusty</b> <sub>14 марта 2026</sub><br>Узнав новое, BigDusty пересматривает свою догадку о том, что ответом служит название следующей игры.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1559387188637212733)</i>
@@ -12003,7 +12001,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1337147491669250109)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>6 февраля 2025</sub><br>Есть и такая возможность: знаки напечатаны случайно, а загадкой была только картинка (Twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>6 февраля 2025</sub><br>Есть и такая возможность: знаки напечатаны случайно, а загадкой была только картинка (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1554007985095704727)</i>
@@ -12026,7 +12024,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932)</i>
 
-<td colspan=2><b>Panda</b> <sub>21 апреля 2020</sub><br>На рисунке из девяти фонов стикеров виден адрес Terminal41 (twinysam).<br>
+<td colspan=2><b>Panda</b> <sub>21 апреля 2020</sub><br>На рисунке из девяти фонов стикеров виден адрес Terminal41 (Santi).<br>
 Полный адрес уже был в списке файлов (Panda).
 <tr><td align=center>
 
@@ -12073,7 +12071,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702070984710160424)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>21 апреля 2020</sub><br>Текст страницы разрывают какие-то теги (Twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>21 апреля 2020</sub><br>Текст страницы разрывают какие-то теги (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1074828004569665627)</i>
@@ -12087,7 +12085,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1575368685780996137)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>26 ноября 2026</sub><br>С этой фамилией перепробовали самые разные сочетания, и ничего интересного не вышло (twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>26 ноября 2026</sub><br>С этой фамилией перепробовали самые разные сочетания, и ничего интересного не вышло (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1452395395211727050)</i>
@@ -12107,7 +12105,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1452023817181593732)</i>
 
-<td colspan=2><b>grky</b> <sub>20 декабря 2025</sub><br>При обсуждении связи AnSet с именем отправителя grky не удалось вспомнить упоминаний этой версии на сервере до сообщения EropKol.
+<td colspan=2><b>grky</b> <sub>20 декабря 2025</sub><br>EropKol связывает AnSet с именем отправителя писем. grky не помнит, чтобы на сервере раньше говорили об этой версии.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1575368374584877121)</i>
@@ -12121,7 +12119,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1568744050268315779)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>7 ноября 2026</sub><br>С другого сервера пришло утверждение: 90 процентов из 600 стикеров уже собраны и повторяют известный текст (пересказ twinysam).
+<td width=880 colspan=2><b>Santi</b> <sub>7 ноября 2026</sub><br>С другого сервера пришло утверждение: 90 процентов из 600 стикеров уже собраны и повторяют известный текст (пересказ Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1570685339662557297)</i>
@@ -12155,14 +12153,14 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702049654040166451)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>21 апреля 2020</sub><br>На рисунке из девяти фонов стикеров виден адрес Terminal41 (twinysam).<br>
+<td width=880 colspan=2><b>Santi</b> <sub>21 апреля 2020</sub><br>На рисунке из девяти фонов стикеров виден адрес Terminal41 (Santi).<br>
 Он уже встречался в списке файлов (Panda).<br>
 Эта находка касалась фонов.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/702048976941350932)</i>
 
-<td colspan=2><b>Panda</b> <sub>21 апреля 2020</sub><br>На рисунке из девяти фонов стикеров виден адрес Terminal41 (twinysam).<br>
+<td colspan=2><b>Panda</b> <sub>21 апреля 2020</sub><br>На рисунке из девяти фонов стикеров виден адрес Terminal41 (Santi).<br>
 Он уже встречался в списке файлов (Panda).<br>
 Эта находка касалась фонов.
 <tr><td align=center>
@@ -12175,7 +12173,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1559378391910846545)</i>
 
-<td colspan=2><b>Wakerra</b> <sub>13 октября 2026</sub><br>Вопрос касался того, сколько раз могло встретиться каждое место при разном тираже издания.
+<td colspan=2><b>Wakerra</b> <sub>13 октября 2026</sub><br>Wakerra спрашивает, сколько всего выпустили коробок: от этого зависит, сколько раз встречается каждое место в ряду стикеров.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460856082865061889/1582136614900207808)</i>
@@ -12190,7 +12188,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1205878167668133911)</i>
 
-<td width=880 colspan=2><b>DarkMatter</b> <sub>10 февраля 2024</sub><br>У DarkMatter нашёлся пример таблицы по частоте английских букв.
+<td width=880 colspan=2><b>DarkMatter</b> <sub>10 февраля 2024</sub><br>DarkMatter присылает пример дерева Хаффмана, построенного по частоте английских букв.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/935661708268167168)</i>
@@ -12303,7 +12301,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/667402115995664406)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>16 января 2020</sub><br>В сообщении gsBASE возник вопрос, можно ли сложить из знаков на стикерах рисунок.
+<td colspan=2><b>gsBASE</b> <sub>16 января 2020</sub><br>gsBASE спрашивает, можно ли сложить из знаков на стикерах рисунок.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1168286374554763344)</i>
@@ -12319,7 +12317,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/667374704897818634)</i>
 
-<td colspan=2><b>dragonslayer875</b> <sub>16 января 2020</sub><br>Небольшой набор узоров ограничивал выбор рисунков, которые можно было сложить из стикеров.
+<td colspan=2><b>dragonslayer875</b> <sub>16 января 2020</sub><br>dragonslayer875 замечает: узоров на стикерах мало, и сложить из них можно не любую картинку.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1560012109432102975)</i>
@@ -12335,7 +12333,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1552077397493424272/1552976178166501397)</i>
 
-<td colspan=2><b>A Fluffy Seal</b> <sub>25 сентября 2026</sub><br>В предложенной сетке счёт начинался с 1, а прежняя клетка 0 стояла в конце под номером 108.
+<td colspan=2><b>A Fluffy Seal</b> <sub>25 сентября 2026</sub><br>В сетке, которую предлагает A Fluffy Seal, счёт начинается с 1, а прежняя клетка 0 стоит в конце под номером 108.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1427959973601869900)</i>
@@ -12391,7 +12389,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1208892510597021717)</i>
 
-<td colspan=2><b>BHKR</b> <sub>18 февраля 2024</sub><br>Вопрос BHKR: а не решётка ли это, то есть маска, которую кладут на другой текст?
+<td colspan=2><b>BHKR</b> <sub>18 февраля 2024</sub><br>Вопрос BHKR: а не решётка ли эти знаки, то есть маска, которую кладут на другой текст?
 </table>
 
 <a id="puzzle-z221"></a><h4>Знаки стикеров как отверстия перфокарты</h4>
@@ -12520,7 +12518,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1056027521885421568)</i>
 
-<td width=880 colspan=2><b>gsBASE</b> <sub>24 декабря 2022</sub><br>Могут ли квадраты образовать QR-код (gsBASE)?
+<td width=880 colspan=2><b>gsBASE</b> <sub>24 декабря 2022</sub><br>gsBASE спрашивает, могут ли квадраты образовать QR-код.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1055662540987834379)</i>
@@ -12535,7 +12533,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1055677607313674290)</i>
 
-<td width=880 colspan=2><b>gsBASE</b> <sub>23 декабря 2022</sub><br>В таблице знаков поверх жёлудя не удалось различить узор (gsBASE).
+<td width=880 colspan=2><b>gsBASE</b> <sub>23 декабря 2022</sub><br>gsBASE накладывает таблицу знаков стикеров на жёлудь и не видит узора.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/655634996899348501)</i>
@@ -12569,12 +12567,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1533504854129905897)</i>
 
-<td width=880 colspan=2><b>EropKol</b> <sub>2 августа 2026</sub><br>То же имя нашлось в картинке с принтером, и подсчёт EropKol дал те же 26 байт.
+<td width=880 colspan=2><b>EropKol</b> <sub>2 августа 2026</sub><br>Имя Andreas Normand Grøntved нашлось и в картинке с принтером, и подсчёт EropKol дал те же 26 байт.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1533504241602269185)</i>
 
-<td colspan=2><b>ripecentipede</b> <sub>2 августа 2026</sub><br>Возможно, снимок сделали на компьютере Грёнтведа, а затем вручную заменили имя автора (ripecentipede).
+<td colspan=2><b>ripecentipede</b> <sub>2 августа 2026</sub><br>Возможно, снимок экрана сделали на компьютере Andreas Grøntved, а затем вручную заменили имя автора (ripecentipede).
 </table>
 
 <a id="puzzle-z254"></a><h4>Идея: рисунок проступает на стикере со временем</h4>
@@ -12619,12 +12617,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/824400958309793812)</i>
 
-<td colspan=2><b>Raezores</b> <sub>24 марта 2021</sub><br>График внутри обложки мог указывать на доски и знаки снаружи.
+<td colspan=2><b>Raezores</b> <sub>24 марта 2021</sub><br>По версии Raezores, график внутри обложки мог указывать на доски и знаки снаружи.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/824401855743262741)</i>
 
-<td colspan=2><b>twinysam</b> <sub>24 марта 2021</sub><br>По словам Twinysam, внешняя обложка совпадает с игрой, поэтому пятна вряд ли что-то значат.
+<td colspan=2><b>Santi</b> <sub>24 марта 2021</sub><br>По словам Santi, внешняя обложка совпадает с игрой, поэтому пятна вряд ли что-то значат.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/704057368488706139)</i>
@@ -12634,7 +12632,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/778672380838019073)</i>
 
-<td colspan=2><b>aperson1</b> <sub>18 ноября 2020</sub><br>По версии aperson1, свет между досками мог составлять часть подсказки на обложке.
+<td colspan=2><b>aperson1</b> <sub>18 ноября 2020</sub><br>aperson1 по-прежнему считает, что свет между досками может быть частью подсказки на обложке.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/700863459637854319)</i>
@@ -12660,7 +12658,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552113132846059672)</i>
 
-<td colspan=2><b>twinysam</b> <sub>23 сентября 2026</sub><br>По мнению Twinysam, подсказка в экранах: на обложке они не такие, как в игре.
+<td colspan=2><b>Santi</b> <sub>23 сентября 2026</sub><br>По мнению Santi, подсказка в экранах: на обложке они не такие, как в игре.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1054997486877556736)</i>
@@ -12684,12 +12682,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/655834266848198691)</i>
 
-<td colspan=2><b>dragonslayer875</b> <sub>15 декабря 2019</sub><br>В ответ на просьбу показать остальные компьютеры на обложке появились снимки четырёх экранов.
+<td colspan=2><b>dragonslayer875</b> <sub>15 декабря 2019</sub><br>dragonslayer875 просит показать и остальные компьютеры с обложки, и Phoenix присылает снимки четырёх экранов.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1494266496535363614)</i>
 
-<td colspan=2><b>grky</b> <sub>16 апреля 2026</sub><br>Появилась идея рассмотреть предупреждение на обложке на просвет, особенно буквы ESRB.
+<td colspan=2><b>grky</b> <sub>16 апреля 2026</sub><br>grky предлагает рассмотреть на просвет предупреждение на обложке, особенно буквы ESRB.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/655930465617838080)</i>
@@ -12715,7 +12713,7 @@ twinysam включил часть этих сведений в свою пра�
 <details>
 <summary><b>Ещё 44 записи</b></summary>
 
-<a id="puzzle-cover_clock"></a><h4>Часы на обложке PS4 и в кабинете</h4>
+<a id="puzzle-cover_clock"></a><h4>Часы на обложке PS4 и в игре</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -12728,7 +12726,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1574814960494706730)</i>
 
-<td colspan=2><b>DarkMatter</b> <sub>24 ноября 2026</sub><br>В ответе DarkMatter на вопрос Wakerra упомянуты 24 кода принтера iOS по часам, но проверка в 12:12 не подтверждена.
+<td colspan=2><b>DarkMatter</b> <sub>24 ноября 2026</sub><br>В ответ на вопрос Wakerra DarkMatter напоминает: принтер на iOS выдавал 24 кода, по одному на каждый час. Проверял ли кто-нибудь 12:12, DarkMatter не знает.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/657215426996076564)</i>
@@ -12750,7 +12748,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703110158292615207)</i>
 
-<td colspan=2><b>TenRan432</b> <sub>24 апреля 2020</sub><br>Появилась идея вместе посмотреть трансляцию в 12:12 по местному времени студии Playdead.
+<td colspan=2><b>TenRan432</b> <sub>24 апреля 2020</sub><br>TenRan432 предлагает вместе посмотреть трансляцию в 12:12 по местному времени студии Playdead.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/655635153015668736)</i>
@@ -12775,7 +12773,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552114914938724414)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>23 сентября 2026</sub><br>Рабочая версия Twinysam: каждый экран отсылает к одной из загадок terminal41.
+<td width=880 colspan=2><b>Santi</b> <sub>23 сентября 2026</sub><br>Рабочая версия Santi: каждый экран отсылает к одной из загадок terminal41.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/704057368488706139)</i>
@@ -12804,12 +12802,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/703023977769074728)</i>
 
-<td colspan=2><b>Ex32</b> <sub>23 апреля 2020</sub><br>Во время посещения комнаты в 12:12 ничего необычного заметить не удалось.
+<td colspan=2><b>Ex32</b> <sub>23 апреля 2020</sub><br>В 12:12 Ex32 не замечает в комнате с часами ничего необычного.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/824400912168255508)</i>
 
-<td colspan=2><b>TenRan432</b> <sub>24 марта 2021</sub><br>В игре стол стоял в другом месте, чем на обложке.
+<td colspan=2><b>TenRan432</b> <sub>24 марта 2021</sub><br>TenRan432 замечает, что стол в игре стоит не там, где на обложке.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/700867728432693260)</i>
@@ -12820,7 +12818,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/700782556651716620)</i>
 
-<td colspan=2><b>AnnaTheRed</b> <sub>17 апреля 2020</sub><br>Разрешение сканов обложки составляло 600 точек на дюйм.
+<td colspan=2><b>AnnaTheRed</b> <sub>17 апреля 2020</sub><br>Сканы обложки от AnnaTheRed сделаны с разрешением 600 точек на дюйм.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/655635153015668736)</i>
@@ -12841,7 +12839,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1170404102082154641)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>4 ноября 2023</sub><br>У Twinysam сомнения: на обложке над вершиной три точки, а на другом графике одна.
+<td width=880 colspan=2><b>Santi</b> <sub>4 ноября 2023</sub><br>У Santi сомнения: на обложке над вершиной три точки, а на другом графике одна.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/1083173743850950686/1084255448405917729)</i>
@@ -12897,7 +12895,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/863269053857398844)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>10 июля 2021</sub><br>В июле 2021 года твит всё ещё открывался, это проверка Twinysam.
+<td width=880 colspan=2><b>Santi</b> <sub>10 июля 2021</sub><br>В июле 2021 года твит всё ещё открывался, это проверка Santi.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/665033974145351681)</i>
@@ -12922,7 +12920,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/824404934484557825)</i>
 
-<td width=880 colspan=2><b>twinysam</b> <sub>24 марта 2021</sub><br>По оценке twinysam, полоса заполнена примерно на четверть.
+<td width=880 colspan=2><b>Santi</b> <sub>24 марта 2021</sub><br>По оценке Santi, полоса заполнена примерно на четверть.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1454473957293166815)</i>
@@ -13006,12 +13004,12 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1574893183001694439)</i>
 
-<td colspan=2><b>Raezores</b> <sub>24 ноября 2026</sub><br>В ответ на просьбу о проверке принтера пришло согласие BHKR.
+<td colspan=2><b>Raezores</b> <sub>24 ноября 2026</sub><br>Raezores передаёт BHKR просьбу проверить принтер, и BHKR соглашается.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1574895882414071971)</i>
 
-<td colspan=2><b>twinysam</b> <sub>24 ноября 2026</sub><br>От twinysam пришёл 43-й шаг фигуры «Жёлудь» из игры «Жизнь».
+<td colspan=2><b>Santi</b> <sub>24 ноября 2026</sub><br>В чате появился 43-й шаг фигуры «Жёлудь» из игры «Жизнь» (Santi).
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1574814406045605891)</i>
@@ -13032,7 +13030,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1574889602169307279)</i>
 
-<td colspan=2><b>gsBASE</b> <sub>24 ноября 2026</sub><br>Возник вопрос, менялся ли принтер при возвращении в комнату в виде Huddle.
+<td colspan=2><b>gsBASE</b> <sub>24 ноября 2026</sub><br>gsBASE спрашивает, меняется ли принтер, если вернуться в комнату в виде Huddle.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1574381133922041887)</i>
@@ -13054,7 +13052,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1575262909737603204)</i>
 
-<td colspan=2><b>47VR93</b> <sub>25 ноября 2026</sub><br>Вопрос касался вида ленты на принтере при обычном прохождении без изменений игры.
+<td colspan=2><b>47VR93</b> <sub>25 ноября 2026</sub><br>⁴7VR93 просит показать, есть ли лента на принтере при обычном прохождении, без изменений игры.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1574896068016087110)</i>
@@ -13089,7 +13087,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1574893608690126949)</i>
 
-<td colspan=2><b>twinysam</b> <sub>24 ноября 2026</sub><br>У twinysam возник вопрос, на какой рисунок наложить 43-е поколение фигуры «Жёлудь» из игры «Жизнь».
+<td colspan=2><b>Santi</b> <sub>24 ноября 2026</sub><br>Santi спросил, на какой рисунок наложить 43-е поколение фигуры «Жёлудь» из игры «Жизнь».
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/463106924708233216/1574826841464905929)</i>
@@ -13100,7 +13098,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1574708852778078218)</i>
 
-<td colspan=2><a id="discord-kappa"></a><b>Kappa</b> <sub>24 ноября 2026</sub><br>В версии для Android у принтера нашлись два жёлудя с именем модели Acorn43 (Kappa).
+<td colspan=2><a id="discord-kappa"></a><b>Kappa</b> <sub>24 ноября 2026</sub><br>Kappa нашёл у принтера в версии для Android два жёлудя, их модель называется Acorn43.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/465923213243842560)</i>
@@ -13160,7 +13158,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <td colspan=2><b>BigDusty</b> <sub>24 ноября 2026</sub><br>Версия DarkMatter связывала находку со строками вопросительных знаков.<br>
 На рисунке BigDusty видно поколение 43 фигуры «Жёлудь» в игре «Жизнь».<br>
-С каким изображением его сопоставить (twinysam)?
+С каким изображением его сопоставить (Santi)?
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275526716194818/1575019073530765464)</i>
@@ -13218,7 +13216,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1574815390700142614)</i>
 
-<td colspan=2><b>Wakerra</b> <sub>24 ноября 2026</sub><br>Догадка Wakerra: листы это три решения, а жёлудь лежит у того, которое ещё не нашли.
+<td colspan=2><b>Wakerra</b> <sub>24 ноября 2026</sub><br>Догадка Wakerra: листы означают три ответа, а жёлудь лежит у того, который ещё не нашли.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1574852957768392818)</i>
@@ -13239,7 +13237,7 @@ twinysam включил часть этих сведений в свою пра�
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/460626942190813186/1574708852778078218)</i>
 
-<td width=880 colspan=2><b>Kappa</b> <sub>24 ноября 2026</sub><br>В версии для Android принтер, похоже, ничего не печатал, а рядом появились два жёлудя.
+<td width=880 colspan=2><b>Kappa</b> <sub>24 ноября 2026</sub><br>Kappa заметил у принтера в версии для Android два новых жёлудя. Сам принтер, похоже, ничего не печатал.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1574919610749292554)</i>
