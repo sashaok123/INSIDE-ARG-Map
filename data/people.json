@@ -208,9 +208,9 @@
       "da": "Hashværdier af navne på listen over bidragydere på terminal41.link"
     },
     "contributors_unknown": {
-      "en": "Four unknown names in the list of contributors on terminal41.link",
-      "ru": "Четыре неизвестных имени в списке участников на terminal41.link",
-      "da": "Fire ukendte navne på listen over bidragydere på terminal41.link"
+      "en": "Three unknown names in the list of contributors on terminal41.link",
+      "ru": "Три неизвестных имени в списке участников на terminal41.link",
+      "da": "Tre ukendte navne på listen over bidragydere på terminal41.link"
     },
     "life_step_42": {
       "en": "The pattern Acorn from the Game of Life after 42 steps",
@@ -753,9 +753,9 @@
       "da": "Spillets egne navne på printergåderne"
     },
     "new_4": {
-      "en": "GLADBLAD: hidden Morse sign on a wall",
-      "ru": "GLADBLAD: скрытое слово азбукой Морзе на стене",
-      "da": "GLADBLAD: skjult morsetekst på en væg"
+      "en": "GLADBLAD: hidden Morse sign on a ledge",
+      "ru": "GLADBLAD: скрытое слово азбукой Морзе на уступе",
+      "da": "GLADBLAD: skjult morsetekst på en afsats"
     },
     "new_6": {
       "en": "The word check on playdead.com stopped working",
@@ -1443,9 +1443,9 @@
       "da": "Tallene 43, 65 og 20 på gulvet i spillet"
     },
     "z522": {
-      "en": "The marks A10, N7, L08 and B02 in the game",
-      "ru": "Надписи A10, N7, L08 и B02 в игре",
-      "da": "Mærkerne A10, N7, L08 og B02 i spillet"
+      "en": "The marks A10N7, L08 and B02 in the game",
+      "ru": "Надписи A10N7, L08 и B02 в игре",
+      "da": "Mærkerne A10N7, L08 og B02 i spillet"
     },
     "z523": {
       "en": "Blinking lights and Morse code",
@@ -2406,14 +2406,14 @@
             {
               "text": {
                 "en": [
-                  "Raezores found the code 8BIT-1324-02 on the front of the cover and asked if it means anything."
+                  "Raezores found the code 8BIT-1324-02 on the back of the case and asked if it means anything."
                 ],
                 "ru": [
-                  "На лицевой стороне обложки нашёлся код 8BIT-1324-02.",
+                  "На задней стороне коробки нашёлся код 8BIT-1324-02.",
                   "Вопрос Raezores: значит ли он что-нибудь?"
                 ],
                 "da": [
-                  "Raezores fandt koden 8BIT-1324-02 på forsiden af coveret og spurgte, om den betyder noget."
+                  "Raezores fandt koden 8BIT-1324-02 på bagsiden af æsken og spurgte, om den betyder noget."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/692795250007081028",
@@ -34213,13 +34213,13 @@
           "name": "4987372",
           "text": {
             "en": [
-              "In 2021, 4987372 showed how step 41 of the Acorn pattern in the Game of Life explained the known answer."
+              "In 2021, player 4987372 showed how step 41 of the Acorn pattern in the Game of Life explained the known answer."
             ],
             "ru": [
-              "В 2021 году проверка 4987372 показала, как 41-е поколение фигуры «Жёлудь» в игре «Жизнь» объясняет уже известный ответ."
+              "В 2021 году проверка игрока 4987372 показала, как 41-е поколение фигуры «Жёлудь» в игре «Жизнь» объясняет уже известный ответ."
             ],
             "da": [
-              "I 2021 viste 4987372, hvordan mønsteret Acorn efter 41 trin i Livets spil forklarede det kendte svar."
+              "I 2021 viste spilleren 4987372, hvordan mønsteret Acorn efter 41 trin i Livets spil forklarede det kendte svar."
             ]
           },
           "role": "testers",
@@ -34238,13 +34238,13 @@
             {
               "text": {
                 "en": [
-                  "In 2021, 4987372 showed how step 41 of the Acorn pattern in the Game of Life explained the known answer."
+                  "In 2021, player 4987372 showed how step 41 of the Acorn pattern in the Game of Life explained the known answer."
                 ],
                 "ru": [
-                  "В 2021 году проверка 4987372 показала, как 41-е поколение фигуры «Жёлудь» в игре «Жизнь» объясняет уже известный ответ."
+                  "В 2021 году проверка игрока 4987372 показала, как 41-е поколение фигуры «Жёлудь» в игре «Жизнь» объясняет уже известный ответ."
                 ],
                 "da": [
-                  "I 2021 viste 4987372, hvordan mønsteret Acorn efter 41 trin i Livets spil forklarede det kendte svar."
+                  "I 2021 viste spilleren 4987372, hvordan mønsteret Acorn efter 41 trin i Livets spil forklarede det kendte svar."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/852614788788912138",
@@ -34262,13 +34262,13 @@
             {
               "text": {
                 "en": [
-                  "4987372 found the meaning: \"Acorn\" is a start pattern of the Game of Life."
+                  "Player 4987372 found the meaning: \"Acorn\" is a start pattern of the Game of Life."
                 ],
                 "ru": [
-                  "Нашёлся и смысл: «Жёлудь» (Acorn) это название начальной фигуры в игре «Жизнь» (4987372)."
+                  "Нашёлся и смысл: «Жёлудь» (Acorn) это название начальной фигуры в игре «Жизнь» (игрок 4987372)."
                 ],
                 "da": [
-                  "4987372 fandt betydningen: \"Acorn\" er et startmønster i Game of Life."
+                  "Spilleren 4987372 fandt betydningen: \"Acorn\" er et startmønster i Game of Life."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/852614217034104892",
@@ -34284,20 +34284,20 @@
               "text": {
                 "en": [
                   "In the Game of Life cells live and die by fixed rules, and one of its start figures is called Acorn.",
-                  "4987372 laid its step 41 over the dots.",
+                  "Player 4987372 laid its step 41 over the dots.",
                   "Where a cell meets a dot, the dot goes out.",
                   "Where there is no dot, a new one lights up.",
                   "The dots now read LIFE DETECTED."
                 ],
                 "ru": [
                   "В игре «Жизнь» клетки живут и умирают по строгим правилам, и одна из начальных фигур в ней называется Acorn, «жёлудь».",
-                  "Её 41-й шаг наложили на точки (4987372).",
+                  "Её 41-й шаг наложили на точки (игрок 4987372).",
                   "Где клетка попала на точку, точка гасла, где точки не было, она загоралась.",
                   "Получилось LIFE DETECTED."
                 ],
                 "da": [
                   "I Game of Life lever og dør celler efter faste regler, og en af startfigurerne hedder Acorn.",
-                  "4987372 lagde dens trin 41 over prikkerne.",
+                  "Spilleren 4987372 lagde dens trin 41 over prikkerne.",
                   "Hvor en celle rammer en prik, slukkes prikken.",
                   "Hvor der ikke er en prik, tændes en ny.",
                   "Nu siger prikkerne LIFE DETECTED."
@@ -34316,23 +34316,23 @@
               "text": {
                 "en": [
                   "In January 2022, eleven contributor entries lacked names.",
-                  "4987372 collected current and former names from Discord, Steam and Reddit.",
+                  "Player 4987372 collected current and former names from Discord, Steam and Reddit.",
                   "By May, five entries still lacked names.",
-                  "4987372 doubted that players could identify all five because some contributors had changed names or left.",
+                  "Player 4987372 doubted that players could identify all five because some contributors had changed names or left.",
                   "The map now lists names for 115 of the 118 distinct entries."
                 ],
                 "ru": [
                   "В январе 2022 года в списке помощников оставалось 11 строк без имени.",
-                  "К маю удалось собрать нынешние и прежние имена из Discord, Steam и Reddit (4987372).",
+                  "К маю удалось собрать нынешние и прежние имена из Discord, Steam и Reddit (игрок 4987372).",
                   "Осталось пять строк.",
-                  "По мнению 4987372, найти все пять имён вряд ли удастся, ведь люди меняли имена или уходили.",
+                  "По мнению игрока 4987372, найти все пять имён вряд ли удастся, ведь люди меняли имена или уходили.",
                   "Теперь на карте указаны имена для 115 из 118 разных строк."
                 ],
                 "da": [
                   "I januar 2022 manglede 11 linjer på listen over bidragydere et navn.",
-                  "4987372 samlede nuværende og tidligere navne fra Discord, Steam og Reddit.",
+                  "Spilleren 4987372 samlede nuværende og tidligere navne fra Discord, Steam og Reddit.",
                   "I maj manglede der stadig fem navne.",
-                  "4987372 tvivlede på, at man kunne finde alle fem, fordi folk havde skiftet navn eller var gået.",
+                  "Spilleren 4987372 tvivlede på, at man kunne finde alle fem, fordi folk havde skiftet navn eller var gået.",
                   "Kortet har nu navne til 115 af de 118 forskellige linjer."
                 ]
               },
@@ -34348,13 +34348,13 @@
             {
               "text": {
                 "en": [
-                  "The list from 4987372 on 22 January 2022 contained eleven entries without public names."
+                  "The list from player 4987372 on 22 January 2022 contained eleven entries without public names."
                 ],
                 "ru": [
-                  "В перечне 4987372 от 22 января 2022 года оставалось 11 строк без псевдонимов."
+                  "В перечне игрока 4987372 от 22 января 2022 года оставалось 11 строк без псевдонимов."
                 ],
                 "da": [
-                  "Den 22. januar 2022 viste 4987372 elleve poster uden brugernavne."
+                  "Den 22. januar 2022 viste spilleren 4987372 elleve poster uden brugernavne."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/463106924708233216/934501148541476935",
@@ -34369,13 +34369,13 @@
             {
               "text": {
                 "en": [
-                  "4987372 thought of another Acorn: a start pattern in the Game of Life has this name."
+                  "Player 4987372 thought of another Acorn: a start pattern in the Game of Life has this name."
                 ],
                 "ru": [
-                  "Есть и другой «Жёлудь»: так называется одна из начальных фигур игры «Жизнь» (4987372)."
+                  "Есть и другой «Жёлудь»: так называется одна из начальных фигур игры «Жизнь» (игрок 4987372)."
                 ],
                 "da": [
-                  "4987372 kom i tanke om en anden Acorn: Et startmønster i Game of Life har det navn."
+                  "Spilleren 4987372 kom i tanke om en anden Acorn: Et startmønster i Game of Life har det navn."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/852614217034104892",
@@ -34390,13 +34390,13 @@
             {
               "text": {
                 "en": [
-                  "4987372 laid a step of the Game of Life over the dots, and they read LIFE DETECTED."
+                  "Player 4987372 laid a step of the Game of Life over the dots, and they read LIFE DETECTED."
                 ],
                 "ru": [
-                  "На точки наложили один из шагов игры «Жизнь», и в них прочиталось LIFE DETECTED (4987372)."
+                  "На точки наложили один из шагов игры «Жизнь», и в них прочиталось LIFE DETECTED (игрок 4987372)."
                 ],
                 "da": [
-                  "4987372 lagde et trin fra Game of Life oven på prikkerne, og så stod der LIFE DETECTED."
+                  "Spilleren 4987372 lagde et trin fra Game of Life oven på prikkerne, og så stod der LIFE DETECTED."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/852616456452571196",
@@ -34411,13 +34411,13 @@
             {
               "text": {
                 "en": [
-                  "Step 42 laid over the second acorn: it fits (4987372)."
+                  "Step 42 laid over the second acorn: it fits (player 4987372)."
                 ],
                 "ru": [
-                  "42-й шаг, наложенный на второй жёлудь, подошёл (4987372)."
+                  "42-й шаг, наложенный на второй жёлудь, подошёл (игрок 4987372)."
                 ],
                 "da": [
-                  "Trin 42 lagt oven på det andet agern: Det passer (4987372)."
+                  "Trin 42 lagt oven på det andet agern: Det passer (spilleren 4987372)."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/852617339303755796",
@@ -34432,16 +34432,16 @@
             {
               "text": {
                 "en": [
-                  "4987372 ran the figure Acorn from the Game of Life for 42 steps and laid it over the picture.",
+                  "Player 4987372 ran the figure Acorn from the Game of Life for 42 steps and laid it over the picture.",
                   "The cells fall on the letters.",
                   "In January 2023 DarkMatter inverted the dots under the figure: CIPHER is clear, the end of the first word is not."
                 ],
                 "ru": [
-                  "Фигуру Acorn из игры «Жизнь» прокрутили на 42 шага и наложили на картинку, и клетки легли на буквы (4987372).",
+                  "Фигуру Acorn из игры «Жизнь» прокрутили на 42 шага и наложили на картинку, и клетки легли на буквы (игрок 4987372).",
                   "В январе 2023 года цвет точек под фигурой поменяли: CIPHER читается чисто, конец первого слова нет (DarkMatter)."
                 ],
                 "da": [
-                  "4987372 lod figuren Acorn fra Game of Life køre i 42 trin og lagde den over billedet.",
+                  "Spilleren 4987372 lod figuren Acorn fra Game of Life køre i 42 trin og lagde den over billedet.",
                   "Cellerne falder på bogstaverne.",
                   "I januar 2023 vendte DarkMatter farverne om på prikkerne under figuren: CIPHER er tydeligt, men slutningen af det første ord er ikke."
                 ]
@@ -34458,13 +34458,13 @@
             {
               "text": {
                 "en": [
-                  "Based on reconstructed JPEG metadata, 4987372 concluded that the screenshot came from the Windows Snipping Tool."
+                  "Based on reconstructed JPEG metadata, player 4987372 concluded that the screenshot came from the Windows Snipping Tool."
                 ],
                 "ru": [
-                  "По мнению 4987372, восстановленные метаданные JPEG указывали на снимок экрана, сделанный программой «Ножницы» в Windows."
+                  "По мнению игрока 4987372, восстановленные метаданные JPEG указывали на снимок экрана, сделанный программой «Ножницы» в Windows."
                 ],
                 "da": [
-                  "Ud fra de genskabte JPEG-metadata konkluderede 4987372, at skærmbilledet var taget med Klippeværktøj i Windows."
+                  "Ud fra de genskabte JPEG-metadata konkluderede spilleren 4987372, at skærmbilledet var taget med Klippeværktøj i Windows."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/884085758850392105",
@@ -34480,15 +34480,15 @@
             {
               "text": {
                 "en": [
-                  "4987372 explained that the accepted words belong to a session number, so after the first word only the next one is needed.",
+                  "Player 4987372 explained that the accepted words belong to a session number, so after the first word only the next one is needed.",
                   "Ten days earlier ghaith had searched the scripts of the page and concluded that the words are kept on the server."
                 ],
                 "ru": [
-                  "Верные слова сервер связывает с номером сеанса, поэтому после первого достаточно ввести следующее (4987372).",
+                  "Верные слова сервер связывает с номером сеанса, поэтому после первого достаточно ввести следующее (игрок 4987372).",
                   "Десятью днями раньше скрипты страницы уже просмотрели, и вышло, что сами слова хранятся на сервере (ghaith)."
                 ],
                 "da": [
-                  "4987372 forklarede, at de godtagne ord hører til et sessionsnummer, så efter det første ord skal man kun bruge det næste.",
+                  "Spilleren 4987372 forklarede, at de godtagne ord hører til et sessionsnummer, så efter det første ord skal man kun bruge det næste.",
                   "Ti dage før havde ghaith gennemsøgt sidens scripts og konkluderet, at ordene ligger på serveren."
                 ]
               },
@@ -40022,17 +40022,17 @@
                 "en": [
                   "Bob_blib laid both pages side by side.",
                   "The names are the same.",
-                  "Only 12 numbers of lost data differ: from 0 to 93% on one page, 100% everywhere in BACKUP."
+                  "Only 12 numbers of lost data differ: from 0 to 93% in BACKUP, 100% everywhere on the normal page."
                 ],
                 "ru": [
                   "Обе страницы положили рядом (Bob_blib).",
                   "Имена одни и те же.",
-                  "Отличаются только 12 чисел потерь: на одной странице от 0 до 93%, в BACKUP везде 100%."
+                  "Отличаются только 12 чисел потерь: в BACKUP от 0 до 93%, на обычной странице везде 100%."
                 ],
                 "da": [
                   "Bob_blib lagde de to sider side om side.",
                   "Navnene er de samme.",
-                  "Kun 12 tal for tabte data er forskellige: fra 0 til 93 % på den ene side, 100 % overalt i BACKUP."
+                  "Kun 12 tal for tabte data er forskellige: fra 0 til 93 % i BACKUP, 100 % overalt på den almindelige side."
                 ]
               },
               "link": "https://discord.com/channels/460626942190813184/461275582970462209/702385266337513573",
