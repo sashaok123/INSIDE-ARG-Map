@@ -5203,7 +5203,7 @@ Nothing again.
 <td colspan=2><b>4987372</b> <sub>June 10, 2021</sub><br>In the Game of Life cells live and die by fixed rules, and one of its start figures is called Acorn.<br>
 4987372 laid its step 41 over the dots.<br>
 Where a cell meets a dot, the dot goes out.<br>
-Where there is no dot, a new one lights up.<br>
+Where a cell meets a dash, a new dot lights up.<br>
 The dots now read LIFE DETECTED.
 <tr><td align=center>
 
