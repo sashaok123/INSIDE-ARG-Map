@@ -126,7 +126,7 @@ På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.</
 <p align="center">
 <a href="pages/solved-puzzles.da.md"><img src=".github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a>
 <a href="pages/cut-from-the-game.da.md"><img src=".github/readme/links/jump-cut-da.avif" width="449" alt="Klippet ud af spillet"></a>
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/data/files/inside-arg-book-da.pdf"><img src=".github/readme/links/jump-book-da.avif" width="449" alt="Bogen (PDF)"></a><br><sub>PDF · 828 sider · 84,6 MB</sub>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-da.pdf"><img src=".github/readme/links/jump-book-da.avif" width="449" alt="Bogen (PDF)"></a><br><sub>PDF · 805 sider · 78,4 MB</sub>
 </p>
 
 <a id="years"></a>
