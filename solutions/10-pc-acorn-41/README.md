@@ -340,6 +340,10 @@ Rebuilt for this map after Neuralzen, Pitch Bright, LukeFZ and redclover<br>
 Runs Acorn for 41 steps and lays it over the acorn<br>
 Rebuilt for this map after 4987372 and Pitch Bright<br>
 <picture><img src="../../.github/readme/people-discord-4987372.avif" width="24" align="absmiddle" alt="4987372"></picture>&nbsp;<b>4987372</b> &nbsp;<sub>25 June 2021</sub></td></tr>
+<tr><td align="center" valign="middle"><a href="scripts/gaps_41.py"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · scripts/gaps_41.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/466750061410517004"><img src="../../.github/readme/links/link-inline-message-en.avif" height="28" alt="Message · Discord, 11 July 2018, DAD3ANK"></a></td><td colspan="2" valign="middle"><b><code>scripts/gaps_41.py</code></b><br>
+The script counts how many breaks in the pattern fall on letters and on live cells. The table of breaks is <a href="materials/gaps.txt"><code>materials/gaps.txt</code></a>. Made for this map from a picture by DAD3ANK.<br>
+<picture><img src="../../.github/readme/people-discord-dad3ank.avif" width="24" align="absmiddle" alt="DAD3ANK"></picture>&nbsp;<b>DAD3ANK</b> &nbsp;<sub>11 July 2018</sub></td></tr>
 <tr><td align="center" valign="middle"><a href="tools/move_lines.html"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · tools/move_lines.html"></a></td><td colspan="2" valign="middle"><b><code>tools/move_lines.​html</code></b><br>
 Page for moving the lines by hand, opens in any browser<br>
 Made for this map</td></tr>
