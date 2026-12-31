@@ -42,7 +42,7 @@
 <a href="#acorn42"><img src="../.github/readme/links/link-toc-solved-acorn42-ru.avif" height="28" alt="Второй жёлудь"></a> <a href="#names"><img src="../.github/readme/links/link-toc-solved-names-ru.avif" height="28" alt="Благодарность шифром"></a></p>
 
 <p align="center"><b>2020</b><br>
-<a href="#stickers"><img src="../.github/readme/links/link-toc-solved-stickers-ru.avif" height="28" alt="Картинки на стикерах"></a> <a href="#yes"><img src="../.github/readme/links/link-toc-solved-yes-ru.avif" height="28" alt="Да или нет"></a> <a href="#mac"><img src="../.github/readme/links/link-toc-solved-mac-ru.avif" height="28" alt="Принтер на Mac"></a></p>
+<a href="#stickers"><img src="../.github/readme/links/link-toc-solved-stickers-ru.avif" height="28" alt="Картинки на стикерах"></a> <a href="#yes"><img src="../.github/readme/links/link-toc-solved-yes-ru.avif" height="28" alt="Да или нет"></a> <a href="#mac"><img src="../.github/readme/links/link-toc-solved-mac-ru.avif" height="28" alt="Принтер на Mac"></a> <a href="#reboot"><img src="../.github/readme/links/link-toc-still-reboot-en.avif" height="28" alt="Reboot pending"></a></p>
 
 <p align="center"><b>2021</b><br>
 <a href="#life"><img src="../.github/readme/links/link-toc-solved-life-ru.avif" height="28" alt="Как слово получается из жёлудя"></a></p>
@@ -433,9 +433,9 @@
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Хеши со страницы и имена, которые за ними стоят. Внизу четыре хеша, к которым имени пока нет."></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Хеши со страницы и имена, которые за ними стоят. Внизу три хеша, к которым имени пока нет."></a><br>
 <sub>Хеши со страницы и имена, которые за ними стоят.<br>
-Внизу четыре хеша, к которым имени пока нет.<br>
+Внизу три хеша, к которым имени пока нет.<br>
 Рисунок для этой карты, хеши с сохранённой страницы</sub>
 </p>
 
@@ -445,7 +445,7 @@
 Каждая строка содержит хеш SHA-256 одного имени, его цифровой отпечаток.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Результат</b><br>
 В списке 118 разных записей.<br>
-Для 114 из них игроки нашли имена.</td></tr>
+Для 115 из них игроки нашли имена.</td></tr>
 </table>
 
 <p align="center">
@@ -545,7 +545,7 @@ Santi, 28 апреля 2020 года · <picture><img src="../media/faces/5dcaf6
 <a href="#windows"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Числа на окнах"></a></td><td colspan="2" valign="middle"><picture><img src="../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25 июня 2020 года</sub><br>
 <b>Числа на окнах</b><br>
 К 16 строкам подошло стихотворение Э. Э. Каммингса (Mykonos).</td></tr>
-<tr><td align="center" valign="middle"><a href="still-open.ru.md#reboot"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Reboot pending"></a></td><td colspan="2" valign="middle"><b>Reboot pending</b><br>
+<tr><td align="center" valign="middle"><a href="#reboot"><img src="../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Reboot pending"></a></td><td colspan="2" valign="middle"><b>Reboot pending</b><br>
 Точки указали на буквы фразы hibernation in progress reboot pending, «идёт гибернация, ожидается перезагрузка».</td></tr>
 </table>
 
@@ -555,6 +555,36 @@ Santi, 28 апреля 2020 года · <picture><img src="../media/faces/5dcaf6
 </p>
 
 <picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
+
+<a id="reboot"></a>
+
+<div align="center">
+
+## 2020: Reboot pending
+
+</div>
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=hibernationinprogressrebootpending"><img src="../.github/readme/small/hibernation-large.avif" width="838" alt="Сверху последние слова terminal41.link, снизу фраза с принтера на macOS, разделённая на слова."></a><br>
+<sub>Сверху последние слова terminal41.link, снизу фраза с принтера на macOS, разделённая на слова.<br>
+Рисунок для этой карты, текст с сохранённой страницы terminal41.link</sub>
+</p>
+
+<table>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. DarkMatter · 4 октября 2026 года · схема"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-darkmatter.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 октября 2026 года · схема</sub><br>
+25 июня 2020 года в строках принтера на Mac удалось прочитать «hibernation in progress reboot pending» (<picture><img src="../.github/readme/people-discord-mykonos.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b>).<br>
+Это значит «идёт гибернация, ожидается перезагрузка».<br>
+К тому времени terminal41.link уже закрылся.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Решено</b><br>
+Фразу прочли 25 июня 2020 года: строки принтера из версии для Mac наложили на стихотворение.<br>
+Ни одна известная страница её не приняла.</td></tr>
+</table>
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=hibernationinprogressrebootpending"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. HIBERNATIONINPROGRESSREBOOTPENDING"></a>
+</p>
+
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="life"></a>
 

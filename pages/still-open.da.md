@@ -10,13 +10,13 @@
 
 <h1><picture><img src="../.github/readme/head-open-da.avif" width="100%" alt="Ikke løst endnu"></picture></h1>
 
-<p align="center"><b>På kortet er der 30 uløste gåder.</b></p>
+<p align="center"><b>På kortet er der 23 uløste gåder.</b></p>
 
 <table>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Gåderne</b><br>
 Ved hver gåde kan du se, hvad du selv kan prøve.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Spørgsmålet</b><br>
-På kortet er der også 70 andre åbne spørgsmål under “Uafklaret”.<br>
+På kortet er der også 72 andre åbne spørgsmål under “Uafklaret”.<br>
 Det er detaljer og idéer, som spillerne stadig undersøger.</td></tr>
 </table>
 
@@ -31,13 +31,13 @@ Det er detaljer og idéer, som spillerne stadig undersøger.</td></tr>
 </p>
 
 <p align="center"><b>Tegn og koder</b><br>
-<a href="#stickers"><img src="../.github/readme/links/link-toc-still-stickers-da.avif" height="28" alt="Tegnene på klistermærkerne"></a> <a href="#short"><img src="../.github/readme/links/link-toc-still-short-da.avif" height="28" alt="Printerens korte tegnrækker"></a> <a href="#reboot"><img src="../.github/readme/links/link-toc-still-reboot-en.avif" height="28" alt="Reboot pending"></a></p>
+<a href="#stickers"><img src="../.github/readme/links/link-toc-still-stickers-da.avif" height="28" alt="Tegnene på klistermærkerne"></a> <a href="#short"><img src="../.github/readme/links/link-toc-still-short-da.avif" height="28" alt="Printerens korte tegnrækker"></a></p>
 
 <p align="center"><b>I spillet og på omslaget</b><br>
 <a href="#acorn43"><img src="../.github/readme/links/link-toc-still-acorn43-da.avif" height="28" alt="To agern på Android"></a> <a href="#ford"><img src="../.github/readme/links/link-toc-still-ford-en.avif" height="28" alt="Fordsjh Gjfhdfdjfhd Ujhdfr B02"></a> <a href="#lamps"><img src="../.github/readme/links/link-toc-still-lamps-da.avif" height="28" alt="Tavlen med lamperne"></a> <a href="#cover"><img src="../.github/readme/links/link-toc-still-cover-da.avif" height="28" alt="Coveret til PS4-udgaven"></a></p>
 
 <p align="center"><b>Data, navne og andre gåder</b><br>
-<a href="#data"><img src="../.github/readme/links/link-toc-still-data-da.avif" height="28" alt="De beskadigede data"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-da.avif" height="28" alt="Fire navne"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-da.avif" height="28" alt="De andre gåder"></a></p>
+<a href="#data"><img src="../.github/readme/links/link-toc-still-data-da.avif" height="28" alt="De beskadigede data"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-da.avif" height="28" alt="Tre navne"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-da.avif" height="28" alt="De andre gåder"></a></p>
 
 <a id="stickers"></a>
 
@@ -122,39 +122,6 @@ Virker den kun på den ene af de to, er det nok et tilfælde.</td></tr>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-2.svg" width="100%" alt=""></picture>
-
-<a id="reboot"></a>
-
-<div align="center">
-
-## Reboot pending
-
-</div>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=hibernationinprogressrebootpending"><img src="../.github/readme/small/hibernation-large.avif" width="838" alt="Øverst står de sidste ord på terminal41.link. Nederst står sætningen fra printeren på macOS, delt op i ord."></a><br>
-<sub>Øverst står de sidste ord på terminal41.link.<br>
-Nederst står sætningen fra printeren på macOS, delt op i ord.<br>
-Tegning til dette kort, tekst fra den gemte side fra terminal41.link</sub>
-</p>
-
-<table>
-<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. DarkMatter · 4. oktober 2026 · diagram"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-darkmatter.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4. oktober 2026 · diagram</sub><br>
-Den 25. juni 2020 læste <picture><img src="../.github/readme/people-discord-mykonos.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> ordene “hibernation in progress reboot pending” i tegnrækkerne fra printeren på Mac.<br>
-Da var terminal41.link allerede lukket.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Spørgsmålet</b><br>
-Siden playdead.com reagerede ikke på ordene.<br>
-Hvad kan sætte en genstart i gang?</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Næste skridt:</b><br>
-Hold øje med playdead.com og terminal41.link, især når studiet viser sit næste spil.<br>
-Dukker der en side med et felt op, så prøv sætningen dér.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=hibernationinprogressrebootpending"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. HIBERNATIONINPROGRESSREBOOTPENDING"></a>
-</p>
-
-<picture><img src="../.github/readme/links/divider-still-open-1.svg" width="100%" alt=""></picture>
 
 <a id="acorn43"></a>
 
@@ -354,16 +321,12 @@ En stor del af resten ligner et udsnit af et billede.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=damaged-picture-5000-pixels-wide-saf-dat"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Billedet på 5000 pixels i bredden"></a></td><td colspan="2" valign="middle"><b>Billedet på 5000 pixels i bredden</b><br>
 Både <picture><img src="../.github/readme/people-discord-iv.avif" width="24" align="absmiddle" alt="iV"></picture>&nbsp;<b>iV</b> og <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> nåede frem til en bredde på 5000 pixels.<br>
 Hvad viser billedet?</td></tr>
-<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=what-damaged-jpeg-shows"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Beskadiget JPEG fra siden 534brn"></a></td><td colspan="2" valign="middle"><b>Beskadiget JPEG fra siden 534brn</b><br>
-Adressen på klistermærkerne førte til et andet beskadiget billede på siden 534brn.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Næste skridt:</b><br>
-Sammenlign farverne i billedet fra saf_dat_col med andre billeder fra terminal41.link.<br>
-JPEG-filen på siden 534brn var allerede beskadiget på hjemmesiden.<br>
-Se efter en kopi af det billede et andet sted.</td></tr>
+Sammenlign farverne i billedet fra saf_dat_col med andre billeder fra terminal41.link.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=what-damaged-jpeg-shows"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Beskadiget JPEG fra siden 534brn"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=damaged-picture-5000-pixels-wide-saf-dat"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Billedet på 5000 pixels i bredden"></a>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-2.svg" width="100%" alt=""></picture>
@@ -372,13 +335,13 @@ Se efter en kopi af det billede et andet sted.</td></tr>
 
 <div align="center">
 
-## Fire navne
+## Tre navne
 
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Fire hashes uden navn."></a><br>
-<sub>Fire hashes uden navn.</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Tre hashes uden navn."></a><br>
+<sub>Tre hashes uden navn.</sub>
 </p>
 
 <table>
@@ -386,15 +349,15 @@ Se efter en kopi af det billede et andet sted.</td></tr>
 Tegning til dette kort, linjer fra den gemte side</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Spørgsmålet</b><br>
 På takkesiden på terminal41.link er der 118 forskellige poster.<br>
-Spillerne har fundet navne til 114 af dem.<br>
-Hvilke fire navne mangler?</td></tr>
+Spillerne har fundet navne til 115 af dem.<br>
+Hvilke tre navne mangler?</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Næste skridt:</b><br>
 Var du med i 2018 eller i april 2019?<br>
 Send et link til dit offentlige opslag fra dengang.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Fire ukendte navne på listen over bidragydere på terminal41.link"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Tre ukendte navne på listen over bidragydere på terminal41.link"></a>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-1.svg" width="100%" alt=""></picture>
@@ -544,21 +507,6 @@ Find en regel, der gør den til 7hg553 eller 89B fra tegningen af Facility 89B.<
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=last-edited-16-december-2016"><img src="../media/flow/exif_edited.avif" width="260" alt="Billedet fra siden 534brn: den anden dato, 16. december 2016"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>16. december 2016</b><br>
-Endnu en dato i det beskadigede billede fra klistermærkernes side.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Næste skridt:</b><br>
-Sammenlign det med den konceptkunst, Playdead lagde op den dag.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=last-edited-16-december-2016"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 16. december 2016"></a>
-</p>
-
-<p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=black-rectangles-dotted-line-gate-98"><img src="../media/flow/black_rectangles.avif" width="260" alt="Sorte rektangler og en stiplet linje i billedet fra gate/98"></a>
 </p>
 
@@ -586,70 +534,6 @@ Led efter en kolonne med 46 tegn eller en række med tolv prikker på de andre g
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=column-x-dots-page-terminateall"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. terminateall"></a>
-</p>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=cipher"><img src="../.github/readme/small/for_cipher.avif" width="240" alt="FOR_ CIPHER"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>FOR_ CIPHER</b><br>
-Ét bogstav på agernet med tallet 42 er utydeligt.<br>
-Henviser ordene til teksten, der slutter med B02?</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Næste skridt:</b><br>
-Se efter en tidligere kopi af billedet.<br>
-Der mangler én pixel i den kendte kopi.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=cipher"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. FOR_ CIPHER"></a>
-</p>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=69-other-signs-braille-circle"><img src="../.github/readme/small/braille_other_signs.avif" width="240" alt="69 andre tegn i punktskrift"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>69 andre tegn i punktskrift</b><br>
-Ud over ordet <code>NEWPLANETDISCOVERED</code> rummer Xbox-cirklen 69 tegn.<br>
-Hvad betyder de?</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Næste skridt:</b><br>
-Find den tabel over punktskrift, udviklerne brugte, og sammenlign de 11 prikmønstre med den.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=69-other-signs-braille-circle"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. 69 andre tegn i punktskrift"></a>
-</p>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=author-anset"><img src="../.github/readme/small/exif_author.avif" width="240" alt="AnSet"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>AnSet</b><br>
-I billedfilen fra siden 534brn står AnSet som ophavsmand.<br>
-Hvem har skrevet navnet?</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Næste skridt:</b><br>
-Se efter en kopi af billedet, hvor feltet med ophavsmandens navn er intakt.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=author-anset"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. AnSet"></a>
-</p>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=anthony-t-setrinamaire"><img src="../.github/readme/small/setrinamaire.avif" width="240" alt="Anthony T. Setrinamairé"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Anthony T. Setrinamairé</b><br>
-I december 2025 foreslog <picture><img src="../.github/readme/people-discord-eropkol.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b>, at AnSet kunne være en forkortelse af mailafsenderens navn.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Næste skridt:</b><br>
-Se efter en anden fil, hvor begge navne står sammen.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=anthony-t-setrinamaire"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Anthony T. Setrinamairé"></a>
 </p>
 
 <table>

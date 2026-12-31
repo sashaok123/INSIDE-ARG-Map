@@ -22,4 +22,4 @@ li{margin:0 0 8px}
 h1+p,img+p{text-align:center}
 .ask{font-size:18px;font-weight:600}
 [data-state]{font-weight:600;color:var(--soft)}
-[data-state=solved]{color:var(--solved)}[data-state=answered]{color:var(--answered)}[data-state=open]{color:var(--open)}[data-state=refuted]{color:var(--refuted)}[data-state=closed]{color:var(--closed)}
+[data-state=solved]{color:var(--solved)}[data-state=answered]{color:var(--answered)}[data-state=open],[data-state=undecided]{color:var(--open)}[data-state=refuted]{color:var(--refuted)}[data-state=closed]{color:var(--closed)}

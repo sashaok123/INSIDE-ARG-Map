@@ -339,7 +339,7 @@
 Это снова оказались цифры слов BUSY MONSTER.
 </table>
 
-<a id="puzzle-new_4"></a><h4>GLADBLAD: скрытое слово азбукой Морзе на стене</h4>
+<a id="puzzle-new_4"></a><h4>GLADBLAD: скрытое слово азбукой Морзе на уступе</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -1969,7 +1969,7 @@ Huddle 20, собаки 3, блок 20.
 <td colspan=2><a id="player_13"></a><a id="steam-player_13"></a><b>Player-13</b> <sub>11 июля 2016</sub><br>Когда снимки окна 04 не открылись, от Player-13 поступил совет разместить их на radikal.ru.
 </table>
 
-<a id="puzzle-z522"></a><h4>Надписи A10, N7, L08 и B02 в игре</h4>
+<a id="puzzle-z522"></a><h4>Надписи A10N7, L08 и B02 в игре</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -5988,7 +5988,7 @@ Acorn, то есть «жёлудь», по мнению EropKol, относит
 <td colspan=2><a id="mixedracecouplegood"></a><a id="discord-mixedracecouplegood"></a><b>mixedracecouplegood</b> <sub>6 июля 2020</sub><br>По мнению mixedracecouplegood, оставалось дождаться первого показа Project 3.
 </table>
 
-<a id="puzzle-braille_other_signs"></a><h4>69 необъяснённых знаков Брайля в круге Xbox</h4>
+<a id="puzzle-braille_other_signs"></a><h4>Остальные 69 знаков Брайля в круге Xbox</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -9848,7 +9848,7 @@ Playdead нарочно делает их почти случайными, эт�
 К маю удалось собрать нынешние и прежние имена из Discord, Steam и Reddit (4987372).<br>
 Осталось пять строк.<br>
 По мнению 4987372, найти все пять имён вряд ли удастся, ведь люди меняли имена или уходили.<br>
-Теперь на карте указаны имена для 114 из 118 разных строк.
+Теперь на карте указаны имена для 115 из 118 разных строк.
 <tr><td align=center>
 
 <i>[![Сообщение][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567062245708791819)</i>
@@ -10378,7 +10378,7 @@ Playdead нарочно делает их почти случайными, эт�
 <td colspan=2><b>BHKR</b> <sub>8 марта 2023</sub><br>Ответ BHKR: похоже, строки там просто для красоты.
 </table>
 
-<a id="puzzle-contributors_unknown"></a><h4>Четыре неизвестных имени в списке участников на terminal41.link</h4>
+<a id="puzzle-contributors_unknown"></a><h4>Три неизвестных имени в списке участников на terminal41.link</h4>
 <table>
 <tr><td width=132 align=center>
 
