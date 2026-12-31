@@ -1,0 +1,484 @@
+{
+ "version": "9dde31e7",
+ "button": {
+  "en": "Watch how it was solved",
+  "da": "Se, hvordan den blev løst",
+  "ru": "Посмотреть, как решили"
+ },
+ "old": {
+  "glass": {
+   "slug": "03-window-digits",
+   "step": 1
+  },
+  "circle": {
+   "slug": "09-xbox-circle",
+   "step": 1
+  },
+  "acorn": {
+   "slug": "10-pc-acorn-41",
+   "step": 1
+  },
+  "life": {
+   "slug": "10-pc-acorn-41",
+   "step": 6
+  },
+  "noise": {
+   "slug": "12-gate98-six-layers",
+   "step": 1
+  },
+  "stickers": {
+   "slug": "15-sticker-backgrounds",
+   "step": 1
+  },
+  "poem": {
+   "slug": "16-macos-poem",
+   "step": 1
+  },
+  "sound": {
+   "slug": "17-image-wav",
+   "step": 1
+  }
+ },
+ "shows": {
+  "01-bunker-door-code": {
+   "steps": 7,
+   "finds": [
+    {
+     "id": "z375",
+     "slug": "how-open-hidden-bunker-hatch",
+     "step": 1
+    },
+    {
+     "id": "z370",
+     "slug": "fourteen-door-combinations-one-shifted",
+     "step": 7
+    }
+   ]
+  },
+  "02-gladblad-morse-sign": {
+   "steps": 5,
+   "finds": [
+    {
+     "id": "new_4",
+     "slug": "gladblad-hidden-morse-sign-wall",
+     "step": 1
+    }
+   ]
+  },
+  "03-window-digits": {
+   "steps": 7,
+   "finds": [
+    {
+     "id": "glass_03",
+     "slug": "window-03-numbers-pity-this",
+     "step": 1
+    },
+    {
+     "id": "glass_04",
+     "slug": "window-04-numbers-busy-monster",
+     "step": 1
+    },
+    {
+     "id": "glass_4",
+     "slug": "window-4-numbers-manun-kind",
+     "step": 1
+    },
+    {
+     "id": "polybius",
+     "slug": "polybius-square",
+     "step": 2
+    },
+    {
+     "id": "busy_monster",
+     "slug": "busy-monster-answer-window-04",
+     "step": 4
+    },
+    {
+     "id": "manun_kind",
+     "slug": "manun-kind-answer-window-4",
+     "step": 4
+    },
+    {
+     "id": "pity_this",
+     "slug": "pity-this-answer-window-03",
+     "step": 6
+    },
+    {
+     "id": "cummings_poem",
+     "slug": "e-e-cummings-poem",
+     "step": 5
+    }
+   ]
+  },
+  "04-binary-emails": {
+   "steps": 5,
+   "finds": [
+    {
+     "id": "emails",
+     "slug": "two-emails-anthony-t-setrinamaire",
+     "step": 1
+    },
+    {
+     "id": "email_reason_overload",
+     "slug": "second-binary-text-reason-overload",
+     "step": 5
+    },
+    {
+     "id": "email_reason_input",
+     "slug": "first-binary-text-reason-comms-handle",
+     "step": 5
+    }
+   ]
+  },
+  "05-terminal41-hidden-text": {
+   "steps": 6,
+   "finds": [
+    {
+     "id": "aux_hidden",
+     "slug": "hidden-text-hidden-page-load-complete",
+     "step": 1
+    },
+    {
+     "id": "dirs_sys_dat",
+     "slug": "folders-sys-dat",
+     "step": 4
+    }
+   ]
+  },
+  "06-ios-printer-letters": {
+   "steps": 7,
+   "finds": [
+    {
+     "id": "ios_strings",
+     "slug": "ios-printer-24-strings",
+     "step": 1
+    },
+    {
+     "id": "multipleprobesdispatched",
+     "slug": "multipleprobesdispatched",
+     "step": 6
+    }
+   ]
+  },
+  "07-switch-printer": {
+   "steps": 6,
+   "finds": [
+    {
+     "id": "switch_string",
+     "slug": "switch-printer-first-string",
+     "step": 1
+    },
+    {
+     "id": "ctrl_con_discon",
+     "slug": "ctrl-con-discon",
+     "step": 2
+    },
+    {
+     "id": "switch_colour_strings",
+     "slug": "switch-six-strings-controller-colours",
+     "step": 5
+    },
+    {
+     "id": "switch_rgb_codes",
+     "slug": "six-colour-codes-switch",
+     "step": 6
+    }
+   ]
+  },
+  "08-printout-colour-strips": {
+   "steps": 7,
+   "finds": [
+    {
+     "id": "strip_1",
+     "slug": "coloured-strip-first-printer-picture",
+     "step": 1
+    },
+    {
+     "id": "factor_1",
+     "slug": "message-factor-1-security-passed",
+     "step": 4
+    },
+    {
+     "id": "strip_2",
+     "slug": "coloured-strip-second-printer-picture",
+     "step": 6
+    },
+    {
+     "id": "factor_2",
+     "slug": "message-factor-2-security-passed",
+     "step": 6
+    },
+    {
+     "id": "printout_1",
+     "slug": "first-printout",
+     "step": 1
+    },
+    {
+     "id": "printout_2",
+     "slug": "second-printout",
+     "step": 6
+    }
+   ]
+  },
+  "09-xbox-circle": {
+   "steps": 9,
+   "finds": [
+    {
+     "id": "xbox_strings",
+     "slug": "xbox-printer-48-strings",
+     "step": 1
+    },
+    {
+     "id": "xbox_circle",
+     "slug": "circle-xbox-strings",
+     "step": 4
+    },
+    {
+     "id": "braille",
+     "slug": "circle-read-braille",
+     "step": 6
+    },
+    {
+     "id": "newplanetdiscovered",
+     "slug": "newplanetdiscovered",
+     "step": 8
+    },
+    {
+     "id": "braille_typo",
+     "slug": "sign-place-letter-s",
+     "step": 9
+    }
+   ]
+  },
+  "10-pc-acorn-41": {
+   "steps": 9,
+   "finds": [
+    {
+     "id": "pc_strings",
+     "slug": "pc-ps4-printer-41-strings",
+     "step": 1
+    },
+    {
+     "id": "acorn_41",
+     "slug": "acorn-number-41",
+     "step": 3
+    },
+    {
+     "id": "life_step_41",
+     "slug": "game-life-acorn-step-41",
+     "step": 6
+    },
+    {
+     "id": "lifedetected",
+     "slug": "lifedetected",
+     "step": 5
+    }
+   ]
+  },
+  "11-hidden-voice": {
+   "steps": 6,
+   "finds": [
+    {
+     "id": "alpha_channel",
+     "slug": "sound-hidden-transparency-drawing",
+     "step": 1
+    },
+    {
+     "id": "hidden_voice",
+     "slug": "words-hidden-voice-recording",
+     "step": 4
+    }
+   ]
+  },
+  "12-gate98-six-layers": {
+   "steps": 7,
+   "finds": [
+    {
+     "id": "black_pixels",
+     "slug": "black-pixels-000000",
+     "step": 1
+    },
+    {
+     "id": "colour_layers",
+     "slug": "six-hidden-colour-layers",
+     "step": 2
+    },
+    {
+     "id": "layer_020206",
+     "slug": "colour-layer-020206",
+     "step": 3
+    },
+    {
+     "id": "layer_030101",
+     "slug": "colour-layer-030101",
+     "step": 3
+    },
+    {
+     "id": "layer_030303",
+     "slug": "colour-layer-030303",
+     "step": 3
+    },
+    {
+     "id": "layer_050105",
+     "slug": "colour-layer-050105",
+     "step": 3
+    },
+    {
+     "id": "layer_010401",
+     "slug": "colour-layer-010401",
+     "step": 3
+    },
+    {
+     "id": "layer_030300",
+     "slug": "colour-layer-030300",
+     "step": 3
+    },
+    {
+     "id": "shutdown_address",
+     "slug": "all-six-layers-together-shutdown-address",
+     "step": 5
+    },
+    {
+     "id": "planet_48",
+     "slug": "planet-picture-48-48",
+     "step": 6
+    },
+    {
+     "id": "gate_98",
+     "slug": "page-gate-98-big-picture",
+     "step": 1
+    }
+   ]
+  },
+  "13-contributor-hashes": {
+   "steps": 5,
+   "finds": [
+    {
+     "id": "contributors",
+     "slug": "people-who-contributed-solving-arg",
+     "step": 1
+    },
+    {
+     "id": "new_23",
+     "slug": "second-version-contributor-list-backup",
+     "step": 5
+    }
+   ]
+  },
+  "14-acorn-42": {
+   "steps": 7,
+   "finds": [
+    {
+     "id": "saf_bmp_text",
+     "slug": "text-that-bmp-picture",
+     "step": 1
+    },
+    {
+     "id": "acorn_42",
+     "slug": "restored-picture-42-42",
+     "step": 3
+    },
+    {
+     "id": "life_step_42",
+     "slug": "game-life-acorn-step-42",
+     "step": 6
+    }
+   ]
+  },
+  "15-sticker-backgrounds": {
+   "steps": 7,
+   "finds": [
+    {
+     "id": "sticker_backgrounds",
+     "slug": "nine-sticker-backgrounds-give-address",
+     "step": 3
+    },
+    {
+     "id": "z278",
+     "slug": "hidden-marks-stickers",
+     "step": 2
+    },
+    {
+     "id": "page_534brn",
+     "slug": "page-534brn-damaged-picture-text",
+     "step": 7
+    }
+   ]
+  },
+  "16-macos-poem": {
+   "steps": 6,
+   "finds": [
+    {
+     "id": "macos_strings",
+     "slug": "macos-printer-16-strings",
+     "step": 1
+    },
+    {
+     "id": "poem_overlay",
+     "slug": "macos-strings-laid-poem",
+     "step": 2
+    },
+    {
+     "id": "hibernation",
+     "slug": "hibernationinprogressrebootpending",
+     "step": 6,
+     "label": {
+      "en": "Watch how the phrase was read",
+      "da": "Se, hvordan sætningen blev læst",
+      "ru": "Посмотреть, как прочли фразу"
+     }
+    }
+   ]
+  },
+  "17-image-wav": {
+   "steps": 5,
+   "finds": [
+    {
+     "id": "image_wav",
+     "slug": "hidden-sound-image-wav",
+     "step": 1
+    },
+    {
+     "id": "climber_picture",
+     "slug": "picture-sound-610x376",
+     "step": 3
+    }
+   ]
+  },
+  "18-gate98-rick-astley": {
+   "steps": 6,
+   "finds": [
+    {
+     "id": "rick_astley",
+     "slug": "rick-astley-gate-98-picture",
+     "step": 1
+    }
+   ]
+  },
+  "19-gate98-second-address": {
+   "steps": 5,
+   "finds": [
+    {
+     "id": "shutdown_prot_text",
+     "slug": "text-repo-sys-activate-shutdown-prot",
+     "step": 1
+    }
+   ]
+  },
+  "20-the-end": {
+   "steps": 7,
+   "finds": [
+    {
+     "id": "new_37",
+     "slug": "words-end-noise-four-films",
+     "step": 1
+    },
+    {
+     "id": "z604",
+     "slug": "film-slumping-people-game-files",
+     "step": 2
+    }
+   ]
+  }
+ }
+}
