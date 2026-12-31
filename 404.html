@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#0c1013">
 <script>
 const old = /^(.*\/)find\/([\w-]+?)(\.ru)?(?:\.html)?$/.exec(location.pathname)
+const book = /\/data\/files\/(inside-arg-book-(en|ru|da)\.pdf)$/.exec(location.pathname)
 const look = new URLSearchParams(location.search).get('look')
 const chosen = ['place', 'table'].includes(look) ? look : ''
 const showMenu = () => import('/INSIDE-ARG-Map/js/standalone-2a494166.js').catch(() => {})
@@ -43,6 +44,19 @@ document.addEventListener('DOMContentLoaded', () => {
   home.textContent = map
   finds.href = '/INSIDE-ARG-Map/find/index' + (lang === 'en' ? '' : '.' + lang) + '.html'
   finds.textContent = list
+  if (!book) return
+  const [names, said] = {
+    en: [{ en: 'Book in English', ru: 'Book in Russian', da: 'Book in Danish' }, 'The download is starting. If it does not start, press the button.'],
+    ru: [{ en: 'Книга на английском', ru: 'Книга на русском', da: 'Книга на датском' }, 'Загрузка начинается. Если она не началась, нажмите кнопку.'],
+    da: [{ en: 'Bogen på engelsk', ru: 'Bogen på russisk', da: 'Bogen på dansk' }, 'Download begynder nu. Hvis den ikke starter, så tryk på knappen.']
+  }[lang], file = document.createElement('a')
+  document.title = names[book[2]] + ' · INSIDE ARG Map'
+  document.querySelector('h1').textContent = names[book[2]]
+  document.querySelector('p').textContent = said
+  file.href = 'https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/' + book[1]
+  file.textContent = names[book[2]] + ' · PDF'
+  document.querySelector('nav').prepend(file)
+  addEventListener('load', () => location.replace(file.href))
 })
 const picture = /^(.*\/)media\/(large|small|flow)\/([\w-]+?)(-large|-part)?\.(?:avif|webp)$/.exec(location.pathname)
 if (picture) {
@@ -67,6 +81,8 @@ if (picture) {
 <link rel="stylesheet" href="/INSIDE-ARG-Map/find/find.css">
 <style>
 html:root { color-scheme: dark; --ink: #eef2f1; --soft: #c0cbcd; --line: #303a3d; --ground: #07090b; --surface: #0c1013; --link: #69aee0; }
+main > header img { width: 30px; height: 30px; }
+main > header { display: flex; white-space: nowrap; }
 main { display: grid; align-content: center; justify-items: center; gap: 16px; padding: 32px 20px; background: none; }
 header { display: flex; align-items: center; gap: 10px; font: 750 24px/1 Head,sans-serif; }
 h1 { font-size: clamp(40px, 6vw, 64px); }
