@@ -33455,8 +33455,8 @@
    "to": "z50",
    "kind": "answers",
    "why": [
-    "Six breaks in the pattern of the acorn lie on live cells that the figure Acorn has at step 41 of the Game of Life.",
-    "Шесть разрывов в узоре жёлудя лежат на живых клетках, которые фигура Acorn из игры «Жизнь» даёт на шаге 41."
+    "Some breaks in the pattern of the acorn lie on live cells that the figure Acorn has at step 41 of the Game of Life.",
+    "Часть разрывов в узоре жёлудя лежит на живых клетках, которые фигура Acorn из игры «Жизнь» даёт на шаге 41."
    ],
    "sure": 1.0
   },

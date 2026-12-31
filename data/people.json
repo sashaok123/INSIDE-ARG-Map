@@ -34286,20 +34286,20 @@
                   "In the Game of Life cells live and die by fixed rules, and one of its start figures is called Acorn.",
                   "Player 4987372 laid its step 41 over the dots.",
                   "Where a cell meets a dot, the dot goes out.",
-                  "Where there is no dot, a new one lights up.",
+                  "Where a cell meets a dash, a new dot lights up.",
                   "The dots now read LIFE DETECTED."
                 ],
                 "ru": [
                   "В игре «Жизнь» клетки живут и умирают по строгим правилам, и одна из начальных фигур в ней называется Acorn, «жёлудь».",
                   "Её 41-й шаг наложили на точки (игрок 4987372).",
-                  "Где клетка попала на точку, точка гасла, где точки не было, она загоралась.",
+                  "Где клетка попала на точку, точка гасла, а на месте тире точка загоралась.",
                   "Получилось LIFE DETECTED."
                 ],
                 "da": [
                   "I Game of Life lever og dør celler efter faste regler, og en af startfigurerne hedder Acorn.",
                   "Spilleren 4987372 lagde dens trin 41 over prikkerne.",
                   "Hvor en celle rammer en prik, slukkes prikken.",
-                  "Hvor der ikke er en prik, tændes en ny.",
+                  "Hvor en celle rammer en streg, tændes en ny prik.",
                   "Nu siger prikkerne LIFE DETECTED."
                 ]
               },
