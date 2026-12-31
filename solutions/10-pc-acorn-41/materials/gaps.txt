@@ -1,0 +1,29 @@
+# Framed cells of the picture that DAD3ANK posted on 11 July 2018, row and column counted from 1.
+# https://discord.com/channels/460626942190813184/461275582970462209/466750061410517004
+# "break": the pattern asks for a slash and the line has none. "extra": a slash that the pattern does not ask for.
+break 18 22
+break 18 26
+break 19 21
+break 21 24
+break 22 18
+break 22 25
+break 23 4
+break 23 10
+break 23 17
+break 23 24
+break 25 8
+break 25 15
+break 25 21
+break 26 4
+break 26 7
+break 26 14
+break 26 21
+break 26 22
+break 27 4
+break 27 13
+break 27 21
+break 29 10
+extra 24 10
+extra 24 25
+extra 26 8
+extra 28 11
