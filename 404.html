@@ -10,7 +10,7 @@
 const old = /^(.*\/)find\/([\w-]+?)(\.ru)?(?:\.html)?$/.exec(location.pathname)
 const look = new URLSearchParams(location.search).get('look')
 const chosen = ['place', 'table'].includes(look) ? look : ''
-const showMenu = () => import('/INSIDE-ARG-Map/js/standalone-37c20ee9.js').catch(() => {})
+const showMenu = () => import('/INSIDE-ARG-Map/js/standalone-90791fb3.js').catch(() => {})
 if (old) {
   const target = new URL(old[1], location.href)
   target.searchParams.set('lang', old[3] ? 'ru' : 'en')

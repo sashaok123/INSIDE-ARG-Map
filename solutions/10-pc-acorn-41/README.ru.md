@@ -343,6 +343,10 @@ redclover выкладывает порядок строк текстом.<br>
 Делает 41 шаг фигуры Acorn и накладывает её на жёлудь<br>
 Восстановлено для этой карты, основа: 4987372 и Pitch Bright<br>
 <picture><img src="../../.github/readme/people-discord-4987372.avif" width="24" align="absmiddle" alt="4987372"></picture>&nbsp;<b>4987372</b> &nbsp;<sub>25 июня 2021</sub></td></tr>
+<tr><td align="center" valign="middle"><a href="scripts/gaps_41.py"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · scripts/gaps_41.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/466750061410517004"><img src="../../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Сообщение · Discord, 11 июля 2018, DAD3ANK"></a></td><td colspan="2" valign="middle"><b><code>scripts/gaps_41.py</code></b><br>
+Сценарий считает, сколько разрывов узора попадает на буквы и на живые клетки. Таблица разрывов: <a href="materials/gaps.txt"><code>materials/gaps.txt</code></a>. Сделано для этой карты по картинке пользователя с ником DAD3ANK.<br>
+<picture><img src="../../.github/readme/people-discord-dad3ank.avif" width="24" align="absmiddle" alt="DAD3ANK"></picture>&nbsp;<b>DAD3ANK</b> &nbsp;<sub>11 июля 2018</sub></td></tr>
 <tr><td align="center" valign="middle"><a href="tools/move_lines.html"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · tools/move_lines.html"></a></td><td colspan="2" valign="middle"><b><code>tools/move_lines.​html</code></b><br>
 Страница, где строки можно двигать руками, открывается в любом браузере<br>
 Сделано для этой карты</td></tr>

@@ -340,6 +340,10 @@ Genskabt til kortet efter Neuralzen, Pitch Bright, LukeFZ og redclover<br>
 Kører Acorn i 41 trin og lægger resultatet over agernet<br>
 Genskabt til kortet efter 4987372 og Pitch Bright<br>
 <picture><img src="../../.github/readme/people-discord-4987372.avif" width="24" align="absmiddle" alt="4987372"></picture>&nbsp;<b>4987372</b> &nbsp;<sub>25. juni 2021</sub></td></tr>
+<tr><td align="center" valign="middle"><a href="scripts/gaps_41.py"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · scripts/gaps_41.py"></a><br>
+<a href="https://discord.com/channels/460626942190813184/461275582970462209/466750061410517004"><img src="../../.github/readme/links/link-inline-message-da.avif" height="28" alt="Besked · Discord, 11. juli 2018, DAD3ANK"></a></td><td colspan="2" valign="middle"><b><code>scripts/gaps_41.py</code></b><br>
+Scriptet tæller, hvor mange brud i mønsteret der falder på bogstaver og på levende celler. Tabellen over bruddene er <a href="materials/gaps.txt"><code>materials/gaps.txt</code></a>. Lavet til dette kort ud fra et billede af DAD3ANK.<br>
+<picture><img src="../../.github/readme/people-discord-dad3ank.avif" width="24" align="absmiddle" alt="DAD3ANK"></picture>&nbsp;<b>DAD3ANK</b> &nbsp;<sub>11. juli 2018</sub></td></tr>
 <tr><td align="center" valign="middle"><a href="tools/move_lines.html"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · tools/move_lines.html"></a></td><td colspan="2" valign="middle"><b><code>tools/move_lines.​html</code></b><br>
 Side til at flytte tegnrækkerne i hånden, åbner i enhver browser<br>
 Lavet til kortet</td></tr>
