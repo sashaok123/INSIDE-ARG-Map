@@ -5205,7 +5205,7 @@ Igen ingenting.
 <td colspan=2><b>4987372</b> <sub>10. juni 2021</sub><br>I Game of Life lever og dør celler efter faste regler, og en af startfigurerne hedder Acorn.<br>
 4987372 lagde dens trin 41 over prikkerne.<br>
 Hvor en celle rammer en prik, slukkes prikken.<br>
-Hvor der ikke er en prik, tændes en ny.<br>
+Hvor en celle rammer en streg, tændes en ny prik.<br>
 Nu siger prikkerne LIFE DETECTED.
 <tr><td align=center>
 
