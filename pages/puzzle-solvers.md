@@ -338,7 +338,7 @@ No digits could be made out.
 They were the digits of BUSY MONSTER again.
 </table>
 
-<a id="puzzle-new_4"></a><h4>GLADBLAD: hidden Morse sign on a wall</h4>
+<a id="puzzle-new_4"></a><h4>GLADBLAD: hidden Morse sign on a ledge</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -1946,7 +1946,7 @@ The next day i_hate_drm cannot open them, because the hosting asks for a login, 
 <td colspan=2><a id="player_13"></a><a id="steam-player_13"></a><b>Player-13</b> <sub>July 11, 2016</sub><br>When players could not open the screenshots of window 04, Player-13 suggested sharing them on radikal.ru.
 </table>
 
-<a id="puzzle-z522"></a><h4>The marks A10, N7, L08 and B02 in the game</h4>
+<a id="puzzle-z522"></a><h4>The marks A10N7, L08 and B02 in the game</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -5931,7 +5931,7 @@ ghaith answered: nothing.
 <td colspan=2><a id="mixedracecouplegood"></a><a id="discord-mixedracecouplegood"></a><b>mixedracecouplegood</b> <sub>July 6, 2020</sub><br>In the view of mixedracecouplegood, all that remained was to wait for the studio to show Project 3 for the first time.
 </table>
 
-<a id="puzzle-braille_other_signs"></a><h4>69 unexplained Braille signs in the Xbox circle</h4>
+<a id="puzzle-braille_other_signs"></a><h4>The other 69 Braille signs in the Xbox circle</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -6745,7 +6745,7 @@ khbat thought that spamming would not be a solution.
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/692795250007081028)</i>
 
-<td colspan=2><b>Raezores</b> <sub>March 26, 2020</sub><br>Raezores found the code 8BIT-1324-02 on the front of the cover and asked if it means anything.
+<td colspan=2><b>Raezores</b> <sub>March 26, 2020</sub><br>Raezores found the code 8BIT-1324-02 on the back of the case and asked if it means anything.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552112906647248959)</i>
@@ -9771,7 +9771,7 @@ At least one unknown line got its name there.
 4987372 collected current and former names from Discord, Steam and Reddit.<br>
 By May, five entries still lacked names.<br>
 4987372 doubted that players could identify all five because some contributors had changed names or left.<br>
-The map now lists names for 114 of the 118 distinct entries.
+The map now lists names for 115 of the 118 distinct entries.
 <tr><td align=center>
 
 <i>[![Message][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567062245708791819)</i>
@@ -10297,7 +10297,7 @@ It contains 48 signs.
 <td colspan=2><b>BHKR</b> <sub>March 8, 2023</sub><br>BHKR&#x27;s answer: the lines seem to be there just for looks.
 </table>
 
-<a id="puzzle-contributors_unknown"></a><h4>Four unknown names in the list of contributors on terminal41.link</h4>
+<a id="puzzle-contributors_unknown"></a><h4>Three unknown names in the list of contributors on terminal41.link</h4>
 <table>
 <tr><td width=132 align=center>
 

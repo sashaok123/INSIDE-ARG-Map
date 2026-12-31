@@ -338,7 +338,7 @@ Man kunne ikke tyde nogen cifre.
 Det var cifrene til BUSY MONSTER igen.
 </table>
 
-<a id="puzzle-new_4"></a><h4>GLADBLAD: skjult morsetekst på en væg</h4>
+<a id="puzzle-new_4"></a><h4>GLADBLAD: skjult morsetekst på en afsats</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -1948,7 +1948,7 @@ Dagen efter kunne i_hate_drm ikke åbne dem, fordi billedtjenesten krævede logi
 <td colspan=2><a id="player_13"></a><a id="steam-player_13"></a><b>Player-13</b> <sub>11. juli 2016</sub><br>Da spillerne ikke kunne åbne billederne af vindue 04, foreslog Player-13 at dele dem på radikal.ru.
 </table>
 
-<a id="puzzle-z522"></a><h4>Mærkerne A10, N7, L08 og B02 i spillet</h4>
+<a id="puzzle-z522"></a><h4>Mærkerne A10N7, L08 og B02 i spillet</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -5934,7 +5934,7 @@ ghaith svarede: ingenting.
 <td colspan=2><a id="mixedracecouplegood"></a><a id="discord-mixedracecouplegood"></a><b>mixedracecouplegood</b> <sub>6. juli 2020</sub><br>mixedracecouplegood mente, at man måtte vente, til studiet viste Project 3 for første gang.
 </table>
 
-<a id="puzzle-braille_other_signs"></a><h4>69 uforklarede tegn i punktskrift i Xbox-cirklen</h4>
+<a id="puzzle-braille_other_signs"></a><h4>69 andre tegn i punktskrift i Xbox-cirklen</h4>
 <table>
 <tr><td width=132 align=center>
 
@@ -6750,7 +6750,7 @@ khbat troede ikke, at spam ville være løsningen.
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/692795250007081028)</i>
 
-<td colspan=2><b>Raezores</b> <sub>26. marts 2020</sub><br>Raezores fandt koden 8BIT-1324-02 på forsiden af coveret og spurgte, om den betyder noget.
+<td colspan=2><b>Raezores</b> <sub>26. marts 2020</sub><br>Raezores fandt koden 8BIT-1324-02 på bagsiden af æsken og spurgte, om den betyder noget.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/1552112906647248959)</i>
@@ -9781,7 +9781,7 @@ Mindst én ukendt linje fik sit navn dér.
 4987372 samlede nuværende og tidligere navne fra Discord, Steam og Reddit.<br>
 I maj manglede der stadig fem navne.<br>
 4987372 tvivlede på, at man kunne finde alle fem, fordi folk havde skiftet navn eller var gået.<br>
-Kortet har nu navne til 114 af de 118 forskellige linjer.
+Kortet har nu navne til 115 af de 118 forskellige linjer.
 <tr><td align=center>
 
 <i>[![Besked][p0]](https://discord.com/channels/460626942190813184/461275582970462209/567062245708791819)</i>
@@ -10309,7 +10309,7 @@ Den består af 48 tegn.
 <td colspan=2><b>BHKR</b> <sub>8. marts 2023</sub><br>BHKRs svar: Linjerne er der vist kun for udseendets skyld.
 </table>
 
-<a id="puzzle-contributors_unknown"></a><h4>Fire ukendte navne på listen over bidragydere på terminal41.link</h4>
+<a id="puzzle-contributors_unknown"></a><h4>Tre ukendte navne på listen over bidragydere på terminal41.link</h4>
 <table>
 <tr><td width=132 align=center>
 

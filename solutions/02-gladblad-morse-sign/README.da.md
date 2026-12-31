@@ -10,14 +10,14 @@
 
 <div align="center">
 
-# Sådan læser du GLADBLAD på væggen
+# Sådan læser du GLADBLAD på afsatsen
 
 </div>
 
 <p align="center"><b>I INSIDE kommer et svagt skilt til syne ved ubåden.</b></p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Spillerne læste de otte bogstaver flere år før de fandt væggen.</b></td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Spillerne læste de otte bogstaver flere år før de fandt afsatsen.</b></td></tr>
 </table>
 
 <p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=gladblad-hidden-morse-sign-wall"><img src="../../.github/readme/links/jump-puzzle-map-da.avif" width="449" alt="Gåden på kortet"></a> <a href="../README.da.md"><img src="../../.github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a></p>
@@ -49,7 +49,7 @@ python scripts/morse_sign.py
 <tr><td width="72" align="center" valign="middle"><picture><img src="../../.github/readme/icons/tip.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Godt råd</b><br>
 Sammenlign <code>out</code> med facit.<br>
 Scriptet bruger mellemrummene i filen.<br>
-Det finder ikke væggen.</td></tr>
+Det finder ikke afsatsen.</td></tr>
 </table>
 
 <p align="center"><a href="result"><img src="../../.github/readme/links/jump-results-da.avif" width="449" alt="Resultater"></a></p>
@@ -160,7 +160,7 @@ Hvad betyder ordet?<br>
 Det spurgte <b>xzs</b> om den 8. juli 2016.<br>
 Den 16. juli knyttede Talhante ordet til en grafikers hjemmeside.<br>
 Den 22. september 2026 nævnte pex navnet Tobias Biehl.<br>
-Indlæggene forklarer ikke, hvorfor ordet står på væggen.</td></tr>
+Indlæggene forklarer ikke, hvorfor ordet står på afsatsen.</td></tr>
 </table>
 
 <picture><img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt=""></picture>

@@ -10,14 +10,14 @@
 
 <div align="center">
 
-# Как прочитать GLADBLAD на стене
+# Как прочитать GLADBLAD на уступе
 
 </div>
 
 <p align="center"><b>В INSIDE у подводной лодки проступает еле заметная надпись.</b></p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Игроки прочитали восемь букв за несколько лет до того, как нашли стену.</b></td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src="../../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Игроки прочитали восемь букв за несколько лет до того, как нашли уступ.</b></td></tr>
 </table>
 
 <p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=gladblad-hidden-morse-sign-wall"><img src="../../.github/readme/links/jump-puzzle-map-ru.avif" width="449" alt="Эта загадка на карте"></a> <a href="../README.ru.md"><img src="../../.github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a></p>
@@ -163,7 +163,7 @@ python scripts/morse_sign.py
 Этот вопрос есть в сообщении <b>xzs</b> от 8 июля 2016 года.<br>
 16 июля в ответе Talhante появилась ссылка на сайт художника.<br>
 22 сентября 2026 года в записи pex указано имя Tobias Biehl.<br>
-Зачем слово поместили на стену, в переписке не сказано.</td></tr>
+Зачем слово поместили на уступ, в переписке не сказано.</td></tr>
 </table>
 
 <picture><img src="../../.github/readme/links/divider-solutions-game_world-1.svg" width="100%" alt=""></picture>

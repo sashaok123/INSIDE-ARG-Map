@@ -88,12 +88,12 @@ A yellow question mark indicates an unsolved puzzle.</td></tr>
 <summary><b>What the labels on the 319 cards mean</b></summary>
 
 <table>
-<tr><td width="230" valign="middle"><b>Solved · 113</b></td><td width="685" valign="middle">Another player repeated the result, a site accepted the answer or the game shows it.</td></tr>
-<tr><td width="230" valign="middle"><b>Has an answer · 35</b></td><td width="685" valign="middle">There is evidence for an answer, but part of it still needs proof.</td></tr>
-<tr><td width="230" valign="middle"><b>Not solved · 30</b></td><td width="685" valign="middle">The puzzle is still open.</td></tr>
+<tr><td width="230" valign="middle"><b>Solved · 116</b></td><td width="685" valign="middle">Another player repeated the result, a site accepted the answer or the game shows it.</td></tr>
+<tr><td width="230" valign="middle"><b>Has an answer · 38</b></td><td width="685" valign="middle">There is evidence for an answer, but part of it still needs proof.</td></tr>
+<tr><td width="230" valign="middle"><b>Not solved · 23</b></td><td width="685" valign="middle">The puzzle is still open.</td></tr>
 <tr><td width="230" valign="middle"><b>Not decided · 72</b></td><td width="685" valign="middle">The evidence neither confirms nor rules out an idea or detail.</td></tr>
 <tr><td width="230" valign="middle"><b>Refuted · 30</b></td><td width="685" valign="middle">The evidence shows why the idea was wrong.</td></tr>
-<tr><td width="230" valign="middle"><b>Closed · 7</b></td><td width="685" valign="middle">A check is no longer possible.</td></tr>
+<tr><td width="230" valign="middle"><b>Closed · 8</b></td><td width="685" valign="middle">A check is no longer possible.</td></tr>
 </table>
 
 <p><sub>The other 32 cards describe 28 pages, two sources and two objects.</sub></p>

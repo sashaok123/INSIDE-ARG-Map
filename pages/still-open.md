@@ -10,13 +10,13 @@
 
 <h1><picture><img src="../.github/readme/head-open-en.avif" width="100%" alt="Not solved yet"></picture></h1>
 
-<p align="center"><b>The map lists 30 unsolved puzzles.</b></p>
+<p align="center"><b>The map lists 23 unsolved puzzles.</b></p>
 
 <table>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>The puzzles</b><br>
 Each puzzle below has a next step you can try.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The question</b><br>
-The map also lists 70 other open questions under “Not decided”.<br>
+The map also lists 72 other open questions under “Not decided”.<br>
 They cover details and ideas that players still need to check.</td></tr>
 </table>
 
@@ -31,13 +31,13 @@ They cover details and ideas that players still need to check.</td></tr>
 </p>
 
 <p align="center"><b>Signs and strings</b><br>
-<a href="#stickers"><img src="../.github/readme/links/link-toc-still-stickers-en.avif" height="28" alt="The signs on the stickers"></a> <a href="#short"><img src="../.github/readme/links/link-toc-still-short-en.avif" height="28" alt="The short strings of the printer"></a> <a href="#reboot"><img src="../.github/readme/links/link-toc-still-reboot-en.avif" height="28" alt="Reboot pending"></a></p>
+<a href="#stickers"><img src="../.github/readme/links/link-toc-still-stickers-en.avif" height="28" alt="The signs on the stickers"></a> <a href="#short"><img src="../.github/readme/links/link-toc-still-short-en.avif" height="28" alt="The short strings of the printer"></a></p>
 
 <p align="center"><b>In the game and on the cover</b><br>
 <a href="#acorn43"><img src="../.github/readme/links/link-toc-still-acorn43-en.avif" height="28" alt="Two acorns on Android"></a> <a href="#ford"><img src="../.github/readme/links/link-toc-still-ford-en.avif" height="28" alt="Fordsjh Gjfhdfdjfhd Ujhdfr B02"></a> <a href="#lamps"><img src="../.github/readme/links/link-toc-still-lamps-en.avif" height="28" alt="The lamp board"></a> <a href="#cover"><img src="../.github/readme/links/link-toc-still-cover-en.avif" height="28" alt="The cover of the PS4 edition"></a></p>
 
 <p align="center"><b>Data, names and other puzzles</b><br>
-<a href="#data"><img src="../.github/readme/links/link-toc-still-data-en.avif" height="28" alt="The damaged data"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-en.avif" height="28" alt="Four names"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-en.avif" height="28" alt="The other puzzles"></a></p>
+<a href="#data"><img src="../.github/readme/links/link-toc-still-data-en.avif" height="28" alt="The damaged data"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-en.avif" height="28" alt="Three names"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-en.avif" height="28" alt="The other puzzles"></a></p>
 
 <a id="stickers"></a>
 
@@ -122,39 +122,6 @@ If it works for only one of the two, it is probably chance.</td></tr>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-2.svg" width="100%" alt=""></picture>
-
-<a id="reboot"></a>
-
-<div align="center">
-
-## Reboot pending
-
-</div>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=hibernationinprogressrebootpending"><img src="../.github/readme/small/hibernation-large.avif" width="838" alt="Above are the last words of terminal41.link. Below is the phrase from the macOS printer, divided into words."></a><br>
-<sub>Above are the last words of terminal41.link.<br>
-Below is the phrase from the macOS printer, divided into words.<br>
-Drawing for this map, text from the saved page of terminal41.link</sub>
-</p>
-
-<table>
-<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 4 October 2026 · flowchart"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-darkmatter.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 October 2026 · flowchart</sub><br>
-On 25 June 2020 <picture><img src="../.github/readme/people-discord-mykonos.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> read “hibernation in progress reboot pending” in the Mac printer strings.<br>
-By then terminal41.link had closed.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The question</b><br>
-The phrase produced no response on playdead.com.<br>
-What would trigger a reboot?</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
-watch playdead.com and terminal41.link, above all when the studio shows its next game.<br>
-If a page with a field appears, try the phrase there.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=hibernationinprogressrebootpending"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. HIBERNATIONINPROGRESSREBOOTPENDING"></a>
-</p>
-
-<picture><img src="../.github/readme/links/divider-still-open-1.svg" width="100%" alt=""></picture>
 
 <a id="acorn43"></a>
 
@@ -353,16 +320,12 @@ Much of the rest looks like part of an image.</td></tr>
 <tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=damaged-picture-5000-pixels-wide-saf-dat"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="The image 5000 pixels wide"></a></td><td colspan="2" valign="middle"><b>The image 5000 pixels wide</b><br>
 Both <picture><img src="../.github/readme/people-discord-iv.avif" width="24" align="absmiddle" alt="iV"></picture>&nbsp;<b>iV</b> and <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> calculated a width of 5000 pixels.<br>
 What does it show?</td></tr>
-<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=what-damaged-jpeg-shows"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Damaged JPEG from page 534brn"></a></td><td colspan="2" valign="middle"><b>Damaged JPEG from page 534brn</b><br>
-The address on the stickers led to a different damaged image on page 534brn.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
-Compare the colors in the image from saf_dat_col with other images from terminal41.link.<br>
-The JPEG on page 534brn was already damaged on the site.<br>
-Look for an independent copy of that image.</td></tr>
+Compare the colors in the image from saf_dat_col with other images from terminal41.link.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=what-damaged-jpeg-shows"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. Damaged JPEG from page 534brn"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=damaged-picture-5000-pixels-wide-saf-dat"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. The image 5000 pixels wide"></a>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-2.svg" width="100%" alt=""></picture>
@@ -371,28 +334,28 @@ Look for an independent copy of that image.</td></tr>
 
 <div align="center">
 
-## Four names
+## Three names
 
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Four hashes without a name."></a><br>
-<sub>Four hashes without a name.</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Three hashes without a name."></a><br>
+<sub>Three hashes without a name.</sub>
 </p>
 
 <table>
 <tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/461275582970462209/1502976545747107902"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. EropKol · 10 May 2026 · five entries at the time"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-eropkol.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> &nbsp;<sub>10 May 2026 · five entries at the time</sub><br>
 Drawing for this map, lines from the saved page</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The question</b><br>
-Players have matched names to 114 of the 118 distinct entries on the thank-you page of terminal41.link.<br>
-Which four names are missing?</td></tr>
+Players have matched names to 115 of the 118 distinct entries on the thank-you page of terminal41.link.<br>
+Which three names are missing?</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
 Did you help in 2018 or April 2019?<br>
 Share a link to your public post from that time.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. Four unknown names in the list of contributors on terminal41.link"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. Three unknown names in the list of contributors on terminal41.link"></a>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-1.svg" width="100%" alt=""></picture>
@@ -542,21 +505,6 @@ look for a rule that turns it into 7hg553 or 89B from the drawing of Facility 89
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=last-edited-16-december-2016"><img src="../media/flow/exif_edited.avif" width="260" alt="Picture from page 534brn: the second date, 16 December 2016"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>16 December 2016</b><br>
-A second date in the damaged picture from the sticker page.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
-compare it with the concept art that Playdead posted on that day.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=last-edited-16-december-2016"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 16 December 2016"></a>
-</p>
-
-<p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=black-rectangles-dotted-line-gate-98"><img src="../media/flow/black_rectangles.avif" width="260" alt="Black rectangles and a dotted line in the gate/98 picture"></a>
 </p>
 
@@ -584,70 +532,6 @@ look for a column of 46 signs or a row of twelve dots on the other saved pages.<
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=column-x-dots-page-terminateall"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. terminateall"></a>
-</p>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=cipher"><img src="../.github/readme/small/for_cipher.avif" width="240" alt="FOR_ CIPHER"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>FOR_ CIPHER</b><br>
-One letter on the acorn marked 42 is unclear.<br>
-Does the text refer to the inscription ending in B02?</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
-Look for an earlier copy of the acorn.<br>
-The known copy lacks one pixel.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=cipher"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. FOR_ CIPHER"></a>
-</p>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=69-other-signs-braille-circle"><img src="../.github/readme/small/braille_other_signs.avif" width="240" alt="69 more Braille signs"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>69 more Braille signs</b><br>
-The Xbox circle has 69 signs outside the word <code>NEWPLANETDISCOVERED</code>.<br>
-What are they for?</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
-Look for the Braille chart the developers used and compare the eleven patterns with it.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=69-other-signs-braille-circle"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. 69 more Braille signs"></a>
-</p>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=author-anset"><img src="../.github/readme/small/exif_author.avif" width="240" alt="AnSet"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>AnSet</b><br>
-The damaged picture from page 534brn lists AnSet as its author.<br>
-Who signed it?</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
-Look for a copy of the picture with the original author field intact.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=author-anset"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. AnSet"></a>
-</p>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=anthony-t-setrinamaire"><img src="../.github/readme/small/setrinamaire.avif" width="240" alt="Anthony T. Setrinamairé"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Anthony T. Setrinamairé</b><br>
-In December 2025 <picture><img src="../.github/readme/people-discord-eropkol.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> suggested that AnSet might be short for the name of the email sender.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Next step:</b><br>
-Look for another file that lists both names together.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=anthony-t-setrinamaire"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. Anthony T. Setrinamairé"></a>
 </p>
 
 <table>

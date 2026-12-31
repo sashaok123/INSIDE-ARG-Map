@@ -30,9 +30,9 @@
 Papir og et håndtag<br>
 <a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../.github/readme/links/link-inline-youtube-da.avif" height="28" alt="Kommentar · YouTube, 29. juni 2016, ZZZZZZach"></a></td><td width="700" colspan="2" valign="middle"><strong>01. Koden til bunkerdøren under majsmarken</strong> <sub>let</sub><br>
 <picture><img src="../.github/readme/people-youtube-zzzzzzach.avif" width="24" align="absmiddle" alt="ZZZZZZach"></picture>&nbsp;<b>ZZZZZZach</b> &nbsp;<sub>29. juni 2016</sub></td></tr>
-<tr><td align="center" valign="middle"><a href="02-gladblad-morse-sign/README.da.md"><img src="02-gladblad-morse-sign/result/2_letters.png" width="320" alt="02. Sådan læser du GLADBLAD på væggen. De otte grupper danner GLADBLAD"></a><br>
+<tr><td align="center" valign="middle"><a href="02-gladblad-morse-sign/README.da.md"><img src="02-gladblad-morse-sign/result/2_letters.png" width="320" alt="02. Sådan læser du GLADBLAD på afsatsen. De otte grupper danner GLADBLAD"></a><br>
 Morsealfabet<br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 8. juli 2016, xzs"></a></td><td colspan="2" valign="middle"><strong>02. Sådan læser du GLADBLAD på væggen</strong> <sub>let</sub><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 8. juli 2016, xzs"></a></td><td colspan="2" valign="middle"><strong>02. Sådan læser du GLADBLAD på afsatsen</strong> <sub>let</sub><br>
 <picture><img src="../.github/readme/people-steam-xzs.avif" width="24" align="absmiddle" alt="xzs"></picture>&nbsp;<b>xzs</b> &nbsp;<sub>8. juli 2016</sub></td></tr>
 <tr><td align="center" valign="middle"><a href="03-window-digits/README.da.md"><img src="03-window-digits/result/2_glass_04.png" width="320" alt="03. Tallene på laboratoriets tre vinduer. På vindue 04 står der BUSY MONSTER"></a><br>
 Ternet papir<br>

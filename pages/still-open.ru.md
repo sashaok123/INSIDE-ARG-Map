@@ -10,13 +10,13 @@
 
 <h1><picture><img src="../.github/readme/head-open-ru.avif" width="100%" alt="Ещё не решено"></picture></h1>
 
-<p align="center"><b>На карте 30 нерешённых загадок.</b></p>
+<p align="center"><b>На карте 23 нерешённые загадки.</b></p>
 
 <table>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Загадки</b><br>
 Для каждой здесь есть совет, что проверить дальше.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Вопрос</b><br>
-В разделе «Не выяснено» есть ещё 70 вопросов.<br>
+В разделе «Не выяснено» есть ещё 72 вопроса.<br>
 В нём собраны детали и догадки, которые ещё нужно проверить.</td></tr>
 </table>
 
@@ -31,13 +31,13 @@
 </p>
 
 <p align="center"><b>Знаки и строки</b><br>
-<a href="#stickers"><img src="../.github/readme/links/link-toc-still-stickers-ru.avif" height="28" alt="Знаки на стикерах"></a> <a href="#short"><img src="../.github/readme/links/link-toc-still-short-ru.avif" height="28" alt="Короткие строки принтера"></a> <a href="#reboot"><img src="../.github/readme/links/link-toc-still-reboot-en.avif" height="28" alt="Reboot pending"></a></p>
+<a href="#stickers"><img src="../.github/readme/links/link-toc-still-stickers-ru.avif" height="28" alt="Знаки на стикерах"></a> <a href="#short"><img src="../.github/readme/links/link-toc-still-short-ru.avif" height="28" alt="Короткие строки принтера"></a></p>
 
 <p align="center"><b>В игре и на обложке</b><br>
 <a href="#acorn43"><img src="../.github/readme/links/link-toc-still-acorn43-ru.avif" height="28" alt="Два жёлудя на Android"></a> <a href="#ford"><img src="../.github/readme/links/link-toc-still-ford-en.avif" height="28" alt="Fordsjh Gjfhdfdjfhd Ujhdfr B02"></a> <a href="#lamps"><img src="../.github/readme/links/link-toc-still-lamps-ru.avif" height="28" alt="Щит с лампами"></a> <a href="#cover"><img src="../.github/readme/links/link-toc-still-cover-ru.avif" height="28" alt="Обложка издания для PS4"></a></p>
 
 <p align="center"><b>Данные, имена и другие загадки</b><br>
-<a href="#data"><img src="../.github/readme/links/link-toc-still-data-ru.avif" height="28" alt="Испорченные данные"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-ru.avif" height="28" alt="Четыре имени"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-ru.avif" height="28" alt="Остальные загадки"></a></p>
+<a href="#data"><img src="../.github/readme/links/link-toc-still-data-ru.avif" height="28" alt="Испорченные данные"></a> <a href="#names"><img src="../.github/readme/links/link-toc-still-names-ru.avif" height="28" alt="Три имени"></a> <a href="#more"><img src="../.github/readme/links/link-toc-still-more-ru.avif" height="28" alt="Остальные загадки"></a></p>
 
 <a id="stickers"></a>
 
@@ -122,39 +122,6 @@
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-2.svg" width="100%" alt=""></picture>
-
-<a id="reboot"></a>
-
-<div align="center">
-
-## Reboot pending
-
-</div>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=hibernationinprogressrebootpending"><img src="../.github/readme/small/hibernation-large.avif" width="838" alt="Сверху последние слова terminal41.link, снизу фраза с принтера на macOS, разделённая на слова."></a><br>
-<sub>Сверху последние слова terminal41.link, снизу фраза с принтера на macOS, разделённая на слова.<br>
-Рисунок для этой карты, текст с сохранённой страницы terminal41.link</sub>
-</p>
-
-<table>
-<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-ru.avif" height="28" alt="Discord. DarkMatter · 4 октября 2026 года · схема"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-darkmatter.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 октября 2026 года · схема</sub><br>
-25 июня 2020 года в строках принтера на Mac удалось прочитать «hibernation in progress reboot pending» (<picture><img src="../.github/readme/people-discord-mykonos.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b>).<br>
-Это значит «идёт гибернация, ожидается перезагрузка».<br>
-К тому времени terminal41.link уже закрылся.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Вопрос</b><br>
-Сайт playdead.com на фразу не ответил.<br>
-Что может запустить перезагрузку?</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
-Следите за playdead.com и terminal41.link, особенно когда студия покажет новую игру.<br>
-Если появится страница с полем для ввода, попробуйте ввести эту фразу.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=hibernationinprogressrebootpending"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. HIBERNATIONINPROGRESSREBOOTPENDING"></a>
-</p>
-
-<picture><img src="../.github/readme/links/divider-still-open-1.svg" width="100%" alt=""></picture>
 
 <a id="acorn43"></a>
 
@@ -356,16 +323,12 @@
 <tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=damaged-picture-5000-pixels-wide-saf-dat"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Картинка шириной 5000 пикселей"></a></td><td colspan="2" valign="middle"><b>Картинка шириной 5000 пикселей</b><br>
 По расчётам <picture><img src="../.github/readme/people-discord-iv.avif" width="24" align="absmiddle" alt="iV"></picture>&nbsp;<b>iV</b> и <picture><img src="../media/faces/5fc54e409c5e9f18.avif" width="24" align="absmiddle" alt="Kappa"></picture>&nbsp;<b>Kappa</b> её ширина составляет 5000 пикселей.<br>
 Что на картинке?</td></tr>
-<tr><td align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=what-damaged-jpeg-shows"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Повреждённый JPEG со страницы 534brn"></a></td><td colspan="2" valign="middle"><b>Повреждённый JPEG со страницы 534brn</b><br>
-Адрес со стикеров привёл на страницу 534brn с другой повреждённой картинкой.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
-Сравните цвета картинки из saf_dat_col с цветами других изображений с terminal41.link.<br>
-На страницу 534brn попал уже повреждённый файл JPEG.<br>
-Поищите копию этой картинки в другом источнике.</td></tr>
+Сравните цвета картинки из saf_dat_col с цветами других изображений с terminal41.link.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=what-damaged-jpeg-shows"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. Повреждённый JPEG со страницы 534brn"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=damaged-picture-5000-pixels-wide-saf-dat"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. Картинка шириной 5000 пикселей"></a>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-2.svg" width="100%" alt=""></picture>
@@ -374,13 +337,13 @@
 
 <div align="center">
 
-## Четыре имени
+## Три имени
 
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Четыре хеша, к которым не нашлось имени."></a><br>
-<sub>Четыре хеша, к которым не нашлось имени.</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=five-names-nobody-has-recognised"><img src="../.github/readme/small/contributors_unknown-large.avif" width="838" alt="Три хеша, к которым не нашлось имени."></a><br>
+<sub>Три хеша, к которым не нашлось имени.</sub>
 </p>
 
 <table>
@@ -388,7 +351,7 @@
 Рисунок для этой карты, строки сохранённой страницы</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/question.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Вопрос</b><br>
 На странице благодарностей terminal41.link было 118 разных записей.<br>
-Для 114 из них игроки нашли имена.<br>
+Для 115 из них игроки нашли имена.<br>
 Каких четырёх имён не хватает?</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
 Вы помогали в 2018 году или в апреле 2019 года?<br>
@@ -396,7 +359,7 @@
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. Четыре неизвестных имени в списке участников на terminal41.link"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=five-names-nobody-has-recognised"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. Три неизвестных имени в списке участников на terminal41.link"></a>
 </p>
 
 <picture><img src="../.github/readme/links/divider-still-open-1.svg" width="100%" alt=""></picture>
@@ -545,21 +508,6 @@
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=last-edited-16-december-2016"><img src="../media/flow/exif_edited.avif" width="260" alt="Картинка со страницы 534brn: вторая дата, 16 декабря 2016 года"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>16 декабря 2016 года</b><br>
-Вторая дата в повреждённой картинке со страницы стикеров.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
-Сравните картинку с рисунком, который Playdead выложила в тот день.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=last-edited-16-december-2016"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. 16 декабря 2016 года"></a>
-</p>
-
-<p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=black-rectangles-dotted-line-gate-98"><img src="../media/flow/black_rectangles.avif" width="260" alt="Чёрные прямоугольники и пунктир в картинке gate/98"></a>
 </p>
 
@@ -587,72 +535,6 @@
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=column-x-dots-page-terminateall"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. terminateall"></a>
-</p>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=cipher"><img src="../.github/readme/small/for_cipher.avif" width="240" alt="FOR_ CIPHER"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>FOR_ CIPHER</b><br>
-На жёлуде с числом 42 не разобрать одну букву.<br>
-Связаны ли эти слова с надписью, которая заканчивается на B02?</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
-Поищите более раннюю копию картинки.<br>
-В известной копии не хватает одного пикселя.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=cipher"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. FOR_ CIPHER"></a>
-</p>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=69-other-signs-braille-circle"><img src="../.github/readme/small/braille_other_signs.avif" width="240" alt="Ещё 69 знаков Брайля"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Ещё 69 знаков Брайля</b><br>
-В круге Xbox есть ещё 69 знаков помимо слова <code>NEWPLANETDISCOVERED</code>.<br>
-Зачем они нужны?</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
-Поищите таблицу Брайля, которой пользовались разработчики.<br>
-Сравните с ней все 11 сочетаний точек.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=69-other-signs-braille-circle"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. Ещё 69 знаков Брайля"></a>
-</p>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=author-anset"><img src="../.github/readme/small/exif_author.avif" width="240" alt="AnSet"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>AnSet</b><br>
-В сведениях о картинке со страницы 534brn указан автор AnSet.<br>
-Чья это подпись?</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
-Поищите копию картинки, в которой сохранилось исходное имя автора.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=author-anset"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. AnSet"></a>
-</p>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&find=anthony-t-setrinamaire"><img src="../.github/readme/small/setrinamaire.avif" width="240" alt="Anthony T. Setrinamairé"></a>
-</p>
-
-<table>
-<tr><td width="72" align="center" valign="middle"><picture><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Anthony T. Setrinamairé</b><br>
-В декабре 2025 года у <picture><img src="../.github/readme/people-discord-eropkol.avif" width="24" align="absmiddle" alt="EropKol"></picture>&nbsp;<b>EropKol</b> появилась догадка.<br>
-Возможно, AnSet состоит из первых букв имени и фамилии отправителя писем.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Следующий шаг:</b><br>
-Поищите другой файл, где оба имени встречаются вместе.</td></tr>
-</table>
-
-<p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=anthony-t-setrinamaire"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. Anthony T. Setrinamairé"></a>
 </p>
 
 <table>

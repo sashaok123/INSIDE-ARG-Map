@@ -42,7 +42,7 @@ The rest lead out of it, to a website and to the stickers from the Collector's E
 <a href="#acorn42"><img src="../.github/readme/links/link-toc-solved-acorn42-en.avif" height="28" alt="A second acorn"></a> <a href="#names"><img src="../.github/readme/links/link-toc-solved-names-en.avif" height="28" alt="Thanks in code"></a></p>
 
 <p align="center"><b>2020</b><br>
-<a href="#stickers"><img src="../.github/readme/links/link-toc-solved-stickers-en.avif" height="28" alt="Pictures on the stickers"></a> <a href="#yes"><img src="../.github/readme/links/link-toc-solved-yes-en.avif" height="28" alt="Yes or no"></a> <a href="#mac"><img src="../.github/readme/links/link-toc-solved-mac-en.avif" height="28" alt="The printer on the Mac"></a></p>
+<a href="#stickers"><img src="../.github/readme/links/link-toc-solved-stickers-en.avif" height="28" alt="Pictures on the stickers"></a> <a href="#yes"><img src="../.github/readme/links/link-toc-solved-yes-en.avif" height="28" alt="Yes or no"></a> <a href="#mac"><img src="../.github/readme/links/link-toc-solved-mac-en.avif" height="28" alt="The printer on the Mac"></a> <a href="#reboot"><img src="../.github/readme/links/link-toc-still-reboot-en.avif" height="28" alt="Reboot pending"></a></p>
 
 <p align="center"><b>2021</b><br>
 <a href="#life"><img src="../.github/readme/links/link-toc-solved-life-en.avif" height="28" alt="How the guess comes out of the acorn"></a></p>
@@ -432,9 +432,9 @@ It led to 2 MB of damaged data.<br>
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Hashes from the page and the names behind them. Below, the four that still have no name."></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Hashes from the page and the names behind them. Below, the three that still have no name."></a><br>
 <sub>Hashes from the page and the names behind them.<br>
-Below, the four that still have no name.<br>
+Below, the three that still have no name.<br>
 Drawing for this map, hashes from the saved page</sub>
 </p>
 
@@ -443,7 +443,7 @@ Drawing for this map, hashes from the saved page</sub>
 On 14 April 2019 Sean recognized the strings on the thank-you page of terminal41.link as SHA-256 hashes.<br>
 Each hash acts as a fingerprint of a player’s name.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>The result</b><br>
-Players have matched names to 114 of the 118 distinct entries.</td></tr>
+Players have matched names to 115 of the 118 distinct entries.</td></tr>
 </table>
 
 <p align="center">
@@ -543,7 +543,7 @@ On 25 June 2020 EitherOr suggested that the dots in the Mac printer strings migh
 <a href="#windows"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="Numbers on the windows"></a></td><td colspan="2" valign="middle"><picture><img src="../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25 June 2020</sub><br>
 <b>Numbers on the windows</b><br>
 Mykonos matched the 16 strings to the poem by E. E. Cummings.</td></tr>
-<tr><td align="center" valign="middle"><a href="still-open.md#reboot"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="Reboot pending"></a></td><td colspan="2" valign="middle"><b>Reboot pending</b><br>
+<tr><td align="center" valign="middle"><a href="#reboot"><img src="../.github/readme/links/link-inline-web-en.avif" height="28" alt="Reboot pending"></a></td><td colspan="2" valign="middle"><b>Reboot pending</b><br>
 The dots spelled hibernation in progress reboot pending.</td></tr>
 </table>
 
@@ -553,6 +553,36 @@ The dots spelled hibernation in progress reboot pending.</td></tr>
 </p>
 
 <picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
+
+<a id="reboot"></a>
+
+<div align="center">
+
+## 2020: Reboot pending
+
+</div>
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&find=hibernationinprogressrebootpending"><img src="../.github/readme/small/hibernation-large.avif" width="838" alt="Above are the last words of terminal41.link. Below is the phrase from the macOS printer, divided into words."></a><br>
+<sub>Above are the last words of terminal41.link.<br>
+Below is the phrase from the macOS printer, divided into words.<br>
+Drawing for this map, text from the saved page of terminal41.link</sub>
+</p>
+
+<table>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-en.avif" height="28" alt="Discord. DarkMatter · 4 October 2026 · flowchart"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-darkmatter.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4 October 2026 · flowchart</sub><br>
+On 25 June 2020 <picture><img src="../.github/readme/people-discord-mykonos.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> read “hibernation in progress reboot pending” in the Mac printer strings.<br>
+By then terminal41.link had closed.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Solved</b><br>
+Players read the phrase on 25 June 2020: they laid the printer strings of the Mac version over the poem.<br>
+No known page accepted it.</td></tr>
+</table>
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=hibernationinprogressrebootpending"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. HIBERNATIONINPROGRESSREBOOTPENDING"></a>
+</p>
+
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="life"></a>
 

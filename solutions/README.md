@@ -30,9 +30,9 @@
 Paper and a lever<br>
 <a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../.github/readme/links/link-inline-youtube-en.avif" height="28" alt="Comment · YouTube, 29 June 2016, ZZZZZZach"></a></td><td width="700" colspan="2" valign="middle"><strong>01. The lever code for the bunker door</strong> <sub>easy</sub><br>
 <picture><img src="../.github/readme/people-youtube-zzzzzzach.avif" width="24" align="absmiddle" alt="ZZZZZZach"></picture>&nbsp;<b>ZZZZZZach</b> &nbsp;<sub>29 June 2016</sub></td></tr>
-<tr><td align="center" valign="middle"><a href="02-gladblad-morse-sign/README.md"><img src="02-gladblad-morse-sign/result/2_letters.png" width="320" alt="02. How to read GLADBLAD on the wall. The eight groups spell GLADBLAD"></a><br>
+<tr><td align="center" valign="middle"><a href="02-gladblad-morse-sign/README.md"><img src="02-gladblad-morse-sign/result/2_letters.png" width="320" alt="02. How to read GLADBLAD on the ledge. The eight groups spell GLADBLAD"></a><br>
 Morse code<br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 8 July 2016, xzs"></a></td><td colspan="2" valign="middle"><strong>02. How to read GLADBLAD on the wall</strong> <sub>easy</sub><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 8 July 2016, xzs"></a></td><td colspan="2" valign="middle"><strong>02. How to read GLADBLAD on the ledge</strong> <sub>easy</sub><br>
 <picture><img src="../.github/readme/people-steam-xzs.avif" width="24" align="absmiddle" alt="xzs"></picture>&nbsp;<b>xzs</b> &nbsp;<sub>8 July 2016</sub></td></tr>
 <tr><td align="center" valign="middle"><a href="03-window-digits/README.md"><img src="03-window-digits/result/2_glass_04.png" width="320" alt="03. The numbers on three laboratory windows. Window 04 reads BUSY MONSTER"></a><br>
 Squared paper<br>
