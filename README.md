@@ -127,7 +127,7 @@
 <p align="center">
 <a href="pages/solved-puzzles.ru.md"><img src="https://github.com/sashaok123/INSIDE-ARG-Map/raw/main/.github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a>
 <a href="pages/cut-from-the-game.ru.md"><img src="https://github.com/sashaok123/INSIDE-ARG-Map/raw/main/.github/readme/links/jump-cut-ru.avif" width="449" alt="Вырезано из игры"></a>
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/data/files/inside-arg-book-ru.pdf"><img src="https://github.com/sashaok123/INSIDE-ARG-Map/raw/main/.github/readme/links/jump-book-ru.avif" width="449" alt="Книга (PDF)"></a><br><sub>PDF · 840 страниц · 85,9 МБ</sub>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-ru.pdf"><img src="https://github.com/sashaok123/INSIDE-ARG-Map/raw/main/.github/readme/links/jump-book-ru.avif" width="449" alt="Книга (PDF)"></a><br><sub>PDF · 816 страниц · 79,7 МБ</sub>
 </p>
 
 <a id="years"></a>

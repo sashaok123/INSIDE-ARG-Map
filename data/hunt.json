@@ -4736,7 +4736,7 @@
             "ru": "Книга на английском",
             "da": "Bogen på engelsk"
           },
-          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/data/files/inside-arg-book-en.pdf"
+          "url": "https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-en.pdf"
         },
         {
           "label": {
@@ -4744,7 +4744,7 @@
             "ru": "Книга на русском",
             "da": "Bogen på russisk"
           },
-          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/data/files/inside-arg-book-ru.pdf"
+          "url": "https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-ru.pdf"
         },
         {
           "label": {
@@ -4752,7 +4752,7 @@
             "ru": "Книга на датском",
             "da": "Bogen på dansk"
           },
-          "url": "https://sashaok123.github.io/INSIDE-ARG-Map/data/files/inside-arg-book-da.pdf"
+          "url": "https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-da.pdf"
         }
       ],
       "role": "document",
