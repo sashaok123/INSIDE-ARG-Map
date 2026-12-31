@@ -90,12 +90,12 @@
 <summary><b>Что означают пометки на 319 карточках</b></summary>
 
 <table>
-<tr><td width="230" valign="middle"><b>Решено · 113</b></td><td width="685" valign="middle">Ответ подтвердил другой игрок, его принял сайт или он виден в игре.</td></tr>
-<tr><td width="230" valign="middle"><b>Есть ответ · 35</b></td><td width="685" valign="middle">Часть ответа ещё нужно доказать.</td></tr>
-<tr><td width="230" valign="middle"><b>Не решено · 30</b></td><td width="685" valign="middle">Игроки ещё ищут ответ.</td></tr>
+<tr><td width="230" valign="middle"><b>Решено · 116</b></td><td width="685" valign="middle">Ответ подтвердил другой игрок, его принял сайт или он виден в игре.</td></tr>
+<tr><td width="230" valign="middle"><b>Есть ответ · 38</b></td><td width="685" valign="middle">Часть ответа ещё нужно доказать.</td></tr>
+<tr><td width="230" valign="middle"><b>Не решено · 23</b></td><td width="685" valign="middle">Игроки ещё ищут ответ.</td></tr>
 <tr><td width="230" valign="middle"><b>Не выяснено · 72</b></td><td width="685" valign="middle">Идею или деталь пока не доказали и не опровергли.</td></tr>
 <tr><td width="230" valign="middle"><b>Опровергнуто · 30</b></td><td width="685" valign="middle">Известно, почему догадка неверна.</td></tr>
-<tr><td width="230" valign="middle"><b>Закрыто · 7</b></td><td width="685" valign="middle">Проверить догадку уже нельзя.</td></tr>
+<tr><td width="230" valign="middle"><b>Закрыто · 8</b></td><td width="685" valign="middle">Проверить догадку уже нельзя.</td></tr>
 </table>
 
 <p><sub>Ещё 32 карточки описывают 28 страниц, два источника и два предмета.</sub></p>

@@ -18,8 +18,8 @@
 
 <table>
 <tr><td width="72" align="center" valign="middle"><picture><img src="../../.github/readme/icons/people.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>You can check which rows repeat and when the percentages changed.</b><br>
-The map gives public names for 114 of 118 distinct entries.<br>
-Entries 25, 87, 89 and 102 still have no published names.</td></tr>
+The map gives public names for 115 of 118 distinct entries.<br>
+Entries 87, 89 and 102 still have no published names.</td></tr>
 </table>
 
 <p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=address-inside-saf-dat-col"><img src="../../.github/readme/links/jump-puzzle-map-en.avif" width="449" alt="This puzzle on the map"></a> <a href="../README.md"><img src="../../.github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a></p>
@@ -108,8 +108,8 @@ That day, <b>thingy</b> reported 74 matches.<br>
 On 15 April, thescentofpaper recognized their own name.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../../.github/readme/icons/search.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Use Find to locate the first column of each published pair in the 16 April sheet.</b><br>
 The script verifies the checksum of each paired name.<br>
-Green shows the 114 verified records.<br>
-Four entries have no published pair in this table.</td></tr>
+Green shows the 115 verified records.<br>
+Three entries have no published pair in this table.</td></tr>
 </table>
 
 <p align="center">

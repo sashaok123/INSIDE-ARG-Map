@@ -30,9 +30,9 @@
 Бумага и рычаг<br>
 <a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src="../.github/readme/links/link-inline-youtube-ru.avif" height="28" alt="Комментарий · YouTube, 29 июня 2016, ZZZZZZach"></a></td><td width="700" colspan="2" valign="middle"><strong>01. Код рычага у двери бункера</strong> <sub>легко</sub><br>
 <picture><img src="../.github/readme/people-youtube-zzzzzzach.avif" width="24" align="absmiddle" alt="ZZZZZZach"></picture>&nbsp;<b>ZZZZZZach</b> &nbsp;<sub>29 июня 2016</sub></td></tr>
-<tr><td align="center" valign="middle"><a href="02-gladblad-morse-sign/README.ru.md"><img src="02-gladblad-morse-sign/result/2_letters.png" width="320" alt="02. Как прочитать GLADBLAD на стене. Восемь групп дают слово GLADBLAD"></a><br>
+<tr><td align="center" valign="middle"><a href="02-gladblad-morse-sign/README.ru.md"><img src="02-gladblad-morse-sign/result/2_letters.png" width="320" alt="02. Как прочитать GLADBLAD на уступе. Восемь групп дают слово GLADBLAD"></a><br>
 Азбука Морзе<br>
-<a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 8 июля 2016, xzs"></a></td><td colspan="2" valign="middle"><strong>02. Как прочитать GLADBLAD на стене</strong> <sub>легко</sub><br>
+<a href="https://steamcommunity.com/app/304430/discussions/0/365172547941461181/"><img src="../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 8 июля 2016, xzs"></a></td><td colspan="2" valign="middle"><strong>02. Как прочитать GLADBLAD на уступе</strong> <sub>легко</sub><br>
 <picture><img src="../.github/readme/people-steam-xzs.avif" width="24" align="absmiddle" alt="xzs"></picture>&nbsp;<b>xzs</b> &nbsp;<sub>8 июля 2016</sub></td></tr>
 <tr><td align="center" valign="middle"><a href="03-window-digits/README.ru.md"><img src="03-window-digits/result/2_glass_04.png" width="320" alt="03. Числа на трёх окнах лаборатории. Окно 04 даёт BUSY MONSTER"></a><br>
 Бумага в клетку<br>
