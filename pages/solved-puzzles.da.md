@@ -42,7 +42,7 @@ Resten fører ud af det, til en hjemmeside og til klistermærkerne fra samlerudg
 <a href="#acorn42"><img src="../.github/readme/links/link-toc-solved-acorn42-da.avif" height="28" alt="Endnu et agern"></a> <a href="#names"><img src="../.github/readme/links/link-toc-solved-names-da.avif" height="28" alt="En tak i kode"></a></p>
 
 <p align="center"><b>2020</b><br>
-<a href="#stickers"><img src="../.github/readme/links/link-toc-solved-stickers-da.avif" height="28" alt="Billeder på klistermærkerne"></a> <a href="#yes"><img src="../.github/readme/links/link-toc-solved-yes-da.avif" height="28" alt="Ja eller nej"></a> <a href="#mac"><img src="../.github/readme/links/link-toc-solved-mac-da.avif" height="28" alt="Printeren på Mac"></a></p>
+<a href="#stickers"><img src="../.github/readme/links/link-toc-solved-stickers-da.avif" height="28" alt="Billeder på klistermærkerne"></a> <a href="#yes"><img src="../.github/readme/links/link-toc-solved-yes-da.avif" height="28" alt="Ja eller nej"></a> <a href="#mac"><img src="../.github/readme/links/link-toc-solved-mac-da.avif" height="28" alt="Printeren på Mac"></a> <a href="#reboot"><img src="../.github/readme/links/link-toc-still-reboot-en.avif" height="28" alt="Reboot pending"></a></p>
 
 <p align="center"><b>2021</b><br>
 <a href="#life"><img src="../.github/readme/links/link-toc-solved-life-da.avif" height="28" alt="Sådan gemmer ordet sig i agernet"></a></p>
@@ -432,9 +432,9 @@ Den førte til 2 MB beskadigede data.<br>
 </div>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Hashes fra siden og navnene bag dem. Nederst står de fire, der stadig ikke har noget navn."></a><br>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=people-who-contributed-solving-arg"><img src="../.github/readme/small/contributors-large.avif" width="838" alt="Hashes fra siden og navnene bag dem. Nederst står de tre, der stadig ikke har noget navn."></a><br>
 <sub>Hashes fra siden og navnene bag dem.<br>
-Nederst står de fire, der stadig ikke har noget navn.<br>
+Nederst står de tre, der stadig ikke har noget navn.<br>
 Tegning til dette kort, hashes fra den gemte side</sub>
 </p>
 
@@ -443,7 +443,7 @@ Tegning til dette kort, hashes fra den gemte side</sub>
 Den 14. april 2019 opdagede Sean, at tegnrækkerne på takkesiden på terminal41.link var hashes af spillernes navne.<br>
 Hver hash er et fingeraftryk af et navn lavet med SHA-256.</td></tr>
 <tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/check.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Resultatet</b><br>
-Spillerne har fundet navne til 114 af de 118 forskellige poster.</td></tr>
+Spillerne har fundet navne til 115 af de 118 forskellige poster.</td></tr>
 </table>
 
 <p align="center">
@@ -543,7 +543,7 @@ Den 25. juni 2020 foreslog EitherOr, at prikkerne i tegnrækkerne fra printeren 
 <a href="#windows"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Tal på vinduerne"></a></td><td colspan="2" valign="middle"><picture><img src="../media/faces/db6dc7d19a8ca7e2.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> &nbsp;<sub>25. juni 2020</sub><br>
 <b>Tal på vinduerne</b><br>
 Mykonos så, at de 16 tegnrækker passede til digtet af E. E. Cummings.</td></tr>
-<tr><td align="center" valign="middle"><a href="still-open.da.md#reboot"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Reboot pending"></a></td><td colspan="2" valign="middle"><b>Reboot pending</b><br>
+<tr><td align="center" valign="middle"><a href="#reboot"><img src="../.github/readme/links/link-inline-web-da.avif" height="28" alt="Reboot pending"></a></td><td colspan="2" valign="middle"><b>Reboot pending</b><br>
 Prikkerne gav ordene hibernation in progress reboot pending.</td></tr>
 </table>
 
@@ -553,6 +553,36 @@ Prikkerne gav ordene hibernation in progress reboot pending.</td></tr>
 </p>
 
 <picture><img src="../.github/readme/links/divider-solved-puzzles-1.svg" width="100%" alt=""></picture>
+
+<a id="reboot"></a>
+
+<div align="center">
+
+## 2020: Reboot pending
+
+</div>
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&find=hibernationinprogressrebootpending"><img src="../.github/readme/small/hibernation-large.avif" width="838" alt="Øverst står de sidste ord på terminal41.link. Nederst står sætningen fra printeren på macOS, delt op i ord."></a><br>
+<sub>Øverst står de sidste ord på terminal41.link.<br>
+Nederst står sætningen fra printeren på macOS, delt op i ord.<br>
+Tegning til dette kort, tekst fra den gemte side fra terminal41.link</sub>
+</p>
+
+<table>
+<tr><td width="132" align="center" valign="middle"><a href="https://discord.com/channels/460626942190813184/1094001739650318478/1556336086522011779"><img src="../.github/readme/links/link-inline-message-da.avif" height="28" alt="Discord. DarkMatter · 4. oktober 2026 · diagram"></a></td><td width="880" colspan="2" valign="middle"><picture><img src="../.github/readme/people-discord-darkmatter.avif" width="24" align="absmiddle" alt="DarkMatter"></picture>&nbsp;<b>DarkMatter</b> &nbsp;<sub>4. oktober 2026 · diagram</sub><br>
+Den 25. juni 2020 læste <picture><img src="../.github/readme/people-discord-mykonos.avif" width="24" align="absmiddle" alt="Mykonos"></picture>&nbsp;<b>Mykonos</b> ordene “hibernation in progress reboot pending” i tegnrækkerne fra printeren på Mac.<br>
+Da var terminal41.link allerede lukket.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src="../.github/readme/icons/review.svg" width="44" alt=""></picture></td><td colspan="2" valign="middle"><b>Løst</b><br>
+Spillerne læste sætningen den 25. juni 2020: De lagde printerstrengene fra Mac-versionen over digtet.<br>
+Ingen kendt side tog imod den.</td></tr>
+</table>
+
+<p align="center">
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=hibernationinprogressrebootpending"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. HIBERNATIONINPROGRESSREBOOTPENDING"></a>
+</p>
+
+<picture><img src="../.github/readme/links/divider-solved-puzzles-2.svg" width="100%" alt=""></picture>
 
 <a id="life"></a>
 

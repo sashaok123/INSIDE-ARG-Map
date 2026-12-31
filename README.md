@@ -89,12 +89,12 @@ Et gult spørgsmålstegn markerer en uløst gåde.</td></tr>
 <summary><b>Hvad markeringerne på de 319 kort betyder</b></summary>
 
 <table>
-<tr><td width="230" valign="middle"><b>Løst · 113</b></td><td width="685" valign="middle">En anden spiller fik samme resultat, en hjemmeside godkendte svaret, eller svaret kan ses i spillet.</td></tr>
-<tr><td width="230" valign="middle"><b>Har et svar · 35</b></td><td width="685" valign="middle">En del af svaret mangler stadig bevis.</td></tr>
-<tr><td width="230" valign="middle"><b>Uløst · 30</b></td><td width="685" valign="middle">Gåden er stadig uløst.</td></tr>
+<tr><td width="230" valign="middle"><b>Løst · 116</b></td><td width="685" valign="middle">En anden spiller fik samme resultat, en hjemmeside godkendte svaret, eller svaret kan ses i spillet.</td></tr>
+<tr><td width="230" valign="middle"><b>Har et svar · 38</b></td><td width="685" valign="middle">En del af svaret mangler stadig bevis.</td></tr>
+<tr><td width="230" valign="middle"><b>Uløst · 23</b></td><td width="685" valign="middle">Gåden er stadig uløst.</td></tr>
 <tr><td width="230" valign="middle"><b>Uafklaret · 72</b></td><td width="685" valign="middle">En idé eller en detalje er hverken bekræftet eller afkræftet.</td></tr>
 <tr><td width="230" valign="middle"><b>Afvist · 30</b></td><td width="685" valign="middle">Der er belæg for, at idéen var forkert.</td></tr>
-<tr><td width="230" valign="middle"><b>Lukket · 7</b></td><td width="685" valign="middle">Det er ikke længere muligt at efterprøve idéen.</td></tr>
+<tr><td width="230" valign="middle"><b>Lukket · 8</b></td><td width="685" valign="middle">Det er ikke længere muligt at efterprøve idéen.</td></tr>
 </table>
 
 <p><sub>De øvrige 32 kort beskriver 28 sider, to kilder og to genstande.</sub></p>

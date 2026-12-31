@@ -536,7 +536,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "A10N7 and L08 in the game: are they codes or ordinary markings?",
     "A10N7 и L08 в игре: это коды или обычная маркировка?"
@@ -2431,10 +2431,7 @@
     "По мнению игроков, восклицательный знак мог быть опечаткой. В шрифте Брайля ! и S отличаются одной точкой. В 2018 году playdead.com принимал NEWPLANETDISCOVERED с буквой S. В 2026 году DarkMatter вспоминает эту догадку, но знак по-прежнему вызывает сомнения."
    ],
    "text": "?",
-   "next": [
-    "Only a word from Playdead, or an official picture of the circle with a correct S, would confirm the typo. Look for either.",
-    "Подтвердить опечатку могут только слова Playdead или официальная картинка круга с правильной S. Поищите что-нибудь из этого."
-   ],
+   "next": [],
    "first": "2018-07-07",
    "last": "2026-03-17",
    "leads_to": [
@@ -3622,20 +3619,16 @@
    ],
    "section": "saf_dat",
    "kind": "result",
-   "state": "open",
+   "state": "answered",
    "question": [
     "What are the words FOR_ CIPHER on the second acorn for?",
     "Что делать со словами FOR_ CIPHER на втором жёлуде?"
    ],
    "answer": [
-    "In August 2016 players on Steam already called the inscription Fordsjh Gjfhdfdjfhd Ujhdfr the Ford cipher. In April 2019 Sean read FORD CIPHER on the second acorn. Kappa checked 43 letter shapes. Both D and B fit. Do the words on the acorn refer to the inscription in the game?",
-    "В августе 2016 года игроки в Steam уже называли надпись Fordsjh Gjfhdfdjfhd Ujhdfr шифром Форда. В апреле 2019 года на втором жёлуде прочли FORD CIPHER (Sean). Kappa сравнил 43 начертания букв. По форме подходят и D, и B. Отсылают ли слова на жёлуде к надписи в игре?"
+    "In August 2016 players on Steam already called the inscription Fordsjh Gjfhdfdjfhd Ujhdfr the Ford cipher. In April 2019 Sean read FORD CIPHER on the second acorn. Kappa checked 43 letter shapes. Both D and B fit.",
+    "В августе 2016 года игроки в Steam уже называли надпись Fordsjh Gjfhdfdjfhd Ujhdfr шифром Форда. В апреле 2019 года на втором жёлуде прочли FORD CIPHER (Sean). Kappa сравнил 43 начертания букв. По форме подходят и D, и B."
    ],
    "text": "FOR CIPHER\nFOR_ CIPHER",
-   "next": [
-    "Look for an undamaged copy of the second acorn picture. One pixel of the known copy is lost, and the fourth letter is hard to read.",
-    "Поищите неиспорченную копию картинки со вторым жёлудем. В известной копии потеряна одна точка, а четвёртая буква читается плохо."
-   ],
    "first": "2019-04-15",
    "last": "2026-11-28",
    "leads_to": [
@@ -3714,7 +3707,8 @@
      "ru": "По мнению BigDusty, на жёлуде почти наверняка написано FORD CIPHER, хотя доказать или опровергнуть это прочтение нельзя.",
      "link": "https://discord.com/channels/460626942190813184/463106924708233216/1576244861625962658"
     }
-   ]
+   ],
+   "next": []
   },
   {
    "id": "exif_author",
@@ -3725,20 +3719,16 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "answered",
    "question": [
     "Who does AnSet refer to in the author field of the damaged image?",
     "Кого обозначает AnSet в поле автора повреждённой картинки?"
    ],
    "answer": [
-    "The damaged picture credits AnSet. The letters could be short for Anthony Setrinamairé, the sender of the emails. The author field has room for 26 bytes. Andreas Normand Grøntved, the name in the printer image, fits that space with the final zero. A longer name may once have stood there. Who signed the original picture?",
-    "В повреждённой картинке автором указан AnSet. Это похоже на сокращение имени отправителя писем Anthony Setrinamairé. В поле автора помещаются 26 байт. Именно столько занимает имя Andreas Normand Grøntved с нулём в конце. Оно есть в картинке принтера. До замены в поле могло стоять более длинное имя. Кто подписал исходную картинку?"
+    "The damaged picture credits AnSet. The letters could be short for Anthony Setrinamairé, the sender of the emails. The author field has room for 26 bytes. Andreas Normand Grøntved, the name in the printer image, fits that space with the final zero. A longer name may once have stood there.",
+    "В повреждённой картинке автором указан AnSet. Это похоже на сокращение имени отправителя писем Anthony Setrinamairé. В поле автора помещаются 26 байт. Именно столько занимает имя Andreas Normand Grøntved с нулём в конце. Оно есть в картинке принтера. До замены в поле могло стоять более длинное имя."
    ],
    "text": "AnSet",
-   "next": [
-    "AnSet resembles an abbreviation of the email sender’s name. The author field could have held a longer name before the edit. Did the sender also make the picture?",
-    "AnSet похоже на сокращение имени отправителя писем. До замены в поле автора могло стоять более длинное имя. Есть ли подтверждение, что отправитель сделал и саму картинку?"
-   ],
    "first": "2020-04-23",
    "last": "2026-08-02",
    "leads_to": [
@@ -3786,7 +3776,8 @@
      "ru": "У EropKol вышло то же, что и у ripecentipede: по длине к полю подходит имя Andreas Normand Grøntved. Это имя есть в картинке принтера из писем.",
      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1533504854129905897"
     }
-   ]
+   ],
+   "next": []
   },
   {
    "id": "setrinamaire",
@@ -3797,7 +3788,7 @@
    ],
    "section": "stickers",
    "kind": "result",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Is AnSet short for Anthony T. Setrinamairé?",
     "Правда ли, что AnSet это сокращение от Anthony T. Setrinamairé?"
@@ -3874,7 +3865,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Why does the damaged picture carry the date 9 August 2016?",
     "Почему в повреждённой картинке стоит дата 9 августа 2016 года?"
@@ -3940,7 +3931,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Why does the damaged picture hold a second date, 16 December 2016, with the same time 14:12:24?",
     "Откуда в повреждённой картинке вторая дата, 16 декабря 2016 года, с тем же временем 14:12:24?"
@@ -4165,7 +4156,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "closed",
    "question": [
     "What did the damaged picture from page 534brn show?",
     "Что было на повреждённой картинке со страницы 534brn?"
@@ -4175,10 +4166,6 @@
     "Уже на сервере во многих местах файла вместо байтов стояли знаки замены. В 2020 году SMM_TASBOT оценивает потери примерно в 60 процентов. По оценке EropKol, потеряно около 40 процентов, а картинка, возможно, в оттенках серого. Цветной JPEG может содержать и такую картинку. Попытки восстановить её по известным копиям пока не показали, что на ней было."
    ],
    "text": "corrupted JPEG with � characters",
-   "next": [
-    "Look for the same picture in another place. Copies of the page do not help, because the file on the site was already damaged.",
-    "Поищите ту же картинку в другом месте. Копии страницы не помогут: файл был испорчен уже на сайте."
-   ],
    "first": "2020-04-21",
    "last": "2026-11-24",
    "leads_to": [
@@ -4281,7 +4268,8 @@
      "ru": "В 16 922 байтах страницы Kappa насчитал 2047 знаков замены. По его словам, байты заменили ещё до того, как страницу выложили.",
      "link": "https://discord.com/channels/460626942190813184/460626942190813186/1574686722086666302"
     }
-   ]
+   ],
+   "next": []
   },
   {
    "id": "upside_down_unsolved",
@@ -4302,10 +4290,7 @@
     "В перевёрнутых знаках aperson1 видит слово «unsolved», то есть «не решено». Что именно не решено? Дальше идут группы из 8, 2 и 1 точки. По одной догадке, это длины частей адреса terminal, 41 и y. Wakerra спрашивает, пробовал ли кто-нибудь ввести 128UNSOLVED. Narbam сообщает, что результата нет."
    ],
    "text": ".\n..\n........\npe^!02un\nunsolved",
-   "next": [
-    "The macOS printer puzzle also has groups of 8, 2 and 1. Lay them over the text of its poem and count how often such places arise by chance.",
-    "В загадке принтера на macOS тоже есть группы 8, 2 и 1. Приложите их к тексту её стихотворения и посчитайте, как часто такие места выпадают случайно."
-   ],
+   "next": [],
    "first": "2020-04-21",
    "last": "2026-10-13",
    "leads_to": [],
@@ -5134,25 +5119,21 @@
    "id": "braille_other_signs",
    "page": "https://sashaok123.github.io/INSIDE-ARG-Map/find/braille_other_signs.html",
    "title": [
-    "69 unexplained Braille signs in the Xbox circle",
-    "69 необъяснённых знаков Брайля в круге Xbox"
+    "The other 69 Braille signs in the Xbox circle",
+    "Остальные 69 знаков Брайля в круге Xbox"
    ],
    "section": "printer",
    "kind": "find",
-   "state": "open",
+   "state": "answered",
    "question": [
     "Do the 69 Braille signs that are not part of NEWPLANETDISCOVERED mean anything?",
     "Значат ли что-нибудь 69 знаков Брайля, которые не вошли в NEWPLANETDISCOVERED?"
    ],
    "answer": [
-    "Pitch Bright suggested in July 2018 that the signs filled spare spaces. Crauss recognised punctuation marks in English Braille. All eleven dot patterns occur in its punctuation table. In November 2026 a test of 640 readings produced no second text (⁴7VR93). What determined the choice and order of these signs?",
-    "В июле 2018 года появилась догадка, что знаки заполняют пустые места (Pitch Bright). В английском шрифте Брайля это знаки препинания (Crauss). В его таблице знаков препинания нашлись все одиннадцать сочетаний точек. В ноябре 2026 года проверили 640 способов чтения (⁴7VR93). Второго текста не получилось. Чем объяснить выбор и порядок знаков?"
+    "Pitch Bright suggested in July 2018 that the signs filled spare spaces. Crauss recognised punctuation marks in English Braille. All eleven dot patterns occur in its punctuation table. In November 2026 a test of 640 readings produced no second text (⁴7VR93).",
+    "В июле 2018 года появилась догадка, что знаки заполняют пустые места (Pitch Bright). В английском шрифте Брайля это знаки препинания (Crauss). В его таблице знаков препинания нашлись все одиннадцать сочетаний точек. В ноябре 2026 года проверили 640 способов чтения (⁴7VR93). Второго текста не получилось."
    ],
    "text": "987976308789\n426098179864\n696637997682\n8'9126789829\n812792412-98\n432296796",
-   "next": [
-    "Look for a rule that uses all 69 signs, the apostrophe and the dash included, and gives words. Then try it on shuffled digits: if it still works, it is a coincidence.",
-    "Ищите правило, которое использует все 69 знаков, вместе с апострофом и тире, и даёт слова. Потом проверьте его на перемешанных цифрах: если оно сработает и там, это случайность."
-   ],
    "first": "2018-07-07",
    "last": "2026-11-28",
    "leads_to": [],
@@ -5317,7 +5298,8 @@
      "ru": "BigDusty о нерешённом: в загадке с планетой всё ещё остаются неиспользованные числа.",
      "link": "https://discord.com/channels/460626942190813184/463106924708233216/1576128759361314898"
     }
-   ]
+   ],
+   "next": []
   },
   {
    "id": "multipleprobesdispatched",
@@ -5898,7 +5880,7 @@
    ],
    "section": "transmission",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Does the long file name of the gate/98 picture mean anything?",
     "Значит ли что-нибудь длинное имя файла у картинки gate/98?"
@@ -6257,7 +6239,7 @@
    ],
    "section": "printer",
    "kind": "code",
-   "state": "open",
+   "state": "solved",
    "question": [
     "What does “hibernation in progress reboot pending” mean? Does it hint at a reboot?",
     "Что означает фраза «hibernation in progress reboot pending»? Намекает ли она на перезагрузку?"
@@ -6267,10 +6249,6 @@
     "По словам Santi, строки принтера из версии INSIDE для Mac в точности совпали со стихотворением Каммингса. При проверке для этой карты каждая из 34 точек пришлась на первую подходящую букву. Фразу прочли в июне 2020 года. Кнопки на playdead.com уже не было, и нового ответа от сайта игроки не получили. Возможно, фраза отсылает к словам «all systems hibernating» на terminal41.link. В сентябре 2026 года Kira сообщает, что домен действует, но никуда не ведёт."
    ],
    "text": "HIBERNATIONINPROGRESSREBOOTPENDING",
-   "next": [
-    "Watch terminal41.link and the Playdead site, above all when the studio shows its next game. If a new page with an input field appears, try the phrase there.",
-    "Следите за terminal41.link и сайтом Playdead, особенно когда студия покажет следующую игру. Если появится новая страница с полем для ввода, попробуйте фразу там."
-   ],
    "first": "2020-06-25",
    "last": "2026-11-23",
    "leads_to": [],
@@ -6435,7 +6413,8 @@
      "ru": "Напоминание Santi: для этого последнего кода принтер на сайте вообще не понадобился.",
      "link": "https://discord.com/channels/460626942190813184/461275582970462209/1574464261584064535"
     }
-   ]
+   ],
+   "next": []
   },
   {
    "id": "layer_020206",
@@ -7024,7 +7003,7 @@
    ],
    "section": "saf_dat",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Can the parts of saf_dat_col with broken characters be repaired?",
     "Можно ли восстановить части saf_dat_col с битыми символами?"
@@ -7118,10 +7097,7 @@
     "Возможно, часть повреждённой картинки PNG. Ширина у iV и Kappa получилась одинаковая, 5000 точек, а рядов Kappa насчитал около 785. Видна светлая полоса с разрывами. Что было на целой картинке?"
    ],
    "text": "rest of the data (2 MB)",
-   "next": [
-    "Work on the 1.25 MB in the middle, which convert back without loss. Test other guesses for the lost line-end and zero bytes, so that more rows can be read.",
-    "Возьмите 1,25 МБ из середины: они переводятся обратно без потерь. Попробуйте по-другому подставить потерянные байты конца строки и нули, чтобы прочесть больше строк."
-   ],
+   "next": [],
    "first": "2019-04-15",
    "last": "2026-10-04",
    "leads_to": [
@@ -7633,10 +7609,7 @@
     "22 августа 2018 года участник Discord просит Playdead подать знак, что ARG официальная. Например, обновить трансляцию или сайт terminal41. Студия отвечает, что не может обсуждать секреты игры. Позже DarkMatter называет ник автора письма, TacticalLettuce. В январе 2023 года DarkMatter предполагает связь со страницей printreqstatus_014. Её дата на пять дней позже даты письма."
    ],
    "text": "al just give us a sign. W\ng giant announcement\nTacticalLettuce sends an email to Playdead",
-   "next": [
-    "Only Playdead can confirm the link. Look for an interview or a post in which the studio mentions this letter or the page 014.",
-    "Подтвердить связь может только Playdead. Поищите интервью или запись, где студия упоминает это письмо или страницу 014."
-   ],
+   "next": [],
    "first": "2018-08-22",
    "last": "2023-01-23",
    "leads_to": [
@@ -7694,7 +7667,7 @@
    ],
    "section": "website",
    "kind": "page",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Why did DarkMatter link printreqstatus_014 to an email to Playdead?",
     "Почему DarkMatter связывает страницу printreqstatus_014 с письмом в Playdead?"
@@ -8862,10 +8835,7 @@
     "Скорее всего, это просто рисунок выключателя. Страницы сравнили для этой карты: на старой два контакта разомкнуты, на viewgate_002 замкнуты, и две восьмёрки стоят там, где контакты сошлись. BHKR тоже считает строку украшением. Есть и наблюдение DarkMatter: в строке 48 знаков, и она похожа на две строки большого файла saf_dat_col. Но связь не доказана."
    ],
    "text": "..,,--oo00000000008000000000080000000000oo--,,..",
-   "next": [
-    "Lay the wire over the two similar lines of saf_dat_col, character by character, and check whether the places of the two 8s mark anything there.",
-    "Наложите провод знак за знаком на две похожие строки saf_dat_col и проверьте, не отмечают ли в них что-нибудь места двух восьмёрок."
-   ],
+   "next": [],
    "first": "2018-06-25",
    "last": "2023-03-11",
    "leads_to": [],
@@ -9046,7 +9016,7 @@
    ],
    "section": "terminal41",
    "kind": "picture",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "What do the two graphs \"time\" and \"time DELTA\" on the main page mean?",
     "Что значат два графика «time» и «time DELTA» на главной странице?"
@@ -9352,7 +9322,7 @@
    ],
    "section": "shutdown",
    "kind": "code",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "What do the dots and gaps in the last 156 lines of printreqstatus_SD mean?",
     "Что означают точки и пропуски в последних 156 строках страницы printreqstatus_SD?"
@@ -9480,7 +9450,7 @@
    ],
    "section": "saf_dat",
    "kind": "code",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Does the line of 48 dashes and ticks link saf_dat_col to the viewgate page?",
     "Связаны ли страницы saf_dat_col и viewgate строкой из 48 чёрточек и штрихов?"
@@ -9546,7 +9516,7 @@
    ],
    "section": "saf_dat",
    "kind": "code",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Do the row lengths in the small triangle mean anything? From the bottom they start with 1, 1, 2, 3, 5, 8 and 12.",
     "Что означают длины рядов малого треугольника? Снизу вверх они начинаются с 1, 1, 2, 3, 5, 8 и 12."
@@ -9631,7 +9601,7 @@
    ],
    "section": "saf_dat",
    "kind": "code",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Why does the large triangle of slashes on the page saf_dat_col stop at exactly 43?",
     "Почему большой треугольник из косых черт на странице saf_dat_col кончается ровно на 43?"
@@ -9700,7 +9670,7 @@
    ],
    "section": "saf_dat",
    "kind": "code",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "What do the rows of dots at the very start of the page saf_dat_col mean?",
     "Что означают ряды точек в самом начале страницы saf_dat_col?"
@@ -9845,10 +9815,7 @@
     "В тексте saf_dat_col стоит chk stat. [FAIL[1]]. 14 апреля 2019 года LukeFZ сообщает, что путь к gate/81 открывает обычную страницу terminal41 с надписью LOAD COMPLETE. Сервер указывал одну дату для gate/81 и gate/98, 2 июля 2018 года. На gate/98 была картинка с подсказкой к странице отключения. К чему относилось FAIL?"
    ],
    "text": "///////////////////////////////////////\n////[comms chk. [GATE/81/connect[chk]]........................................................chk stat. [FAIL[1]]]\n///////////////////////////////////////",
-   "next": [
-    "Take the screenshot of the source that Rozza posted and compare it with the source of the normal start page. Any difference would be a lead.",
-    "Возьмите снимок кода из сообщения Rozza и сравните его с кодом обычной стартовой страницы. Любое различие будет зацепкой."
-   ],
+   "next": [],
    "first": "2019-04-14",
    "last": "2023-02-04",
    "leads_to": [],
@@ -10047,7 +10014,7 @@
    ],
    "section": "cards",
    "kind": "step",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "What do the screens, the clock and the lights drawn on the cover mean?",
     "Что значат экраны, часы и огни, нарисованные на обложке?"
@@ -10380,10 +10347,7 @@
     "Это верх жёлудя с числом 41, картинки из кодов принтера на ПК. По наблюдению Bob_blib, точки начинаются с середины жёлудя. По сравнению для этой карты, нижний край картинки на обложке проходит примерно на четыре ряда выше первых точек. Та ли это скрытая подсказка, о которой писал магазин iam8bit, игроки так и не решили."
    ],
    "text": "",
-   "next": [
-    "Compare the top half of the acorn on the cover with the printer picture cell by cell and note every difference.",
-    "Сравните верхнюю половину жёлудя на обложке с рисунком принтера, клетка за клеткой, и запишите все отличия."
-   ],
+   "next": [],
    "first": "2019-12-15",
    "last": "2025-12-27",
    "leads_to": [],
@@ -11703,7 +11667,7 @@
    ],
    "section": "terminal41",
    "kind": "picture",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "What does the drawing of Facility 89B(7hg553) show?",
     "Что изображено на рисунке Facility 89B(7hg553)?"
@@ -12553,7 +12517,7 @@
    ],
    "section": "printer",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Is there a link between the Xbox corner counts (2, 5, 1, 1) and the bar heights under the gate/98 planet (2, 5, 1, 1, 2)?",
     "Есть ли связь между числом точек в углах картинки Xbox (2, 5, 1, 1) и высотой столбиков под планетой gate/98 (2, 5, 1, 1, 2)?"
@@ -12852,10 +12816,7 @@
     "26 марта 2020 года TranceFormation сообщает, что кнопка с принтером исчезла. Слова ещё можно было проверить командой printCheck в консоли браузера. На снимке ghaith от 27 октября 2026 года сервер возвращает ошибку 500 даже для LIFEDETECTED. Раньше он принимал это слово."
    ],
    "text": "",
-   "next": [
-    "Check from time to time whether the known word LIFEDETECTED gives a page again, and look for a statement by Playdead about the reason.",
-    "Время от времени проверяйте, не выдаёт ли сайт снова страницу на слово LIFEDETECTED, и следите, не объяснит ли Playdead причину."
-   ],
+   "next": [],
    "first": "2020-03-26",
    "last": "2026-11-23",
    "leads_to": [],
@@ -13154,10 +13115,7 @@
     "16 апреля 2019 года во время отсчёта игроки сообщают по очереди о версиях 003, 004, 005 и 006. По наблюдению Pitch Bright, в 003 пропало Repo, в 004 пропали данные телеметрии. 17 апреля LukeFZ сообщает, что viewgate 7 больше нет."
    ],
    "text": "",
-   "next": [
-    "Look in the web archive for copies of comms_main_viewgate_003 to 007 from 16 and 17 April 2019 and compare their texts.",
-    "Поищите в веб-архиве копии страниц comms_main_viewgate с 003 по 007 за 16 и 17 апреля 2019 года и сравните их тексты."
-   ],
+   "next": [],
    "first": "2019-04-16",
    "last": "2019-04-17",
    "leads_to": [],
@@ -13297,10 +13255,7 @@
     "На снимках списков видны all_sys_hibernate в sys и папки 11, 23, 42 и 99 в terminate_terminal. В местном архиве нет копий этих пяти папок. В 2020 году Panda пишет, что все номерные папки, кроме 41, вели к надписи [systems hibernating]. В 2026 году Panda не удаётся вспомнить, было ли что-нибудь в all_sys_hibernate."
    ],
    "text": "",
-   "next": [
-    "Ask Panda whether the backup of their old laptop has turned up, and look for a saved copy of all_sys_hibernate in it.",
-    "Спросите у Panda, нашлась ли резервная копия старого ноутбука, и поищите в ней папку all_sys_hibernate."
-   ],
+   "next": [],
    "first": "2020-04-21",
    "last": "2026-10-06",
    "leads_to": [],
@@ -13462,7 +13417,7 @@
    ],
    "section": "terminal41",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Why do some numbers differ between the two versions of the main page?",
     "Почему в двух версиях главной страницы не совпадают некоторые числа?"
@@ -13515,7 +13470,7 @@
    ],
    "section": "shutdown",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Could a visit to terminateall have alerted the site owners through Google Analytics?",
     "Могли ли владельцы сайта получить через Google Analytics уведомление о посещении страницы terminateall?"
@@ -13584,7 +13539,7 @@
    ],
    "section": "saf_dat",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Why does the number 43 turn up so often on the page saf_dat_col?",
     "Почему на странице saf_dat_col так часто попадается число 43?"
@@ -13669,7 +13624,7 @@
    ],
    "section": "saf_dat",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "What can you see when the recovered rows of image data from saf_dat_col are aligned?",
     "Что видно после выравнивания восстановленных рядов изображения из данных saf_dat_col?"
@@ -13803,10 +13758,7 @@
     "В копиях от 16 и 19 апреля 2019 года одинаковые 133 строки с хешами. Разных хешей 118. На 16 апреля в списке 12 значений потерь от 0 до 93 процентов. 17 апреля HellyOne сообщает, что везде указано 100 процентов. Это позднее состояние видно в копии от 19 апреля. BACKUP, вероятно, более ранний список с потерями от 0 до 93 процентов. На это указывают порядок и даты в списке файлов сервера. Что означали проценты?"
    ],
    "text": "",
-   "next": [
-    "Check whether the twelve loss numbers 0, 1, 23, 1, 12, 5, 4, 32, 1, 7, 93 and 56 form something meaningful.",
-    "Проверьте, складываются ли двенадцать чисел потерь 0, 1, 23, 1, 12, 5, 4, 32, 1, 7, 93 и 56 во что-нибудь осмысленное."
-   ],
+   "next": [],
    "first": "2019-04-17",
    "last": "2026-12-23",
    "leads_to": [],
@@ -13888,10 +13840,7 @@
     "Raezores не говорит, есть ли на снимке сообщение, и предлагает посмотреть самим.\nЗа несколько лет до фото. На вопрос Raezores, есть ли у студии стикер, Андреас из Playdead ответил, что не смог его найти.\nОт Raezores в Playdead пришёл стикер 154 без пояснений. Это была и шутка, и опыт. Хотелось посмотреть, что будет дальше.\nЧерез несколько недель после доставки. В ответе Raezores на старое письмо был шутливый вопрос, есть ли теперь стикер. Там же была просьба прислать фото.\nЧерез несколько дней. Андреас прислал Raezores фото с квадратами."
    ],
    "text": "",
-   "next": [
-    "Find out what the bright screen behind the letter shows. A few of its strokes stayed sharp: the letter r and two short bars.",
-    "Попробуйте понять, что показывает яркий экран позади письма. Несколько чёрточек на нём остались чёткими: буква r и две короткие полоски."
-   ],
+   "next": [],
    "first": "2026-11-24",
    "last": "2026-12-15",
    "leads_to": [],
@@ -14771,10 +14720,7 @@
     "Kappa восстанавливает по 128 кадрам два слова строчными буквами, «the end». Каждый кадр даёт два фрагмента, каждый из четырёх столбцов даёт четверть высоты букв. При формате 16:9 буквы похожи на Arial. При первой сборке концы строки соединили и перенесли пустую полосу из начала строки внутрь d. В исправленной строке видны начало t и конец d. В самом файле внутри d не хватает полосы шириной 32 пикселя. В моде Kappa кадры идут на четырёх экранах под бункером, но слова трудно разобрать."
    ],
    "text": "",
-   "next": [
-    "Look for the same words somewhere else in INSIDE. Check too if the noise of other screens in the game hides letters.",
-    "Поищите те же слова в других местах INSIDE. Проверьте и другие экраны в игре: нет ли букв в их помехах."
-   ],
+   "next": [],
    "first": "2016-07-24",
    "last": "2026-12-24",
    "leads_to": [],
@@ -14920,10 +14866,7 @@
     "Макет похож на берег из последней сцены INSIDE. Маленький Huddle стоит на берегу макета ещё до того, как большой Huddle проваливается в эту комнату. В конце игры Huddle замирает в похожем месте. Игроки обсуждали две версии. Побег могли спланировать заранее, а берег мог быть декорацией."
    ],
    "text": "",
-   "next": [
-    "Put a frame of the model beside a frame of the last scene and compare the trees and the stones one by one.",
-    "Поставьте кадр с макетом рядом с кадром из последней сцены и сравните деревья и камни по одному."
-   ],
+   "next": [],
    "first": "2016-07-03",
    "last": "2019-03-13",
    "leads_to": [],
@@ -14997,10 +14940,7 @@
     "2 августа 2016 года на YouTube написали, что после отключения сферы оба шлема перестают работать (IHazzABucket). В файлах версии для Steam от шестой сферы идёт сигнал к каждому шлему. Для съёмки 26 декабря 2026 года мальчика и первого работника переставили. На отдельной записи второй работник потянул рукоятку, и сфера и оба шлема погасли. Мальчик упал, а первый работник остался висеть в правом шлеме."
    ],
    "text": "",
-   "next": [
-    "Look at the other places with a helmet: does one of them react to an orb too?",
-    "Проверьте другие места, где есть шлем: не реагирует ли какой-нибудь из них на сферу?"
-   ],
+   "next": [],
    "first": "2016-08-02",
    "last": "2026-12-24",
    "leads_to": [],
@@ -15040,7 +14980,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Does the Huddle giggle when it rolls down the slope?",
     "Правда ли, что Huddle хихикает, когда катится по склону?"
@@ -15095,10 +15035,7 @@
     "24 июля 2016 года в Steam появилось описание i_hate_drm: если начать с момента, когда учёные собираются у окна, фигура стоит в стеклянной комнате, а после загрузки с более поздней точки кажется, что она исчезла. Примерно через девять часов пришёл ответ Kamineko: фигура лежит на кровати на заднем плане. Почему положение фигуры меняется?"
    ],
    "text": "",
-   "next": [
-    "Start the escape from both load points and film the room. Find out what makes the figure stand up.",
-    "Начните побег с обеих точек загрузки и снимите комнату. Выясните, что заставляет фигуру встать."
-   ],
+   "next": [],
    "first": "2016-07-23",
    "last": "2016-07-30",
    "leads_to": [],
@@ -15154,7 +15091,7 @@
    ],
    "section": "printer",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Are the codes 534brn9653f9j8mmd and PROT6y723g90ty9r80234 connected?",
     "Связаны ли между собой коды 534brn9653f9j8mmd и PROT6y723g90ty9r80234?"
@@ -15225,10 +15162,7 @@
     "На ПК лист виден до начала печати. Его штрихи сравнили со штрихами в трейлере (DAD3ANK). В феврале 2019 года один участник перерисовал штрихи, но о расшифровке не сообщил. При проверке для карты шесть рядов по 12 ячеек не совпали ни с одной из 41 строки для ПК. Явной связи со знаками стикеров не нашли."
    ],
    "text": "",
-   "next": [
-    "Repeat the comparison with the stickers when more of them are known. Many of the 108 symbols were still unknown the first time.",
-    "Повторите сравнение со стикерами, когда их станет известно больше. В первый раз многие из 108 знаков ещё не были известны."
-   ],
+   "next": [],
    "first": "2016-07-27",
    "last": "2026-11-11",
    "leads_to": [],
@@ -15308,7 +15242,7 @@
    ],
    "section": "printer",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Is the printer puzzle of INSIDE over, and what is still unsolved?",
     "Закончена ли загадка принтера в INSIDE и что ещё не решено?"
@@ -15549,10 +15483,7 @@
     "В 2018 году на рисунке жёлудя отметили подозрительные места (DAD3ANK). При проверке для карты 22 разрыва и четыре лишние черты сравнили с решением 2021 года. Из разрывов 15 совпали с буквами LIFE DETECTED, ещё шесть с живыми клетками поколения 41. Для одного разрыва и четырёх лишних черт объяснения нет."
    ],
    "text": "",
-   "next": [
-    "Look at the five places that are left: the break in row 26, column 22, and the four extra slashes. Neither the letters nor step 41 explain them.",
-    "Посмотрите на пять оставшихся мест: разрыв в ряду 26, столбце 22, и четыре лишние косые черты. Ни буквы, ни 41-й шаг их не объясняют."
-   ],
+   "next": [],
    "first": "2018-07-09",
    "last": "2026-12-24",
    "leads_to": [],
@@ -15870,10 +15801,7 @@
     "По догадке Rover, два дерева в столовой связаны с двумя желудями у принтера в версии для Android. В файлах на деревьях не нашли ни желудей, ни надписей, ни собственных скриптов. По овальным листьям породу не определить. Модели двух крон различаются по масштабу в 1,28 раза, а два жёлудя в 1,15 раза. Букв и цифр в листве не нашли, но мелкий знак могли пропустить."
    ],
    "text": "",
-   "next": [
-    "Switch on the third tree with a mod and look at the hall in the running game. In the Steam version it is the object Tree_Background in the group 1_FoodAreaDetails_CULL.",
-    "Включите третье дерево с помощью мода и посмотрите на зал в запущенной игре. В версии для Steam это объект Tree_Background в группе 1_FoodAreaDetails_CULL."
-   ],
+   "next": [],
    "first": "2026-12-13",
    "last": "2026-12-24",
    "leads_to": [],
@@ -15955,10 +15883,7 @@
     "В чате спросили, нет ли на смятых листах скрытого изображения (Wakerra). У всех трёх листов одна модель и одна текстура SECRET_IOS_Blank размером 16 × 32 пикселя. В левом верхнем углу текстуры есть слабый след: 58 небелых пикселей, из которых на каждый лист попадают 45. Большую часть следа скрывают от игрока сгибы. Текст не читается, и с двумя другими текстурами принтера след не совпадает."
    ],
    "text": "",
-   "next": [
-    "Where did the mark in the corner of the texture come from?",
-    "Откуда взялся след в углу текстуры?"
-   ],
+   "next": [],
    "first": "2026-11-24",
    "last": "2026-11-25",
    "leads_to": [],
@@ -16022,7 +15947,7 @@
    ],
    "section": "printer",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Does the acorn have to do with the \"Acorn Theory\" of James Hillman?",
     "Связан ли жёлудь с «теорией жёлудя» Джеймса Хиллмана?"
@@ -16189,7 +16114,7 @@
    ],
    "section": "trailer",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Do Ford, 42 and 108 in the puzzle point to the TV series Lost?",
     "Отсылают ли Ford, 42 и 108 в загадке к сериалу «Остаться в живых»?"
@@ -16406,7 +16331,7 @@
    ],
    "section": "terminal41",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Why is the site called terminal 41, and do other terminals exist?",
     "Почему сайт называется terminal 41 и есть ли другие терминалы?"
@@ -16515,7 +16440,7 @@
    ],
    "section": "terminal41",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Where could a new answer be entered now that terminal41 is closed?",
     "Куда теперь вводить новый ответ, если terminal41 закрыт?"
@@ -16656,7 +16581,7 @@
    ],
    "section": "terminal41",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Is there one more hidden website of the ARG besides terminal41.link?",
     "Есть ли у ARG ещё один скрытый сайт, кроме terminal41.link?"
@@ -17691,7 +17616,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "What appears if the sticker symbols are laid over the acorn picture?",
     "Что получится, если наложить знаки стикеров на картинку с жёлудем?"
@@ -17906,7 +17831,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Is there a sticker with the number 000?",
     "Существует ли стикер с номером 000?"
@@ -18171,7 +18096,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Are the dots at the end of the sticker row a check for errors?",
     "Нужны ли точки в конце ряда стикеров для проверки на ошибки?"
@@ -18410,7 +18335,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Do the stickers need a separate key, such as a table or a picture with 108 places?",
     "Нужен ли к стикерам отдельный ключ, например таблица или картинка на 108 мест?"
@@ -18511,7 +18436,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Should the stickers be read in some other order than by number?",
     "Может быть, стикеры нужно читать не по номерам?"
@@ -18588,7 +18513,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Can the sticker symbols be read as binary or ternary numbers?",
     "Можно ли прочесть знаки стикеров как двоичные или троичные числа?"
@@ -18819,7 +18744,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Is there a text of exactly 108 characters in the game or the ARG?",
     "Есть ли в игре или ARG текст ровно на 108 символов?"
@@ -18904,7 +18829,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Do the sticker symbols make a picture when you put them into squares of three by three?",
     "Получится ли картинка, если сложить знаки стикеров в квадраты три на три?"
@@ -19079,7 +19004,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Why are the dots only near the end of the sticker row?",
     "Почему точки стоят только ближе к концу ряда стикеров?"
@@ -19220,7 +19145,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Do the sticker symbols form a picture?",
     "Складываются ли знаки стикеров в картинку?"
@@ -19353,7 +19278,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Is the sticker row written in Huffman code?",
     "Записан ли ряд стикеров кодом Хаффмана?"
@@ -19422,7 +19347,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Does the 108 of the sticker row point to something outside the game?",
     "Указывает ли число 108 в ряду стикеров на что-то за пределами игры?"
@@ -19515,7 +19440,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Can a chatbot or the nine background letters A to I help to read the stickers?",
     "Помогут ли прочесть стикеры чат-бот или девять букв фона от A до I?"
@@ -19714,7 +19639,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Are the stickers linked to the strings from the printer in the game?",
     "Связаны ли стикеры со строками, которые печатает принтер в игре?"
@@ -19823,7 +19748,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Does the first column of the sticker grid really stand for the digit 1?",
     "Первый столбец сетки стикеров и правда означает цифру 1?"
@@ -19913,7 +19838,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Do the distances between identical sticker symbols follow a rule?",
     "Подчиняются ли расстояния между одинаковыми знаками какому-то правилу?"
@@ -19990,7 +19915,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Can the stickers be read as places on a map or as keys of an old phone?",
     "Можно ли читать стикеры как места на карте или как кнопки старого телефона?"
@@ -20051,7 +19976,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Do the 108 sticker symbols form four cubes of 3 by 3 by 3, or a sudoku?",
     "Складываются ли 108 знаков стикеров в четыре куба 3 на 3 на 3 или в судоку?"
@@ -20178,10 +20103,7 @@
     "Пока не хватает стольких стикеров, не выйдет. В октябре 2026 года BHKR сначала оценивает число вариантов в 50 триллионов. При двух знаках на пропуск у BHKR получается 2 в степени 45, около 35 триллионов. Ещё 28 сентября 2026 года Jaja Steele сообщил о проверке английских слов в азбуке Морзе. Спустя почти девять часов скрипт ещё работал. Размер файла без сжатия достиг примерно 500 ГБ."
    ],
    "text": "",
-   "next": [
-    "Find new stickers. According to BHKR, if each place has two possible symbols, each new symbol halves the number of variants.",
-    "Ищите новые стикеры. По расчёту BHKR, если на каждом месте возможны два знака, каждый новый знак вдвое сокращает число вариантов."
-   ],
+   "next": [],
    "first": "2022-01-25",
    "last": "2026-10-15",
    "leads_to": [],
@@ -20285,7 +20207,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Are the bottom three rows of the 9 by 12 sticker sheet a line of Braille?",
     "Не шрифтом ли Брайля записаны три нижние строки листа стикеров 9 на 12?"
@@ -20346,7 +20268,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Is there proof that the sticker symbols form a message at all?",
     "А есть ли доказательства, что в знаках стикеров вообще скрыто послание?"
@@ -20471,7 +20393,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Could the three sticker symbols be holes in an old punch card?",
     "А вдруг три знака на стикерах обозначают отверстия старой перфокарты?"
@@ -20553,7 +20475,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Could the sticker symbols give an access code for a private version of INSIDE on Steam?",
     "Не код ли доступа к закрытой версии игры в Steam спрятан в стикерах?"
@@ -20661,7 +20583,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Are the 108 symbols a mask for another text, or layers of one picture?",
     "Могут ли 108 знаков быть маской для другого текста или слоями одной картинки?"
@@ -20863,7 +20785,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Do the stickers only lead to a page or step that people have already reached?",
     "Не ведут ли стикеры туда, куда игроки уже попали другим путём?"
@@ -20905,7 +20827,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Is something hidden in the dark area and the vertical lines of the cover scan?",
     "Спрятано ли что-нибудь в тёмном месте и вертикальных линиях на скане обложки?"
@@ -21132,10 +21054,7 @@
     "У otanim одна карточка была дважды, в списке это 13-я и 14-я. Две одинаковые подряд указывают на сбой при сортировке (Pitch Bright). У lilalottee и Zet карточек по 40. В 2019 году, по мнению Elliott, карточек было 41 вместе с той, что из двойного издания. Может ли изготовитель подтвердить, сколько карточек должно быть в наборе?"
    ],
    "text": "",
-   "next": [
-    "If you own the edition, count your art cards and report any duplicate. This would show whether otanim's edition is the only one with 41.",
-    "Если у вас есть издание, пересчитайте карточки и напишите, если какая-то повторяется. Так станет ясно, единственный ли это случай с 41 карточкой."
-   ],
+   "next": [],
    "first": "2019-12-16",
    "last": "2022-12-21",
    "leads_to": [],
@@ -21239,7 +21158,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Do the split windows and the shape like an M on an art card hide a clue?",
     "Есть ли подсказка в разделённых окнах и фигуре, похожей на букву M, на рисунке с карточки?"
@@ -21348,7 +21267,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Is something hidden inside the box of the Collector's Edition or in its figure?",
     "Есть ли тайник в коробке коллекционного издания или в фигурке?"
@@ -21531,7 +21450,7 @@
    ],
    "section": "stickers",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Does a sticker hold tiny print that only a microscope can show?",
     "Есть ли на стикере микропечать, которую не увидеть без микроскопа?"
@@ -22991,10 +22910,7 @@
     "Вероятно, 13, столько же, сколько ламп на щите с тайными сферами. Столько пока насчитали на модели (Cr4nkSt4r), и столько же дала проверка файлов для этой карты. По снимкам у других выходило 11 или 12. Соответствует ли каждый провод какой-то сфере? Если да, то какой?"
    ],
    "text": "",
-   "next": [
-    "Count the tubes in the model of the helmet, put a number on each and show the picture. Look whether any tube leads to a certain orb.",
-    "Посчитайте трубки на модели шлема, пронумеруйте их и покажите снимок. Посмотрите, не ведёт ли какая-нибудь из них к определённой сфере."
-   ],
+   "next": [],
    "first": "2020-04-27",
    "last": "2026-12-23",
    "leads_to": [],
@@ -23846,7 +23762,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Which cage does the photo in the red room of the bunker show?",
     "Какая клетка на снимке в красной комнате бункера?"
@@ -24493,10 +24409,7 @@
     "Часы в игре идут по времени устройства, и когда на нём поставили 1:21, больше ничего не изменилось (utku). Проверка файлов для этой карты показала, что стрелки стоят примерно на 1:21, пока игра их не сдвинет. Видимо, картинку сняли до того, как игра сдвинула стрелки."
    ],
    "text": "",
-   "next": [
-    "Repeat the test on another device, once at 1:21 at night and once in the afternoon, and record the room with this clock.",
-    "Повторите проверку на другом устройстве, один раз в 1:21 ночи и один раз днём, и снимите комнату с этими часами на видео."
-   ],
+   "next": [],
    "first": "2021-08-19",
    "last": "2026-12-23",
    "leads_to": [],
@@ -24690,7 +24603,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Why is the secret room under the cornfield called alienRoom in the sound files?",
     "Почему тайная комната под кукурузным полем в звуковых файлах называется alienRoom?"
@@ -24857,7 +24770,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "What does the figure of four squares next to ENTER CODE SEQUENCE mean?",
     "Что значит фигура из четырёх квадратов рядом с надписью ENTER CODE SEQUENCE?"
@@ -24966,7 +24879,7 @@
    ],
    "section": "bunker",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Why does the disabled fifth sound cue specify LLURRRRRRRRRRR instead of the bunker code?",
     "Почему для отключённой пятой подсказки задано LLURRRRRRRRRRR вместо кода бункера?"
@@ -25485,10 +25398,7 @@
     "Скорее всего, нет. По впечатлению KillerMick64, ритм у лестницы на крыше свинофермы напоминал азбуку Морзе. В файлах игры дождь состоит из повторяющихся записей и отдельных капель, которые игра выбирает случайно. У лестницы рисунок металлических ударов повторяется примерно каждые 5,83 секунды. Проверка не выявила в них сообщения."
    ],
    "text": "",
-   "next": [
-    "Record the drops at the ladder for one minute and check whether the same order repeats. It would be the first outside check of this answer.",
-    "Запишите минуту капель у лестницы и проверьте, повторяется ли один и тот же порядок. Так ответ впервые проверит кто-то со стороны."
-   ],
+   "next": [],
    "first": "2026-09-23",
    "last": "2026-12-23",
    "leads_to": [],
@@ -25636,10 +25546,7 @@
     "24 апреля 2026 года пользователь с ником EropKol показал, как программа различает короткие и длинные нажатия перед выводом вопроса о тестировании. В коде есть запрос о подписке на тестовые уведомления (EropKol). Такую проверку нашли на Mac и Android. На ПК Kappa её не нашёл. Что показывает Xbox после последнего нажатия?"
    ],
    "text": "",
-   "next": [
-    "Enter the sequence in the Xbox version and record what appears. So far people have only read it in the code.",
-    "Введите этот ряд в версии для Xbox и запишите, что появится. Пока его видели только в коде."
-   ],
+   "next": [],
    "first": "2026-04-24",
    "last": "2026-04-25",
    "leads_to": [],
@@ -25727,7 +25634,7 @@
    ],
    "section": "android",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Does the Android version of INSIDE bring new hints for the puzzle?",
     "Появились ли в версии INSIDE для Android новые подсказки к загадке?"
@@ -26016,10 +25923,7 @@
     "Терминал Морзе стоит на заднем плане у стены за большой дверью. В версии Steam красная лампа горит постоянно. Зелёная и синяя не горят. У терминала нет ни кнопок, ни скрипта, который заставил бы лампы мигать. BigDusty пробует разные сферы и положения штекера. Сообщение не появилось. Мигающие огни в затопленном зале принадлежат другому, сломанному прибору."
    ],
    "text": "",
-   "next": [
-    "Look in an unmodded game for anything that lights the green or the blue lamp. A check of the game files for this map found nothing that does.",
-    "Поищите в игре без модов хоть что-нибудь, от чего загорается зелёная или синяя лампа. В файлах игры ничего такого не нашлось, их проверили для этой карты."
-   ],
+   "next": [],
    "first": "2016-07-29",
    "last": "2026-04-02",
    "leads_to": [],
@@ -26269,7 +26173,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Do the marks A10N7, L08 and B02 from different places of the game form one code?",
     "Складываются ли надписи A10N7, L08 и B02 из разных мест игры в один код?"
@@ -26361,10 +26265,7 @@
     "Три лампы вспыхивают по отдельности. В апреле 2020 года Namekian оценивает интервалы примерно в 2, 5 и 3,5 секунды. В игре измерили время от начала одной серии вспышек до начала следующей. Слева прошло 1,75–2,48 секунды, справа сверху 4,65–5,51, справа снизу 3,52–3,58. Сообщение азбукой Морзе не подтверждено."
    ],
    "text": "",
-   "next": [
-    "Choose a lamp with no recorded measurements. For example, time the flashes at the laboratory door that P4WFFL3Z noticed on 19 September 2026.",
-    "Выберите лампу, которую ещё не замеряли. Например, измерьте промежутки между вспышками огонька на двери лаборатории: о нём написали в чате 19 сентября 2026 года (P4WFFL3Z)."
-   ],
+   "next": [],
    "first": "2017-03-10",
    "last": "2026-10-07",
    "leads_to": [],
@@ -26598,7 +26499,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Do the letters on walls and signs from the start of the game to the end form words?",
     "Складываются ли в слова буквы на стенах и вывесках, если собрать их от начала игры до конца?"
@@ -27235,7 +27136,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Are the 13 children in front of the crowd at the trap linked to the 14 orbs?",
     "Связаны ли 13 детей перед толпой у ловушки с 14 сферами?"
@@ -27349,7 +27250,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Do the letters Br on vending machines and the drawing on a board hide a message?",
     "Есть ли скрытое послание в буквах Br на торговых автоматах и рисунке на доске?"
@@ -27482,7 +27383,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Why do some objects carry letters so dark that they are easy to miss?",
     "Зачем на предметах такие тёмные буквы, что их легко не заметить?"
@@ -27583,7 +27484,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Why did ONEEYEDDUDE think “number 3” and “number 11” looked dimmer than the others in Erhan’s pictures?",
     "Почему на снимках Erhan «номер 3» и «номер 11» показались ONEEYEDDUDE тусклее остальных?"
@@ -27840,10 +27741,7 @@
     "В выпущенной игре там висит связка трубок. В другой части того же уровня в версии для Steam выключены два объекта: фигура в шлеме с именем MasterMind и вторая связка трубок, MasterMindTubes. По версии ghaith, фигура осталась от раннего варианта сцены. Sirik помнит на этом месте мальчика, но подтверждений, что такая версия игры выходила, нет."
    ],
    "text": "",
-   "next": [
-    "Look for a video of the secret ending from the summer of 2016 and check what hangs in the last room: tubes or a figure.",
-    "Найдите видео тайной концовки лета 2016 года и посмотрите, что висит в последней комнате: трубки или фигура."
-   ],
+   "next": [],
    "first": "2020-10-26",
    "last": "2026-10-14",
    "leads_to": [],
@@ -28215,7 +28113,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "What are the small lights in a vent and the \"eyes\" behind a locker?",
     "Что это за огоньки в вентиляции и «глаза» за шкафчиком?"
@@ -28604,10 +28502,7 @@
     "Секрет не подтверждён ни у одного из двоих. 23 августа 2016 года Atøm называет ящик рядом с мертвецом передатчиком. В 2018 году эту версию упоминает участник Discord. В 2024 году передатчик предлагает и Telemon. В файлах ящик называется TransmitterA. Катушки плёнки похожи на катушки из красной комнаты бункера. Kira не находит признаков того, что игра на ПК использует микрофон. Кто этот мертвец?"
    ],
    "text": "",
-   "next": [
-    "Look closely at the dead man's arm in the game and at his model in the files: is a watch really drawn there?",
-    "Рассмотрите руку мертвеца в игре и его модель в файлах: там правда нарисованы часы?"
-   ],
+   "next": [],
    "first": "2016-08-23",
    "last": "2026-12-23",
    "leads_to": [],
@@ -28735,7 +28630,7 @@
    ],
    "section": "game_world",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "What does the letter U on signs in several places of the game mean?",
     "Что значит буква U на знаках в разных местах игры?"
@@ -29058,10 +28953,7 @@
     "Jacob ¶. Ford показывает, как сложить три значка LIMBO и INSIDE оборотной стороной вверх. Из рисунков может получиться лицо в маске, как в игре. По наблюдению Jacob Ford, штрихи по краю разной длины. В 2020 году Raezores пишет, что обороты другого набора выглядят так же, как на снимках TenRan432. Santi считает маску пасхалкой, а связь с ARG не доказана."
    ],
    "text": "",
-   "next": [
-    "Do you own a LIMBO pin? Post a photo of its back from straight above. More photos will show how many different backs exist.",
-    "У вас есть значок LIMBO? Сфотографируйте его оборот строго сверху и выложите снимок. По таким снимкам станет ясно, сколько разных оборотов существует."
-   ],
+   "next": [],
    "first": "2017-11-30",
    "last": "2026-09-08",
    "leads_to": [],
@@ -29189,7 +29081,7 @@
    ],
    "section": "website",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Is it a coincidence that the 23 characters in Anthony T. Setrinamairé and the 19 before @ in the email address total 42?",
     "В имени Anthony T. Setrinamairé 23 знака. В почтовом адресе до @ ещё 19. Случайно ли в сумме получается 42?"
@@ -29420,7 +29312,7 @@
    ],
    "section": "website",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "What is still unsolved in the INSIDE ARG?",
     "Что в ARG по INSIDE ещё не решено?"
@@ -29555,10 +29447,7 @@
     "На обложке стоит 8BIT-1324-02. Похоже, это артикул магазина, а не дата. Проверка для этой карты: в данных магазина у коллекционного издания артикул 8BIT-1324-01, а у отдельной игры для PS4 артикул 8BIT-1626-01. Владельцы видели, что обложка у издания и у отдельной игры одна и та же, и штрихкод на ней от отдельной игры. По словам pex, такие номера обычно нужны для внутреннего учёта. Что означает окончание 02?"
    ],
    "text": "",
-   "next": [
-    "Do you own the separate PS4 game? Look for the code on its cover. If it also reads 8BIT-1324-02, a second copy confirms that both share one cover.",
-    "У вас есть отдельная игра для PS4? Посмотрите код на её обложке. Если и там 8BIT-1324-02, это ещё раз подтвердит, что обложка у них общая."
-   ],
+   "next": [],
    "first": "2020-01-11",
    "last": "2026-09-23",
    "leads_to": [],
@@ -29883,7 +29772,7 @@
    ],
    "section": "website",
    "kind": "find",
-   "state": "open",
+   "state": "undecided",
    "question": [
     "Was iam8bit's SOS post of January 2020 part of the ARG?",
     "Была ли запись SOS от iam8bit в январе 2020 года частью ARG?"
