@@ -125,7 +125,7 @@ The card shows what players found, who reported it and which sources support it.
 <p align="center">
 <a href="pages/solved-puzzles.md"><img src=".github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a>
 <a href="pages/cut-from-the-game.md"><img src=".github/readme/links/jump-cut-en.avif" width="449" alt="Cut from the game"></a>
-<a href="https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-en.pdf"><img src=".github/readme/links/jump-book-en.avif" width="449" alt="The book (PDF)"></a><br><sub>PDF · 795 pages · 79.2 MB</sub>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-en.pdf"><img src=".github/readme/links/jump-book-en.avif" width="449" alt="The book (PDF)"></a><br><sub>PDF · 369 pages · 34.6 MB</sub>
 </p>
 
 <a id="years"></a>
