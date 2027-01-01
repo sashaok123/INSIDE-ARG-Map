@@ -12745,7 +12745,7 @@ Skærmen viser kun toppen af agernbilledet.<br>
 Kunne figuren udenfor erstatte den nederste del?
 </table>
 
-<a id="puzzle-cover_screen_graph"></a><h4>Skærm med en bjælke og en kurve på PS4-coveret</h4>
+<a id="puzzle-cover_screen_graph"></a><h4>Skærm med en bjælke og tre adskilte streger på PS4-coveret</h4>
 <table>
 <tr><td width=132 align=center>
 
