@@ -1,7 +1,7 @@
 {
  "source": "https://github.com/twinysam/INSIDE-ARG",
- "commit": "99b768f4c6421b9f1c4d940e12f995667d373d20",
- "day": "2026-12-29",
+ "commit": "cf8147ee540ec2dc81abe2cc160982ee5238ae1e",
+ "day": "2026-12-31",
  "list": {
   "118": {
    "state": "found",
@@ -281,7 +281,7 @@
    "symbol": "-",
    "piece": "C",
    "picture": "images/stickers/336.jpg",
-   "text": "Glumok via INSIDE’s subreddit. ([Discord link](https://discordapp.com/channels/460626942190813184/461275582970462209/717864261858230314)). 04.06.2020"
+   "text": "PierreGombaudArt on Reddit (Glumok on Discord, now Deleted User) via INSIDE’s subreddit. ([Discord link](https://discordapp.com/channels/460626942190813184/461275582970462209/717864261858230314)). 04.06.2020. **Update with additional info/context:** Discord user Tigra (minitigra) found this [Reddit post](https://www.reddit.com/r/PlaydeadsInside/s/yjTEi2wvx7) showing an animation of the Huddle from the CE edited in Photoshop and asked if the user had previously been contacted ([Discord link](https://discord.com/channels/460626942190813184/1552078195631726612/1587942359600205929)). Tigra asked PierreGombaudArt via Reddit DMs if he owned the CE, and Pierre confirmed that he had already submitted his sticker via his Discord account Glumok. Tigra then confirmed that it was sticker 336 ([Discord link](https://discord.com/channels/460626942190813184/1552078195631726612/1588042040808050922)). 31.12.2026."
   },
   "338": {
    "state": "found",
@@ -1077,6 +1077,22 @@
   }
  },
  "news": [
+  {
+   "day": "2026-12-31",
+   "commit": "cf8147ee540ec2dc81abe2cc160982ee5238ae1e",
+   "from": "99b768f4c6421b9f1c4d940e12f995667d373d20",
+   "by": [
+    "Raezores"
+   ],
+   "items": [
+    {
+     "kind": "update",
+     "id": "336",
+     "state": "found",
+     "part": "PierreGombaudArt on Reddit (Glumok on Discord, now Deleted User) via INSIDE’s subreddit. **Update with additional info/context:** Discord user Tigra (minitigra) found this [Reddit post](https://www.reddit.com/r/PlaydeadsInside/s/yjTEi2wvx7) showing an animation of the Huddle from the CE edited in Photoshop and asked if the user had previously been contacted ([Discord link](https://discord.com/channels/460626942190813184/1552078195631726612/1587942359600205929)). Tigra asked PierreGombaudArt via Reddit DMs if he owned the CE, and Pierre confirmed that he had already submitted his sticker via his Discord account Glumok. Tigra then confirmed that it was sticker 336 ([Discord link](https://discord.com/channels/460626942190813184/1552078195631726612/1588042040808050922)). 31.12.2026."
+    }
+   ]
+  },
   {
    "day": "2026-12-29",
    "commit": "99b768f4c6421b9f1c4d940e12f995667d373d20",
