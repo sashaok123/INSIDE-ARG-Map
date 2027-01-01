@@ -258,6 +258,49 @@
 </table>
 
 <p align="center">
+<b>Кабинет: обложка, игра, ремейк</b><br>
+1 января 2027 года Kappa собрал обложку прямо в игре и сравнил её с настоящей комнатой.<br>
+В кабинете 17 отличий: столы, стулья, лампы, окна, часы и экраны.<br>
+О том, что комнаты сильно отличаются, в чате написали 17 декабря 2019 года (Elliott).
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/office-cover.avif" width="880" alt="Внутренняя сторона обложки. Скан: AnnaTheRed"><br>
+<sub>Внутренняя сторона обложки. Скан: AnnaTheRed</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/office-game.avif" width="880" alt="Тот же кабинет в игре"><br>
+<sub>Тот же кабинет в игре</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/office-remake.avif" width="880" alt="Внутренняя сторона, собранная Kappa в игре"><br>
+<sub>Внутренняя сторона, собранная Kappa в игре</sub>
+</p>
+
+<p align="center">
+<b>Зал с роботом: обложка, игра, ремейк</b><br>
+Только четыре кабеля висят чуть ниже и нет света второго робота.<br>
+Задняя и передняя стороны сняты с двух точек, поэтому на кадре из игры посередине стык.
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/hall-cover.avif" width="880" alt="Внешняя сторона обложки. Скан: AnnaTheRed"><br>
+<sub>Внешняя сторона обложки. Скан: AnnaTheRed</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/hall-game.avif" width="880" alt="Тот же зал в игре"><br>
+<sub>Тот же зал в игре</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/hall-remake.avif" width="880" alt="Внешняя сторона, собранная Kappa в игре"><br>
+<sub>Внешняя сторона, собранная Kappa в игре</sub>
+</p>
+
+<p align="center">
 <b>Двусторонняя обложка издания для PS4</b>
 </p>
 

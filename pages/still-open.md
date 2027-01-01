@@ -256,6 +256,49 @@ Keep the camera and light in place.</td></tr>
 </table>
 
 <p align="center">
+<b>The office: cover, game, remake</b><br>
+Kappa rebuilt the cover in the game on 1 January 2027 and compared it with the real room.<br>
+The office differs in 17 things: desks, chairs, lamps, windows, the clock and the screens.<br>
+Elliott wrote on 17 December 2019 that the two rooms are very different.
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/office-cover.avif" width="880" alt="The inner side of the cover. Scan: AnnaTheRed"><br>
+<sub>The inner side of the cover. Scan: AnnaTheRed</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/office-game.avif" width="880" alt="The same office in the game"><br>
+<sub>The same office in the game</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/office-remake.avif" width="880" alt="The inner side, rebuilt in the game by Kappa"><br>
+<sub>The inner side, rebuilt in the game by Kappa</sub>
+</p>
+
+<p align="center">
+<b>The robot hall: cover, game, remake</b><br>
+Only four cables hang a little lower, and the light of the second robot is gone.<br>
+The back and the front come from two cameras, so the game picture has a seam in the middle.
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/hall-cover.avif" width="880" alt="The outer side of the cover. Scan: AnnaTheRed"><br>
+<sub>The outer side of the cover. Scan: AnnaTheRed</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/hall-game.avif" width="880" alt="The same hall in the game"><br>
+<sub>The same hall in the game</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/hall-remake.avif" width="880" alt="The outer side, rebuilt in the game by Kappa"><br>
+<sub>The outer side, rebuilt in the game by Kappa</sub>
+</p>
+
+<p align="center">
 <b>Reversible cover of the PS4 edition</b>
 </p>
 
