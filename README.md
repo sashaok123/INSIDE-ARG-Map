@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-<picture><source media="(max-width: 389px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-en-current-light-compact.avif"><source media="(max-width: 389px)" srcset=".github/readme/links/tab-en-current-dark-compact.avif"><source media="(max-width: 539px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-en-current-light-phone.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/tab-en-current-dark-phone.avif"><source media="(max-width: 839px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-en-current-light-medium.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/tab-en-current-dark-medium.avif"><source media="(prefers-color-scheme: light)" srcset=".github/readme/links/tab-en-current-light-wide.avif"><img src=".github/readme/links/tab-en-current-dark-wide.avif" width="33.33%" alt="English"></picture><a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/da?tab=readme-ov-file#top"><picture><source media="(max-width: 389px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-da-link-light-compact.avif"><source media="(max-width: 389px)" srcset=".github/readme/links/tab-da-link-dark-compact.avif"><source media="(max-width: 539px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-da-link-light-phone.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/tab-da-link-dark-phone.avif"><source media="(max-width: 839px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-da-link-light-medium.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/tab-da-link-dark-medium.avif"><source media="(prefers-color-scheme: light)" srcset=".github/readme/links/tab-da-link-light-wide.avif"><img src=".github/readme/links/tab-da-link-dark-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/ru?tab=readme-ov-file#top"><picture><source media="(max-width: 389px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-ru-link-light-compact.avif"><source media="(max-width: 389px)" srcset=".github/readme/links/tab-ru-link-dark-compact.avif"><source media="(max-width: 539px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-ru-link-light-phone.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/tab-ru-link-dark-phone.avif"><source media="(max-width: 839px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-ru-link-light-medium.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/tab-ru-link-dark-medium.avif"><source media="(prefers-color-scheme: light)" srcset=".github/readme/links/tab-ru-link-light-wide.avif"><img src=".github/readme/links/tab-ru-link-dark-wide.avif" width="33.33%" alt="Русский"></picture></a>
+<img src=".github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a>
 </p>
 
 <p align="center">
@@ -18,14 +18,14 @@
 
 <h3><picture><source media="(prefers-color-scheme: light)" srcset=".github/readme/head-hunt-en-light.avif"><img src=".github/readme/head-hunt-en-dark.avif" width="100%" alt="Sticker hunt"></picture></h3>
 
-<p align="center"><b>Inside the box of the INSIDE Collector’s Edition is a paper bag. The sticker on it bears a number and one sign: a slash, a dash or a dot.</b></p>
+<p align="center"><b>Each INSIDE Collector’s Edition box held a numbered sticker with a slash, a dash or a dot.</b></p>
 
-<p align="center">Photos are still missing for 42 of the 108 places in the row of signs.</p>
+<p align="center">We still need photos for 42 of the 108 places in the row of signs.</p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/important.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>Important</b><br>
+<tr><td width="72" align="center"><img src=".github/readme/icons/important.svg" width="44" alt=""></td><td width="940" colspan="2"><b>Important</b><br>
 Leave the black paper closed and take one photo showing both the sign and the number.<br>
-If the box is sealed, a short note is enough.</td></tr>
+If the box is sealed, just tell us.</td></tr>
 </table>
 
 <p align="center">
@@ -46,17 +46,17 @@ If the box is sealed, a short note is enough.</td></tr>
 <a href="#hunters"><img src=".github/readme/links/jump-hunters-en.avif" width="449" alt="Who helped the hunt"></a>
 </p>
 
-<picture><img src=".github/readme/links/divider-readme-1.svg" width="100%" alt=""></picture>
+<img src=".github/readme/links/divider-readme-1.svg" width="100%" alt="">
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/game.svg" width="44" alt="The game"></picture></td><td width="940" colspan="2" valign="middle"><b>The game</b><br>
+<tr><td width="72" align="center"><img src=".github/readme/icons/game.svg" width="44" alt="The game"></td><td width="940" colspan="2"><b>The game</b><br>
 Playdead, a Danish studio, released INSIDE in 2016.<br>
 A boy runs through a forest, a farm and a city to a laboratory.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/printer.svg" width="44" alt="The puzzle"></picture></td><td colspan="2" valign="middle"><b>The puzzle</b><br>
+<tr><td align="center"><img src=".github/readme/icons/printer.svg" width="44" alt="The puzzle"></td><td colspan="2"><b>The puzzle</b><br>
 A printer there starts a puzzle that continues on a secret website, in a YouTube stream and on stickers from the Collector’s Edition.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/arg.svg" width="44" alt="What does ARG mean?"></picture></td><td colspan="2" valign="middle"><b>What does ARG mean?</b><br>
+<tr><td align="center"><img src=".github/readme/icons/arg.svg" width="44" alt="What does ARG mean?"></td><td colspan="2"><b>What does ARG mean?</b><br>
 This is an alternate reality game, or ARG.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/map.svg" width="44" alt="The map"></picture></td><td colspan="2" valign="middle"><b>The map</b><br>
+<tr><td align="center"><img src=".github/readme/icons/map.svg" width="44" alt="The map"></td><td colspan="2"><b>The map</b><br>
 The map shows what players found, how the finds connect and which questions remain.</td></tr>
 </table>
 
@@ -66,7 +66,7 @@ The map shows what players found, how the finds connect and which questions rema
 
 <a id="inside"></a>
 
-<h3><picture><img src=".github/readme/head-inside-en.avif" width="100%" alt="What is on the map"></picture></h3>
+<h3><img src=".github/readme/head-inside-en.avif" width="100%" alt="What is on the map"></h3>
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow"><img src=".github/readme/wide-map-en.avif" width="100%" alt="Open all groups on the interactive map"></a>
@@ -77,10 +77,10 @@ The count below is for the current version.</sub>
 <p align="center"><b>The map shows 319 finds in 12 groups.</b></p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Threads"></picture></td><td width="940" colspan="2" valign="middle"><b>Threads</b><br>
+<tr><td width="72" align="center"><img src=".github/readme/icons/thread.svg" width="44" alt="Threads"></td><td width="940" colspan="2"><b>Threads</b><br>
 A thick red thread connects the groups.<br>
 Thin threads link finds within each group.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Yellow question mark"></picture></td><td colspan="2" valign="middle"><b>Yellow question mark</b><br>
+<tr><td align="center"><img src=".github/readme/icons/question.svg" width="44" alt="Yellow question mark"></td><td colspan="2"><b>Yellow question mark</b><br>
 A yellow question mark indicates an unsolved puzzle.</td></tr>
 </table>
 
@@ -88,12 +88,12 @@ A yellow question mark indicates an unsolved puzzle.</td></tr>
 <summary><b>What the labels on the 319 cards mean</b></summary>
 
 <table>
-<tr><td width="230" valign="middle"><b>Solved · 116</b></td><td width="685" valign="middle">Another player repeated the result, a site accepted the answer or the game shows it.</td></tr>
-<tr><td width="230" valign="middle"><b>Has an answer · 38</b></td><td width="685" valign="middle">There is evidence for an answer, but part of it still needs proof.</td></tr>
-<tr><td width="230" valign="middle"><b>Not solved · 23</b></td><td width="685" valign="middle">The puzzle is still open.</td></tr>
-<tr><td width="230" valign="middle"><b>Not decided · 72</b></td><td width="685" valign="middle">The evidence neither confirms nor rules out an idea or detail.</td></tr>
-<tr><td width="230" valign="middle"><b>Refuted · 30</b></td><td width="685" valign="middle">The evidence shows why the idea was wrong.</td></tr>
-<tr><td width="230" valign="middle"><b>Closed · 8</b></td><td width="685" valign="middle">A check is no longer possible.</td></tr>
+<tr><td><b>Solved · 140</b></td><td>A repeatable check, independent confirmation, the studio or the site establishes the answer.</td></tr>
+<tr><td><b>Has an answer · 33</b></td><td>There is evidence for an answer, but part of it still needs proof.</td></tr>
+<tr><td><b>Not solved · 22</b></td><td>The puzzle is still open.</td></tr>
+<tr><td><b>Not decided · 24</b></td><td>The evidence neither confirms nor rules out an idea or detail.</td></tr>
+<tr><td><b>Refuted · 48</b></td><td>The evidence shows why the idea was wrong.</td></tr>
+<tr><td><b>Closed · 20</b></td><td>A check is no longer possible.</td></tr>
 </table>
 
 <p><sub>The other 32 cards describe 28 pages, two sources and two objects.</sub></p>
@@ -105,7 +105,7 @@ A yellow question mark indicates an unsolved puzzle.</td></tr>
 </p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/card.svg" width="44" alt="The find card"></picture></td><td width="940" colspan="2" valign="middle"><b>The find card</b><br>
+<tr><td width="72" align="center"><img src=".github/readme/icons/card.svg" width="44" alt="The find card"></td><td width="940" colspan="2"><b>The find card</b><br>
 Select a find to see what led to it.<br>
 The card shows what players found, who reported it and which sources support it.</td></tr>
 </table>
@@ -120,87 +120,59 @@ The card shows what players found, who reported it and which sources support it.
 
 <a id="pages"></a>
 
-<h3><picture><img src=".github/readme/head-pages-en.avif" width="100%" alt="Read more here"></picture></h3>
+<h3><img src=".github/readme/head-pages-en.avif" width="100%" alt="Read more here"></h3>
 
 <p align="center">
 <a href="pages/solved-puzzles.md"><img src=".github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a>
 <a href="pages/cut-from-the-game.md"><img src=".github/readme/links/jump-cut-en.avif" width="449" alt="Cut from the game"></a>
-<a href="https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-en.pdf"><img src=".github/readme/links/jump-book-en.avif" width="449" alt="The book (PDF)"></a><br><sub>PDF · 611 pages · 57.0 MB</sub>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/data/files/inside-arg-book-en.pdf"><img src=".github/readme/links/jump-book-en.avif" width="449" alt="The book (PDF)"></a>
 </p>
 
 <a id="years"></a>
 
-<h3><picture><img src=".github/readme/head-years-en.avif" width="100%" alt="What happened"></picture></h3>
+<h3><img src=".github/readme/head-years-en.avif" width="100%" alt="What happened"></h3>
 
 <table>
 <tr>
-<td width="230" align="center" valign="middle"><p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="204" alt="2016 · The poem on the windows"></a></p>
+<td width="132" valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=e-e-cummings-poem"><img src=".github/readme/year-2016.avif" width="300" alt="2016 · The poem on the windows"></a><br>
 <a href="https://www.youtube.com/watch?v=m-faFj_rW8Y&amp;lc=UggiPL-9-QQF03gCoAEC.8FiCO93OmmC8FiFLAbdt0R"><img src=".github/readme/links/link-inline-youtube-en.avif" height="28" alt="ZZZZZZach’s YouTube comment about the lever"></a></td>
-<td width="685" colspan="2" valign="middle">On release day ZZZZZZach left a YouTube comment listing the 14 lever moves that open the bunker door.<br>
+<td width="880" colspan="2">On release day ZZZZZZach left a YouTube comment listing the 14 lever moves that open the bunker door.<br>
 In July players read the numbers on the laboratory windows: they stand for letters and give the first line of a poem by E. E. Cummings.<br>
 Then attention turned to the printer, which prints strings of dots, dashes and slashes.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=pc-ps4-printer-41-strings"><img src=".github/readme/year-2017.avif" width="204" alt="2017 · The 41 strings from the printer"></a></td>
-<td width="685" colspan="2" valign="middle">On 17 February AsinoEsel shared a video of 126 printouts from the PC version of INSIDE.<br>
-On 18 February i_hate_drm and AsinoEsel counted 41 different strings of symbols. Each appeared at least twice.</td>
-</tr>
-<tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="204" alt="2018 · The terminal page"></a></td>
-<td width="685" colspan="2" valign="middle">The title of a YouTube stream led to terminal41.link, a website that looked like an old terminal.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-comms-main-viewgate-002"><img src=".github/readme/year-2018.avif" width="300" alt="2018 · The terminal page"></a></td>
+<td colspan="2">The title of a YouTube stream led to terminal41.link, a website that looked like an old terminal.<br>
 In July the long strings that the printer gives on PC turned out to be a picture: an acorn with the number 41.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="204" alt="2019 · The picture at gate/98"></a></td>
-<td width="685" colspan="2" valign="middle">The studio's website, playdead.com, had a field for code words.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=page-gate-98-big-picture"><img src=".github/readme/year-2019.avif" width="300" alt="2019 · The picture at gate/98"></a></td>
+<td colspan="2">The studio's website, playdead.com, had a field for code words.<br>
 In April it accepted a guess, LIFEDETECTED.<br>
 Together with two words from the printers it brought up a picture with a hidden voice.<br>
 The voice named the page gate/98 on terminal41.link.<br>
 The big picture there looks like noise, but it hid a planet and one more address.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="204" alt="2020 · Nine sticker backgrounds"></a></td>
-<td width="685" colspan="2" valign="middle">The stickers from the Collector's Edition have faint pieces of a picture in the background.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=answer-yes-shutdown-question"><img src=".github/readme/year-2020.avif" width="300" alt="2020 · The shutdown"></a></td>
+<td colspan="2">The stickers from the Collector's Edition have faint pieces of a picture in the background.<br>
 There are nine different ones, and together they show an address on terminal41.link.<br>
 It led to a question: shut the terminal down, yes or no?<br>
 On 21 April the answer was yes, and the site went offline.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="204" alt="2021 · Step 41 in the Game of Life"></a></td>
-<td width="685" colspan="2" valign="middle">In June it became clear how LIFEDETECTED comes from the acorn.<br>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=game-life-acorn-step-41"><img src=".github/readme/year-2021.avif" width="300" alt="2021 · Step 41 in the Game of Life"></a></td>
+<td colspan="2">In June it became clear how LIFEDETECTED comes from the acorn.<br>
 Acorn is also the name of a start pattern in Conway's Game of Life, where cells live and die by simple rules.<br>
 Its 41st step, laid over the picture from the printer, spells LIFE DETECTED.</td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle"><a href=".github/readme/ghaith-2022-01-30.png"><img src=".github/readme/year-2022.avif" width="204" alt="2022 · The Huddle beside the safe"></a></td>
-<td width="685" colspan="2" valign="middle">On 25 January Raezores posted two eBay links in the Discord channel #solving-arg. In a photo from the seller’s listing, Raezores spotted a dash. A member whose account was later deleted read the number as 178.<br>
-On 29 January Raezores shared clearer photos from the seller in the same channel. Stickers 178 and 179 both show a dash.<br>
-On 30 January ghaith showed the Huddle beside a safe. A script by ghaith lets the player switch between the boy and the Huddle.</td>
-</tr>
-<tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=searching-other-lever-codes-secret-door"><img src=".github/readme/year-2023.avif" width="204" alt="2023 · The boy at the bunker lever"></a></td>
-<td width="685" colspan="2" valign="middle">On 25 January DarkMatter shared a map of the puzzles in INSIDE.<br>
-On 21 October Raezores and BigDusty started at opposite ends of a list of codes for the bunker lever.<br>
-By 12 November they had tested all 20 parts of the list. They found no second code of 14 moves.</td>
-</tr>
-<tr>
-<td width="230" align="center" valign="middle"><a href=".github/readme/Playdead-2024-02-28.png"><img src=".github/readme/year-2024.avif" width="204" alt="2024 · The boy above a round machine"></a></td>
-<td width="685" colspan="2" valign="middle">On 5 January Heresyourfries showed sticker 393, which brought the count to 60 known symbols out of 108.<br>
-On 28 February CRUSADER2 identified two INSIDE illustrations missing from the fan museum. TenRan432 added both from an App Store article. Picture: Playdead.</td>
-</tr>
-<tr>
-<td width="230" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=birth-boy-credits"><img src=".github/readme/year-2025.avif" width="204" alt="2025 · The boy on the beach in Kappa’s mod of 5 November 2026"></a></td>
-<td width="685" colspan="2" valign="middle">On 25 October ghaith showed two cut scenes. In one, the Huddle releases the boy on the beach. In the other, the boy’s head explodes.<br>
-The image from Kappa’s mod of November 5, 2026, shows the disabled beach scene.<br>
-On 22 December Oddheader featured INSIDE in a video. On 23 and 24 December TheNinjaDefuse and ColinFrick filled three gaps in the pattern with stickers 476, 072 and 317.</td>
-</tr>
-<tr>
-<td width="230" align="center" valign="middle"><p align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="204" alt="2026 · The printer on Android"></a></p>
+<td valign="top" align="center"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=android-printer-taped-prints-nothing"><img src=".github/readme/year-2026.avif" width="300" alt="2026 · The printer on Android"></a><br>
 <a href="https://www.youtube.com/watch?v=ZqYhhptmhmo"><img src=".github/readme/links/link-inline-video-en.avif" height="28" alt="Oddheader’s 2026 video about INSIDE"></a></td>
-<td width="685" colspan="2" valign="middle">In April Kappa found a frame of a Rick Astley music video in the noise of gate/98.<br>
+<td colspan="2">In April Kappa found a frame of a Rick Astley music video in the noise of gate/98.<br>
 In September Oddheader published a film about the open mysteries, and in one week 329 people joined the Discord server.<br>
 INSIDE came to Android on 20 November.<br>
-Tape covers the printer slot, and no paper comes out.<br>
+The printer is taped shut and prints nothing.<br>
 On 24 November Kappa showed two acorns, one on the printer and one under it.<br>
 Both use the same model in the game files.<br>
 Why does its name, Acorn43, end in 43?</td>
@@ -209,35 +181,35 @@ Why does its name, Acorn43, end in 43?</td>
 
 <a id="open"></a>
 
-<h3><picture><img src=".github/readme/head-open-en.avif" width="100%" alt="Not solved yet"></picture></h3>
+<h3><img src=".github/readme/head-open-en.avif" width="100%" alt="Not solved yet"></h3>
 
 <p align="center"><b>What does the row of signs on the stickers mean?</b><br>
 Players have yet to read it.</p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/photo.svg" width="44" alt="Photos"></picture></td><td width="940" colspan="2" valign="middle"><b>Photos</b><br>
+<tr><td width="72" align="center"><img src=".github/readme/icons/photo.svg" width="44" alt="Photos"></td><td width="940" colspan="2"><b>Photos</b><br>
 Photos of 84 stickers cover 66 of 108 places.<br>
-Photos are still missing for 42 places.</td></tr>
+We still need photos for 42.</td></tr>
 </table>
 
 <p align="center">
-<a href="pages/stickers.md#missing"><img src=".github/readme/links/jump-numbers-en.avif" width="449" alt="Missing numbers"></a>
+<a href="pages/stickers.md#missing"><img src=".github/readme/links/jump-numbers-en.avif" width="449" alt="Which numbers we need"></a>
 <a href="pages/still-open.md"><img src=".github/readme/links/jump-open-en.avif" width="449" alt="Not solved yet"></a>
 </p>
 
 <a id="send"></a>
 
-<h3><picture><img src=".github/readme/head-send-en.avif" width="100%" alt="Send a find"></picture></h3>
+<h3><img src=".github/readme/head-send-en.avif" width="100%" alt="Send a find"></h3>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/review.svg" width="44" alt="Review"></picture></td><td width="940" colspan="2" valign="middle"><b>Review</b><br>
+<tr><td width="72" align="center"><img src=".github/readme/icons/review.svg" width="44" alt="Review"></td><td width="940" colspan="2"><b>Review</b><br>
 You can send a file, an idea or a correction through the map without an account.<br>
 Only the map owner sees the submission before review.<br>
 If the owner accepts it, you can choose to show your name.</td></tr>
 </table>
 
 <p align="center">
-<a href="https://github.com/sashaok123/INSIDE-ARG-Map?tab=contributing-ov-file#top"><img src=".github/readme/links/jump-contribute-en.avif" width="449" alt="How to send a find"></a>
+<a href="CONTRIBUTING.md"><img src=".github/readme/links/jump-contribute-en.avif" width="449" alt="How to send a find"></a>
 </p>
 
 <a id="made"></a>
@@ -287,7 +259,7 @@ If the owner accepts it, you can choose to show your name.</td></tr>
 
 <a id="thanks"></a>
 
-<h3><picture><img src=".github/readme/head-thanks-en.avif" width="100%" alt="Thanks"></picture></h3>
+<h3><img src=".github/readme/head-thanks-en.avif" width="100%" alt="Thanks"></h3>
 
 <a id="hunters"></a>
 
@@ -302,18 +274,13 @@ If the owner accepts it, you can choose to show your name.</td></tr>
 </p>
 
 <p align="center">
-<a href="#top"><img src=".github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
+<img src=".github/readme/links/nav-en-now-en.avif" height="34" alt="English"> <a href="README.da.md"><img src=".github/readme/links/nav-da-en.avif" height="34" alt="Dansk"></a> <a href="README.ru.md"><img src=".github/readme/links/nav-ru-en.avif" height="34" alt="Русский"></a> <a href="#top"><img src=".github/readme/links/nav-top-en.avif" height="34" alt="Back to the top"></a>
 </p>
 
 <a id="playdead"></a>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/project.svg" width="44" alt=""></picture></td><td width="940" colspan="2" valign="middle"><b>About the project</b><br>
+<tr><td width="72" align="center"><img src=".github/readme/icons/project.svg" width="44" alt=""></td><td width="940" colspan="2"><b>About the project</b><br>
 Playdead created INSIDE and owns the game and its artwork.<br>
-This is a fan project with no connection to Playdead or iam8bit.<br>
-<a href="LICENSE.md">License</a>: code MIT, project texts CC BY 4.0.</td></tr>
+This is a fan project with no connection to Playdead or iam8bit.</td></tr>
 </table>
-
-<p align="center">
-<picture><source media="(max-width: 389px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-en-current-light-compact.avif"><source media="(max-width: 389px)" srcset=".github/readme/links/tab-en-current-dark-compact.avif"><source media="(max-width: 539px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-en-current-light-phone.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/tab-en-current-dark-phone.avif"><source media="(max-width: 839px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-en-current-light-medium.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/tab-en-current-dark-medium.avif"><source media="(prefers-color-scheme: light)" srcset=".github/readme/links/tab-en-current-light-wide.avif"><img src=".github/readme/links/tab-en-current-dark-wide.avif" width="33.33%" alt="English"></picture><a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/da?tab=readme-ov-file#top"><picture><source media="(max-width: 389px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-da-link-light-compact.avif"><source media="(max-width: 389px)" srcset=".github/readme/links/tab-da-link-dark-compact.avif"><source media="(max-width: 539px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-da-link-light-phone.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/tab-da-link-dark-phone.avif"><source media="(max-width: 839px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-da-link-light-medium.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/tab-da-link-dark-medium.avif"><source media="(prefers-color-scheme: light)" srcset=".github/readme/links/tab-da-link-light-wide.avif"><img src=".github/readme/links/tab-da-link-dark-wide.avif" width="33.33%" alt="Dansk"></picture></a><a href="https://github.com/sashaok123/INSIDE-ARG-Map/tree/ru?tab=readme-ov-file#top"><picture><source media="(max-width: 389px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-ru-link-light-compact.avif"><source media="(max-width: 389px)" srcset=".github/readme/links/tab-ru-link-dark-compact.avif"><source media="(max-width: 539px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-ru-link-light-phone.avif"><source media="(max-width: 539px)" srcset=".github/readme/links/tab-ru-link-dark-phone.avif"><source media="(max-width: 839px) and (prefers-color-scheme: light)" srcset=".github/readme/links/tab-ru-link-light-medium.avif"><source media="(max-width: 839px)" srcset=".github/readme/links/tab-ru-link-dark-medium.avif"><source media="(prefers-color-scheme: light)" srcset=".github/readme/links/tab-ru-link-light-wide.avif"><img src=".github/readme/links/tab-ru-link-dark-wide.avif" width="33.33%" alt="Русский"></picture></a>
-</p>
