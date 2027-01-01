@@ -257,6 +257,49 @@ Lad kameraet og lyskilden stå samme sted.</td></tr>
 </table>
 
 <p align="center">
+<b>Kontoret: cover, spil og genskabt udgave</b><br>
+Den 1. januar 2027 genskabte Kappa coveret i spillet og sammenlignede det med det rigtige rum.<br>
+Kontoret afviger i 17 ting: borde, stole, lamper, vinduer, uret og skærmene.<br>
+Elliott skrev den 17. december 2019, at de to rum er meget forskellige.
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/office-cover.avif" width="880" alt="Coverets inderside. Scanning: AnnaTheRed"><br>
+<sub>Coverets inderside. Scanning: AnnaTheRed</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/office-game.avif" width="880" alt="Det samme kontor i spillet"><br>
+<sub>Det samme kontor i spillet</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/office-remake.avif" width="880" alt="Indersiden, genskabt i spillet af Kappa"><br>
+<sub>Indersiden, genskabt i spillet af Kappa</sub>
+</p>
+
+<p align="center">
+<b>Robothallen: cover, spil og genskabt udgave</b><br>
+Kun fire kabler hænger lidt lavere, og lyset fra den anden robot mangler.<br>
+Bagsiden og forsiden er set fra to kameraer, så billedet fra spillet har en samling i midten.
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/hall-cover.avif" width="880" alt="Coverets yderside. Scanning: AnnaTheRed"><br>
+<sub>Coverets yderside. Scanning: AnnaTheRed</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/hall-game.avif" width="880" alt="Den samme hal i spillet"><br>
+<sub>Den samme hal i spillet</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/hall-remake.avif" width="880" alt="Ydersiden, genskabt i spillet af Kappa"><br>
+<sub>Ydersiden, genskabt i spillet af Kappa</sub>
+</p>
+
+<p align="center">
 <b>Det vendbare cover til PS4-udgaven</b>
 </p>
 
@@ -273,11 +316,11 @@ Lad kameraet og lyskilden stå samme sted.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Skærm med en bjælke og en kurve på PS4-coveret"></a></td><td width="880" colspan="2" valign="middle"><b>Skærm med en bjælke og en kurve på PS4-coveret</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Skærm med en bjælke og tre adskilte streger på PS4-coveret"></a></td><td width="880" colspan="2" valign="middle"><b>Skærm med en bjælke og tre adskilte streger på PS4-coveret</b></td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=cover-detail-screen-bar-curve"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Skærm med en bjælke og en kurve på PS4-coveret"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=cover-detail-screen-bar-curve"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Skærm med en bjælke og tre adskilte streger på PS4-coveret"></a>
 </p>
 
 <table>

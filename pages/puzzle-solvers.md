@@ -12733,7 +12733,7 @@ The screen inside shows just the top of the acorn picture.<br>
 Could the runner be the missing lower part?
 </table>
 
-<a id="puzzle-cover_screen_graph"></a><h4>Screen with a bar and a curve on the PS4 cover</h4>
+<a id="puzzle-cover_screen_graph"></a><h4>Screen with a bar and three separate strokes on the PS4 cover</h4>
 <table>
 <tr><td width=132 align=center>
 

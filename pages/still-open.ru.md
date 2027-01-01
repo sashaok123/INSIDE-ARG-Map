@@ -258,6 +258,49 @@
 </table>
 
 <p align="center">
+<b>Кабинет: обложка, игра, ремейк</b><br>
+1 января 2027 года Kappa собрал обложку прямо в игре и сравнил её с настоящей комнатой.<br>
+В кабинете 17 отличий: столы, стулья, лампы, окна, часы и экраны.<br>
+17 декабря 2019 года пользователь с ником Elliott написал, что эти комнаты сильно отличаются.
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/office-cover.avif" width="880" alt="Внутренняя сторона обложки. Скан: AnnaTheRed"><br>
+<sub>Внутренняя сторона обложки. Скан: AnnaTheRed</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/office-game.avif" width="880" alt="Тот же кабинет в игре"><br>
+<sub>Тот же кабинет в игре</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/office-remake.avif" width="880" alt="Внутренняя сторона, собранная Kappa в игре"><br>
+<sub>Внутренняя сторона, собранная Kappa в игре</sub>
+</p>
+
+<p align="center">
+<b>Зал с роботом: обложка, игра, ремейк</b><br>
+Только четыре кабеля висят чуть ниже и нет света второго робота.<br>
+Задняя и передняя стороны сняты с двух точек, поэтому на кадре из игры посередине стык.
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/hall-cover.avif" width="880" alt="Внешняя сторона обложки. Скан: AnnaTheRed"><br>
+<sub>Внешняя сторона обложки. Скан: AnnaTheRed</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/hall-game.avif" width="880" alt="Тот же зал в игре"><br>
+<sub>Тот же зал в игре</sub>
+</p>
+
+<p align="center">
+<img src="../.github/readme/cover/hall-remake.avif" width="880" alt="Внешняя сторона, собранная Kappa в игре"><br>
+<sub>Внешняя сторона, собранная Kappa в игре</sub>
+</p>
+
+<p align="center">
 <b>Двусторонняя обложка издания для PS4</b>
 </p>
 
@@ -274,11 +317,11 @@
 </p>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Экран с полосой и кривой на обложке издания для PS4"></a></td><td width="880" colspan="2" valign="middle"><b>Экран с полосой и кривой на обложке издания для PS4</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Экран с полосой и тремя отдельными чёрточками на обложке издания для PS4"></a></td><td width="880" colspan="2" valign="middle"><b>Экран с полосой и тремя отдельными чёрточками на обложке издания для PS4</b></td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=cover-detail-screen-bar-curve"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. Экран с полосой и кривой на обложке издания для PS4"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=cover-detail-screen-bar-curve"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. Экран с полосой и тремя отдельными чёрточками на обложке издания для PS4"></a>
 </p>
 
 <table>
