@@ -274,11 +274,11 @@
 </p>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Экран с полосой и кривой на обложке издания для PS4"></a></td><td width="880" colspan="2" valign="middle"><b>Экран с полосой и кривой на обложке издания для PS4</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-ru.avif" height="28" alt="Экран с полосой и тремя отдельными чёрточками на обложке издания для PS4"></a></td><td width="880" colspan="2" valign="middle"><b>Экран с полосой и тремя отдельными чёрточками на обложке издания для PS4</b></td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=cover-detail-screen-bar-curve"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. Экран с полосой и кривой на обложке издания для PS4"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=ways&amp;at=cover-detail-screen-bar-curve"><img src="../.github/readme/links/jump-steps-ru.avif" width="449" alt="Все шаги и попытки. Экран с полосой и тремя отдельными чёрточками на обложке издания для PS4"></a>
 </p>
 
 <table>

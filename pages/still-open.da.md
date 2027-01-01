@@ -273,11 +273,11 @@ Lad kameraet og lyskilden stå samme sted.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Skærm med en bjælke og en kurve på PS4-coveret"></a></td><td width="880" colspan="2" valign="middle"><b>Skærm med en bjælke og en kurve på PS4-coveret</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-da.avif" height="28" alt="Skærm med en bjælke og tre adskilte streger på PS4-coveret"></a></td><td width="880" colspan="2" valign="middle"><b>Skærm med en bjælke og tre adskilte streger på PS4-coveret</b></td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=cover-detail-screen-bar-curve"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Skærm med en bjælke og en kurve på PS4-coveret"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=ways&amp;at=cover-detail-screen-bar-curve"><img src="../.github/readme/links/jump-steps-da.avif" width="449" alt="Alle trin og forsøg. Skærm med en bjælke og tre adskilte streger på PS4-coveret"></a>
 </p>
 
 <table>

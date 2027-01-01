@@ -272,11 +272,11 @@ Keep the camera and light in place.</td></tr>
 </p>
 
 <table>
-<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Screen with a bar and a curve on the PS4 cover"></a></td><td width="880" colspan="2" valign="middle"><b>Screen with a bar and a curve on the PS4 cover</b></td></tr>
+<tr><td width="132" align="center" valign="middle"><a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;find=cover-detail-screen-bar-curve"><img src="../.github/readme/links/link-inline-find-en.avif" height="28" alt="Screen with a bar and three separate strokes on the PS4 cover"></a></td><td width="880" colspan="2" valign="middle"><b>Screen with a bar and three separate strokes on the PS4 cover</b></td></tr>
 </table>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=cover-detail-screen-bar-curve"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. Screen with a bar and a curve on the PS4 cover"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=ways&amp;at=cover-detail-screen-bar-curve"><img src="../.github/readme/links/jump-steps-en.avif" width="449" alt="All steps and attempts. Screen with a bar and three separate strokes on the PS4 cover"></a>
 </p>
 
 <table>
