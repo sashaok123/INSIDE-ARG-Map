@@ -12,7 +12,7 @@
 <tr><td width="72" align="center"><img src="../.github/readme/icons/puzzle.svg" width="44" alt=""></td><td width="940" colspan="2"><b>The puzzles</b><br>
 Each puzzle below has a next step you can try.</td></tr>
 <tr><td align="center"><img src="../.github/readme/icons/question.svg" width="44" alt=""></td><td colspan="2"><b>The question</b><br>
-The map also lists 24 other open questions under “Not decided”.<br>
+The map also lists 24 other open questions under “Not settled”.<br>
 They cover details and ideas that players still need to check.</td></tr>
 </table>
 

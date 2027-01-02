@@ -70,8 +70,7 @@ The map shows what players found, how the finds connect and which questions rema
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow"><img src=".github/readme/wide-map-en.avif" width="100%" alt="Open all groups on the interactive map"></a>
-<br><sub>Map on 25 December 2026.<br>
-The count below is for the current version.</sub>
+<br><sub>The map on 2 January 2027</sub>
 </p>
 
 <p align="center"><b>The map shows 319 finds in 12 groups.</b></p>
@@ -88,10 +87,10 @@ A yellow question mark indicates an unsolved puzzle.</td></tr>
 <summary><b>What the labels on the 319 cards mean</b></summary>
 
 <table>
-<tr><td><b>Solved · 140</b></td><td>A repeatable check, independent confirmation, the studio or the site establishes the answer.</td></tr>
-<tr><td><b>Has an answer · 33</b></td><td>There is evidence for an answer, but part of it still needs proof.</td></tr>
+<tr><td><b>Solved · 138</b></td><td>A repeatable check, independent confirmation, the studio or the site establishes the answer.</td></tr>
+<tr><td><b>Unproven answer · 35</b></td><td>There is evidence for an answer, but part of it still needs proof.</td></tr>
 <tr><td><b>Not solved · 22</b></td><td>The puzzle is still open.</td></tr>
-<tr><td><b>Not decided · 24</b></td><td>The evidence neither confirms nor rules out an idea or detail.</td></tr>
+<tr><td><b>Not settled · 24</b></td><td>The evidence neither confirms nor rules out an idea or detail.</td></tr>
 <tr><td><b>Refuted · 48</b></td><td>The evidence shows why the idea was wrong.</td></tr>
 <tr><td><b>Closed · 20</b></td><td>A check is no longer possible.</td></tr>
 </table>
@@ -115,7 +114,7 @@ The card shows what players found, who reported it and which sources support it.
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;look=map"><img src=".github/readme/wide-looks-en.avif" width="100%" alt="Compare both map styles"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=en#view=flow&amp;look=map"><img src=".github/readme/wide-looks-en.avif" width="100%" alt="Compare the three map styles"></a>
 </p>
 
 <a id="pages"></a>
