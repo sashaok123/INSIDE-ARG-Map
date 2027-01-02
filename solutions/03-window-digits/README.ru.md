@@ -117,7 +117,7 @@ python scripts/polybius_windows.py
 
 <table>
 <tr><td width="132" align="center" valign="middle"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td width="880" colspan="2" valign="middle"><b>Прочитайте окно 4 отдельно</b></td></tr>
-<tr><td align="center" valign="middle"><a href="materials/0_glass_4.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · кадр · materials/0_glass_4.png"></a><br>
+<tr><td align="center" valign="middle"><a href="materials/0_glass_4.jpg"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · кадр · materials/0_glass_4.jpg"></a><br>
 <a href="materials/glass_4.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · парами цифр · materials/glass_4.txt"></a><br>
 <a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-ru.avif" height="28" alt="Страница · стихотворение"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 11 июля 2016, i_hate_drm"></a><br>
@@ -130,7 +130,7 @@ python scripts/polybius_windows.py
 По двум окнам удалось узнать автора.<br>
 В записи <b>i_hate_drm</b> от 11 июля есть ссылка на стихотворение.<br>
 В ответе camdevs от 12 июля есть объяснение игры слов mankind и unkind.<br>
-<code>0_glass_4.png</code><br>
+<code>0_glass_4.jpg</code><br>
 <code>glass_4.txt</code></td></tr>
 </table>
 
@@ -144,7 +144,7 @@ python scripts/polybius_windows.py
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942101890476"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 14 июля 2016, Atøm"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=11#c361798516960606150"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 23 августа 2016, Atøm"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436756933303"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Обсуждение · Steam, 28 августа 2016, Atøm"></a><br>
-<a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · кадром с подсветкой стекла · materials/0_glass_03.png"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>14 июля 2016</sub><br>
+<a href="materials/0_glass_03.jpg"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · кадром с подсветкой стекла · materials/0_glass_03.jpg"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>14 июля 2016</sub><br>
 <picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>23 августа 2016</sub><br>
 <picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>28 августа 2016</sub><br>
 14 июля в сообщении <b>Atøm</b> появились ещё два ряда.<br>
@@ -155,7 +155,7 @@ python scripts/polybius_windows.py
 Поставьте эти слова первыми.<br>
 Сценарий сохранит порядок находок.<br>
 <code>glass_03.txt</code><br>
-<code>0_glass_03.png</code></td></tr>
+<code>0_glass_03.jpg</code></td></tr>
 </table>
 
 <p align="center">
@@ -213,7 +213,7 @@ python scripts/polybius_windows.py
 
 <table>
 <thead><tr><th valign="middle">Файл</th><th colspan="2" valign="middle">Что это · Откуда</th></tr></thead>
-<tr><td width="132" align="center" valign="middle"><a href="materials/0_glass_04.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · materials/0_glass_04.png"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/0_glass_​04.png</code></b><br>
+<tr><td width="132" align="center" valign="middle"><a href="materials/0_glass_04.jpg"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · materials/0_glass_04.jpg"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/0_glass_​04.png</code></b><br>
 Окно 04 с двумя рядами цифр<br>
 Сделано для этой карты</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/glass_04.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/glass_04.txt"></a><br>
@@ -221,7 +221,7 @@ python scripts/polybius_windows.py
 Пары цифр на окне 04<br>
 Восстановлено для этой карты, основа: i_hate_drm<br>
 <picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 июля 2016</sub></td></tr>
-<tr><td align="center" valign="middle"><a href="materials/0_glass_4.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · materials/0_glass_4.png"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​4.png</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/0_glass_4.jpg"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · materials/0_glass_4.jpg"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​4.png</code></b><br>
 Окно 4 с двумя рядами цифр<br>
 Сделано для этой карты</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/glass_4.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/glass_4.txt"></a><br>
@@ -229,7 +229,7 @@ python scripts/polybius_windows.py
 Пары цифр на окне 4<br>
 Восстановлено для этой карты, основа: i_hate_drm<br>
 <picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 июля 2016</sub></td></tr>
-<tr><td align="center" valign="middle"><a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · materials/0_glass_03.png"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​03.png</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/0_glass_03.jpg"><img src="../../.github/readme/links/link-inline-image-ru.avif" height="28" alt="Изображение · materials/0_glass_03.jpg"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​03.png</code></b><br>
 Окно 03 с двумя рядами цифр<br>
 Сделано для этой карты</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/glass_03.txt"><img src="../../.github/readme/links/link-inline-file-ru.avif" height="28" alt="Файл · materials/glass_03.txt"></a><br>
