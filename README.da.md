@@ -89,8 +89,8 @@ Et gult spørgsmålstegn markerer en uløst gåde.</td></tr>
 <summary><b>Hvad markeringerne på de 319 kort betyder</b></summary>
 
 <table>
-<tr><td><b>Løst · 140</b></td><td>Svaret bygger på en undersøgelse, alle kan gentage, en uafhængig bekræftelse, en besked fra studiet eller hjemmesidens svar.</td></tr>
-<tr><td><b>Har et svar · 33</b></td><td>En del af svaret mangler stadig bevis.</td></tr>
+<tr><td><b>Løst · 138</b></td><td>Svaret bygger på en undersøgelse, alle kan gentage, en uafhængig bekræftelse, en besked fra studiet eller hjemmesidens svar.</td></tr>
+<tr><td><b>Ubevist svar · 35</b></td><td>En del af svaret mangler stadig bevis.</td></tr>
 <tr><td><b>Uløst · 22</b></td><td>Gåden er stadig uløst.</td></tr>
 <tr><td><b>Uafklaret · 24</b></td><td>En idé eller en detalje er hverken bekræftet eller afkræftet.</td></tr>
 <tr><td><b>Afvist · 48</b></td><td>Der er belæg for, at idéen var forkert.</td></tr>
