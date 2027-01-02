@@ -71,8 +71,7 @@ Kortet viser, hvad spillerne fandt, hvordan fundene hænger sammen, og hvilke sp
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow"><img src=".github/readme/wide-map-da.avif" width="100%" alt="Åbn alle grupper på kortet"></a>
-<br><sub>Kortet den 25. december 2026.<br>
-Tallene under billedet gælder den aktuelle version.</sub>
+<br><sub>Kortet den 2. januar 2027</sub>
 </p>
 
 <p align="center"><b>Kortet viser 319 fund i 12 grupper.</b></p>
@@ -116,7 +115,7 @@ På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.</
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;look=map"><img src=".github/readme/wide-looks-da.avif" width="100%" alt="Sammenlign kortets to visninger"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=da#view=flow&amp;look=map"><img src=".github/readme/wide-looks-da.avif" width="100%" alt="Sammenlign de tre kortvisninger"></a>
 </p>
 
 <a id="pages"></a>

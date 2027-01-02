@@ -72,8 +72,7 @@
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow"><img src=".github/readme/wide-map-ru.avif" width="100%" alt="Открыть все группы на карте"></a>
-<br><sub>Карта на 25 декабря 2026 года.<br>
-Под снимком приведены числа для текущей версии.</sub>
+<br><sub>Карта на 2 января 2027 года</sub>
 </p>
 
 <p align="center"><b>На карте 319 находок в 12 группах.</b></p>
@@ -117,7 +116,7 @@
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;look=map"><img src=".github/readme/wide-looks-ru.avif" width="100%" alt="Сравнить два оформления карты"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;look=map"><img src=".github/readme/wide-looks-ru.avif" width="100%" alt="Сравните три вида карты"></a>
 </p>
 
 <a id="pages"></a>
