@@ -74,14 +74,14 @@ Kortet viser, hvad spillerne fandt, hvordan fundene hænger sammen, og hvilke sp
 <br><sub>Kortet den 2. januar 2027</sub>
 </p>
 
-<p align="center"><b>Kortet viser 319 fund i 12 grupper.</b></p>
+<p align="center"><b>Kortet viser 319 fund: 12 grupper i gåden og 4 grupper uden for den.</b></p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Tråde"></picture></td><td width="940" colspan="2" valign="middle"><b>Tråde</b><br>
-En tyk rød tråd viser, hvordan den ene gruppe førte til den næste.<br>
-Tynde tråde forbinder fundene i hver gruppe.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Gult spørgsmålstegn"></picture></td><td colspan="2" valign="middle"><b>Gult spørgsmålstegn</b><br>
-Et gult spørgsmålstegn markerer en uløst gåde.</td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Linjer"></picture></td><td width="940" colspan="2" valign="middle"><b>Linjer</b><br>
+En farvet linje viser, hvordan den ene gruppe førte til den næste.<br>
+Klik på et fund, og kun de fund, der hænger sammen med det, bliver stående ved siden af.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/frame.svg" width="44" alt="Gul ramme"></picture></td><td colspan="2" valign="middle"><b>Gul ramme</b><br>
+Uløste gåder står i en gul ramme.</td></tr>
 </table>
 
 <details>
@@ -125,7 +125,7 @@ På kortet kan du se, hvem der fandt det, og hvilke kilder der bekræfter det.</
 <p align="center">
 <a href="pages/solved-puzzles.da.md"><img src=".github/readme/links/jump-solved-da.avif" width="449" alt="Alle løste gåder"></a>
 <a href="pages/cut-from-the-game.da.md"><img src=".github/readme/links/jump-cut-da.avif" width="449" alt="Klippet ud af spillet"></a>
-<a href="https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-da.pdf"><img src=".github/readme/links/jump-book-da.avif" width="449" alt="Bogen (PDF)"></a><br><sub>PDF · 624 sider · 58,1 MB</sub>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-da.pdf"><img src=".github/readme/links/jump-book-da.avif" width="449" alt="Bogen (PDF)"></a><br><sub>PDF · 624 sider · 53,2 MB</sub>
 </p>
 
 <a id="years"></a>

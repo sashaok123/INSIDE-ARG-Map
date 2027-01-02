@@ -116,7 +116,7 @@ Tabellen tillader også Z.<br>
 
 <table>
 <tr><td width="132" align="center" valign="middle"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td width="880" colspan="2" valign="middle"><b>Læs vindue 4 for sig</b></td></tr>
-<tr><td align="center" valign="middle"><a href="materials/0_glass_4.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · billedet · materials/0_glass_4.png"></a><br>
+<tr><td align="center" valign="middle"><a href="materials/0_glass_4.jpg"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · billedet · materials/0_glass_4.jpg"></a><br>
 <a href="materials/glass_4.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · cifrene · materials/glass_4.txt"></a><br>
 <a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · digtet"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 11. juli 2016, i_hate_drm"></a><br>
@@ -127,7 +127,7 @@ Begynd med 33, som giver M.<br>
 Behold linjeskiftet efter MANUN.<br>
 Den 11. juli genkendte <b>i_hate_drm</b> digtet ud fra de to vinduer.<br>
 Den 12. juli forklarede camdevs ordspillet med mankind og unkind.<br>
-<code>0_glass_4.png</code><br>
+<code>0_glass_4.jpg</code><br>
 <code>glass_4.txt</code></td></tr>
 </table>
 
@@ -141,7 +141,7 @@ Den 12. juli forklarede camdevs ordspillet med mankind og unkind.<br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942101890476"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 14. juli 2016, Atøm"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=11#c361798516960606150"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 23. august 2016, Atøm"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436756933303"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Debat · Steam, 28. august 2016, Atøm"></a><br>
-<a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · den oplyste rude · materials/0_glass_03.png"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>14. juli 2016</sub><br>
+<a href="materials/0_glass_03.jpg"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · den oplyste rude · materials/0_glass_03.jpg"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>14. juli 2016</sub><br>
 <picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>23. august 2016</sub><br>
 <picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>28. august 2016</sub><br>
 Den 14. juli fandt <b>Atøm</b> to rækker mere i filerne.<br>
@@ -151,7 +151,7 @@ Sammenlign tallene med den oplyste rude.<br>
 Sæt ordene først.<br>
 Scriptet bevarer fundenes rækkefølge.<br>
 <code>glass_03.txt</code><br>
-<code>0_glass_03.png</code></td></tr>
+<code>0_glass_03.jpg</code></td></tr>
 </table>
 
 <p align="center">
@@ -209,7 +209,7 @@ Den 26. juni 2020 forklarede Santi, hvordan digtet også passer til udskriften f
 
 <table>
 <thead><tr><th valign="middle">Fil</th><th colspan="2" valign="middle">Hvad det er · Hvor den kommer fra</th></tr></thead>
-<tr><td width="132" align="center" valign="middle"><a href="materials/0_glass_04.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · materials/0_glass_04.png"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/0_glass_​04.png</code></b><br>
+<tr><td width="132" align="center" valign="middle"><a href="materials/0_glass_04.jpg"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · materials/0_glass_04.jpg"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/0_glass_​04.png</code></b><br>
 Vindue 04 med begge talrækker<br>
 Lavet til kortet</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/glass_04.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/glass_04.txt"></a><br>
@@ -217,7 +217,7 @@ Lavet til kortet</td></tr>
 Cifferpar på vindue 04<br>
 Genskabt til kortet efter i_hate_drm<br>
 <picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10. juli 2016</sub></td></tr>
-<tr><td align="center" valign="middle"><a href="materials/0_glass_4.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · materials/0_glass_4.png"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​4.png</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/0_glass_4.jpg"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · materials/0_glass_4.jpg"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​4.png</code></b><br>
 Vindue 4 med begge talrækker<br>
 Lavet til kortet</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/glass_4.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/glass_4.txt"></a><br>
@@ -225,7 +225,7 @@ Lavet til kortet</td></tr>
 Cifferpar på vindue 4<br>
 Genskabt til kortet efter i_hate_drm<br>
 <picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10. juli 2016</sub></td></tr>
-<tr><td align="center" valign="middle"><a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · materials/0_glass_03.png"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​03.png</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/0_glass_03.jpg"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · materials/0_glass_03.jpg"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​03.png</code></b><br>
 Vindue 03 med begge talrækker<br>
 Lavet til kortet</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/glass_03.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/glass_03.txt"></a><br>
