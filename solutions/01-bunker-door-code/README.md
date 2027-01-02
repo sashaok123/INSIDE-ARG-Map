@@ -298,7 +298,7 @@ On 11 June 2020 Pitch Bright answered yes.</td></tr>
 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=963706434"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · Steam, 12 July 2017, Gila"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/0_hatch.​png</code></b><br>
 Open hatch in the cornfield<br>
 Original · <picture><img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="Gila"></picture>&nbsp;<b>Gila</b> &nbsp;<sub>12 July 2017</sub></td></tr>
-<tr><td align="center" valign="middle"><a href="materials/1_lever.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/1_lever.png"></a></td><td colspan="2" valign="middle"><b><code>materials/1_lever.​png</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/1_lever.jpg"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/1_lever.jpg"></a></td><td colspan="2" valign="middle"><b><code>materials/1_lever.​png</code></b><br>
 Lever and lamp beside the round door<br>
 Made for this map, 26 December 2026</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/starts.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/starts.txt"></a><br>

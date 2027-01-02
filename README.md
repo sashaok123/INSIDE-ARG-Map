@@ -73,14 +73,14 @@ The map shows what players found, how the finds connect and which questions rema
 <br><sub>The map on 2 January 2027</sub>
 </p>
 
-<p align="center"><b>The map shows 319 finds in 12 groups.</b></p>
+<p align="center"><b>The map shows 319 finds: 12 groups of the puzzle and 4 groups beyond it.</b></p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Threads"></picture></td><td width="940" colspan="2" valign="middle"><b>Threads</b><br>
-A thick red thread connects the groups.<br>
-Thin threads link finds within each group.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Yellow question mark"></picture></td><td colspan="2" valign="middle"><b>Yellow question mark</b><br>
-A yellow question mark indicates an unsolved puzzle.</td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Lines"></picture></td><td width="940" colspan="2" valign="middle"><b>Lines</b><br>
+A coloured line shows how one group led to another.<br>
+Click a find, and only the finds linked to it stay beside it.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/frame.svg" width="44" alt="Yellow frame"></picture></td><td colspan="2" valign="middle"><b>Yellow frame</b><br>
+Unsolved puzzles stand in a yellow frame.</td></tr>
 </table>
 
 <details>
@@ -124,7 +124,7 @@ The card shows what players found, who reported it and which sources support it.
 <p align="center">
 <a href="pages/solved-puzzles.md"><img src=".github/readme/links/jump-solved-en.avif" width="449" alt="All solved puzzles"></a>
 <a href="pages/cut-from-the-game.md"><img src=".github/readme/links/jump-cut-en.avif" width="449" alt="Cut from the game"></a>
-<a href="https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-en.pdf"><img src=".github/readme/links/jump-book-en.avif" width="449" alt="The book (PDF)"></a><br><sub>PDF · 618 pages · 58.2 MB</sub>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-en.pdf"><img src=".github/readme/links/jump-book-en.avif" width="449" alt="The book (PDF)"></a><br><sub>PDF · 618 pages · 53.3 MB</sub>
 </p>
 
 <a id="years"></a>

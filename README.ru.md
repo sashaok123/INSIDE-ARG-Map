@@ -75,14 +75,14 @@
 <br><sub>Карта на 2 января 2027 года</sub>
 </p>
 
-<p align="center"><b>На карте 319 находок в 12 группах.</b></p>
+<p align="center"><b>На карте 319 находок: 12 групп загадки и ещё 4 группы помимо неё.</b></p>
 
 <table>
-<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Нити"></picture></td><td width="940" colspan="2" valign="middle"><b>Нити</b><br>
-Толстая красная нить показывает, как одна группа привела к другой.<br>
-Тонкие нити соединяют находки внутри группы.</td></tr>
-<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/question.svg" width="44" alt="Жёлтый вопросительный знак"></picture></td><td colspan="2" valign="middle"><b>Жёлтый вопросительный знак</b><br>
-У открытых загадок стоит жёлтый вопросительный знак.</td></tr>
+<tr><td width="72" align="center" valign="middle"><picture><img src=".github/readme/icons/thread.svg" width="44" alt="Линии"></picture></td><td width="940" colspan="2" valign="middle"><b>Линии</b><br>
+Цветная линия показывает, как одна группа привела к другой.<br>
+Нажмите на находку, и рядом останутся только связанные с ней.</td></tr>
+<tr><td align="center" valign="middle"><picture><img src=".github/readme/icons/frame.svg" width="44" alt="Жёлтая рамка"></picture></td><td colspan="2" valign="middle"><b>Жёлтая рамка</b><br>
+Нерешённые загадки стоят в жёлтой рамке.</td></tr>
 </table>
 
 <details>
@@ -126,7 +126,7 @@
 <p align="center">
 <a href="pages/solved-puzzles.ru.md"><img src=".github/readme/links/jump-solved-ru.avif" width="449" alt="Все решённые загадки"></a>
 <a href="pages/cut-from-the-game.ru.md"><img src=".github/readme/links/jump-cut-ru.avif" width="449" alt="Вырезано из игры"></a>
-<a href="https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-ru.pdf"><img src=".github/readme/links/jump-book-ru.avif" width="449" alt="Книга (PDF)"></a><br><sub>PDF · 637 страниц · 59,2 МБ</sub>
+<a href="https://github.com/sashaok123/INSIDE-ARG-Map/releases/download/books/inside-arg-book-ru.pdf"><img src=".github/readme/links/jump-book-ru.avif" width="449" alt="Книга (PDF)"></a><br><sub>PDF · 637 страниц · 54,3 МБ</sub>
 </p>
 
 <a id="years"></a>

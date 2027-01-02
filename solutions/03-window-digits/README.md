@@ -116,7 +116,7 @@ The square alone also permits Z.<br>
 
 <table>
 <tr><td width="132" align="center" valign="middle"><picture><img src="../../.github/readme/icons/step-3.svg" width="44" alt="3"></picture></td><td width="880" colspan="2" valign="middle"><b>Keep window 4 separate</b></td></tr>
-<tr><td align="center" valign="middle"><a href="materials/0_glass_4.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · the picture · materials/0_glass_4.png"></a><br>
+<tr><td align="center" valign="middle"><a href="materials/0_glass_4.jpg"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · the picture · materials/0_glass_4.jpg"></a><br>
 <a href="materials/glass_4.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · the pairs · materials/glass_4.txt"></a><br>
 <a href="https://web.cs.dal.ca/~johnston/poetry/pitmonster.html"><img src="../../.github/readme/links/link-inline-web-en.avif" height="28" alt="Web page · poem"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/#c365172547954119123"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 11 July 2016, i_hate_drm"></a><br>
@@ -127,7 +127,7 @@ Start at 33, which gives M.<br>
 Keep the break after MANUN.<br>
 On 11 July <b>i_hate_drm</b> recognized the poem from the two windows.<br>
 On 12 July camdevs explained the pun on mankind and unkind.<br>
-<code>0_glass_4.png</code><br>
+<code>0_glass_4.jpg</code><br>
 <code>glass_4.txt</code></td></tr>
 </table>
 
@@ -141,7 +141,7 @@ On 12 July camdevs explained the pun on mankind and unkind.<br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/365172547948628597/?ctp=2#c366298942101890476"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 14 July 2016, Atøm"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=11#c361798516960606150"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 23 August 2016, Atøm"></a><br>
 <a href="https://steamcommunity.com/app/304430/discussions/0/359543951720753445/?ctp=12#c359547436756933303"><img src="../../.github/readme/links/link-inline-steam-en.avif" height="28" alt="Discussion · Steam, 28 August 2016, Atøm"></a><br>
-<a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · the illuminated pane · materials/0_glass_03.png"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>14 July 2016</sub><br>
+<a href="materials/0_glass_03.jpg"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · the illuminated pane · materials/0_glass_03.jpg"></a></td><td colspan="2" valign="middle"><picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>14 July 2016</sub><br>
 <picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>23 August 2016</sub><br>
 <picture><img src="../../.github/readme/people-steam-atom.avif" width="24" align="absmiddle" alt="Atøm"></picture>&nbsp;<b>Atøm</b> &nbsp;<sub>28 August 2016</sub><br>
 On 14 July <b>Atøm</b> found two more rows in the files.<br>
@@ -151,7 +151,7 @@ Compare the pairs with the illuminated pane.<br>
 Put these words first.<br>
 The script retains the order of discovery.<br>
 <code>glass_03.txt</code><br>
-<code>0_glass_03.png</code></td></tr>
+<code>0_glass_03.jpg</code></td></tr>
 </table>
 
 <p align="center">
@@ -209,7 +209,7 @@ On 26 June 2020 Santi explained how the poem also fits the macOS printout.</td><
 
 <table>
 <thead><tr><th valign="middle">File</th><th colspan="2" valign="middle">What it is · Where it comes from</th></tr></thead>
-<tr><td width="132" align="center" valign="middle"><a href="materials/0_glass_04.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/0_glass_04.png"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/0_glass_​04.png</code></b><br>
+<tr><td width="132" align="center" valign="middle"><a href="materials/0_glass_04.jpg"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/0_glass_04.jpg"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/0_glass_​04.png</code></b><br>
 Window 04 with both lines of digits<br>
 Made for this map</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/glass_04.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/glass_04.txt"></a><br>
@@ -217,7 +217,7 @@ Made for this map</td></tr>
 Digit pairs on window 04<br>
 Rebuilt for this map after i_hate_drm<br>
 <picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 July 2016</sub></td></tr>
-<tr><td align="center" valign="middle"><a href="materials/0_glass_4.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/0_glass_4.png"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​4.png</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/0_glass_4.jpg"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/0_glass_4.jpg"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​4.png</code></b><br>
 Window 4 with both lines of digits<br>
 Made for this map</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/glass_4.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/glass_4.txt"></a><br>
@@ -225,7 +225,7 @@ Made for this map</td></tr>
 Digit pairs on window 4<br>
 Rebuilt for this map after i_hate_drm<br>
 <picture><img src="../../.github/readme/people-steam-i_hate_drm.avif" width="24" align="absmiddle" alt="i_hate_drm"></picture>&nbsp;<b>i&#95;hate&#95;drm</b> &nbsp;<sub>10 July 2016</sub></td></tr>
-<tr><td align="center" valign="middle"><a href="materials/0_glass_03.png"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/0_glass_03.png"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​03.png</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/0_glass_03.jpg"><img src="../../.github/readme/links/link-inline-image-en.avif" height="28" alt="Image · materials/0_glass_03.jpg"></a></td><td colspan="2" valign="middle"><b><code>materials/0_glass_​03.png</code></b><br>
 Window 03 with both lines of digits<br>
 Made for this map</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/glass_03.txt"><img src="../../.github/readme/links/link-inline-file-en.avif" height="28" alt="File · materials/glass_03.txt"></a><br>

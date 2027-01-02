@@ -298,7 +298,7 @@ Den 11. juni 2020 svarede Pitch Bright ja.</td></tr>
 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=963706434"><img src="../../.github/readme/links/link-inline-web-da.avif" height="28" alt="Webside · Steam, 12. juli 2017, Gila"></a></td><td width="880" colspan="2" valign="middle"><b><code>materials/0_hatch.​png</code></b><br>
 Den åbne lem i majsmarken<br>
 Original · <picture><img src="../../.github/readme/initials/47.svg" width="24" align="absmiddle" alt="Gila"></picture>&nbsp;<b>Gila</b> &nbsp;<sub>12. juli 2017</sub></td></tr>
-<tr><td align="center" valign="middle"><a href="materials/1_lever.png"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · materials/1_lever.png"></a></td><td colspan="2" valign="middle"><b><code>materials/1_lever.​png</code></b><br>
+<tr><td align="center" valign="middle"><a href="materials/1_lever.jpg"><img src="../../.github/readme/links/link-inline-image-da.avif" height="28" alt="Billede · materials/1_lever.jpg"></a></td><td colspan="2" valign="middle"><b><code>materials/1_lever.​png</code></b><br>
 Håndtaget og lampen ved den runde dør<br>
 Lavet til kortet, den 26. december 2026</td></tr>
 <tr><td align="center" valign="middle"><a href="materials/starts.txt"><img src="../../.github/readme/links/link-inline-file-da.avif" height="28" alt="Fil · materials/starts.txt"></a><br>
