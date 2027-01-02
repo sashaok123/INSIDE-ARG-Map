@@ -72,8 +72,7 @@
 
 <p align="center">
 <a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow"><img src=".github/readme/wide-map-ru.avif" width="100%" alt="Открыть все группы на карте"></a>
-<br><sub>Карта на 25 декабря 2026 года.<br>
-Под снимком приведены числа для текущей версии.</sub>
+<br><sub>Карта на 2 января 2027 года</sub>
 </p>
 
 <p align="center"><b>На карте 319 находок в 12 группах.</b></p>
@@ -90,8 +89,8 @@
 <summary><b>Что означают пометки на 319 карточках</b></summary>
 
 <table>
-<tr><td><b>Решено · 140</b></td><td>Ответ следует из воспроизводимой проверки, независимого подтверждения, сообщения студии или реакции сайта.</td></tr>
-<tr><td><b>Есть ответ · 33</b></td><td>Часть ответа ещё нужно доказать.</td></tr>
+<tr><td><b>Решено · 138</b></td><td>Ответ следует из воспроизводимой проверки, независимого подтверждения, сообщения студии или реакции сайта.</td></tr>
+<tr><td><b>Ответ не доказан · 35</b></td><td>Часть ответа ещё нужно доказать.</td></tr>
 <tr><td><b>Не решено · 22</b></td><td>Игроки ещё ищут ответ.</td></tr>
 <tr><td><b>Не выяснено · 24</b></td><td>Идею или деталь пока не доказали и не опровергли.</td></tr>
 <tr><td><b>Опровергнуто · 48</b></td><td>Известно, почему догадка неверна.</td></tr>
@@ -117,7 +116,7 @@
 </p>
 
 <p align="center">
-<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;look=map"><img src=".github/readme/wide-looks-ru.avif" width="100%" alt="Сравнить два оформления карты"></a>
+<a href="https://sashaok123.github.io/INSIDE-ARG-Map/?lang=ru#view=flow&amp;look=map"><img src=".github/readme/wide-looks-ru.avif" width="100%" alt="Сравните три вида карты"></a>
 </p>
 
 <a id="pages"></a>
